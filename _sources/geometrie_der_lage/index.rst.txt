@@ -11,6 +11,9 @@
 :year: 1847
 :tracks: English: index | German: title-de
 :excerpt: Karl Georg Christian von Staudt's foundational 1847 treatise Geometrie der Lage, liberating harmonic division, complete quadrangles, projectivities, and conic sections from metrical measurement through pure straightedge incidence.
+:kicker: Nuremberg · 1847 · 12 Sections · 4 Synchronized Tracks
+:description: Staudt's foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements.
+:card_image: _static/figures/unit2_complete_quadrangle_harmonic.svg
 
 .. _geometrie-index:
 .. _geometrie-der-lage-index:
