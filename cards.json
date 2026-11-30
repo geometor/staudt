@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/staudt/about/",
+      "kicker": "GEOMETOR • staudt",
       "description": "The GEOMETOR edition of Karl Georg Christian von Staudt presents the foundational treatises that resolved synthetic geometry’s nineteenth-century foundational crises and created pure projective geometry without measurement:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -34,7 +35,7 @@
       "title": "Contributions to the Geometry of Position",
       "url": "https://geometor.github.io/staudt/beitraege_1857/",
       "subtitle": "Beiträge zur Geometrie der Lage (Zweites Heft, 1857) — Karl Georg Christian von Staudt",
-      "kicker": "Nuremberg · 1857 · Zweites Heft · 4 Synchronized Tracks",
+      "kicker": "GEOMETOR • staudt",
       "hero_kicker": "Nuremberg · 1857 · Zweites Heft · 4 Synchronized Tracks",
       "description": "Staudt’s 1857 sequel introducing throws (Würfe) and constructing straightedge addition and multiplication directly on a projective carrier, establishing intrinsic projective coordinates prior to…",
       "description_source": "meta",
@@ -45,7 +46,11 @@
         "author": "Karl Georg Christian von Staudt",
         "year": "1857",
         "year_sort": 1857,
-        "year_display": "1857"
+        "year_display": "1857",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "beitraege-index",
@@ -58,11 +63,18 @@
       "type": "section",
       "title": "§ 19. Begriff und Addition von Würfen (Art. 256–267)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_19/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 256. Vier Elemente A, B, C, D eines einförmigen Grundgebildes bestimmen in einer festgesetzten Reihenfolge einen Wurf (ABCD). Zwei Würfe (ABCD) und (A'B'C'D') heißen einander gleich, wenn die beiden Grundgebilde projektivisch so…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
       "image_alt": "Rein lineare Konstruktion der Summe zweier Würfe S = X + Y mittels zweier mit P_inf kollinearer Zentren U, V.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_19-de",
         "geometrie-unit-4-de"
@@ -74,11 +86,18 @@
       "type": "section",
       "title": "§ 19. The Concept and Addition of Throws (arts. 256–267)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_19/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 256 (Concept of a Throw). Four elements A, B, C, D of any uniform fundamental form, taken in a definite order, determine what we call a throw (einen Wurf), written (ABCD). Two throws (ABCD) and (A'B'C'D') situated in the same or in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
       "image_alt": "Pure straightedge addition of throws S = X + Y via centers U, V collinear with P_inf and perspective axis a = [P_inf R].",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_19-en",
         "beitraege-sec_19",
@@ -93,11 +112,18 @@
       "type": "section",
       "title": "Critical Notes: § 19. The Concept and Addition of Throws (arts. 256–267)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_19/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Desargues Gives a Division Ring; Pappus Gives Commutativity: Modern projective algebra (Hilbert 1899 Kap. V–VI, Hessenberg 1905, Veblen & Young 1910 Ch. VI) revealed the exact axiomatic anatomy inside von Staudt’s 1857 constructions:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
       "image_alt": "Pure straightedge addition of throws S = X + Y via centers U, V collinear with P_inf and perspective axis a = [P_inf R].",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_19-notes",
         "geometrie-unit-4-notes"
@@ -109,11 +135,18 @@
       "type": "section",
       "title": "Summary: § 19. The Concept and Addition of Throws (arts. 256–267)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_19/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Throw (Wurf, § 19 art. 256): An ordered projective equivalence class (ABCD) of four collinear elements; fixing gauge triad (P_0, P_1, P_\\infty) identifies each point X \\in \\ell \\setminus \\{P_\\infty\\} with (P_\\infty P_0 P_1 X).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
       "image_alt": "Pure straightedge addition of throws S = X + Y via centers U, V collinear with P_inf and perspective axis a = [P_inf R].",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_19-summary",
         "geometrie-unit-4-summary"
@@ -125,11 +158,18 @@
       "type": "section",
       "title": "§ 20. Produkte aus Würfen (Art. 268–269)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_20/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 268. Um in bezug auf dieselben Grundpunkte (P_0, P_1, P_\\infty) zu zwei Punkten X, Y \\in \\ell \\setminus \\{P_0, P_\\infty\\} den Produktpunkt P = X \\cdot Y allein mit dem Lineal zu konstruieren:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_multiplication_of_throws.svg",
       "image_alt": "Rein lineare Konstruktion des Produktes zweier Würfe P = X * Y mittels zweier mit P_0 kollinearer Zentren U, V.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_20-de"
       ]
@@ -140,11 +180,18 @@
       "type": "section",
       "title": "§ 20. Pure Straightedge Multiplication of Throws (arts. 268–269)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_20/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 268 (Produkte aus Würfen). Retaining the same three gauge points (P_0, P_1, P_\\infty) on \\ell, let X and Y be any elements of \\ell \\setminus \\{P_0, P_\\infty\\}. To construct their product P = X \\cdot Y using only an unmarked…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_multiplication_of_throws.svg",
       "image_alt": "Pure straightedge multiplication of throws P = X * Y via centers U, V collinear with P_0 and axis a = [P_inf W].",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_20-en",
         "beitraege-sec_20",
@@ -158,11 +205,18 @@
       "type": "section",
       "title": "Critical Notes: § 20. Pure Straightedge Multiplication of Throws (arts. 268–269)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_20/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Pappus Hexagon & Field Multiplication: Modern projective geometry proved that while Desargues’s Theorem guarantees associativity and distributivity of multiplication, Pappus’s Hexagon Theorem (geometor/pappus VII.139) is necessary and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_multiplication_of_throws.svg",
       "image_alt": "Pure straightedge multiplication of throws P = X * Y via centers U, V collinear with P_0 and axis a = [P_inf W].",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_20-notes"
       ]
@@ -173,11 +227,18 @@
       "type": "section",
       "title": "Summary: § 20. Pure Straightedge Multiplication of Throws (arts. 268–269)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_20/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Straightedge Multiplication (§ 20 art. 268): Centers U, V collinear with P_0 and axis a = [P_\\infty W] (W = [U P_1] \\cap [V X]) construct P = X \\cdot Y by a hyperbolic double perspectivity fixing P_0 and P_\\infty.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_multiplication_of_throws.svg",
       "image_alt": "Pure straightedge multiplication of throws P = X * Y via centers U, V collinear with P_0 and axis a = [P_inf W].",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_20-summary"
       ]
@@ -188,11 +249,18 @@
       "type": "section",
       "title": "§ 29. Harmonische Reihen und projektivische Abscissen (Art. 403–404)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_29/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 403. Durch fortgesetzte Addition des Einheitspunktes P_1 entsteht auf \\ell die harmonische Reihe P_1, P_2, P_3, \\dots, P_n, \\dots, worin durchgängig (P_{n-1}, P_{n+1}; P_n, P_\\infty) ein harmonisches Gebilde ist, und durch Umkehrung…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_harmonic_scale_abscissae.svg",
       "image_alt": "Projektivische harmonische Reihe P_{-1}, P_0, P_1, ..., P_5 gegen den Grenzpunkt P_inf.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_29-de"
       ]
@@ -203,11 +271,18 @@
       "type": "section",
       "title": "§ 29. The Harmonic Scale & Projective Abscissae (arts. 403–404)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_29/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 403. Repeated addition of the unit element P_1 produces on \\ell the harmonic scale P_1, P_2, P_3, \\dots, P_n, \\dots, where each consecutive triad (P_{n-1}, P_n, P_{n+1}) forms with P_\\infty a harmonic tetrad (P_{n-1}, P_{n+1}; P_n…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_harmonic_scale_abscissae.svg",
       "image_alt": "Projective harmonic scale P_{-1}, P_0, P_1, P_2, P_3, P_4, P_5 converging projectively toward P_inf via pure straightedge quadrangles.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_29-en",
         "beitraege-sec_29",
@@ -221,11 +296,18 @@
       "type": "section",
       "title": "Critical Notes: § 29. The Harmonic Scale & Projective Abscissae (arts. 403–404)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_29/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Exact Projective Abscissa Formula in geometor.staudt: Relative to finite gauge points P_0, P_1, P_\\infty on \\ell, projective_abscissa(P0, P1, Pinf, X) evaluates the exact invariant (X, P_1; P_0, P_\\infty). For instance, on P_0 = (0, 0)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_harmonic_scale_abscissae.svg",
       "image_alt": "Projective harmonic scale P_{-1}, P_0, P_1, P_2, P_3, P_4, P_5 converging projectively toward P_inf via pure straightedge quadrangles.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_29-notes"
       ]
@@ -236,11 +318,18 @@
       "type": "section",
       "title": "Summary: § 29. The Harmonic Scale & Projective Abscissae (arts. 403–404)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_29/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Harmonic Scale & Projective Abscissae (§ 29 arts. 403–404): Iterated sums and quotients construct every rational coordinate P_{p/q} by straightedge alone, coordinatizing \\mathbb{P}^1 intrinsically without metric distance.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_harmonic_scale_abscissae.svg",
       "image_alt": "Projective harmonic scale P_{-1}, P_0, P_1, P_2, P_3, P_4, P_5 converging projectively toward P_inf via pure straightedge quadrangles.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "beitraege-sec_29-summary"
       ]
@@ -252,12 +341,17 @@
       "title": "Beiträge zur Geometrie der Lage",
       "url": "https://geometor.github.io/staudt/beitraege_1857/title-de.html",
       "subtitle": "Zweites Heft: Die Rechnung mit Würfen (Nürnberg, 1857)",
+      "kicker": "GEOMETOR • staudt",
       "description": "„Vier Elemente eines einförmigen Grundgebildes in einer bestimmten Reihenfolge heissen ein Wurf… Durch die Rechnung mit Würfen wird die Geometrie der Lage vollkommen unabhängig von aller Metrik.“ Karl Georg Christian von Staudt, Beiträge…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Beiträge zur Geometrie der Lage",
       "facets": {
-        "author": "Karl Georg Christian von Staudt"
+        "author": "Karl Georg Christian von Staudt",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "beitraege-1857-title-de"
@@ -269,6 +363,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/staudt/bibliography.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.). Public-domain German witness archived in resources/staudt/sources/staudt_1847_geometrie_der_lage_de.txt.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -304,6 +399,7 @@
       "type": "article",
       "title": "Cross-Corpus Concordance",
       "url": "https://geometor.github.io/staudt/concordance.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "This concordance synchronizes the 15 canonical loci of resources/staudt/concordance.json across von Staudt’s Geometrie der Lage (1847), Beiträge zur Geometrie der Lage (1857), and Pasch’s Vorlesungen über neuere Geometrie (1882) with…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -318,6 +414,7 @@
       "type": "article",
       "title": "Exact Straightedge Demonstrations",
       "url": "https://geometor.github.io/staudt/demos/",
+      "kicker": "GEOMETOR • staudt",
       "description": "The four standalone scripts in demos/ verify every constructive theorem of von Staudt and Pasch in exact SymPy rational and quadratic-radical arithmetic, enforcing assert_straightedge_only(model) (zero compass circles).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -331,7 +428,7 @@
       "title": "Geometry of Position",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/",
       "subtitle": "Geometrie der Lage (1847) — Karl Georg Christian von Staudt",
-      "kicker": "Nuremberg · 1847 · 12 Sections · 4 Synchronized Tracks",
+      "kicker": "GEOMETOR • staudt",
       "hero_kicker": "Nuremberg · 1847 · 12 Sections · 4 Synchronized Tracks",
       "description": "Staudt’s foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements.",
       "description_source": "meta",
@@ -342,7 +439,11 @@
         "author": "Karl Georg Christian von Staudt",
         "year": "1847",
         "year_sort": 1847,
-        "year_display": "1847"
+        "year_display": "1847",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "geometrie-index",
@@ -355,10 +456,17 @@
       "type": "section",
       "title": "§ 1. Raum, Flächen, Linien und Punkte (Art. 1–15)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 1. Die Geometrie beschäftigt sich mit dem Raume und den Raumgebilden: Körpern, Flächen, Linien und Punkten. Jeder Körper wird von Flächen begrenzt; zwei aneinanderstoßende Teile einer Fläche begegnen sich in einer Linie; zwei…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 1. Raum, Flächen, Linien und Punkte (Art. 1–15)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_01-de"
       ]
@@ -369,10 +477,17 @@
       "type": "section",
       "title": "§ 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 1. Geometry treats of space and of spatial configurations: bodies, surfaces, lines, and points. Every body is bounded by surfaces; two adjacent portions of a surface meet along a line; two adjacent portions of a line meet in a point.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_01-en",
         "geometrie-sec_01",
@@ -386,10 +501,17 @@
       "type": "section",
       "title": "Critical Notes: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Spatial Incidence: In § 1 (arts. 1–15), von Staudt lays down the basic spatial incidence foundations without coordinates: points, lines, planes, and their intersections. In modern synthetic terms (compare Hilbert Group I and Pasch…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_01-notes"
       ]
@@ -400,10 +522,17 @@
       "type": "section",
       "title": "Summary: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Spatial Incidence (§ 1): Straight lines and planes are characterized by incidence determination (A, B \\mapsto [AB]; non-collinear A, B, C \\mapsto \\text{plane } ABC; two meeting planes share a whole line).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_01-summary"
       ]
@@ -414,11 +543,18 @@
       "type": "section",
       "title": "§ 2. Parallelismus und unendlich ferne Elemente (Art. 16–22)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 16. Alle Geraden im Raume, welche zu einer gegebenen Geraden g parallel sind, haben einerlei Richtung. Zwei parallele Gerade liegen in einer Ebene, ohne sich im Endlichen zu treffen; drei Gerade, welche derselben Geraden parallel…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
       "image_alt": "Zentralprojektion aus S überführt den unendlich fernen Punkt P_inf der Geraden l in den eigentlichen Fluchtpunkt I_m auf m.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_02-de"
       ]
@@ -429,11 +565,18 @@
       "type": "section",
       "title": "§ 2. Parallelism and Infinitely Distant Elements (arts. 16–22)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 16. All straight lines in space that are parallel to a given straight line g share a common direction (Richtung). Two parallel lines lie in a common plane and meet nowhere in finite space; three lines parallel to one and the same…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
       "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_02-en",
         "geometrie-sec_02",
@@ -447,11 +590,18 @@
       "type": "section",
       "title": "Critical Notes: § 2. Parallelism and Infinitely Distant Elements (arts. 16–22)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "From Euclid’s Fifth Postulate to Ideal Sheaves: In § 2 (arts. 16–22), von Staudt still presupposes Euclidean parallelism to define ideal points as common directions. Thirty-five years later, Moritz Pasch (1882 §§ 8–9, see Codex II Unit 2)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
       "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_02-notes"
       ]
@@ -462,11 +612,18 @@
       "type": "section",
       "title": "Summary: § 2. Parallelism and Infinitely Distant Elements (arts. 16–22)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Adjoining Ideal Elements via Parallel Sheaves (§ 2): Each parallel direction (Richtung / Parallelstrahlenbündel) defines an ideal point P_\\infty; coplanar directions form an ideal line g_\\infty, and all directions in space form the single…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
       "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_02-summary"
       ]
@@ -477,10 +634,17 @@
       "type": "section",
       "title": "§ 3. Gesetz der Reciprocität (Art. 23–35)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 25 (§ 3). Nach Einführung der unendlich fernen Elemente herrscht im dreidimensionalen Raume durchgängig das Gesetz der Reciprocität (Dualitätsprinzip): jeder Satz der Geometrie der Lage bleibt wahr, wenn man durchweg die Begriffe…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 3. Gesetz der Reciprocität (Art. 23–35)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_03-de"
       ]
@@ -491,10 +655,17 @@
       "type": "section",
       "title": "§ 3. The Law of Reciprocity (arts. 23–35)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 25 (§ 3). Once ideal elements are adjoined, all fundamental incidence propositions of three-dimensional space exhibit an exact Law of Reciprocity (Gesetz der Reciprocität): every theorem remains valid when the words point and plane…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 3. The Law of Reciprocity (arts. 23–35)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_03-en",
         "geometrie-sec_03",
@@ -508,10 +679,17 @@
       "type": "section",
       "title": "Critical Notes: § 3. The Law of Reciprocity (arts. 23–35)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "The Principle of Duality: Von Staudt’s systematic formulation of the Gesetz der Reciprocität in § 3 (Art. 25) unifies Poncelet and Gergonne’s earlier notions into an intrinsic structural property of completed projective space. Every…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 3. The Law of Reciprocity (arts. 23–35)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_03-notes"
       ]
@@ -522,10 +700,17 @@
       "type": "section",
       "title": "Summary: § 3. The Law of Reciprocity (arts. 23–35)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Three-Dimensional Reciprocity (Duality, § 3): Adjoining \\omega_\\infty makes point and plane strictly dual in 3-space (and point and line dual in 2-space), establishing projective duality as an architectural principle across all graphical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 3. The Law of Reciprocity (arts. 23–35)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_03-summary"
       ]
@@ -536,10 +721,17 @@
       "type": "section",
       "title": "§ 4. Anordnung und getrennte Paare (Art. 36–44)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 36 (§ 4). Jede Gerade ist vermöge ihres unendlich fernen Punktes eine in sich zurücklaufende geschlossene Linie: ein einzelner Punkt A zerlegt sie nicht, wohl aber zerlegen zwei Punkte A, B die Gerade in zwei Strecken; zwei…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 4. Anordnung und getrennte Paare (Art. 36–44)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_04-de"
       ]
@@ -550,10 +742,17 @@
       "type": "section",
       "title": "§ 4. Cyclical Order and Mutual Separation (arts. 36–44)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 36 (§ 4). Every closed projective straight line is a single returning cycle (geschlossene Linie): a single point A does not divide the projective line into two severed halves, because one may pass from one side of A to the other…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_04-en",
         "geometrie-sec_04",
@@ -567,10 +766,17 @@
       "type": "section",
       "title": "Critical Notes: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Cyclical Separation vs. Open Betweenness: Von Staudt’s insight in § 4 (art. 36) that a single point cannot divide a closed projective line, whereas two pairs (A, B) and (C, D) can mutually separate, became the direct starting point for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_04-notes"
       ]
@@ -581,10 +787,17 @@
       "type": "section",
       "title": "Summary: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Cyclical Order and Separation (§ 4): On the closed projective line, separation requires four points ((A, B) separating (C, D)), replacing linear betweenness with topological four-point cyclic separation.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_04-summary"
       ]
@@ -595,10 +808,17 @@
       "type": "section",
       "title": "§ 5. Einförmige Grundgebilde und Perspektivität (Art. 45–53)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 45 (§ 5). Als einförmige Grundgebilde (Grundgebilde erster Stufe) unterscheiden wir:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 5. Einförmige Grundgebilde und Perspektivität (Art. 45–53)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_05-de"
       ]
@@ -609,10 +829,17 @@
       "type": "section",
       "title": "§ 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 45 (§ 5). Geometry builds all higher projective configurations out of three Uniform Fundamental Forms (einförmige Grundgebilde) of the first grade:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_05-en",
         "geometrie-sec_05",
@@ -626,10 +853,17 @@
       "type": "section",
       "title": "Critical Notes: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "The Three 1D Carriers: By isolating the point-row, ray-pencil, and plane-pencil as structurally isomorphic carriers of one-dimensional projective geometry, von Staudt prepares the ground for the pure incidence definition of projectivity…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_05-notes"
       ]
@@ -640,10 +874,17 @@
       "type": "section",
       "title": "Summary: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Uniform Fundamental Forms (§ 5): Defines the three projectively equivalent 1D carriers—point-range (gerades Gebilde), flat ray-pencil (ebenes Strahlbüschel), and axial plane-pencil (Ebenenbüschel)—connected by central projection and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_05-summary"
       ]
@@ -654,11 +895,18 @@
       "type": "section",
       "title": "§ 6. Vollständige Vierecke und harmonische Gebilde (Art. 66–74)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 66. Vier in einer Ebene liegende Punkte E, F, G, H, von welchen keine drei in einer Geraden liegen, bestimmen sechs Verbindungsgerade (Seiten), die sich zu drei Paaren Gegenseiten ordnen:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
       "image_alt": "Vollständiges ebenes Viereck EFGH schneidet den Träger l in vier harmonischen Punkten A, C, B, D.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_06-de",
         "geometrie-unit-2-de"
@@ -670,11 +918,18 @@
       "type": "section",
       "title": "§ 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 66. Four points E, F, G, H lying in one plane, no three of which are collinear, determine six connecting lines called sides (Seiten), which group into three pairs of opposite sides:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
       "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_06-en",
         "geometrie-sec_06",
@@ -689,11 +944,18 @@
       "type": "section",
       "title": "Critical Notes: § 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Why Art. 70 Lifts into Three Dimensions (Hilbert Chapter V): Von Staudt’s breathtakingly short uniqueness proof in Art. 70 uses three-dimensional spatial incidence! In 1899 (Grundlagen Kap. V, geometor/hilbert), David Hilbert proved that…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
       "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_06-notes",
         "geometrie-unit-2-notes"
@@ -705,11 +967,18 @@
       "type": "section",
       "title": "Summary: § 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Complete Plane Quadrangle (§ 6, art. 66): Four general coplanar points E, F, G, H determine six sides in three opposite pairs meeting at three diagonal points; plane-dual to the complete quadrilateral.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
       "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_06-summary",
         "geometrie-unit-2-summary"
@@ -721,10 +990,17 @@
       "type": "section",
       "title": "§ 7. Perspektivische Übertragung harmonischer Gebilde (Art. 75–84)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 76 (§ 7). Bei jeder perspektivischen Beziehung zweier einförmiger Grundgebilde entspricht jedem harmonischen Gebilde des einen ein harmonisches Gebilde des anderen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 7. Perspektivische Übertragung harmonischer Gebilde (Art. 75–84)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_07-de"
       ]
@@ -735,10 +1011,17 @@
       "type": "section",
       "title": "§ 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 76 (§ 7). Every perspective projection between a range of points and a flat pencil of rays, or between two ranges, carries every harmonic tetrad into a harmonic tetrad; for the four projecting planes or rays from an external center…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_07-en",
         "geometrie-sec_07",
@@ -752,10 +1035,17 @@
       "type": "section",
       "title": "Critical Notes: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Harmonic Invariance Across Projections: Von Staudt shows that a central projection between two 1D carriers carries a complete quadrangle into a complete quadrangle, proving that the harmonic relation is an invariant of perspectivity prior…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_07-notes"
       ]
@@ -766,10 +1056,17 @@
       "type": "section",
       "title": "Summary: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Harmonic Perspectivity (§ 7, art. 76): Every perspective projection between uniform fundamental forms preserves harmonic tetrads, establishing harmonic invariance under central projection.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_07-summary"
       ]
@@ -780,10 +1077,17 @@
       "type": "section",
       "title": "§ 8. Projektivische Grundgebilde und Hauptsatz (Art. 85–98)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 93 (§ 8 — Rein synthetische Definition der Projektivität). Zwei einförmige Grundgebilde heißen projektivisch (projektivisch aufeinander bezogen), wenn jedem Elemente des einen ein einziges Element des anderen so zugeordnet ist, daß…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 8. Projektivische Grundgebilde und Hauptsatz (Art. 85–98)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_08-de"
       ]
@@ -794,10 +1098,17 @@
       "type": "section",
       "title": "§ 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 93 (§ 8 — Pure Synthetic Definition of Projectivity). Two uniform fundamental forms are called projectively related (projektivisch) when their elements are placed in one-to-one correspondence so that to every four harmonic elements…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_08-en",
         "geometrie-sec_08",
@@ -811,10 +1122,17 @@
       "type": "section",
       "title": "Critical Notes: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "The Klein–Darboux–Pasch History of Art. 96: In Art. 96, von Staudt concluded that fixing three points A, B, C fixes every point of the line because repeated harmonic fourths generate an everywhere dense Möbius net. Felix Klein (1873)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_08-notes"
       ]
@@ -825,10 +1143,17 @@
       "type": "section",
       "title": "Summary: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Harmonic Definition of Projectivity (§ 8, art. 93): Replaces Steiner’s and Chasles’s cross-ratio definition with harmonic-tetrad preservation.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_08-summary"
       ]
@@ -839,10 +1164,17 @@
       "type": "section",
       "title": "§ 9. Involutionen in einförmigen Grundgebilden (Art. 103–115)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 103. Entspricht in zwei auf demselben Träger liegenden projektivischen Grundgebilden irgendeinem Elemente A dasselbe Element A' im ersten wie im zweiten Sinne (A \\mapsto A' und A' \\mapsto A), ohne daß alle Elemente mit sich selbst…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 9. Involutionen in einförmigen Grundgebilden (Art. 103–115)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_09-de",
         "geometrie-unit-3-de"
@@ -854,10 +1186,17 @@
       "type": "section",
       "title": "§ 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 103. When a non-identical projectivity of a uniform fundamental form onto itself interchanges even a single pair of distinct elements (A \\mapsto A' and A' \\mapsto A), it interchanges every element with its image (X \\leftrightarrow…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_09-en",
         "geometrie-sec_09",
@@ -872,10 +1211,17 @@
       "type": "section",
       "title": "Critical Notes: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Bridge to Beiträge Heft 1 (1856) — Synthetic Imaginary Points: Notice how § 9 (Art. 109) and § 19 (Art. 245) prepare von Staudt’s next triumph (Beiträge, Heft 1, 1856): when an exterior line g fails to meet \\mathcal{C} in real points, \\pi…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_09-notes",
         "geometrie-unit-3-notes"
@@ -887,10 +1233,17 @@
       "type": "section",
       "title": "Summary: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Single-Swap Criterion for Involution (§ 9, art. 103): Any projectivity on a 1D carrier that swaps a single distinct pair A \\leftrightarrow A' swaps every point with its image (\\tau^2 = \\mathrm{id}).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_09-summary",
         "geometrie-unit-3-summary"
@@ -902,10 +1255,17 @@
       "type": "section",
       "title": "§ 18. Ebene Polarsysteme (Art. 235–241)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 235 (§ 18 — Ebenes Polarsystem). Eine reziproke Zuordnung der Punkte und Geraden einer Ebene, bei welcher jeder Punkt P einer Geraden p = \\pi(P) und jede Gerade g einem Punkte G = \\pi(g) wechselseitig (involutorisch) so entspricht…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 18. Ebene Polarsysteme (Art. 235–241)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_18-de"
       ]
@@ -916,10 +1276,17 @@
       "type": "section",
       "title": "§ 18. Planar Polar Systems (arts. 235–241)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 235 (§ 18 — Planar Polarity). A reciprocal correspondence (Reciprocität or correlation) in a plane assigns to every point P a unique straight line p = \\pi(P) and to every straight line g a unique point G = \\pi(g) such that collinear…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "§ 18. Planar Polar Systems (arts. 235–241)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_18-en",
         "geometrie-sec_18",
@@ -933,10 +1300,17 @@
       "type": "section",
       "title": "Critical Notes: § 18. Planar Polar Systems (arts. 235–241)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Planar Polar Systems Across GEOMETOR: Compare geometor/altshiller-court (Chapters IX–X on poles and polars of the circle) and geometor/pappus on dual harmonic configurations. Von Staudt establishes polar systems purely from incidence and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: § 18. Planar Polar Systems (arts. 235–241)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_18-notes"
       ]
@@ -947,10 +1321,17 @@
       "type": "section",
       "title": "Summary: § 18. Planar Polar Systems (arts. 235–241)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Planar Polar System (§ 18, arts. 235–238): An involutory point-line correlation \\pi (Q \\in \\pi(P) \\iff P \\in \\pi(Q)) is determined by a self-polar triangle plus one generic pole–polar pair.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: § 18. Planar Polar Systems (arts. 235–241)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_18-summary"
       ]
@@ -961,11 +1342,18 @@
       "type": "section",
       "title": "§ 19. Kurven zweiter Ordnung und Polarerzeugung (Art. 242–257)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 242 (§ 19 — Rein synthetische Definition der Kegelschnitte). Liegen in einem ebenen Polarsystem Punkte auf ihren eigenen Polaren, so bilden:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Ebenes Polarsystem mit Ordnungscurve X in pi(X), äußerem Pol P, Polare p = [T1 T2] und harmonischer Sekante (T_A, T_B; P, Q) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_19-de"
       ]
@@ -976,11 +1364,18 @@
       "type": "section",
       "title": "§ 19. Curves of the Second Order & Polar Generation (arts. 242–257)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Art. 242 (§ 19 — Von Staudt’s Intrinsic Definition of Conics). In a planar polar system \\pi, either no point lies upon its own polar (elliptic polar system), or infinitely many points lie upon their own polars (hyperbolic polar system).…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_19-en",
         "geometrie-sec_19",
@@ -994,11 +1389,18 @@
       "type": "section",
       "title": "Critical Notes: § 19. Curves of the Second Order & Polar Generation (arts. 242–257)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Why von Staudt’s Conic Surpassed Apollonius and Steiner: For two millennia since Apollonius, conics were defined metrically via three-dimensional circular cones or focal distances; in 1832 (Systematische Entwickelung), Jakob Steiner…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_19-notes"
       ]
@@ -1009,11 +1411,18 @@
       "type": "section",
       "title": "Summary: § 19. Curves of the Second Order & Polar Generation (arts. 242–257)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Intrinsic Conic Definition (§ 19, arts. 242–245): Defines an order curve (conic) purely in the plane as \\{X : X \\in \\pi(X)\\}, instantly unifying tangents, harmonic pole-polar secants, Steiner’s pencil generation, and Pascal–Brianchon…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-sec_19-summary"
       ]
@@ -1025,12 +1434,17 @@
       "title": "Geometrie der Lage",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/title-de.html",
       "subtitle": "Karl Georg Christian von Staudt (Nürnberg, 1847)",
+      "kicker": "GEOMETOR • staudt",
       "description": "„Ich habe daher in gegenwärtiger Schrift versucht, die Geometrie der Lage zu einer selbstständigen Wissenschaft zu machen, welche des Messens nicht bedarf.“ Karl Georg Christian von Staudt, Geometrie der Lage (1847), Vorwort",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Geometrie der Lage",
       "facets": {
-        "author": "Karl Georg Christian von Staudt"
+        "author": "Karl Georg Christian von Staudt",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "geometrie-der-lage-title-de"
@@ -1042,10 +1456,17 @@
       "type": "section",
       "title": "Vorwort (Nürnberg, im August 1847)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/de.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Man hat in den neueren Zeiten wohl mit Recht die Geometrie der Lage von der Geometrie des Maßes unterschieden, indessen gleichwohl Sätze, in welchen von keiner Größe die Rede ist, gewöhnlich durch Betrachtung von Verhältnissen bewiesen.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Vorwort (Nürnberg, im August 1847)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-vorwort-de",
         "geometrie-unit-1-de"
@@ -1057,10 +1478,17 @@
       "type": "section",
       "title": "Preface (Nuremberg, August 1847)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/",
+      "kicker": "GEOMETOR • staudt",
       "description": "In modern times Geometrie der Lage (Geometry of Position) has rightly been distinguished from the Geometry of Magnitude (Geometrie des Maßes); nevertheless, propositions in which no magnitude whatever is mentioned have commonly still been…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Preface (Nuremberg, August 1847)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-vorwort-en",
         "geometrie-vorwort",
@@ -1073,10 +1501,17 @@
       "type": "section",
       "title": "Critical Notes: Preface (Vorwort, Nuremberg, August 1847)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/notes.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Straightedge-Only Complexity (S = R): By forbidding compass circles from the outset (Vorwort), von Staudt restricts every construction to pure straightedge incidences (assert_straightedge_only(model) in geometor.staudt.projective). In…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Critical Notes: Preface (Vorwort, Nuremberg, August 1847)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-vorwort-notes",
         "geometrie-unit-1-notes"
@@ -1088,10 +1523,17 @@
       "type": "section",
       "title": "Summary: Preface (Vorwort, Nuremberg, August 1847)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/summary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Methodological Autonomy (Vorwort): Von Staudt breaks decisively with Poncelet, Möbius, Steiner, and Chasles by refusing to prove projective theorems via metrical segment lengths or arithmetic cross-ratios.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Summary: Preface (Vorwort, Nuremberg, August 1847)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "geometrie-vorwort-summary",
         "geometrie-unit-1-summary"
@@ -1103,6 +1545,7 @@
       "type": "article",
       "title": "Bilingual Mathematical & Axiomatic Glossary",
       "url": "https://geometor.github.io/staudt/glossary.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Von Staudt’s pure synthetic science of spatial incidence, order, harmonic separation, and polarity (1847 § 1), developed without any reliance on metrical magnitude (length, angle, area, or numerical ratio).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1135,6 +1578,7 @@
       "type": "project",
       "title": "Karl Georg Christian von Staudt",
       "url": "https://geometor.github.io/staudt/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Karl Georg Christian von Staudt (1798–1867) achieved one of the boldest purifications in the history of mathematics: stripping projective geometry of every trace of distance, angle, and coordinates. Using only incidence and the complete…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1147,6 +1591,7 @@
       "type": "log",
       "title": "Initial Bilingual Book Codices & Straightedge-Only Symbolic Engine (v0.1.0)",
       "url": "https://geometor.github.io/staudt/log/26.106-initial-codex/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Initial release of geometor/staudt (v0.1.0) — uniting von Staudt’s Geometrie der Lage (1847) & Algebra of Throws (1857) with Pasch’s Vorlesungen über neuere Geometrie (1882) in two 4-track Book Codices and an exact straightedge-only SymPy…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1161,6 +1606,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/staudt/log/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Chronological curation, transcription, and symbolic verification log for geometor/staudt.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1172,6 +1618,7 @@
       "type": "article",
       "title": "geometor.staudt.cli",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/cli/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Command-line interface (geometor-staudt) for inspecting the codex concordance, running exact symbolic projective & order verification suites, and regenerating SVGs.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1183,6 +1630,7 @@
       "type": "article",
       "title": "geometor.staudt.concordance",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/concordance/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Cross-corpus concordance loader and SHA-256 archival source witness verifier for geometor.staudt.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1194,6 +1642,7 @@
       "type": "article",
       "title": "geometor.staudt.pasch",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/pasch/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Moritz Pasch’s Planar Separation Axiom (Vorlesungen über neuere Geometrie, 1882, § 2 IV. Grundsatz p. 21 & 10. Lehrsatz p. 25) and symbolic order audits of Euclid’s Elements I.16 and I.21.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1205,6 +1654,7 @@
       "type": "article",
       "title": "geometor.staudt.projective",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/projective/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Exact projective coordinates (Abscissen), linear betweenness, cyclic pair separation, and straightedge-purity verification for von Staudt (1847/1857) and Pasch (1882).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1216,6 +1666,7 @@
       "type": "article",
       "title": "geometor.staudt.quadrangle",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/quadrangle/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Pure straightedge complete-quadrangle construction of the fourth harmonic point and Desarguesian uniqueness verification (von Staudt, Geometrie der Lage, 1847, §§ 7–8).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1227,6 +1678,7 @@
       "type": "article",
       "title": "geometor.staudt.render",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/render/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Exact SymPy-driven SVG figure builder generating the 8 standalone .euclid-graphic diagrams for geometor/staudt.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1238,6 +1690,7 @@
       "type": "article",
       "title": "geometor.staudt.throws",
       "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/throws/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Von Staudt’s Rechnung mit Würfen (Algebra of Throws, Beiträge zur Geometrie der Lage, Heft 2, 1857, §§ 19, 20, 29): pure straightedge addition, multiplication, harmonic scales, and golden-section throw arithmetic over Q(phi) without…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1249,6 +1702,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/staudt/modules/",
+      "kicker": "GEOMETOR • staudt",
       "description": "Exact symbolic straightedge-only projective geometry, von Staudt’s Algebra of Throws, and Moritz Pasch’s planar order axiomatics for GEOMETOR.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1260,6 +1714,7 @@
       "type": "person",
       "title": "Brianchon",
       "url": "https://geometor.github.io/staudt/people/brianchon.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Charles Julien Brianchon (1783–1864)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1280,6 +1735,7 @@
       "type": "person",
       "title": "Chasles",
       "url": "https://geometor.github.io/staudt/people/chasles.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Michel Chasles (1793–1880)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1300,6 +1756,7 @@
       "type": "person",
       "title": "Darboux",
       "url": "https://geometor.github.io/staudt/people/darboux.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Jean-Gaston Darboux (1842–1917)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1320,6 +1777,7 @@
       "type": "person",
       "title": "Desargues",
       "url": "https://geometor.github.io/staudt/people/desargues.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Girard Desargues (1591–1661)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1340,6 +1798,7 @@
       "type": "person",
       "title": "Euclid",
       "url": "https://geometor.github.io/staudt/people/euclid.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Euclid of Alexandria (fl. c. 300 BCE)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1362,6 +1821,7 @@
       "type": "person",
       "title": "Hilbert",
       "url": "https://geometor.github.io/staudt/people/hilbert.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "David Hilbert (1862–1943)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1384,6 +1844,7 @@
       "type": "person",
       "title": "Hoenen",
       "url": "https://geometor.github.io/staudt/people/hoenen.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Peter Hubert Jacob Hoenen, S.J. (1880–1961)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1406,6 +1867,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/staudt/people/",
+      "kicker": "GEOMETOR • staudt",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "People",
@@ -1419,6 +1881,7 @@
       "type": "person",
       "title": "Klein",
       "url": "https://geometor.github.io/staudt/people/klein.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Felix Klein (1849–1925)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1441,6 +1904,7 @@
       "type": "person",
       "title": "Mobius",
       "url": "https://geometor.github.io/staudt/people/mobius.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "August Ferdinand Möbius (1790–1868)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1461,6 +1925,7 @@
       "type": "person",
       "title": "Pappus",
       "url": "https://geometor.github.io/staudt/people/pappus.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Pappus of Alexandria (c. 290–c. 350 CE)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1483,6 +1948,7 @@
       "type": "person",
       "title": "Pascal",
       "url": "https://geometor.github.io/staudt/people/pascal.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Blaise Pascal (1623–1662)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1505,6 +1971,7 @@
       "type": "person",
       "title": "Pasch",
       "url": "https://geometor.github.io/staudt/people/pasch.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Moritz Pasch (1843–1930)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1527,6 +1994,7 @@
       "type": "person",
       "title": "Poncelet",
       "url": "https://geometor.github.io/staudt/people/poncelet.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Jean-Victor Poncelet (1788–1867)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1547,6 +2015,7 @@
       "type": "person",
       "title": "Russell",
       "url": "https://geometor.github.io/staudt/people/russell.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Bertrand Russell (1872–1970)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1569,6 +2038,7 @@
       "type": "person",
       "title": "Staudt",
       "url": "https://geometor.github.io/staudt/people/staudt.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Karl Georg Christian von Staudt (1798–1867)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1591,6 +2061,7 @@
       "type": "person",
       "title": "Steiner",
       "url": "https://geometor.github.io/staudt/people/steiner.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Jakob Steiner (1796–1863)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1613,6 +2084,7 @@
       "type": "person",
       "title": "Tarski",
       "url": "https://geometor.github.io/staudt/people/tarski.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Alfred Tarski (1901–1983)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1633,6 +2105,7 @@
       "type": "person",
       "title": "Vailati",
       "url": "https://geometor.github.io/staudt/people/vailati.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Giovanni Vailati (1863–1909)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1653,6 +2126,7 @@
       "type": "person",
       "title": "Veblen",
       "url": "https://geometor.github.io/staudt/people/veblen.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "Oswald Veblen (1880–1960)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1673,6 +2147,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/staudt/sources/",
+      "kicker": "GEOMETOR • staudt",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Sources",
@@ -1686,6 +2161,7 @@
       "type": "source_record",
       "title": "Geometrie der Lage (1847) & Beiträge zur Geometrie der Lage (1857)",
       "url": "https://geometor.github.io/staudt/sources/staudt-1847-1857.html",
+      "kicker": "GEOMETOR • staudt",
       "description": "German transcriptions of Staudt’s 1847 & 1857 foundational projective geometry treatises.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
@@ -1711,6 +2187,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/staudt/usage/",
+      "kicker": "GEOMETOR • staudt",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
