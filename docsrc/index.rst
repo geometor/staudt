@@ -17,45 +17,13 @@ Karl Georg Christian von Staudt
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: geometrie_der_lage/index
+   :layout: hero
+   :highlights: Vorwort (Preface) <geometrie_der_lage/vorwort/index>, § 8 Fundamental Theorem <geometrie_der_lage/sec_08/index>
 
-   .. container:: home-book-thumb plate-light
-
-      .. image:: _static/figures/unit2_complete_quadrangle_harmonic.svg
-         :alt: Complete Quadrangle Harmonic Fourth and Desarguesian Uniqueness
-         :target: geometrie_der_lage/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Nuremberg · 1847 · 12 Sections · 4 Synchronized Tracks
-
-      **Geometry of Position (*Geometrie der Lage*)** — Staudt's foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements, complete-quadrangle harmonic conjugates, the Fundamental Theorem of Projective Geometry, and conics as polarities without measurement.
-
-      .. container:: home-actions
-
-         * :doc:`Open Geometry of Position → <geometrie_der_lage/index>`
-         * :doc:`Vorwort (Preface) → <geometrie_der_lage/vorwort/index>`
-         * :doc:`§ 8 Fundamental Theorem → <geometrie_der_lage/sec_08/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: _static/figures/unit4_addition_of_throws.svg
-         :alt: Pure Straightedge Addition of Throws on a projective line
-         :target: beitraege_1857/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Nuremberg · 1857 · Zweites Heft · 4 Synchronized Tracks
-
-      **Contributions to the Geometry of Position (*Beiträge zur Geometrie der Lage*)** — Staudt's 1857 sequel introducing *throws* (*Würfe*) and constructing straightedge addition and multiplication directly on a projective carrier, establishing intrinsic projective coordinates prior to Hilbert.
-
-      .. container:: home-actions
-
-         * :doc:`Open Contributions (1857) → <beitraege_1857/index>`
-         * :doc:`§ 19 Addition of Throws → <beitraege_1857/sec_19/index>`
-         * :doc:`§ 20 Multiplication of Throws → <beitraege_1857/sec_20/index>`
+.. card:: beitraege_1857/index
+   :layout: hero
+   :highlights: § 19 Addition of Throws <beitraege_1857/sec_19/index>, § 20 Multiplication of Throws <beitraege_1857/sec_20/index>
 
 Key Features
 ------------
