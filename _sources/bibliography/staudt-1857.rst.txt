@@ -2,7 +2,7 @@
 :author: Staudt, Karl Georg Christian von (1857).
 :year: 1857
 :citation_key: staudt_1857
-:description: * Staudt, Karl Georg Christian von (1857). Beiträge zur Geometrie der Lage, Zweites Heft (§§ 15–29, arts. 185–408). Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1857. Introduces the Rechnung mit Würfen…
+:description: Staudt, Karl Georg Christian von (1857). Beiträge zur Geometrie der Lage, Zweites Heft (§§ 15–29, arts. 185–408). Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1857. Introduces the Rechnung mit Würfen…
 
 .. _cite-staudt-1857:
 

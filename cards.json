@@ -592,30 +592,306 @@
         "cite-steiner-1833"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/darboux-1880": {
+      "id": "concordance/darboux-1880",
+      "docname": "concordance/darboux-1880",
+      "type": "reference",
+      "title": "Darboux 1880",
+      "url": "https://geometor.github.io/staudt/concordance/darboux-1880.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Darboux, Jean-Gaston (1880). (1880) — Mathematische Annalen Darboux, Jean-Gaston (1880). « Sur le théorème fondamental de la géométrie projective. » Mathematische Annalen 17 (1880): 55–61. Proves over…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Darboux 1880",
+      "facets": {
+        "year": "1880",
+        "year_sort": 1880,
+        "year_display": "1880",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "darboux_1880"
+      },
+      "labels": [
+        "cite-darboux-1880"
+      ]
+    },
+    "concordance/hessenberg-1905": {
+      "id": "concordance/hessenberg-1905",
+      "docname": "concordance/hessenberg-1905",
+      "type": "reference",
+      "title": "Hessenberg 1905",
+      "url": "https://geometor.github.io/staudt/concordance/hessenberg-1905.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Hessenberg, Gerhard (1905). (1905) — Mathematische Annalen Hessenberg, Gerhard (1905). „Beweis des Desarguesschen Satzes aus dem Pascalschen.“ Mathematische Annalen 61 (1905): 161–172. Links Pappus’s Hexagon…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Hessenberg 1905",
+      "facets": {
+        "year": "1640",
+        "year_sort": 1640,
+        "year_display": "1640",
+        "edition_year": "1905",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hessenberg_1905"
+      },
+      "labels": [
+        "cite-hessenberg-1905"
+      ]
+    },
+    "concordance/hilbert-1899": {
+      "id": "concordance/hilbert-1899",
+      "docname": "concordance/hilbert-1899",
+      "type": "reference",
+      "title": "Hilbert 1899",
+      "url": "https://geometor.github.io/staudt/concordance/hilbert-1899.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Hilbert, David (1899). (1899) — Grundlagen der Geometrie Hilbert, David (1899). Grundlagen der Geometrie. Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, Erster Theil. Leipzig: B.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Hilbert 1899",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "concordance/hoenen-1954": {
+      "id": "concordance/hoenen-1954",
+      "docname": "concordance/hoenen-1954",
+      "type": "reference",
+      "title": "Hoenen 1954",
+      "url": "https://geometor.github.io/staudt/concordance/hoenen-1954.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Hoenen, Peter Hubert Jacob, S.J. (1954). (1954) — De Noetica Geometriae: Origine Theoriae Cognitionis Hoenen, Peter Hubert Jacob, S.J. (1954). De Noetica Geometriae: Origine Theoriae Cognitionis. Analecta…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Hoenen 1954",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Cross-Corpus Concordance",
-      "url": "https://geometor.github.io/staudt/concordance.html",
+      "url": "https://geometor.github.io/staudt/concordance/",
       "kicker": "GEOMETOR • staudt",
       "description": "This concordance synchronizes the 15 canonical loci of resources/staudt/concordance.json across von Staudt’s Geometrie der Lage (1847), Beiträge zur Geometrie der Lage (1857), and Pasch’s Vorlesungen über neuere Geometrie (1882) with…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Cross-Corpus Concordance",
       "labels": [
-        "concordance",
-        "cite-pasch-1882",
-        "cite-klein-1873",
-        "cite-darboux-1880",
-        "cite-vailati-1895",
-        "cite-russell-1897",
-        "cite-hilbert-1899",
-        "cite-russell-1903",
-        "cite-hessenberg-1905",
-        "cite-veblen-1910",
-        "cite-hoenen-1954",
+        "concordance"
+      ]
+    },
+    "concordance/klein-1873": {
+      "id": "concordance/klein-1873",
+      "docname": "concordance/klein-1873",
+      "type": "reference",
+      "title": "Klein 1873",
+      "url": "https://geometor.github.io/staudt/concordance/klein-1873.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Klein, Felix (1873). (1873) — Mathematische Annalen Klein, Felix (1873). „Über die sogenannte Nicht-Euklidische Geometrie (Zweiter Aufsatz).“ Mathematische Annalen 6 (1873): 112–145. Refines the order…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Klein 1873",
+      "facets": {
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "klein_1873"
+      },
+      "labels": [
+        "cite-klein-1873"
+      ]
+    },
+    "concordance/pasch-1882": {
+      "id": "concordance/pasch-1882",
+      "docname": "concordance/pasch-1882",
+      "type": "reference",
+      "title": "Pasch 1882",
+      "url": "https://geometor.github.io/staudt/concordance/pasch-1882.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Pasch, Moritz (1882). (1882) — Vorlesungen über neuere Geometrie Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Pasch 1882",
+      "facets": {
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pasch_1882"
+      },
+      "labels": [
+        "cite-pasch-1882"
+      ]
+    },
+    "concordance/russell-1897": {
+      "id": "concordance/russell-1897",
+      "docname": "concordance/russell-1897",
+      "type": "reference",
+      "title": "Russell 1897",
+      "url": "https://geometor.github.io/staudt/concordance/russell-1897.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Russell, Bertrand (1897). (1897) — An Essay on the Foundations of Geometry Russell, Bertrand (1897). An Essay on the Foundations of Geometry. Cambridge: Cambridge University Press, 1897 (Chapter III, §§…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Russell 1897",
+      "facets": {
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "russell_1897"
+      },
+      "labels": [
+        "cite-russell-1897"
+      ]
+    },
+    "concordance/russell-1903": {
+      "id": "concordance/russell-1903",
+      "docname": "concordance/russell-1903",
+      "type": "reference",
+      "title": "Russell 1903",
+      "url": "https://geometor.github.io/staudt/concordance/russell-1903.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Russell, Bertrand (1903). (1903) — The Principles of Mathematics Russell, Bertrand (1903). The Principles of Mathematics, Vol. I, Part VI (Space, Chapters XLV–XLVI). Cambridge: Cambridge University Press…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Russell 1903",
+      "facets": {
+        "year": "1903",
+        "year_sort": 1903,
+        "year_display": "1903",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "russell_1903"
+      },
+      "labels": [
+        "cite-russell-1903"
+      ]
+    },
+    "concordance/tarski-1959": {
+      "id": "concordance/tarski-1959",
+      "docname": "concordance/tarski-1959",
+      "type": "reference",
+      "title": "Tarski 1959",
+      "url": "https://geometor.github.io/staudt/concordance/tarski-1959.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Tarski, Alfred (1959). (1959) — The Axiomatic Method Tarski, Alfred (1959). “What is Elementary Geometry?” In The Axiomatic Method, ed. L. Henkin, P. Suppes, and A. Tarski, pp. 16–29. Amsterdam…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Tarski 1959",
+      "facets": {
+        "year": "1959",
+        "year_sort": 1959,
+        "year_display": "1959",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "tarski_1959"
+      },
+      "labels": [
         "cite-tarski-1959"
+      ]
+    },
+    "concordance/vailati-1895": {
+      "id": "concordance/vailati-1895",
+      "docname": "concordance/vailati-1895",
+      "type": "reference",
+      "title": "Vailati 1895",
+      "url": "https://geometor.github.io/staudt/concordance/vailati-1895.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Vailati, Giovanni (1895). (1895) — Rivista di Matematica Vailati, Giovanni (1895). « Sulle relazioni di posizione tra punti d’una linea chiusa. » Rivista di Matematica 5 (1895): 75–78, 183–185. Axiomatizes…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Vailati 1895",
+      "facets": {
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "vailati_1895"
+      },
+      "labels": [
+        "cite-vailati-1895"
+      ]
+    },
+    "concordance/veblen-1910": {
+      "id": "concordance/veblen-1910",
+      "docname": "concordance/veblen-1910",
+      "type": "reference",
+      "title": "Veblen 1910",
+      "url": "https://geometor.github.io/staudt/concordance/veblen-1910.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Veblen, Oswald, and John Wesley Young (1910). (1910) — Projective Geometry Veblen, Oswald, and John Wesley Young (1910). Projective Geometry, Vol. I (Chapter VI: Algebra of Points). Boston: Ginn and Company…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Veblen 1910",
+      "facets": {
+        "year": "1910",
+        "year_sort": 1910,
+        "year_display": "1910",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "veblen_1910"
+      },
+      "labels": [
+        "cite-veblen-1910"
       ]
     },
     "demos/index": {
@@ -2411,6 +2687,9 @@
           "German"
         ]
       },
+      "bib": {
+        "citation_key": "staudt_1847_1857"
+      },
       "labels": [
         "source-staudt-1847-1857"
       ]
@@ -2473,18 +2752,18 @@
     "cite-staudt-1860": "bibliography/staudt-1860",
     "cite-steiner-1832": "bibliography/steiner-1832",
     "cite-steiner-1833": "bibliography/steiner-1833",
-    "concordance": "concordance",
-    "cite-pasch-1882": "concordance",
-    "cite-klein-1873": "concordance",
-    "cite-darboux-1880": "concordance",
-    "cite-vailati-1895": "concordance",
-    "cite-russell-1897": "concordance",
-    "cite-hilbert-1899": "concordance",
-    "cite-russell-1903": "concordance",
-    "cite-hessenberg-1905": "concordance",
-    "cite-veblen-1910": "concordance",
-    "cite-hoenen-1954": "concordance",
-    "cite-tarski-1959": "concordance",
+    "cite-darboux-1880": "concordance/darboux-1880",
+    "cite-hessenberg-1905": "concordance/hessenberg-1905",
+    "cite-hilbert-1899": "concordance/hilbert-1899",
+    "cite-hoenen-1954": "concordance/hoenen-1954",
+    "concordance": "concordance/index",
+    "cite-klein-1873": "concordance/klein-1873",
+    "cite-pasch-1882": "concordance/pasch-1882",
+    "cite-russell-1897": "concordance/russell-1897",
+    "cite-russell-1903": "concordance/russell-1903",
+    "cite-tarski-1959": "concordance/tarski-1959",
+    "cite-vailati-1895": "concordance/vailati-1895",
+    "cite-veblen-1910": "concordance/veblen-1910",
     "geometrie-index": "geometrie_der_lage/index",
     "geometrie-der-lage-index": "geometrie_der_lage/index",
     "geometrie-sec_01-de": "geometrie_der_lage/sec_01/de",
