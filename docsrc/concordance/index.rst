@@ -99,59 +99,7 @@ This concordance synchronizes the 15 canonical loci of ``resources/staudt/concor
 Subsequent Scholarship & Mathematical Lineage
 ---------------------------------------------
 
-Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—each record provides standardized citations (*Chicago · MLA · APA · BibTeX*) and automated section backlinks into the English text.
 
-.. _cite-pasch-1882:
-
-* **Pasch, Moritz (1882).** (1882) — *Vorlesungen über neuere Geometrie*
-  * Pasch, Moritz (1882). Vorlesungen über neuere Geometrie. Leipzig: Verlag von B. G. Teubner, 1882 (iv + 202 pp.). First axiomatization of linear betweenness (§ 1), planar triangle separation (IV. Grundsatz, §…
-
-.. _cite-klein-1873:
-
-* **Klein, Felix (1873).** (1873) — *Mathematische Annalen*
-  * Klein, Felix (1873). „Über die sogenannte Nicht-Euklidische Geometrie (Zweiter Aufsatz).“ Mathematische Annalen 6 (1873): 112–145. Refines the order structure of harmonic nets, directly stimulating Pasch's…
-
-.. _cite-darboux-1880:
-
-* **Darboux, Jean-Gaston (1880).** (1880) — *Mathematische Annalen*
-  * Darboux, Jean-Gaston (1880). « Sur le théorème fondamental de la géométrie projective. » Mathematische Annalen 17 (1880): 55–61. Proves over \mathbb{R} that every bijection preserving harmonic tetrads is…
-
-.. _cite-vailati-1895:
-
-* **Vailati, Giovanni (1895).** (1895) — *Rivista di Matematica*
-  * Vailati, Giovanni (1895). « Sulle relazioni di posizione tra punti d'una linea chiusa. » Rivista di Matematica 5 (1895): 75–78, 183–185. Axiomatizes cyclical point-pair separation on closed projective lines.
-
-.. _cite-russell-1897:
-
-* **Russell, Bertrand (1897).** (1897) — *An Essay on the Foundations of Geometry*
-  * Russell, Bertrand (1897). An Essay on the Foundations of Geometry. Cambridge: Cambridge University Press, 1897 (Chapter III, §§ 111–128). Cross-referenced with geometor/bertrand-russell.
-
-.. _cite-hilbert-1899:
-
-* **Hilbert, David (1899).** (1899) — *Grundlagen der Geometrie*
-  * Hilbert, David (1899). Grundlagen der Geometrie. Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen, Erster Theil. Leipzig: B. G. Teubner, 1899 (Axiom II 4 & Kap. III Streckenrechnung).…
-
-.. _cite-russell-1903:
-
-* **Russell, Bertrand (1903).** (1903) — *The Principles of Mathematics*
-  * Russell, Bertrand (1903). The Principles of Mathematics, Vol. I, Part VI (Space, Chapters XLV–XLVI). Cambridge: Cambridge University Press, 1903. Cross-referenced with geometor/bertrand-russell.
-
-.. _cite-hessenberg-1905:
-
-* **Hessenberg, Gerhard (1905).** (1905) — *Mathematische Annalen*
-  * Hessenberg, Gerhard (1905). „Beweis des Desarguesschen Satzes aus dem Pascalschen.“ Mathematische Annalen 61 (1905): 161–172. Links Pappus's Hexagon Theorem (commutativity of projective multiplication) to…
-
-.. _cite-veblen-1910:
-
-* **Veblen, Oswald, and John Wesley Young (1910).** (1910) — *Projective Geometry*
-  * Veblen, Oswald, and John Wesley Young (1910). Projective Geometry, Vol. I (Chapter VI: Algebra of Points). Boston: Ginn and Company, 1910.
-
-.. _cite-hoenen-1954:
-
-* **Hoenen, Peter Hubert Jacob, S.J. (1954).** (1954) — *De Noetica Geometriae: Origine Theoriae Cognitionis*
-  * Hoenen, Peter Hubert Jacob, S.J. (1954). De Noetica Geometriae: Origine Theoriae Cognitionis. Analecta Gregoriana, Vol. 63. Roma: Apud Aedes Universitatis Gregorianae, 1954. Cross-referenced with geometor/hoenen.
-
-.. _cite-tarski-1959:
-
-* **Tarski, Alfred (1959).** (1959) — *The Axiomatic Method*
-  * Tarski, Alfred (1959). "What is Elementary Geometry?" In The Axiomatic Method, ed. L. Henkin, P. Suppes, and A. Tarski, pp. 16–29. Amsterdam: North-Holland, 1959.
+.. reference-directory::
+   :sort: year

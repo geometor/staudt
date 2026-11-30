@@ -5,7 +5,7 @@
 :edition_year: 1986
 :card_ref: pappus:synagoge/index
 :citation_key: pappus_synagoge
-:description: * Pappus of Alexandria (c. 340 CE). Synagoge (Mathematical Collection), Book VII, Propositions 129–145. Ed. Friedrich Hultsch (Berlin: Weidmann, 1876–1878); ed. and trans. Alexander Jones (New York: Springer…
+:description: Pappus of Alexandria (c. 340 CE). Synagoge (Mathematical Collection), Book VII, Propositions 129–145. Ed. Friedrich Hultsch (Berlin: Weidmann, 1876–1878); ed. and trans. Alexander Jones (New York: Springer…
 
 .. _cite-pappus-synagoge:
 

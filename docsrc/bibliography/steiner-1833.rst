@@ -3,7 +3,7 @@
 :year: 1833
 :card_ref: steiner:constructionen_1833/index
 :citation_key: steiner_1833
-:description: * Steiner, Jakob (1833). Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises. Berlin: Ferdinand Dümmler, 1833. Establishes straightedge-only parallel constructions…
+:description: Steiner, Jakob (1833). Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises. Berlin: Ferdinand Dümmler, 1833. Establishes straightedge-only parallel constructions…
 
 .. _cite-steiner-1833:
 
