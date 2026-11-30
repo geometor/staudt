@@ -357,40 +357,239 @@
         "beitraege-1857-title-de"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/staudt/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Euclid (fl. c. 300 BCE; trans. T. L. Heath, 1908). The Thirteen Books of Euclid’s Elements. 3 vols. Cambridge: Cambridge University Press, 1908. Cross-referenced with geometor/euclid and geometor/elements…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid (fl. c. 300 BCE; trans. T. L. Heath, 1908).",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/staudt/bibliography.html",
+      "url": "https://geometor.github.io/staudt/bibliography/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.). Public-domain German witness archived in resources/staudt/sources/staudt_1847_geometrie_der_lage_de.txt.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1867).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-staudt-1847",
-        "cite-staudt-1856",
-        "cite-staudt-1857",
-        "cite-staudt-1860",
-        "cite-pasch-1882",
-        "cite-euclid-elements",
-        "cite-pappus-synagoge",
-        "cite-mobius-1827",
-        "cite-steiner-1832",
-        "cite-steiner-1833",
-        "cite-klein-1871",
-        "cite-klein-1873",
-        "cite-darboux-1880",
-        "cite-vailati-1895",
-        "cite-russell-1897",
-        "cite-hilbert-1899",
-        "cite-russell-1903",
-        "cite-hessenberg-1905",
-        "cite-veblen-1910",
-        "cite-hoenen-1954",
-        "cite-tarski-1959"
+        "bibliography"
+      ]
+    },
+    "bibliography/mobius-1827": {
+      "id": "bibliography/mobius-1827",
+      "docname": "bibliography/mobius-1827",
+      "type": "reference",
+      "title": "Der barycentrische Calcul: ein neues Hülfsmittel zur analytischen Behandlung der Geometrie",
+      "url": "https://geometor.github.io/staudt/bibliography/mobius-1827.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Möbius, August Ferdinand (1827). Der barycentrische Calcul: ein neues Hülfsmittel zur analytischen Behandlung der Geometrie. Leipzig: Johann Ambrosius Barth, 1827. Introduces barycentric coordinates and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Der barycentrische Calcul: ein neues Hülfsmittel zur analytischen Behandlung der Geometrie",
+      "facets": {
+        "author": "Möbius, August Ferdinand (1827).",
+        "year": "1827",
+        "year_sort": 1827,
+        "year_display": "1827"
+      },
+      "bib": {
+        "citation_key": "mobius_1827"
+      },
+      "labels": [
+        "cite-mobius-1827"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection)",
+      "url": "https://geometor.github.io/staudt/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Pappus of Alexandria (c. 340 CE). Synagoge (Mathematical Collection), Book VII, Propositions 129–145. Ed. Friedrich Hultsch (Berlin: Weidmann, 1876–1878); ed. and trans. Alexander Jones (New York: Springer…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection)",
+      "facets": {
+        "author": "Pappus of Alexandria (c. 340 CE).",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1986"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/staudt-1847": {
+      "id": "bibliography/staudt-1847",
+      "docname": "bibliography/staudt-1847",
+      "type": "reference",
+      "title": "Geometrie der Lage",
+      "url": "https://geometor.github.io/staudt/bibliography/staudt-1847.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.). Public-domain German witness archived in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Geometrie der Lage",
+      "facets": {
+        "author": "Staudt, Karl Georg Christian von (1847).",
+        "year": "1847",
+        "year_sort": 1847,
+        "year_display": "1847"
+      },
+      "bib": {
+        "citation_key": "staudt_1847"
+      },
+      "labels": [
+        "cite-staudt-1847"
+      ]
+    },
+    "bibliography/staudt-1856": {
+      "id": "bibliography/staudt-1856",
+      "docname": "bibliography/staudt-1856",
+      "type": "reference",
+      "title": "Beiträge zur Geometrie der Lage, Erstes Heft",
+      "url": "https://geometor.github.io/staudt/bibliography/staudt-1856.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Staudt, Karl Georg Christian von (1856). Beiträge zur Geometrie der Lage, Erstes Heft (§§ 1–14, arts. 1–184). Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1856. Synthetic representation of conjugate…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Beiträge zur Geometrie der Lage, Erstes Heft",
+      "facets": {
+        "author": "Staudt, Karl Georg Christian von (1856).",
+        "year": "1856",
+        "year_sort": 1856,
+        "year_display": "1856"
+      },
+      "bib": {
+        "citation_key": "staudt_1856"
+      },
+      "labels": [
+        "cite-staudt-1856"
+      ]
+    },
+    "bibliography/staudt-1857": {
+      "id": "bibliography/staudt-1857",
+      "docname": "bibliography/staudt-1857",
+      "type": "reference",
+      "title": "Beiträge zur Geometrie der Lage, Zweites Heft",
+      "url": "https://geometor.github.io/staudt/bibliography/staudt-1857.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Staudt, Karl Georg Christian von (1857). Beiträge zur Geometrie der Lage, Zweites Heft (§§ 15–29, arts. 185–408). Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1857. Introduces the Rechnung mit Würfen…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Beiträge zur Geometrie der Lage, Zweites Heft",
+      "facets": {
+        "author": "Staudt, Karl Georg Christian von (1857).",
+        "year": "1857",
+        "year_sort": 1857,
+        "year_display": "1857"
+      },
+      "bib": {
+        "citation_key": "staudt_1857"
+      },
+      "labels": [
+        "cite-staudt-1857"
+      ]
+    },
+    "bibliography/staudt-1860": {
+      "id": "bibliography/staudt-1860",
+      "docname": "bibliography/staudt-1860",
+      "type": "reference",
+      "title": "Beiträge zur Geometrie der Lage, Drittes Heft",
+      "url": "https://geometor.github.io/staudt/bibliography/staudt-1860.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Staudt, Karl Georg Christian von (1860). Beiträge zur Geometrie der Lage, Drittes Heft (§§ 30–43). Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1860.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Beiträge zur Geometrie der Lage, Drittes Heft",
+      "facets": {
+        "author": "Staudt, Karl Georg Christian von (1860).",
+        "year": "1860",
+        "year_sort": 1860,
+        "year_display": "1860"
+      },
+      "bib": {
+        "citation_key": "staudt_1860"
+      },
+      "labels": [
+        "cite-staudt-1860"
+      ]
+    },
+    "bibliography/steiner-1832": {
+      "id": "bibliography/steiner-1832",
+      "docname": "bibliography/steiner-1832",
+      "type": "reference",
+      "title": "Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander",
+      "url": "https://geometor.github.io/staudt/bibliography/steiner-1832.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Steiner, Jakob (1832). Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander. Erster Theil. Berlin: G. Fincke, 1832. Projective generation of conic sections prior to von Staudt’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander",
+      "facets": {
+        "author": "Steiner, Jakob (1832).",
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832"
+      },
+      "bib": {
+        "citation_key": "steiner_1832"
+      },
+      "labels": [
+        "cite-steiner-1832"
+      ]
+    },
+    "bibliography/steiner-1833": {
+      "id": "bibliography/steiner-1833",
+      "docname": "bibliography/steiner-1833",
+      "type": "reference",
+      "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises",
+      "url": "https://geometor.github.io/staudt/bibliography/steiner-1833.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Steiner, Jakob (1833). Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises. Berlin: Ferdinand Dümmler, 1833. Establishes straightedge-only parallel constructions…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises",
+      "facets": {
+        "author": "Steiner, Jakob (1833).",
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833"
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
       ]
     },
     "concordance": {
@@ -405,7 +604,18 @@
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Cross-Corpus Concordance",
       "labels": [
-        "concordance"
+        "concordance",
+        "cite-pasch-1882",
+        "cite-klein-1873",
+        "cite-darboux-1880",
+        "cite-vailati-1895",
+        "cite-russell-1897",
+        "cite-hilbert-1899",
+        "cite-russell-1903",
+        "cite-hessenberg-1905",
+        "cite-veblen-1910",
+        "cite-hoenen-1954",
+        "cite-tarski-1959"
       ]
     },
     "demos/index": {
@@ -2155,6 +2365,30 @@
         "sources"
       ]
     },
+    "sources/klein-1871": {
+      "id": "sources/klein-1871",
+      "docname": "sources/klein-1871",
+      "type": "source_record",
+      "title": "Mathematische Annalen",
+      "url": "https://geometor.github.io/staudt/sources/klein-1871.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Klein, Felix (1871). „Über die sogenannte Nicht-Euklidische Geometrie.“ Mathematische Annalen 4 (1871): 573–625. Connects Cayley metrics to von Staudt’s projective coordinates and notes the topological…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Mathematische Annalen",
+      "facets": {
+        "author": "Klein, Felix (1871).",
+        "year": "1871",
+        "year_sort": 1871,
+        "year_display": "1871"
+      },
+      "bib": {
+        "citation_key": "klein_1871"
+      },
+      "labels": [
+        "cite-klein-1871"
+      ]
+    },
     "sources/staudt-1847-1857": {
       "id": "sources/staudt-1847-1857",
       "docname": "sources/staudt-1847-1857",
@@ -2229,29 +2463,28 @@
     "beitraege-sec_29-notes": "beitraege_1857/sec_29/notes",
     "beitraege-sec_29-summary": "beitraege_1857/sec_29/summary",
     "beitraege-1857-title-de": "beitraege_1857/title-de",
-    "bibliography": "bibliography",
-    "cite-staudt-1847": "bibliography",
-    "cite-staudt-1856": "bibliography",
-    "cite-staudt-1857": "bibliography",
-    "cite-staudt-1860": "bibliography",
-    "cite-pasch-1882": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-pappus-synagoge": "bibliography",
-    "cite-mobius-1827": "bibliography",
-    "cite-steiner-1832": "bibliography",
-    "cite-steiner-1833": "bibliography",
-    "cite-klein-1871": "bibliography",
-    "cite-klein-1873": "bibliography",
-    "cite-darboux-1880": "bibliography",
-    "cite-vailati-1895": "bibliography",
-    "cite-russell-1897": "bibliography",
-    "cite-hilbert-1899": "bibliography",
-    "cite-russell-1903": "bibliography",
-    "cite-hessenberg-1905": "bibliography",
-    "cite-veblen-1910": "bibliography",
-    "cite-hoenen-1954": "bibliography",
-    "cite-tarski-1959": "bibliography",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "bibliography": "bibliography/index",
+    "cite-mobius-1827": "bibliography/mobius-1827",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-staudt-1847": "bibliography/staudt-1847",
+    "cite-staudt-1856": "bibliography/staudt-1856",
+    "cite-staudt-1857": "bibliography/staudt-1857",
+    "cite-staudt-1860": "bibliography/staudt-1860",
+    "cite-steiner-1832": "bibliography/steiner-1832",
+    "cite-steiner-1833": "bibliography/steiner-1833",
     "concordance": "concordance",
+    "cite-pasch-1882": "concordance",
+    "cite-klein-1873": "concordance",
+    "cite-darboux-1880": "concordance",
+    "cite-vailati-1895": "concordance",
+    "cite-russell-1897": "concordance",
+    "cite-hilbert-1899": "concordance",
+    "cite-russell-1903": "concordance",
+    "cite-hessenberg-1905": "concordance",
+    "cite-veblen-1910": "concordance",
+    "cite-hoenen-1954": "concordance",
+    "cite-tarski-1959": "concordance",
     "geometrie-index": "geometrie_der_lage/index",
     "geometrie-der-lage-index": "geometrie_der_lage/index",
     "geometrie-sec_01-de": "geometrie_der_lage/sec_01/de",
@@ -2389,6 +2622,7 @@
     "person-vailati": "people/vailati",
     "person-veblen": "people/veblen",
     "sources": "sources/index",
+    "cite-klein-1871": "sources/klein-1871",
     "source-staudt-1847-1857": "sources/staudt-1847-1857",
     "usage": "usage/index"
   }

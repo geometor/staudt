@@ -67,7 +67,7 @@
           <a href="../sources/index.html"  >Sources</a>
         </li>
         <li>
-          <a href="../bibliography.html"  >Bibliography</a>
+          <a href="../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
           <a href="../concordance.html"  >Concordance</a>
@@ -114,7 +114,7 @@
         <h2>01 · Complete-Quadrangle Harmonic Fourth &amp; Desarguesian Uniqueness<a class="headerlink" href="#complete-quadrangle-harmonic-fourth-desarguesian-uniqueness" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Script</strong>: <code class="docutils literal notranslate"><span class="pre">demos/01_harmonic_fourth_straightedge.py</span></code></p></li>
-        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-staudt-1847-1" href="../bibliography.html#cite-staudt-1847" data-cite="staudt:1847" title="Bibliography: Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.).…">Staudt 1847 §§ 6–8, arts. 66–98</a> (<a class="reference internal" href="../geometrie_der_lage/sec_06/index.html#id1"><span class="std std-ref">Geometrie der Lage § 6</span></a>)</p></li>
+        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-staudt-1847-1" href="../bibliography/staudt-1847.html" data-cite="staudt:1847" title="Staudt, Karl Georg Christian von (1847). — Geometrie der Lage (1847): Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.).…">Staudt 1847 §§ 6–8, arts. 66–98</a> (<a class="reference internal" href="../geometrie_der_lage/sec_06/index.html#id1"><span class="std std-ref">Geometrie der Lage § 6</span></a>)</p></li>
         <li><p><strong>Verification</strong>: Constructs the harmonic fourth <span class="math notranslate nohighlight">\(D = (-6, 0)\)</span> of <span class="math notranslate nohighlight">\(A=(0,0), B=(6,0), C=(2,0)\)</span> using 7 straightedge lines and 0 circles, proves <span class="math notranslate nohighlight">\((A, B; C, D) = -1\)</span> and mutual pair separation <span class="math notranslate nohighlight">\(AB \parallel CD\)</span>, confirms numerical invariance across distinct auxiliary quadrangles, and proves universally over <span class="math notranslate nohighlight">\(\mathbb{Q}(c, u, v, t)\)</span> via <code class="docutils literal notranslate"><span class="pre">prove_symbolic_quadrangle_uniqueness()</span></code> that <span class="math notranslate nohighlight">\(x_D = \frac{c}{2c - 1}\)</span> is completely independent of the off-line quadrangle parameters <span class="math notranslate nohighlight">\((u, v, t)\)</span>.</p></li>
         </ul>
         <figure class="photon-picture photon-svg">
@@ -187,7 +187,7 @@
         <h2>02 · Pure Straightedge Addition of Throws &amp; the Harmonic Scale<a class="headerlink" href="#pure-straightedge-addition-of-throws-the-harmonic-scale" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Script</strong>: <code class="docutils literal notranslate"><span class="pre">demos/02_von_staudt_addition.py</span></code></p></li>
-        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-staudt-1857-1" href="../bibliography.html#cite-staudt-1857" data-cite="staudt:1857" title="Bibliography: Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.).…">Staudt 1857 Heft 2, §§ 19 &amp; 29, arts. 256–267, 403–404</a> (<a class="reference internal" href="../beitraege_1857/sec_19/index.html#id1"><span class="std std-ref">Beiträge (1857) § 19</span></a>)</p></li>
+        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-staudt-1857-1" href="../bibliography/staudt-1857.html" data-cite="staudt:1857" title="Staudt, Karl Georg Christian von (1857). — Beiträge zur Geometrie der Lage, Zweites Heft (1857): Staudt, Karl Georg Christian von (1857). Beiträge zur Geometrie der Lage, Zweites Heft (§§ 15–29, arts. 185–408). Nürnberg: Verlag der…">Staudt 1857 Heft 2, §§ 19 &amp; 29, arts. 256–267, 403–404</a> (<a class="reference internal" href="../beitraege_1857/sec_19/index.html#id1"><span class="std std-ref">Beiträge (1857) § 19</span></a>)</p></li>
         <li><p><strong>Verification</strong>: Executes parabolic double-perspectivity addition <span class="math notranslate nohighlight">\(S = X + Y\)</span> both for a finite horizon point <span class="math notranslate nohighlight">\(P_\infty = (8, 0)\)</span> and for the ideal horizon <span class="math notranslate nohighlight">\(P_\infty = \infty\)</span> (via <code class="docutils literal notranslate"><span class="pre">construct_parallel_straightedge</span></code>), verifying <span class="math notranslate nohighlight">\(P_1 + P_1 = P_2\)</span> and <span class="math notranslate nohighlight">\(P_2 + P_3 = P_5\)</span>, and builds the integer harmonic ladder <span class="math notranslate nohighlight">\(P_{-1}, P_0, P_1, \dots, P_5\)</span>.</p></li>
         </ul>
         <figure class="photon-picture photon-svg">
@@ -252,7 +252,7 @@
         <h2>03 · Straightedge Multiplication of Throws &amp; Golden Identity over <span class="math notranslate nohighlight">\(\mathbb{Q}(\phi)\)</span><a class="headerlink" href="#straightedge-multiplication-of-throws-golden-identity-over-mathbb-q-phi" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Script</strong>: <code class="docutils literal notranslate"><span class="pre">demos/03_von_staudt_multiplication_golden.py</span></code></p></li>
-        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-staudt-1857-2" href="../bibliography.html#cite-staudt-1857" data-cite="staudt:1857" title="Bibliography: Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.).…">Staudt 1857 Heft 2, § 20, arts. 268–269</a> (<a class="reference internal" href="../beitraege_1857/sec_20/index.html#id1"><span class="std std-ref">Beiträge (1857) § 20</span></a>)</p></li>
+        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-staudt-1857-2" href="../bibliography/staudt-1857.html" data-cite="staudt:1857" title="Staudt, Karl Georg Christian von (1857). — Beiträge zur Geometrie der Lage, Zweites Heft (1857): Staudt, Karl Georg Christian von (1857). Beiträge zur Geometrie der Lage, Zweites Heft (§§ 15–29, arts. 185–408). Nürnberg: Verlag der…">Staudt 1857 Heft 2, § 20, arts. 268–269</a> (<a class="reference internal" href="../beitraege_1857/sec_20/index.html#id1"><span class="std std-ref">Beiträge (1857) § 20</span></a>)</p></li>
         <li><p><strong>Verification</strong>: Executes hyperbolic double-perspectivity multiplication <span class="math notranslate nohighlight">\(P = X \cdot Y\)</span> fixing <span class="math notranslate nohighlight">\(P_0\)</span> and <span class="math notranslate nohighlight">\(P_\infty\)</span>, verifies <span class="math notranslate nohighlight">\(P_2 \cdot P_3 = P_6\)</span> and distributivity <span class="math notranslate nohighlight">\((P_2 + P_3) \cdot P_2 = P_2 \cdot P_2 + P_3 \cdot P_2\)</span>, and proves over <span class="math notranslate nohighlight">\(\mathbb{Q}(\phi)\)</span> (<span class="math notranslate nohighlight">\(\phi = \frac{1 + \sqrt{5}}{2}\)</span>) that the straightedge product <span class="math notranslate nohighlight">\(P_\phi \cdot P_\phi\)</span> and the straightedge sum <span class="math notranslate nohighlight">\(P_\phi + P_1\)</span> land on the <strong>exact same symbolic point</strong> <span class="math notranslate nohighlight">\(P_{\phi^2} = \left(\frac{92 + 28\sqrt{5}}{71}, 0\right)\)</span> on the projective carrier!</p></li>
         </ul>
         <figure class="photon-picture photon-svg">
@@ -315,7 +315,7 @@
         <h2>04 · Pasch’s Planar Separation Axiom &amp; Euclid’s <code class="docutils literal notranslate"><span class="pre">I.16</span></code> / <code class="docutils literal notranslate"><span class="pre">I.21</span></code> Order Audits<a class="headerlink" href="#pasch-s-planar-separation-axiom-euclid-s-i-16-i-21-order-audits" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Script</strong>: <code class="docutils literal notranslate"><span class="pre">demos/04_pasch_axiom_and_euclid_i16.py</span></code></p></li>
-        <li><p><strong>Locus</strong>: <a class="citation-ref" id="occ-cite-pasch-1882-1" href="../bibliography.html#cite-pasch-1882" data-cite="pasch:1882" title="Bibliography: Staudt, Karl Georg Christian von (1847). Geometrie der Lage. Nürnberg: Verlag der Friedr. Korn’schen Buchhandlung, 1847 (vi + 216 pp.).…">Pasch 1882 § 2, IV. Grundsatz (p. 21) &amp; 10. Lehrsatz (p. 25)</a> (<span class="xref std std-ref">Codex II, Unit 2</span>)</p></li>
+        <li><p><strong>Locus</strong>: <span class="citation-ref" data-cite="pasch:1882" title="Moritz Pasch — Vorlesungen über neuere Geometrie (Vorwort, Einleitung, §§ 1–2, 8–12 (pp. 1–100))">Pasch 1882 § 2, IV. Grundsatz (p. 21) &amp; 10. Lehrsatz (p. 25)</span> (<span class="xref std std-ref">Codex II, Unit 2</span>)</p></li>
         <li><p><strong>Verification</strong>: Audits signed half-plane orientations and strict interior side exits on <span class="math notranslate nohighlight">\(\triangle ABC\)</span>, verifies the interior crossbar intersection <span class="math notranslate nohighlight">\(K \in AD\)</span> needed for <code class="docutils literal notranslate"><span class="pre">Elements</span> <span class="pre">I.16</span></code>, and deductively proves <code class="docutils literal notranslate"><span class="pre">Elements</span> <span class="pre">I.21</span></code>’s interior ray exit <span class="math notranslate nohighlight">\(E \in AC\)</span> by applying Pasch’s <em>IV. Grundsatz</em> to sub-triangle <span class="math notranslate nohighlight">\(\triangle AMC\)</span>.</p></li>
         </ul>
         <figure class="photon-picture photon-svg">
@@ -426,6 +426,7 @@
         <li><a href="../types/book_title.html">book_title</a></li>
         <li><a href="../types/log.html">log</a></li>
         <li><a href="../types/person.html">person</a></li>
+        <li><a href="../types/reference.html">reference</a></li>
         <li><a href="../types/source_record.html">source_record</a></li>
       </ul>
     </aside>

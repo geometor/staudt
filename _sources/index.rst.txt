@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of von Staudt, Poncelet, Möbius, Steiner, Hilbert, and Pasch
-      * :doc:`Bibliography <bibliography>` & :doc:`Concordance <concordance>` — Primary Nuremberg editions and cross-corpus links
+      * :doc:`Bibliography </bibliography/index>` & :doc:`Concordance <concordance>` — Primary Nuremberg editions and cross-corpus links
       * :doc:`Glossary <glossary>` — German/English terminology of *Grundgebilde*, *Würfe*, and polarities
 
    .. container:: home-col
@@ -76,7 +76,7 @@ Reference & Project
    geometrie_der_lage/index
    beitraege_1857/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    concordance
    about/index
