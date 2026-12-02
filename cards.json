@@ -2627,6 +2627,50 @@
         "person-veblen"
       ]
     },
+    "sources/beitraege_1857/index": {
+      "id": "sources/beitraege_1857/index",
+      "docname": "sources/beitraege_1857/index",
+      "type": "source_record",
+      "title": "Contributions to the Geometry of Position — Sources & Build",
+      "url": "https://geometor.github.io/staudt/sources/beitraege_1857/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Staudt’s 1857 sequel introducing throws (Würfe) and constructing straightedge addition and multiplication directly on a projective carrier, establishing intrinsic projective coordinates prior to…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
+      "image_alt": "Contributions to the Geometry of Position — Sources & Build",
+      "facets": {
+        "author": "Karl Georg Christian von Staudt",
+        "year": "1857",
+        "year_sort": 1857,
+        "year_display": "1857"
+      },
+      "labels": [
+        "sources-beitraege-1857"
+      ]
+    },
+    "sources/geometrie_der_lage/index": {
+      "id": "sources/geometrie_der_lage/index",
+      "docname": "sources/geometrie_der_lage/index",
+      "type": "source_record",
+      "title": "Geometry of Position — Sources & Build",
+      "url": "https://geometor.github.io/staudt/sources/geometrie_der_lage/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Staudt’s foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Geometry of Position — Sources & Build",
+      "facets": {
+        "author": "Karl Georg Christian von Staudt",
+        "year": "1847",
+        "year_sort": 1847,
+        "year_display": "1847"
+      },
+      "labels": [
+        "sources-geometrie-der-lage"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -2634,7 +2678,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/staudt/sources/",
       "kicker": "GEOMETOR • staudt",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -2682,7 +2727,6 @@
         "year_sort": 1847,
         "year_display": "1847",
         "era": "German Critical Text",
-        "site_url": "https://geometor.github.io/staudt/",
         "languages": [
           "German"
         ]
@@ -2900,6 +2944,8 @@
     "person-tarski": "people/tarski",
     "person-vailati": "people/vailati",
     "person-veblen": "people/veblen",
+    "sources-beitraege-1857": "sources/beitraege_1857/index",
+    "sources-geometrie-der-lage": "sources/geometrie_der_lage/index",
     "sources": "sources/index",
     "cite-klein-1871": "sources/klein-1871",
     "source-staudt-1847-1857": "sources/staudt-1847-1857",

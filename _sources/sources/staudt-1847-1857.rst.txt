@@ -3,7 +3,6 @@
 :year: 1847
 :era: German Critical Text
 :languages: German
-:site_url: https://geometor.github.io/staudt/
 :excerpt: German transcriptions of Staudt's 1847 & 1857 foundational projective geometry treatises.
 :description: German transcriptions of Staudt's 1847 & 1857 foundational projective geometry treatises.
 :citation_key: staudt_1847_1857
