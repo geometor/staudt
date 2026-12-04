@@ -87,8 +87,8 @@
       "title": "§ 19. The Concept and Addition of Throws (arts. 256–267)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_19/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 256 (Concept of a Throw). Four elements A, B, C, D of any uniform fundamental form, taken in a definite order, determine what we call a throw (einen Wurf), written (ABCD). Two throws (ABCD) and (A'B'C'D') situated in the same or in…",
-      "description_source": "fallback",
+      "description": "Definition of a projective throw (Wurf) and pure straightedge construction of addition S = X + Y via parabolic double perspectivities fixing P_inf (Articles 256–267).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
       "image_alt": "Pure straightedge addition of throws S = X + Y via centers U, V collinear with P_inf and perspective axis a = [P_inf R].",
@@ -181,8 +181,8 @@
       "title": "§ 20. Pure Straightedge Multiplication of Throws (arts. 268–269)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_20/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 268 (Produkte aus Würfen). Retaining the same three gauge points (P_0, P_1, P_\\infty) on \\ell, let X and Y be any elements of \\ell \\setminus \\{P_0, P_\\infty\\}. To construct their product P = X \\cdot Y using only an unmarked…",
-      "description_source": "fallback",
+      "description": "Pure straightedge multiplication of throws P = X Y via hyperbolic double perspectivities fixing P_0 and P_inf, establishing the full field laws of projective algebra (Articles 268–269).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_multiplication_of_throws.svg",
       "image_alt": "Pure straightedge multiplication of throws P = X * Y via centers U, V collinear with P_0 and axis a = [P_inf W].",
@@ -272,8 +272,8 @@
       "title": "§ 29. The Harmonic Scale & Projective Abscissae (arts. 403–404)",
       "url": "https://geometor.github.io/staudt/beitraege_1857/sec_29/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 403. Repeated addition of the unit element P_1 produces on \\ell the harmonic scale P_1, P_2, P_3, \\dots, P_n, \\dots, where each consecutive triad (P_{n-1}, P_n, P_{n+1}) forms with P_\\infty a harmonic tetrad (P_{n-1}, P_{n+1}; P_n…",
-      "description_source": "fallback",
+      "description": "Construction of the rational harmonic scale P_{p/q} by iterated quadrangle additions and intrinsic real projective abscissae without metric distance (Articles 403–404).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_harmonic_scale_abscissae.svg",
       "image_alt": "Projective harmonic scale P_{-1}, P_0, P_1, P_2, P_3, P_4, P_5 converging projectively toward P_inf via pure straightedge quadrangles.",
@@ -332,6 +332,28 @@
       },
       "labels": [
         "beitraege-sec_29-summary"
+      ]
+    },
+    "beitraege_1857/summary": {
+      "id": "beitraege_1857/summary",
+      "docname": "beitraege_1857/summary",
+      "type": "summary",
+      "title": "Contributions to the Geometry of Position — Summary",
+      "url": "https://geometor.github.io/staudt/beitraege_1857/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Book-level analytical overview of Karl Georg Christian von Staudt’s Beiträge zur Geometrie der Lage, Zweites Heft (1857), establishing the pure straightedge Algebra of Throws (Rechnung mit Würfen) and intrinsic projective coordinates…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Contributions to the Geometry of Position — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "beitraege-1857-summary",
+        "beitraege-summary"
       ]
     },
     "beitraege_1857/title-de": {
@@ -907,6 +929,95 @@
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
       "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1."
     },
+    "geometrie_der_lage/anhang/de": {
+      "id": "geometrie_der_lage/anhang/de",
+      "docname": "geometrie_der_lage/anhang/de",
+      "type": "section",
+      "title": "Anhang.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/anhang/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author’s Erratum.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Anhang.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-anhang-de",
+        "geometrie-anhang-de"
+      ]
+    },
+    "geometrie_der_lage/anhang/index": {
+      "id": "geometrie_der_lage/anhang/index",
+      "docname": "geometrie_der_lage/anhang/index",
+      "type": "section",
+      "title": "Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/anhang/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author’s Erratum.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-anhang-en",
+        "geometrie-anhang-en",
+        "geometrie-anhang"
+      ]
+    },
+    "geometrie_der_lage/anhang/notes": {
+      "id": "geometrie_der_lage/anhang/notes",
+      "docname": "geometrie_der_lage/anhang/notes",
+      "type": "notes",
+      "title": "Critical Notes: Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/anhang/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author’s Erratum.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-anhang-notes",
+        "geometrie-anhang-notes"
+      ]
+    },
+    "geometrie_der_lage/anhang/summary": {
+      "id": "geometrie_der_lage/anhang/summary",
+      "docname": "geometrie_der_lage/anhang/summary",
+      "type": "summary",
+      "title": "Summary: Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/anhang/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author’s Erratum.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-anhang-summary",
+        "geometrie-anhang-summary"
+      ]
+    },
     "geometrie_der_lage/index": {
       "id": "geometrie_der_lage/index",
       "docname": "geometrie_der_lage/index",
@@ -915,8 +1026,8 @@
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/",
       "subtitle": "Geometrie der Lage (1847) — Karl Georg Christian von Staudt",
       "kicker": "GEOMETOR • staudt",
-      "hero_kicker": "Nuremberg · 1847 · 12 Sections · 4 Synchronized Tracks",
-      "description": "Staudt’s foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements.",
+      "hero_kicker": "Nuremberg · 1847 · 28 Units (§§ 1–25 + Appendix) · 236 Archival Folios · 4 Tracks",
+      "description": "Complete 1847 Nuremberg witness of von Staudt’s Geometrie der Lage assembled verbatim from 236 archival folios.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
@@ -936,17 +1047,17 @@
         "geometrie-der-lage-index"
       ]
     },
-    "geometrie_der_lage/sec_01/de": {
-      "id": "geometrie_der_lage/sec_01/de",
-      "docname": "geometrie_der_lage/sec_01/de",
+    "geometrie_der_lage/inhalt/de": {
+      "id": "geometrie_der_lage/inhalt/de",
+      "docname": "geometrie_der_lage/inhalt/de",
       "type": "section",
-      "title": "§ 1. Raum, Flächen, Linien und Punkte (Art. 1–15)",
-      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/de.html",
+      "title": "Inhalt",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/inhalt/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 1. Die Geometrie beschäftigt sich mit dem Raume und den Raumgebilden: Körpern, Flächen, Linien und Punkten. Jeder Körper wird von Flächen begrenzt; zwei aneinanderstoßende Teile einer Fläche begegnen sich in einer Linie; zwei…",
-      "description_source": "fallback",
+      "description": "Original 1847 table of contents indexing all twenty-five paragraphs (§§ 1–25) and the metric Appendix across pages 1–216.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 1. Raum, Flächen, Linien und Punkte (Art. 1–15)",
+      "image_alt": "Inhalt",
       "facets": {
         "languages": [
           "English",
@@ -954,20 +1065,111 @@
         ]
       },
       "labels": [
-        "geometrie-sec_01-de"
+        "geometrie_der_lage-inhalt-de",
+        "geometrie-inhalt-de"
+      ]
+    },
+    "geometrie_der_lage/inhalt/index": {
+      "id": "geometrie_der_lage/inhalt/index",
+      "docname": "geometrie_der_lage/inhalt/index",
+      "type": "section",
+      "title": "Table of Contents (Inhalt)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/inhalt/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Original 1847 table of contents indexing all twenty-five paragraphs (§§ 1–25) and the metric Appendix across pages 1–216.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Table of Contents (Inhalt)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-inhalt-en",
+        "geometrie-inhalt-en",
+        "geometrie-inhalt"
+      ]
+    },
+    "geometrie_der_lage/inhalt/notes": {
+      "id": "geometrie_der_lage/inhalt/notes",
+      "docname": "geometrie_der_lage/inhalt/notes",
+      "type": "notes",
+      "title": "Critical Notes: Table of Contents (Inhalt)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/inhalt/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Original 1847 table of contents indexing all twenty-five paragraphs (§§ 1–25) and the metric Appendix across pages 1–216.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: Table of Contents (Inhalt)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-inhalt-notes",
+        "geometrie-inhalt-notes"
+      ]
+    },
+    "geometrie_der_lage/inhalt/summary": {
+      "id": "geometrie_der_lage/inhalt/summary",
+      "docname": "geometrie_der_lage/inhalt/summary",
+      "type": "summary",
+      "title": "Summary: Table of Contents (Inhalt)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/inhalt/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Original 1847 table of contents indexing all twenty-five paragraphs (§§ 1–25) and the metric Appendix across pages 1–216.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: Table of Contents (Inhalt)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-inhalt-summary",
+        "geometrie-inhalt-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_01/de": {
+      "id": "geometrie_der_lage/sec_01/de",
+      "docname": "geometrie_der_lage/sec_01/de",
+      "type": "section",
+      "title": "§. 1. Einleitung. Der Strahlenbündel. Winkelräume und Winkelflächen.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Foundational notions of unbounded space, solids, surfaces, lines, points, closed curves, bundles of rays, and angular regions (Articles 1–17).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 1. Einleitung. Der Strahlenbündel. Winkelräume und Winkelflächen.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_01-de",
+        "geometrie-sec_01-de",
+        "geometrie-sec-01-de"
       ]
     },
     "geometrie_der_lage/sec_01/index": {
       "id": "geometrie_der_lage/sec_01/index",
       "docname": "geometrie_der_lage/sec_01/index",
       "type": "section",
-      "title": "§ 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "title": "§ 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 1. Geometry treats of space and of spatial configurations: bodies, surfaces, lines, and points. Every body is bounded by surfaces; two adjacent portions of a surface meet along a line; two adjacent portions of a line meet in a point.…",
-      "description_source": "fallback",
+      "description": "Foundational notions of unbounded space, solids, surfaces, lines, points, closed curves, bundles of rays, and angular regions (Articles 1–17).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "image_alt": "§ 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
       "facets": {
         "languages": [
           "English",
@@ -975,6 +1177,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_01-en",
         "geometrie-sec_01-en",
         "geometrie-sec_01",
         "geometrie-sec-01-en",
@@ -984,14 +1187,14 @@
     "geometrie_der_lage/sec_01/notes": {
       "id": "geometrie_der_lage/sec_01/notes",
       "docname": "geometrie_der_lage/sec_01/notes",
-      "type": "section",
-      "title": "Critical Notes: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "type": "notes",
+      "title": "Critical Notes: § 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Spatial Incidence: In § 1 (arts. 1–15), von Staudt lays down the basic spatial incidence foundations without coordinates: points, lines, planes, and their intersections. In modern synthetic terms (compare Hilbert Group I and Pasch…",
-      "description_source": "fallback",
+      "description": "Foundational notions of unbounded space, solids, surfaces, lines, points, closed curves, bundles of rays, and angular regions (Articles 1–17).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "image_alt": "Critical Notes: § 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
       "facets": {
         "languages": [
           "English",
@@ -999,20 +1202,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_01-notes"
+        "geometrie_der_lage-sec_01-notes",
+        "geometrie-sec_01-notes",
+        "geometrie-sec-01-notes"
       ]
     },
     "geometrie_der_lage/sec_01/summary": {
       "id": "geometrie_der_lage/sec_01/summary",
       "docname": "geometrie_der_lage/sec_01/summary",
-      "type": "section",
-      "title": "Summary: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "type": "summary",
+      "title": "Summary: § 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_01/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Spatial Incidence (§ 1): Straight lines and planes are characterized by incidence determination (A, B \\mapsto [AB]; non-collinear A, B, C \\mapsto \\text{plane } ABC; two meeting planes share a whole line).",
-      "description_source": "fallback",
+      "description": "Foundational notions of unbounded space, solids, surfaces, lines, points, closed curves, bundles of rays, and angular regions (Articles 1–17).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 1. Space, Surfaces, Lines, and Points (arts. 1–15)",
+      "image_alt": "Summary: § 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
       "facets": {
         "languages": [
           "English",
@@ -1020,21 +1225,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_01-summary"
+        "geometrie_der_lage-sec_01-summary",
+        "geometrie-sec_01-summary",
+        "geometrie-sec-01-summary"
       ]
     },
     "geometrie_der_lage/sec_02/de": {
       "id": "geometrie_der_lage/sec_02/de",
       "docname": "geometrie_der_lage/sec_02/de",
       "type": "section",
-      "title": "§ 2. Parallelismus und unendlich ferne Elemente (Art. 16–22)",
+      "title": "§. 2. Die Ebene. Der Strahlenbüschel und der Ebenenbüschel.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 16. Alle Geraden im Raume, welche zu einer gegebenen Geraden g parallel sind, haben einerlei Richtung. Zwei parallele Gerade liegen in einer Ebene, ohne sich im Endlichen zu treffen; drei Gerade, welche derselben Geraden parallel…",
-      "description_source": "fallback",
+      "description": "Incidence of straight lines and planes, flat pencils of rays, axial pencils of planes, and complementary angle notation (Articles 18–30).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Zentralprojektion aus S überführt den unendlich fernen Punkt P_inf der Geraden l in den eigentlichen Fluchtpunkt I_m auf m.",
+      "image_alt": "§. 2. Die Ebene. Der Strahlenbüschel und der Ebenenbüschel.",
       "facets": {
         "languages": [
           "English",
@@ -1042,21 +1248,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_02-de"
+        "geometrie_der_lage-sec_02-de",
+        "geometrie-sec_02-de",
+        "geometrie-sec-02-de"
       ]
     },
     "geometrie_der_lage/sec_02/index": {
       "id": "geometrie_der_lage/sec_02/index",
       "docname": "geometrie_der_lage/sec_02/index",
       "type": "section",
-      "title": "§ 2. Parallelism and Infinitely Distant Elements (arts. 16–22)",
+      "title": "§ 2. The Plane, Pencils of Rays & Pencils of Planes",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 16. All straight lines in space that are parallel to a given straight line g share a common direction (Richtung). Two parallel lines lie in a common plane and meet nowhere in finite space; three lines parallel to one and the same…",
-      "description_source": "fallback",
+      "description": "Incidence of straight lines and planes, flat pencils of rays, axial pencils of planes, and complementary angle notation (Articles 18–30).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "image_alt": "§ 2. The Plane, Pencils of Rays & Pencils of Planes",
       "facets": {
         "languages": [
           "English",
@@ -1064,6 +1271,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_02-en",
         "geometrie-sec_02-en",
         "geometrie-sec_02",
         "geometrie-sec-02-en",
@@ -1073,15 +1281,14 @@
     "geometrie_der_lage/sec_02/notes": {
       "id": "geometrie_der_lage/sec_02/notes",
       "docname": "geometrie_der_lage/sec_02/notes",
-      "type": "section",
-      "title": "Critical Notes: § 2. Parallelism and Infinitely Distant Elements (arts. 16–22)",
+      "type": "notes",
+      "title": "Critical Notes: § 2. The Plane, Pencils of Rays & Pencils of Planes",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "From Euclid’s Fifth Postulate to Ideal Sheaves: In § 2 (arts. 16–22), von Staudt still presupposes Euclidean parallelism to define ideal points as common directions. Thirty-five years later, Moritz Pasch (1882 §§ 8–9, see Codex II Unit 2)…",
-      "description_source": "fallback",
+      "description": "Incidence of straight lines and planes, flat pencils of rays, axial pencils of planes, and complementary angle notation (Articles 18–30).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "image_alt": "Critical Notes: § 2. The Plane, Pencils of Rays & Pencils of Planes",
       "facets": {
         "languages": [
           "English",
@@ -1089,21 +1296,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_02-notes"
+        "geometrie_der_lage-sec_02-notes",
+        "geometrie-sec_02-notes",
+        "geometrie-sec-02-notes"
       ]
     },
     "geometrie_der_lage/sec_02/summary": {
       "id": "geometrie_der_lage/sec_02/summary",
       "docname": "geometrie_der_lage/sec_02/summary",
-      "type": "section",
-      "title": "Summary: § 2. Parallelism and Infinitely Distant Elements (arts. 16–22)",
+      "type": "summary",
+      "title": "Summary: § 2. The Plane, Pencils of Rays & Pencils of Planes",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_02/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Adjoining Ideal Elements via Parallel Sheaves (§ 2): Each parallel direction (Richtung / Parallelstrahlenbündel) defines an ideal point P_\\infty; coplanar directions form an ideal line g_\\infty, and all directions in space form the single…",
-      "description_source": "fallback",
+      "description": "Incidence of straight lines and planes, flat pencils of rays, axial pencils of planes, and complementary angle notation (Articles 18–30).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "image_alt": "Summary: § 2. The Plane, Pencils of Rays & Pencils of Planes",
       "facets": {
         "languages": [
           "English",
@@ -1111,20 +1319,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_02-summary"
+        "geometrie_der_lage-sec_02-summary",
+        "geometrie-sec_02-summary",
+        "geometrie-sec-02-summary"
       ]
     },
     "geometrie_der_lage/sec_03/de": {
       "id": "geometrie_der_lage/sec_03/de",
       "docname": "geometrie_der_lage/sec_03/de",
       "type": "section",
-      "title": "§ 3. Gesetz der Reciprocität (Art. 23–35)",
+      "title": "§. 3. Von den Parallelen.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 25 (§ 3). Nach Einführung der unendlich fernen Elemente herrscht im dreidimensionalen Raume durchgängig das Gesetz der Reciprocität (Dualitätsprinzip): jeder Satz der Geometrie der Lage bleibt wahr, wenn man durchweg die Begriffe…",
-      "description_source": "fallback",
+      "description": "Parallel straight lines, parallel planes, common direction and common aspect (Stellung), and parallel pencils (Articles 31–42).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 3. Gesetz der Reciprocität (Art. 23–35)",
+      "image_alt": "§. 3. Von den Parallelen.",
       "facets": {
         "languages": [
           "English",
@@ -1132,20 +1342,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_03-de"
+        "geometrie_der_lage-sec_03-de",
+        "geometrie-sec_03-de",
+        "geometrie-sec-03-de"
       ]
     },
     "geometrie_der_lage/sec_03/index": {
       "id": "geometrie_der_lage/sec_03/index",
       "docname": "geometrie_der_lage/sec_03/index",
       "type": "section",
-      "title": "§ 3. The Law of Reciprocity (arts. 23–35)",
+      "title": "§ 3. On Parallels",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 25 (§ 3). Once ideal elements are adjoined, all fundamental incidence propositions of three-dimensional space exhibit an exact Law of Reciprocity (Gesetz der Reciprocität): every theorem remains valid when the words point and plane…",
-      "description_source": "fallback",
+      "description": "Parallel straight lines, parallel planes, common direction and common aspect (Stellung), and parallel pencils (Articles 31–42).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 3. The Law of Reciprocity (arts. 23–35)",
+      "image_alt": "§ 3. On Parallels",
       "facets": {
         "languages": [
           "English",
@@ -1153,6 +1365,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_03-en",
         "geometrie-sec_03-en",
         "geometrie-sec_03",
         "geometrie-sec-03-en",
@@ -1162,14 +1375,14 @@
     "geometrie_der_lage/sec_03/notes": {
       "id": "geometrie_der_lage/sec_03/notes",
       "docname": "geometrie_der_lage/sec_03/notes",
-      "type": "section",
-      "title": "Critical Notes: § 3. The Law of Reciprocity (arts. 23–35)",
+      "type": "notes",
+      "title": "Critical Notes: § 3. On Parallels",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "The Principle of Duality: Von Staudt’s systematic formulation of the Gesetz der Reciprocität in § 3 (Art. 25) unifies Poncelet and Gergonne’s earlier notions into an intrinsic structural property of completed projective space. Every…",
-      "description_source": "fallback",
+      "description": "Parallel straight lines, parallel planes, common direction and common aspect (Stellung), and parallel pencils (Articles 31–42).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 3. The Law of Reciprocity (arts. 23–35)",
+      "image_alt": "Critical Notes: § 3. On Parallels",
       "facets": {
         "languages": [
           "English",
@@ -1177,20 +1390,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_03-notes"
+        "geometrie_der_lage-sec_03-notes",
+        "geometrie-sec_03-notes",
+        "geometrie-sec-03-notes"
       ]
     },
     "geometrie_der_lage/sec_03/summary": {
       "id": "geometrie_der_lage/sec_03/summary",
       "docname": "geometrie_der_lage/sec_03/summary",
-      "type": "section",
-      "title": "Summary: § 3. The Law of Reciprocity (arts. 23–35)",
+      "type": "summary",
+      "title": "Summary: § 3. On Parallels",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_03/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Three-Dimensional Reciprocity (Duality, § 3): Adjoining \\omega_\\infty makes point and plane strictly dual in 3-space (and point and line dual in 2-space), establishing projective duality as an architectural principle across all graphical…",
-      "description_source": "fallback",
+      "description": "Parallel straight lines, parallel planes, common direction and common aspect (Stellung), and parallel pencils (Articles 31–42).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 3. The Law of Reciprocity (arts. 23–35)",
+      "image_alt": "Summary: § 3. On Parallels",
       "facets": {
         "languages": [
           "English",
@@ -1198,20 +1413,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_03-summary"
+        "geometrie_der_lage-sec_03-summary",
+        "geometrie-sec_03-summary",
+        "geometrie-sec-03-summary"
       ]
     },
     "geometrie_der_lage/sec_04/de": {
       "id": "geometrie_der_lage/sec_04/de",
       "docname": "geometrie_der_lage/sec_04/de",
       "type": "section",
-      "title": "§ 4. Anordnung und getrennte Paare (Art. 36–44)",
+      "title": "§. 4. Von den nEcken, nKanten und Polyedern.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 36 (§ 4). Jede Gerade ist vermöge ihres unendlich fernen Punktes eine in sich zurücklaufende geschlossene Linie: ein einzelner Punkt A zerlegt sie nicht, wohl aber zerlegen zwei Punkte A, B die Gerade in zwei Strecken; zwei…",
-      "description_source": "fallback",
+      "description": "Simple polygons, polyhedral corners, von Staudt’s spanning-tree proof of Euler’s polyhedron formula E + F = K + 2, and Platonic classification (Articles 43–53).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 4. Anordnung und getrennte Paare (Art. 36–44)",
+      "image_alt": "§. 4. Von den nEcken, nKanten und Polyedern.",
       "facets": {
         "languages": [
           "English",
@@ -1219,20 +1436,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_04-de"
+        "geometrie_der_lage-sec_04-de",
+        "geometrie-sec_04-de",
+        "geometrie-sec-04-de"
       ]
     },
     "geometrie_der_lage/sec_04/index": {
       "id": "geometrie_der_lage/sec_04/index",
       "docname": "geometrie_der_lage/sec_04/index",
       "type": "section",
-      "title": "§ 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "title": "§ 4. On n-Gons, n-Edges & Polyhedra",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 36 (§ 4). Every closed projective straight line is a single returning cycle (geschlossene Linie): a single point A does not divide the projective line into two severed halves, because one may pass from one side of A to the other…",
-      "description_source": "fallback",
+      "description": "Simple polygons, polyhedral corners, von Staudt’s spanning-tree proof of Euler’s polyhedron formula E + F = K + 2, and Platonic classification (Articles 43–53).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "image_alt": "§ 4. On n-Gons, n-Edges & Polyhedra",
       "facets": {
         "languages": [
           "English",
@@ -1240,6 +1459,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_04-en",
         "geometrie-sec_04-en",
         "geometrie-sec_04",
         "geometrie-sec-04-en",
@@ -1249,14 +1469,14 @@
     "geometrie_der_lage/sec_04/notes": {
       "id": "geometrie_der_lage/sec_04/notes",
       "docname": "geometrie_der_lage/sec_04/notes",
-      "type": "section",
-      "title": "Critical Notes: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "type": "notes",
+      "title": "Critical Notes: § 4. On n-Gons, n-Edges & Polyhedra",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Cyclical Separation vs. Open Betweenness: Von Staudt’s insight in § 4 (art. 36) that a single point cannot divide a closed projective line, whereas two pairs (A, B) and (C, D) can mutually separate, became the direct starting point for…",
-      "description_source": "fallback",
+      "description": "Simple polygons, polyhedral corners, von Staudt’s spanning-tree proof of Euler’s polyhedron formula E + F = K + 2, and Platonic classification (Articles 43–53).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "image_alt": "Critical Notes: § 4. On n-Gons, n-Edges & Polyhedra",
       "facets": {
         "languages": [
           "English",
@@ -1264,20 +1484,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_04-notes"
+        "geometrie_der_lage-sec_04-notes",
+        "geometrie-sec_04-notes",
+        "geometrie-sec-04-notes"
       ]
     },
     "geometrie_der_lage/sec_04/summary": {
       "id": "geometrie_der_lage/sec_04/summary",
       "docname": "geometrie_der_lage/sec_04/summary",
-      "type": "section",
-      "title": "Summary: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "type": "summary",
+      "title": "Summary: § 4. On n-Gons, n-Edges & Polyhedra",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_04/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Cyclical Order and Separation (§ 4): On the closed projective line, separation requires four points ((A, B) separating (C, D)), replacing linear betweenness with topological four-point cyclic separation.",
-      "description_source": "fallback",
+      "description": "Simple polygons, polyhedral corners, von Staudt’s spanning-tree proof of Euler’s polyhedron formula E + F = K + 2, and Platonic classification (Articles 43–53).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 4. Cyclical Order and Mutual Separation (arts. 36–44)",
+      "image_alt": "Summary: § 4. On n-Gons, n-Edges & Polyhedra",
       "facets": {
         "languages": [
           "English",
@@ -1285,20 +1507,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_04-summary"
+        "geometrie_der_lage-sec_04-summary",
+        "geometrie-sec_04-summary",
+        "geometrie-sec-04-summary"
       ]
     },
     "geometrie_der_lage/sec_05/de": {
       "id": "geometrie_der_lage/sec_05/de",
       "docname": "geometrie_der_lage/sec_05/de",
       "type": "section",
-      "title": "§ 5. Einförmige Grundgebilde und Perspektivität (Art. 45–53)",
+      "title": "§. 5. Unendlich ferne Elemente.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 45 (§ 5). Als einförmige Grundgebilde (Grundgebilde erster Stufe) unterscheiden wir:",
-      "description_source": "fallback",
+      "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 5. Einförmige Grundgebilde und Perspektivität (Art. 45–53)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
+      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
       "facets": {
         "languages": [
           "English",
@@ -1306,20 +1531,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_05-de"
+        "geometrie_der_lage-sec_05-de",
+        "geometrie-sec_05-de",
+        "geometrie-sec-05-de"
       ]
     },
     "geometrie_der_lage/sec_05/index": {
       "id": "geometrie_der_lage/sec_05/index",
       "docname": "geometrie_der_lage/sec_05/index",
       "type": "section",
-      "title": "§ 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "title": "§ 5. Infinitely Distant Elements",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 45 (§ 5). Geometry builds all higher projective configurations out of three Uniform Fundamental Forms (einförmige Grundgebilde) of the first grade:",
-      "description_source": "fallback",
+      "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
+      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
       "facets": {
         "languages": [
           "English",
@@ -1327,6 +1555,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_05-en",
         "geometrie-sec_05-en",
         "geometrie-sec_05",
         "geometrie-sec-05-en",
@@ -1336,14 +1565,15 @@
     "geometrie_der_lage/sec_05/notes": {
       "id": "geometrie_der_lage/sec_05/notes",
       "docname": "geometrie_der_lage/sec_05/notes",
-      "type": "section",
-      "title": "Critical Notes: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "type": "notes",
+      "title": "Critical Notes: § 5. Infinitely Distant Elements",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "The Three 1D Carriers: By isolating the point-row, ray-pencil, and plane-pencil as structurally isomorphic carriers of one-dimensional projective geometry, von Staudt prepares the ground for the pure incidence definition of projectivity…",
-      "description_source": "fallback",
+      "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
+      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
       "facets": {
         "languages": [
           "English",
@@ -1351,20 +1581,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_05-notes"
+        "geometrie_der_lage-sec_05-notes",
+        "geometrie-sec_05-notes",
+        "geometrie-sec-05-notes"
       ]
     },
     "geometrie_der_lage/sec_05/summary": {
       "id": "geometrie_der_lage/sec_05/summary",
       "docname": "geometrie_der_lage/sec_05/summary",
-      "type": "section",
-      "title": "Summary: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "type": "summary",
+      "title": "Summary: § 5. Infinitely Distant Elements",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_05/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Uniform Fundamental Forms (§ 5): Defines the three projectively equivalent 1D carriers—point-range (gerades Gebilde), flat ray-pencil (ebenes Strahlbüschel), and axial plane-pencil (Ebenenbüschel)—connected by central projection and…",
-      "description_source": "fallback",
+      "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
+      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
       "facets": {
         "languages": [
           "English",
@@ -1372,21 +1605,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_05-summary"
+        "geometrie_der_lage-sec_05-summary",
+        "geometrie-sec_05-summary",
+        "geometrie-sec-05-summary"
       ]
     },
     "geometrie_der_lage/sec_06/de": {
       "id": "geometrie_der_lage/sec_06/de",
       "docname": "geometrie_der_lage/sec_06/de",
       "type": "section",
-      "title": "§ 6. Vollständige Vierecke und harmonische Gebilde (Art. 66–74)",
+      "title": "§. 6. Gesetz der Reciprocität.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 66. Vier in einer Ebene liegende Punkte E, F, G, H, von welchen keine drei in einer Geraden liegen, bestimmen sechs Verbindungsgerade (Seiten), die sich zu drei Paaren Gegenseiten ordnen:",
-      "description_source": "fallback",
+      "description": "Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Vollständiges ebenes Viereck EFGH schneidet den Träger l in vier harmonischen Punkten A, C, B, D.",
+      "image_alt": "§. 6. Gesetz der Reciprocität.",
       "facets": {
         "languages": [
           "English",
@@ -1394,7 +1628,9 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_06-de",
         "geometrie-sec_06-de",
+        "geometrie-sec-06-de",
         "geometrie-unit-2-de"
       ]
     },
@@ -1402,14 +1638,13 @@
       "id": "geometrie_der_lage/sec_06/index",
       "docname": "geometrie_der_lage/sec_06/index",
       "type": "section",
-      "title": "§ 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)",
+      "title": "§ 6. The Law of Reciprocity (Duality)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 66. Four points E, F, G, H lying in one plane, no three of which are collinear, determine six connecting lines called sides (Seiten), which group into three pairs of opposite sides:",
-      "description_source": "fallback",
+      "description": "Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "image_alt": "§ 6. The Law of Reciprocity (Duality)",
       "facets": {
         "languages": [
           "English",
@@ -1417,6 +1652,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_06-en",
         "geometrie-sec_06-en",
         "geometrie-sec_06",
         "geometrie-sec-06-en",
@@ -1427,15 +1663,14 @@
     "geometrie_der_lage/sec_06/notes": {
       "id": "geometrie_der_lage/sec_06/notes",
       "docname": "geometrie_der_lage/sec_06/notes",
-      "type": "section",
-      "title": "Critical Notes: § 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)",
+      "type": "notes",
+      "title": "Critical Notes: § 6. The Law of Reciprocity (Duality)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Why Art. 70 Lifts into Three Dimensions (Hilbert Chapter V): Von Staudt’s breathtakingly short uniqueness proof in Art. 70 uses three-dimensional spatial incidence! In 1899 (Grundlagen Kap. V, geometor/hilbert), David Hilbert proved that…",
-      "description_source": "fallback",
+      "description": "Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "image_alt": "Critical Notes: § 6. The Law of Reciprocity (Duality)",
       "facets": {
         "languages": [
           "English",
@@ -1443,22 +1678,23 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_06-notes",
         "geometrie-sec_06-notes",
+        "geometrie-sec-06-notes",
         "geometrie-unit-2-notes"
       ]
     },
     "geometrie_der_lage/sec_06/summary": {
       "id": "geometrie_der_lage/sec_06/summary",
       "docname": "geometrie_der_lage/sec_06/summary",
-      "type": "section",
-      "title": "Summary: § 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)",
+      "type": "summary",
+      "title": "Summary: § 6. The Law of Reciprocity (Duality)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_06/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Complete Plane Quadrangle (§ 6, art. 66): Four general coplanar points E, F, G, H determine six sides in three opposite pairs meeting at three diagonal points; plane-dual to the complete quadrilateral.",
-      "description_source": "fallback",
+      "description": "Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "image_alt": "Summary: § 6. The Law of Reciprocity (Duality)",
       "facets": {
         "languages": [
           "English",
@@ -1466,7 +1702,9 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_06-summary",
         "geometrie-sec_06-summary",
+        "geometrie-sec-06-summary",
         "geometrie-unit-2-summary"
       ]
     },
@@ -1474,13 +1712,14 @@
       "id": "geometrie_der_lage/sec_07/de",
       "docname": "geometrie_der_lage/sec_07/de",
       "type": "section",
-      "title": "§ 7. Perspektivische Übertragung harmonischer Gebilde (Art. 75–84)",
+      "title": "§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 76 (§ 7). Bei jeder perspektivischen Beziehung zweier einförmiger Grundgebilde entspricht jedem harmonischen Gebilde des einen ein harmonisches Gebilde des anderen.",
-      "description_source": "fallback",
+      "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 7. Perspektivische Übertragung harmonischer Gebilde (Art. 75–84)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
       "facets": {
         "languages": [
           "English",
@@ -1488,20 +1727,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_07-de"
+        "geometrie_der_lage-sec_07-de",
+        "geometrie-sec_07-de",
+        "geometrie-sec-07-de"
       ]
     },
     "geometrie_der_lage/sec_07/index": {
       "id": "geometrie_der_lage/sec_07/index",
       "docname": "geometrie_der_lage/sec_07/index",
       "type": "section",
-      "title": "§ 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "title": "§ 7. On Complete n-Gons, n-Laterals & Desargues’s Theorem",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 76 (§ 7). Every perspective projection between a range of points and a flat pencil of rays, or between two ranges, carries every harmonic tetrad into a harmonic tetrad; for the four projecting planes or rays from an external center…",
-      "description_source": "fallback",
+      "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
       "facets": {
         "languages": [
           "English",
@@ -1509,6 +1751,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_07-en",
         "geometrie-sec_07-en",
         "geometrie-sec_07",
         "geometrie-sec-07-en",
@@ -1518,14 +1761,15 @@
     "geometrie_der_lage/sec_07/notes": {
       "id": "geometrie_der_lage/sec_07/notes",
       "docname": "geometrie_der_lage/sec_07/notes",
-      "type": "section",
-      "title": "Critical Notes: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "type": "notes",
+      "title": "Critical Notes: § 7. On Complete n-Gons, n-Laterals & Desargues’s Theorem",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Harmonic Invariance Across Projections: Von Staudt shows that a central projection between two 1D carriers carries a complete quadrangle into a complete quadrangle, proving that the harmonic relation is an invariant of perspectivity prior…",
-      "description_source": "fallback",
+      "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
       "facets": {
         "languages": [
           "English",
@@ -1533,20 +1777,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_07-notes"
+        "geometrie_der_lage-sec_07-notes",
+        "geometrie-sec_07-notes",
+        "geometrie-sec-07-notes"
       ]
     },
     "geometrie_der_lage/sec_07/summary": {
       "id": "geometrie_der_lage/sec_07/summary",
       "docname": "geometrie_der_lage/sec_07/summary",
-      "type": "section",
-      "title": "Summary: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "type": "summary",
+      "title": "Summary: § 7. On Complete n-Gons, n-Laterals & Desargues’s Theorem",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_07/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Harmonic Perspectivity (§ 7, art. 76): Every perspective projection between uniform fundamental forms preserves harmonic tetrads, establishing harmonic invariance under central projection.",
-      "description_source": "fallback",
+      "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
       "facets": {
         "languages": [
           "English",
@@ -1554,20 +1801,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_07-summary"
+        "geometrie_der_lage-sec_07-summary",
+        "geometrie-sec_07-summary",
+        "geometrie-sec-07-summary"
       ]
     },
     "geometrie_der_lage/sec_08/de": {
       "id": "geometrie_der_lage/sec_08/de",
       "docname": "geometrie_der_lage/sec_08/de",
       "type": "section",
-      "title": "§ 8. Projektivische Grundgebilde und Hauptsatz (Art. 85–98)",
+      "title": "§. 8. Harmonische Gebilde.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 93 (§ 8 — Rein synthetische Definition der Projektivität). Zwei einförmige Grundgebilde heißen projektivisch (projektivisch aufeinander bezogen), wenn jedem Elemente des einen ein einziges Element des anderen so zugeordnet ist, daß…",
-      "description_source": "fallback",
+      "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 8. Projektivische Grundgebilde und Hauptsatz (Art. 85–98)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
       "facets": {
         "languages": [
           "English",
@@ -1575,20 +1825,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_08-de"
+        "geometrie_der_lage-sec_08-de",
+        "geometrie-sec_08-de",
+        "geometrie-sec-08-de"
       ]
     },
     "geometrie_der_lage/sec_08/index": {
       "id": "geometrie_der_lage/sec_08/index",
       "docname": "geometrie_der_lage/sec_08/index",
       "type": "section",
-      "title": "§ 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "title": "§ 8. Harmonic Forms",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 93 (§ 8 — Pure Synthetic Definition of Projectivity). Two uniform fundamental forms are called projectively related (projektivisch) when their elements are placed in one-to-one correspondence so that to every four harmonic elements…",
-      "description_source": "fallback",
+      "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
       "facets": {
         "languages": [
           "English",
@@ -1596,6 +1849,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_08-en",
         "geometrie-sec_08-en",
         "geometrie-sec_08",
         "geometrie-sec-08-en",
@@ -1605,14 +1859,15 @@
     "geometrie_der_lage/sec_08/notes": {
       "id": "geometrie_der_lage/sec_08/notes",
       "docname": "geometrie_der_lage/sec_08/notes",
-      "type": "section",
-      "title": "Critical Notes: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "type": "notes",
+      "title": "Critical Notes: § 8. Harmonic Forms",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "The Klein–Darboux–Pasch History of Art. 96: In Art. 96, von Staudt concluded that fixing three points A, B, C fixes every point of the line because repeated harmonic fourths generate an everywhere dense Möbius net. Felix Klein (1873)…",
-      "description_source": "fallback",
+      "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
       "facets": {
         "languages": [
           "English",
@@ -1620,20 +1875,23 @@
         ]
       },
       "labels": [
-        "geometrie-sec_08-notes"
+        "geometrie_der_lage-sec_08-notes",
+        "geometrie-sec_08-notes",
+        "geometrie-sec-08-notes"
       ]
     },
     "geometrie_der_lage/sec_08/summary": {
       "id": "geometrie_der_lage/sec_08/summary",
       "docname": "geometrie_der_lage/sec_08/summary",
-      "type": "section",
-      "title": "Summary: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "type": "summary",
+      "title": "Summary: § 8. Harmonic Forms",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_08/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Harmonic Definition of Projectivity (§ 8, art. 93): Replaces Steiner’s and Chasles’s cross-ratio definition with harmonic-tetrad preservation.",
-      "description_source": "fallback",
+      "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 8. Pure Synthetic Projectivity & The Fundamental Theorem (arts. 85–98)",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
+      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
       "facets": {
         "languages": [
           "English",
@@ -1641,20 +1899,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_08-summary"
+        "geometrie_der_lage-sec_08-summary",
+        "geometrie-sec_08-summary",
+        "geometrie-sec-08-summary"
       ]
     },
     "geometrie_der_lage/sec_09/de": {
       "id": "geometrie_der_lage/sec_09/de",
       "docname": "geometrie_der_lage/sec_09/de",
       "type": "section",
-      "title": "§ 9. Involutionen in einförmigen Grundgebilden (Art. 103–115)",
+      "title": "§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 103. Entspricht in zwei auf demselben Träger liegenden projektivischen Grundgebilden irgendeinem Elemente A dasselbe Element A' im ersten wie im zweiten Sinne (A \\mapsto A' und A' \\mapsto A), ohne daß alle Elemente mit sich selbst…",
-      "description_source": "fallback",
+      "description": "Projective correspondence defined by preservation of harmonic nets, perspectivity, the Fundamental Theorem of Projective Geometry, and sense preservation (Articles 103–120).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 9. Involutionen in einförmigen Grundgebilden (Art. 103–115)",
+      "image_alt": "§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.",
       "facets": {
         "languages": [
           "English",
@@ -1662,7 +1922,9 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_09-de",
         "geometrie-sec_09-de",
+        "geometrie-sec-09-de",
         "geometrie-unit-3-de"
       ]
     },
@@ -1670,13 +1932,13 @@
       "id": "geometrie_der_lage/sec_09/index",
       "docname": "geometrie_der_lage/sec_09/index",
       "type": "section",
-      "title": "§ 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "title": "§ 9. Projective Relationship Between One-Dimensional Forms",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 103. When a non-identical projectivity of a uniform fundamental form onto itself interchanges even a single pair of distinct elements (A \\mapsto A' and A' \\mapsto A), it interchanges every element with its image (X \\leftrightarrow…",
-      "description_source": "fallback",
+      "description": "Projective correspondence defined by preservation of harmonic nets, perspectivity, the Fundamental Theorem of Projective Geometry, and sense preservation (Articles 103–120).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "image_alt": "§ 9. Projective Relationship Between One-Dimensional Forms",
       "facets": {
         "languages": [
           "English",
@@ -1684,6 +1946,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_09-en",
         "geometrie-sec_09-en",
         "geometrie-sec_09",
         "geometrie-sec-09-en",
@@ -1694,14 +1957,14 @@
     "geometrie_der_lage/sec_09/notes": {
       "id": "geometrie_der_lage/sec_09/notes",
       "docname": "geometrie_der_lage/sec_09/notes",
-      "type": "section",
-      "title": "Critical Notes: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "type": "notes",
+      "title": "Critical Notes: § 9. Projective Relationship Between One-Dimensional Forms",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Bridge to Beiträge Heft 1 (1856) — Synthetic Imaginary Points: Notice how § 9 (Art. 109) and § 19 (Art. 245) prepare von Staudt’s next triumph (Beiträge, Heft 1, 1856): when an exterior line g fails to meet \\mathcal{C} in real points, \\pi…",
-      "description_source": "fallback",
+      "description": "Projective correspondence defined by preservation of harmonic nets, perspectivity, the Fundamental Theorem of Projective Geometry, and sense preservation (Articles 103–120).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "image_alt": "Critical Notes: § 9. Projective Relationship Between One-Dimensional Forms",
       "facets": {
         "languages": [
           "English",
@@ -1709,21 +1972,23 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_09-notes",
         "geometrie-sec_09-notes",
+        "geometrie-sec-09-notes",
         "geometrie-unit-3-notes"
       ]
     },
     "geometrie_der_lage/sec_09/summary": {
       "id": "geometrie_der_lage/sec_09/summary",
       "docname": "geometrie_der_lage/sec_09/summary",
-      "type": "section",
-      "title": "Summary: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "type": "summary",
+      "title": "Summary: § 9. Projective Relationship Between One-Dimensional Forms",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_09/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Single-Swap Criterion for Involution (§ 9, art. 103): Any projectivity on a 1D carrier that swaps a single distinct pair A \\leftrightarrow A' swaps every point with its image (\\tau^2 = \\mathrm{id}).",
-      "description_source": "fallback",
+      "description": "Projective correspondence defined by preservation of harmonic nets, perspectivity, the Fundamental Theorem of Projective Geometry, and sense preservation (Articles 103–120).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 9. Involutions in Uniform Fundamental Forms (arts. 103–115)",
+      "image_alt": "Summary: § 9. Projective Relationship Between One-Dimensional Forms",
       "facets": {
         "languages": [
           "English",
@@ -1731,21 +1996,775 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_09-summary",
         "geometrie-sec_09-summary",
+        "geometrie-sec-09-summary",
         "geometrie-unit-3-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_10/de": {
+      "id": "geometrie_der_lage/sec_10/de",
+      "docname": "geometrie_der_lage/sec_10/de",
+      "type": "section",
+      "title": "§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_10/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Collineations and correlations between planes, bundles, and three-dimensional projective spaces determined by four or five elements (Articles 121–138).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_10-de",
+        "geometrie-sec_10-de",
+        "geometrie-sec-10-de"
+      ]
+    },
+    "geometrie_der_lage/sec_10/index": {
+      "id": "geometrie_der_lage/sec_10/index",
+      "docname": "geometrie_der_lage/sec_10/index",
+      "type": "section",
+      "title": "§ 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_10/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Collineations and correlations between planes, bundles, and three-dimensional projective spaces determined by four or five elements (Articles 121–138).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_10-en",
+        "geometrie-sec_10-en",
+        "geometrie-sec_10",
+        "geometrie-sec-10-en",
+        "geometrie-sec-10"
+      ]
+    },
+    "geometrie_der_lage/sec_10/notes": {
+      "id": "geometrie_der_lage/sec_10/notes",
+      "docname": "geometrie_der_lage/sec_10/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_10/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Collineations and correlations between planes, bundles, and three-dimensional projective spaces determined by four or five elements (Articles 121–138).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_10-notes",
+        "geometrie-sec_10-notes",
+        "geometrie-sec-10-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_10/summary": {
+      "id": "geometrie_der_lage/sec_10/summary",
+      "docname": "geometrie_der_lage/sec_10/summary",
+      "type": "summary",
+      "title": "Summary: § 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_10/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Collineations and correlations between planes, bundles, and three-dimensional projective spaces determined by four or five elements (Articles 121–138).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_10-summary",
+        "geometrie-sec_10-summary",
+        "geometrie-sec-10-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_11/de": {
+      "id": "geometrie_der_lage/sec_11/de",
+      "docname": "geometrie_der_lage/sec_11/de",
+      "type": "section",
+      "title": "§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_11/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Topological and projective treatment of curves, tangents, osculating planes, ruled and curved surfaces, and dual developables (Articles 139–152).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_11-de",
+        "geometrie-sec_11-de",
+        "geometrie-sec-11-de"
+      ]
+    },
+    "geometrie_der_lage/sec_11/index": {
+      "id": "geometrie_der_lage/sec_11/index",
+      "docname": "geometrie_der_lage/sec_11/index",
+      "type": "section",
+      "title": "§ 11. On Curves, Surfaces & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_11/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Topological and projective treatment of curves, tangents, osculating planes, ruled and curved surfaces, and dual developables (Articles 139–152).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 11. On Curves, Surfaces & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_11-en",
+        "geometrie-sec_11-en",
+        "geometrie-sec_11",
+        "geometrie-sec-11-en",
+        "geometrie-sec-11"
+      ]
+    },
+    "geometrie_der_lage/sec_11/notes": {
+      "id": "geometrie_der_lage/sec_11/notes",
+      "docname": "geometrie_der_lage/sec_11/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 11. On Curves, Surfaces & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_11/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Topological and projective treatment of curves, tangents, osculating planes, ruled and curved surfaces, and dual developables (Articles 139–152).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 11. On Curves, Surfaces & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_11-notes",
+        "geometrie-sec_11-notes",
+        "geometrie-sec-11-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_11/summary": {
+      "id": "geometrie_der_lage/sec_11/summary",
+      "docname": "geometrie_der_lage/sec_11/summary",
+      "type": "summary",
+      "title": "Summary: § 11. On Curves, Surfaces & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_11/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Topological and projective treatment of curves, tangents, osculating planes, ruled and curved surfaces, and dual developables (Articles 139–152).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 11. On Curves, Surfaces & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_11-summary",
+        "geometrie-sec_11-summary",
+        "geometrie-sec-11-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_12/de": {
+      "id": "geometrie_der_lage/sec_12/de",
+      "docname": "geometrie_der_lage/sec_12/de",
+      "type": "section",
+      "title": "§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_12/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Parity classification of closed projective curves and surfaces into even-order (parer) and odd-order (unparer) topological types (Articles 153–168).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_12-de",
+        "geometrie-sec_12-de",
+        "geometrie-sec-12-de"
+      ]
+    },
+    "geometrie_der_lage/sec_12/index": {
+      "id": "geometrie_der_lage/sec_12/index",
+      "docname": "geometrie_der_lage/sec_12/index",
+      "type": "section",
+      "title": "§ 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_12/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Parity classification of closed projective curves and surfaces into even-order (parer) and odd-order (unparer) topological types (Articles 153–168).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_12-en",
+        "geometrie-sec_12-en",
+        "geometrie-sec_12",
+        "geometrie-sec-12-en",
+        "geometrie-sec-12"
+      ]
+    },
+    "geometrie_der_lage/sec_12/notes": {
+      "id": "geometrie_der_lage/sec_12/notes",
+      "docname": "geometrie_der_lage/sec_12/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_12/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Parity classification of closed projective curves and surfaces into even-order (parer) and odd-order (unparer) topological types (Articles 153–168).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_12-notes",
+        "geometrie-sec_12-notes",
+        "geometrie-sec-12-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_12/summary": {
+      "id": "geometrie_der_lage/sec_12/summary",
+      "docname": "geometrie_der_lage/sec_12/summary",
+      "type": "summary",
+      "title": "Summary: § 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_12/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Parity classification of closed projective curves and surfaces into even-order (parer) and odd-order (unparer) topological types (Articles 153–168).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_12-summary",
+        "geometrie-sec_12-summary",
+        "geometrie-sec-12-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_13/de": {
+      "id": "geometrie_der_lage/sec_13/de",
+      "docname": "geometrie_der_lage/sec_13/de",
+      "type": "section",
+      "title": "§. 13. Von den ebenen Figuren und den ihnen verwandten Gebilden.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_13/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective boundaries of plane figures, convex polygons, interior and exterior regions, and dual partitions by points and lines (Articles 169–183).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 13. Von den ebenen Figuren und den ihnen verwandten Gebilden.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_13-de",
+        "geometrie-sec_13-de",
+        "geometrie-sec-13-de"
+      ]
+    },
+    "geometrie_der_lage/sec_13/index": {
+      "id": "geometrie_der_lage/sec_13/index",
+      "docname": "geometrie_der_lage/sec_13/index",
+      "type": "section",
+      "title": "§ 13. On Plane Figures & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_13/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective boundaries of plane figures, convex polygons, interior and exterior regions, and dual partitions by points and lines (Articles 169–183).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 13. On Plane Figures & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_13-en",
+        "geometrie-sec_13-en",
+        "geometrie-sec_13",
+        "geometrie-sec-13-en",
+        "geometrie-sec-13"
+      ]
+    },
+    "geometrie_der_lage/sec_13/notes": {
+      "id": "geometrie_der_lage/sec_13/notes",
+      "docname": "geometrie_der_lage/sec_13/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 13. On Plane Figures & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_13/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective boundaries of plane figures, convex polygons, interior and exterior regions, and dual partitions by points and lines (Articles 169–183).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 13. On Plane Figures & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_13-notes",
+        "geometrie-sec_13-notes",
+        "geometrie-sec-13-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_13/summary": {
+      "id": "geometrie_der_lage/sec_13/summary",
+      "docname": "geometrie_der_lage/sec_13/summary",
+      "type": "summary",
+      "title": "Summary: § 13. On Plane Figures & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_13/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective boundaries of plane figures, convex polygons, interior and exterior regions, and dual partitions by points and lines (Articles 169–183).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 13. On Plane Figures & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_13-summary",
+        "geometrie-sec_13-summary",
+        "geometrie-sec-13-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_14/de": {
+      "id": "geometrie_der_lage/sec_14/de",
+      "docname": "geometrie_der_lage/sec_14/de",
+      "type": "section",
+      "title": "§. 14. Von den Körpern und den ihnen verwandten Gebilden.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_14/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective classification of spatial regions, eight species of projective tetrahedra, convex bodies, and reciprocal envelopes (Articles 184–196).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 14. Von den Körpern und den ihnen verwandten Gebilden.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_14-de",
+        "geometrie-sec_14-de",
+        "geometrie-sec-14-de"
+      ]
+    },
+    "geometrie_der_lage/sec_14/index": {
+      "id": "geometrie_der_lage/sec_14/index",
+      "docname": "geometrie_der_lage/sec_14/index",
+      "type": "section",
+      "title": "§ 14. On Solids & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_14/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective classification of spatial regions, eight species of projective tetrahedra, convex bodies, and reciprocal envelopes (Articles 184–196).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 14. On Solids & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_14-en",
+        "geometrie-sec_14-en",
+        "geometrie-sec_14",
+        "geometrie-sec-14-en",
+        "geometrie-sec-14"
+      ]
+    },
+    "geometrie_der_lage/sec_14/notes": {
+      "id": "geometrie_der_lage/sec_14/notes",
+      "docname": "geometrie_der_lage/sec_14/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 14. On Solids & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_14/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective classification of spatial regions, eight species of projective tetrahedra, convex bodies, and reciprocal envelopes (Articles 184–196).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 14. On Solids & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_14-notes",
+        "geometrie-sec_14-notes",
+        "geometrie-sec-14-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_14/summary": {
+      "id": "geometrie_der_lage/sec_14/summary",
+      "docname": "geometrie_der_lage/sec_14/summary",
+      "type": "summary",
+      "title": "Summary: § 14. On Solids & Related Forms",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_14/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective classification of spatial regions, eight species of projective tetrahedra, convex bodies, and reciprocal envelopes (Articles 184–196).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 14. On Solids & Related Forms",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_14-summary",
+        "geometrie-sec_14-summary",
+        "geometrie-sec-14-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_15/de": {
+      "id": "geometrie_der_lage/sec_15/de",
+      "docname": "geometrie_der_lage/sec_15/de",
+      "type": "section",
+      "title": "§. 15. Rückkehrelemente.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_15/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 15. Rückkehrelemente.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_15-de",
+        "geometrie-sec_15-de",
+        "geometrie-sec-15-de"
+      ]
+    },
+    "geometrie_der_lage/sec_15/index": {
+      "id": "geometrie_der_lage/sec_15/index",
+      "docname": "geometrie_der_lage/sec_15/index",
+      "type": "section",
+      "title": "§ 15. Elements of Return (Cusps & Inflections)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_15/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 15. Elements of Return (Cusps & Inflections)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_15-en",
+        "geometrie-sec_15-en",
+        "geometrie-sec_15",
+        "geometrie-sec-15-en",
+        "geometrie-sec-15"
+      ]
+    },
+    "geometrie_der_lage/sec_15/notes": {
+      "id": "geometrie_der_lage/sec_15/notes",
+      "docname": "geometrie_der_lage/sec_15/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 15. Elements of Return (Cusps & Inflections)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_15/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 15. Elements of Return (Cusps & Inflections)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_15-notes",
+        "geometrie-sec_15-notes",
+        "geometrie-sec-15-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_15/summary": {
+      "id": "geometrie_der_lage/sec_15/summary",
+      "docname": "geometrie_der_lage/sec_15/summary",
+      "type": "summary",
+      "title": "Summary: § 15. Elements of Return (Cusps & Inflections)",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_15/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 15. Elements of Return (Cusps & Inflections)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_15-summary",
+        "geometrie-sec_15-summary",
+        "geometrie-sec-15-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_16/de": {
+      "id": "geometrie_der_lage/sec_16/de",
+      "docname": "geometrie_der_lage/sec_16/de",
+      "type": "section",
+      "title": "§. 16. Involutionen.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_16/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Reciprocal involutory projectivities, Desargues’s quadrangle involution theorem, projective axis and center, and Pappus’s hexagon theorem (Articles 213–225).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 16. Involutionen.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_16-de",
+        "geometrie-sec_16-de",
+        "geometrie-sec-16-de"
+      ]
+    },
+    "geometrie_der_lage/sec_16/index": {
+      "id": "geometrie_der_lage/sec_16/index",
+      "docname": "geometrie_der_lage/sec_16/index",
+      "type": "section",
+      "title": "§ 16. Involutions",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_16/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Reciprocal involutory projectivities, Desargues’s quadrangle involution theorem, projective axis and center, and Pappus’s hexagon theorem (Articles 213–225).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 16. Involutions",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_16-en",
+        "geometrie-sec_16-en",
+        "geometrie-sec_16",
+        "geometrie-sec-16-en",
+        "geometrie-sec-16"
+      ]
+    },
+    "geometrie_der_lage/sec_16/notes": {
+      "id": "geometrie_der_lage/sec_16/notes",
+      "docname": "geometrie_der_lage/sec_16/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 16. Involutions",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_16/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Reciprocal involutory projectivities, Desargues’s quadrangle involution theorem, projective axis and center, and Pappus’s hexagon theorem (Articles 213–225).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 16. Involutions",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_16-notes",
+        "geometrie-sec_16-notes",
+        "geometrie-sec-16-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_16/summary": {
+      "id": "geometrie_der_lage/sec_16/summary",
+      "docname": "geometrie_der_lage/sec_16/summary",
+      "type": "summary",
+      "title": "Summary: § 16. Involutions",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_16/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Reciprocal involutory projectivities, Desargues’s quadrangle involution theorem, projective axis and center, and Pappus’s hexagon theorem (Articles 213–225).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 16. Involutions",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_16-summary",
+        "geometrie-sec_16-summary",
+        "geometrie-sec-16-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_17/de": {
+      "id": "geometrie_der_lage/sec_17/de",
+      "docname": "geometrie_der_lage/sec_17/de",
+      "type": "section",
+      "title": "§. 17. Involutorische Systeme.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_17/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Planar and spatial involutory collineations (harmonic homologies) and involutory correlations founding the theory of polar systems (Articles 226–233).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 17. Involutorische Systeme.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_17-de",
+        "geometrie-sec_17-de",
+        "geometrie-sec-17-de"
+      ]
+    },
+    "geometrie_der_lage/sec_17/index": {
+      "id": "geometrie_der_lage/sec_17/index",
+      "docname": "geometrie_der_lage/sec_17/index",
+      "type": "section",
+      "title": "§ 17. Involutory Systems",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_17/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Planar and spatial involutory collineations (harmonic homologies) and involutory correlations founding the theory of polar systems (Articles 226–233).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 17. Involutory Systems",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_17-en",
+        "geometrie-sec_17-en",
+        "geometrie-sec_17",
+        "geometrie-sec-17-en",
+        "geometrie-sec-17"
+      ]
+    },
+    "geometrie_der_lage/sec_17/notes": {
+      "id": "geometrie_der_lage/sec_17/notes",
+      "docname": "geometrie_der_lage/sec_17/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 17. Involutory Systems",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_17/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Planar and spatial involutory collineations (harmonic homologies) and involutory correlations founding the theory of polar systems (Articles 226–233).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 17. Involutory Systems",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_17-notes",
+        "geometrie-sec_17-notes",
+        "geometrie-sec-17-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_17/summary": {
+      "id": "geometrie_der_lage/sec_17/summary",
+      "docname": "geometrie_der_lage/sec_17/summary",
+      "type": "summary",
+      "title": "Summary: § 17. Involutory Systems",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_17/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Planar and spatial involutory collineations (harmonic homologies) and involutory correlations founding the theory of polar systems (Articles 226–233).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 17. Involutory Systems",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_17-summary",
+        "geometrie-sec_17-summary",
+        "geometrie-sec-17-summary"
       ]
     },
     "geometrie_der_lage/sec_18/de": {
       "id": "geometrie_der_lage/sec_18/de",
       "docname": "geometrie_der_lage/sec_18/de",
       "type": "section",
-      "title": "§ 18. Ebene Polarsysteme (Art. 235–241)",
+      "title": "§. 18. Polarsystem in der Ebene und im Strahlenbündel.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 235 (§ 18 — Ebenes Polarsystem). Eine reziproke Zuordnung der Punkte und Geraden einer Ebene, bei welcher jeder Punkt P einer Geraden p = \\pi(P) und jede Gerade g einem Punkte G = \\pi(g) wechselseitig (involutorisch) so entspricht…",
-      "description_source": "fallback",
+      "description": "Poles and polars, self-polar triangles, conjugate elements, and the distinction between uniform and incidence-bearing polar systems (Articles 234–245).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 18. Ebene Polarsysteme (Art. 235–241)",
+      "image_alt": "§. 18. Polarsystem in der Ebene und im Strahlenbündel.",
       "facets": {
         "languages": [
           "English",
@@ -1753,20 +2772,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_18-de"
+        "geometrie_der_lage-sec_18-de",
+        "geometrie-sec_18-de",
+        "geometrie-sec-18-de"
       ]
     },
     "geometrie_der_lage/sec_18/index": {
       "id": "geometrie_der_lage/sec_18/index",
       "docname": "geometrie_der_lage/sec_18/index",
       "type": "section",
-      "title": "§ 18. Planar Polar Systems (arts. 235–241)",
+      "title": "§ 18. Polar Systems in the Plane & in the Bundle of Rays",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 235 (§ 18 — Planar Polarity). A reciprocal correspondence (Reciprocität or correlation) in a plane assigns to every point P a unique straight line p = \\pi(P) and to every straight line g a unique point G = \\pi(g) such that collinear…",
-      "description_source": "fallback",
+      "description": "Poles and polars, self-polar triangles, conjugate elements, and the distinction between uniform and incidence-bearing polar systems (Articles 234–245).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "§ 18. Planar Polar Systems (arts. 235–241)",
+      "image_alt": "§ 18. Polar Systems in the Plane & in the Bundle of Rays",
       "facets": {
         "languages": [
           "English",
@@ -1774,6 +2795,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_18-en",
         "geometrie-sec_18-en",
         "geometrie-sec_18",
         "geometrie-sec-18-en",
@@ -1783,14 +2805,14 @@
     "geometrie_der_lage/sec_18/notes": {
       "id": "geometrie_der_lage/sec_18/notes",
       "docname": "geometrie_der_lage/sec_18/notes",
-      "type": "section",
-      "title": "Critical Notes: § 18. Planar Polar Systems (arts. 235–241)",
+      "type": "notes",
+      "title": "Critical Notes: § 18. Polar Systems in the Plane & in the Bundle of Rays",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Planar Polar Systems Across GEOMETOR: Compare geometor/altshiller-court (Chapters IX–X on poles and polars of the circle) and geometor/pappus on dual harmonic configurations. Von Staudt establishes polar systems purely from incidence and…",
-      "description_source": "fallback",
+      "description": "Poles and polars, self-polar triangles, conjugate elements, and the distinction between uniform and incidence-bearing polar systems (Articles 234–245).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: § 18. Planar Polar Systems (arts. 235–241)",
+      "image_alt": "Critical Notes: § 18. Polar Systems in the Plane & in the Bundle of Rays",
       "facets": {
         "languages": [
           "English",
@@ -1798,20 +2820,22 @@
         ]
       },
       "labels": [
-        "geometrie-sec_18-notes"
+        "geometrie_der_lage-sec_18-notes",
+        "geometrie-sec_18-notes",
+        "geometrie-sec-18-notes"
       ]
     },
     "geometrie_der_lage/sec_18/summary": {
       "id": "geometrie_der_lage/sec_18/summary",
       "docname": "geometrie_der_lage/sec_18/summary",
-      "type": "section",
-      "title": "Summary: § 18. Planar Polar Systems (arts. 235–241)",
+      "type": "summary",
+      "title": "Summary: § 18. Polar Systems in the Plane & in the Bundle of Rays",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_18/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Planar Polar System (§ 18, arts. 235–238): An involutory point-line correlation \\pi (Q \\in \\pi(P) \\iff P \\in \\pi(Q)) is determined by a self-polar triangle plus one generic pole–polar pair.",
-      "description_source": "fallback",
+      "description": "Poles and polars, self-polar triangles, conjugate elements, and the distinction between uniform and incidence-bearing polar systems (Articles 234–245).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: § 18. Planar Polar Systems (arts. 235–241)",
+      "image_alt": "Summary: § 18. Polar Systems in the Plane & in the Bundle of Rays",
       "facets": {
         "languages": [
           "English",
@@ -1819,40 +2843,20 @@
         ]
       },
       "labels": [
-        "geometrie-sec_18-summary"
+        "geometrie_der_lage-sec_18-summary",
+        "geometrie-sec_18-summary",
+        "geometrie-sec-18-summary"
       ]
     },
     "geometrie_der_lage/sec_19/de": {
       "id": "geometrie_der_lage/sec_19/de",
       "docname": "geometrie_der_lage/sec_19/de",
       "type": "section",
-      "title": "§ 19. Kurven zweiter Ordnung und Polarerzeugung (Art. 242–257)",
+      "title": "§. 19. Curven und Kegelflächen II. Ordnung.",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Art. 242 (§ 19 — Rein synthetische Definition der Kegelschnitte). Liegen in einem ebenen Polarsystem Punkte auf ihren eigenen Polaren, so bilden:",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
-      "image_alt": "Ebenes Polarsystem mit Ordnungscurve X in pi(X), äußerem Pol P, Polare p = [T1 T2] und harmonischer Sekante (T_A, T_B; P, Q) = -1.",
-      "facets": {
-        "languages": [
-          "English",
-          "German"
-        ]
-      },
-      "labels": [
-        "geometrie-sec_19-de"
-      ]
-    },
-    "geometrie_der_lage/sec_19/index": {
-      "id": "geometrie_der_lage/sec_19/index",
-      "docname": "geometrie_der_lage/sec_19/index",
-      "type": "section",
-      "title": "§ 19. Curves of the Second Order & Polar Generation (arts. 242–257)",
-      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/",
-      "kicker": "GEOMETOR • staudt",
-      "description": "Art. 242 (§ 19 — Von Staudt’s Intrinsic Definition of Conics). In a planar polar system \\pi, either no point lies upon its own polar (elliptic polar system), or infinitely many points lie upon their own polars (hyperbolic polar system).…",
-      "description_source": "fallback",
+      "description": "Von Staudt’s celebrated polar definition of conic sections and quadric cones as loci of self-conjugate points and tangents, Steiner’s generation, and Pascal’s and Brianchon’s theorems (Articles 246–263).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
@@ -1863,6 +2867,31 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-sec_19-de",
+        "geometrie-sec_19-de",
+        "geometrie-sec-19-de"
+      ]
+    },
+    "geometrie_der_lage/sec_19/index": {
+      "id": "geometrie_der_lage/sec_19/index",
+      "docname": "geometrie_der_lage/sec_19/index",
+      "type": "section",
+      "title": "§ 19. Curves & Cones of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Von Staudt’s celebrated polar definition of conic sections and quadric cones as loci of self-conjugate points and tangents, Steiner’s generation, and Pascal’s and Brianchon’s theorems (Articles 246–263).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
+      "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_19-en",
         "geometrie-sec_19-en",
         "geometrie-sec_19",
         "geometrie-sec-19-en",
@@ -1872,12 +2901,12 @@
     "geometrie_der_lage/sec_19/notes": {
       "id": "geometrie_der_lage/sec_19/notes",
       "docname": "geometrie_der_lage/sec_19/notes",
-      "type": "section",
-      "title": "Critical Notes: § 19. Curves of the Second Order & Polar Generation (arts. 242–257)",
+      "type": "notes",
+      "title": "Critical Notes: § 19. Curves & Cones of the Second Order",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Why von Staudt’s Conic Surpassed Apollonius and Steiner: For two millennia since Apollonius, conics were defined metrically via three-dimensional circular cones or focal distances; in 1832 (Systematische Entwickelung), Jakob Steiner…",
-      "description_source": "fallback",
+      "description": "Von Staudt’s celebrated polar definition of conic sections and quadric cones as loci of self-conjugate points and tangents, Steiner’s generation, and Pascal’s and Brianchon’s theorems (Articles 246–263).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
@@ -1888,18 +2917,20 @@
         ]
       },
       "labels": [
-        "geometrie-sec_19-notes"
+        "geometrie_der_lage-sec_19-notes",
+        "geometrie-sec_19-notes",
+        "geometrie-sec-19-notes"
       ]
     },
     "geometrie_der_lage/sec_19/summary": {
       "id": "geometrie_der_lage/sec_19/summary",
       "docname": "geometrie_der_lage/sec_19/summary",
-      "type": "section",
-      "title": "Summary: § 19. Curves of the Second Order & Polar Generation (arts. 242–257)",
+      "type": "summary",
+      "title": "Summary: § 19. Curves & Cones of the Second Order",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_19/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Intrinsic Conic Definition (§ 19, arts. 242–245): Defines an order curve (conic) purely in the plane as \\{X : X \\in \\pi(X)\\}, instantly unifying tangents, harmonic pole-polar secants, Steiner’s pencil generation, and Pascal–Brianchon…",
-      "description_source": "fallback",
+      "description": "Von Staudt’s celebrated polar definition of conic sections and quadric cones as loci of self-conjugate points and tangents, Steiner’s generation, and Pascal’s and Brianchon’s theorems (Articles 246–263).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit3_polar_conic_self_conjugate.svg",
       "image_alt": "Planar polar system defining a conic section as the self-conjugate locus X in pi(X), with exterior pole P, polar p = [T1 T2], and harmonic secant (T_A, T_B; P, Q) = -1.",
@@ -1910,7 +2941,595 @@
         ]
       },
       "labels": [
-        "geometrie-sec_19-summary"
+        "geometrie_der_lage-sec_19-summary",
+        "geometrie-sec_19-summary",
+        "geometrie-sec-19-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_20/de": {
+      "id": "geometrie_der_lage/sec_20/de",
+      "docname": "geometrie_der_lage/sec_20/de",
+      "type": "section",
+      "title": "§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_20/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective pencils and ranges on conics, involution centers and axes on a conic, and inscribed and circumscribed polygons (Articles 264–283).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_20-de",
+        "geometrie-sec_20-de",
+        "geometrie-sec-20-de"
+      ]
+    },
+    "geometrie_der_lage/sec_20/index": {
+      "id": "geometrie_der_lage/sec_20/index",
+      "docname": "geometrie_der_lage/sec_20/index",
+      "type": "section",
+      "title": "§ 20. Projective Relations Between Curves of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_20/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective pencils and ranges on conics, involution centers and axes on a conic, and inscribed and circumscribed polygons (Articles 264–283).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 20. Projective Relations Between Curves of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_20-en",
+        "geometrie-sec_20-en",
+        "geometrie-sec_20",
+        "geometrie-sec-20-en",
+        "geometrie-sec-20"
+      ]
+    },
+    "geometrie_der_lage/sec_20/notes": {
+      "id": "geometrie_der_lage/sec_20/notes",
+      "docname": "geometrie_der_lage/sec_20/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 20. Projective Relations Between Curves of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_20/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective pencils and ranges on conics, involution centers and axes on a conic, and inscribed and circumscribed polygons (Articles 264–283).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 20. Projective Relations Between Curves of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_20-notes",
+        "geometrie-sec_20-notes",
+        "geometrie-sec-20-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_20/summary": {
+      "id": "geometrie_der_lage/sec_20/summary",
+      "docname": "geometrie_der_lage/sec_20/summary",
+      "type": "summary",
+      "title": "Summary: § 20. Projective Relations Between Curves of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_20/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Projective pencils and ranges on conics, involution centers and axes on a conic, and inscribed and circumscribed polygons (Articles 264–283).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 20. Projective Relations Between Curves of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_20-summary",
+        "geometrie-sec_20-summary",
+        "geometrie-sec-20-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_21/de": {
+      "id": "geometrie_der_lage/sec_21/de",
+      "docname": "geometrie_der_lage/sec_21/de",
+      "type": "section",
+      "title": "§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_21/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Synthetic intersection analysis of two conics, common self-polar triangles, contact orders, and real vs. imaginary intersection counts (Articles 284–295).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_21-de",
+        "geometrie-sec_21-de",
+        "geometrie-sec-21-de"
+      ]
+    },
+    "geometrie_der_lage/sec_21/index": {
+      "id": "geometrie_der_lage/sec_21/index",
+      "docname": "geometrie_der_lage/sec_21/index",
+      "type": "section",
+      "title": "§ 21. Common Points & Tangents of Two Curves of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_21/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Synthetic intersection analysis of two conics, common self-polar triangles, contact orders, and real vs. imaginary intersection counts (Articles 284–295).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 21. Common Points & Tangents of Two Curves of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_21-en",
+        "geometrie-sec_21-en",
+        "geometrie-sec_21",
+        "geometrie-sec-21-en",
+        "geometrie-sec-21"
+      ]
+    },
+    "geometrie_der_lage/sec_21/notes": {
+      "id": "geometrie_der_lage/sec_21/notes",
+      "docname": "geometrie_der_lage/sec_21/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 21. Common Points & Tangents of Two Curves of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_21/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Synthetic intersection analysis of two conics, common self-polar triangles, contact orders, and real vs. imaginary intersection counts (Articles 284–295).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 21. Common Points & Tangents of Two Curves of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_21-notes",
+        "geometrie-sec_21-notes",
+        "geometrie-sec-21-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_21/summary": {
+      "id": "geometrie_der_lage/sec_21/summary",
+      "docname": "geometrie_der_lage/sec_21/summary",
+      "type": "summary",
+      "title": "Summary: § 21. Common Points & Tangents of Two Curves of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_21/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Synthetic intersection analysis of two conics, common self-polar triangles, contact orders, and real vs. imaginary intersection counts (Articles 284–295).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 21. Common Points & Tangents of Two Curves of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_21-summary",
+        "geometrie-sec_21-summary",
+        "geometrie-sec-21-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_22/de": {
+      "id": "geometrie_der_lage/sec_22/de",
+      "docname": "geometrie_der_lage/sec_22/de",
+      "type": "section",
+      "title": "§. 22. Von den Linien II. Ordnung überhaupt.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_22/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Lines and pencils of the second order, perspective triangles, Desargues’s involution theorem, self-polar triangle triads, quadrangle conjugacy, and the projective nine-point conic (Articles 296–303).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 22. Von den Linien II. Ordnung überhaupt.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_22-de",
+        "geometrie-sec_22-de",
+        "geometrie-sec-22-de"
+      ]
+    },
+    "geometrie_der_lage/sec_22/index": {
+      "id": "geometrie_der_lage/sec_22/index",
+      "docname": "geometrie_der_lage/sec_22/index",
+      "type": "section",
+      "title": "§ 22. On Lines of the Second Order in General",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_22/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Lines and pencils of the second order, perspective triangles, Desargues’s involution theorem, self-polar triangle triads, quadrangle conjugacy, and the projective nine-point conic (Articles 296–303).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 22. On Lines of the Second Order in General",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_22-en",
+        "geometrie-sec_22-en",
+        "geometrie-sec_22",
+        "geometrie-sec-22-en",
+        "geometrie-sec-22"
+      ]
+    },
+    "geometrie_der_lage/sec_22/notes": {
+      "id": "geometrie_der_lage/sec_22/notes",
+      "docname": "geometrie_der_lage/sec_22/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 22. On Lines of the Second Order in General",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_22/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Lines and pencils of the second order, perspective triangles, Desargues’s involution theorem, self-polar triangle triads, quadrangle conjugacy, and the projective nine-point conic (Articles 296–303).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 22. On Lines of the Second Order in General",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_22-notes",
+        "geometrie-sec_22-notes",
+        "geometrie-sec-22-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_22/summary": {
+      "id": "geometrie_der_lage/sec_22/summary",
+      "docname": "geometrie_der_lage/sec_22/summary",
+      "type": "summary",
+      "title": "Summary: § 22. On Lines of the Second Order in General",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_22/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Lines and pencils of the second order, perspective triangles, Desargues’s involution theorem, self-polar triangle triads, quadrangle conjugacy, and the projective nine-point conic (Articles 296–303).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 22. On Lines of the Second Order in General",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_22-summary",
+        "geometrie-sec_22-summary",
+        "geometrie-sec-22-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_23/de": {
+      "id": "geometrie_der_lage/sec_23/de",
+      "docname": "geometrie_der_lage/sec_23/de",
+      "type": "section",
+      "title": "§. 23. Aufgaben vom zweiten Grade.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_23/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Purely linear constructions of double elements of projectivities on a conic and all quadratic geometric problems given a single fixed conic (Articles 304–317).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 23. Aufgaben vom zweiten Grade.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_23-de",
+        "geometrie-sec_23-de",
+        "geometrie-sec-23-de"
+      ]
+    },
+    "geometrie_der_lage/sec_23/index": {
+      "id": "geometrie_der_lage/sec_23/index",
+      "docname": "geometrie_der_lage/sec_23/index",
+      "type": "section",
+      "title": "§ 23. Problems of the Second Degree",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_23/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Purely linear constructions of double elements of projectivities on a conic and all quadratic geometric problems given a single fixed conic (Articles 304–317).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 23. Problems of the Second Degree",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_23-en",
+        "geometrie-sec_23-en",
+        "geometrie-sec_23",
+        "geometrie-sec-23-en",
+        "geometrie-sec-23"
+      ]
+    },
+    "geometrie_der_lage/sec_23/notes": {
+      "id": "geometrie_der_lage/sec_23/notes",
+      "docname": "geometrie_der_lage/sec_23/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 23. Problems of the Second Degree",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_23/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Purely linear constructions of double elements of projectivities on a conic and all quadratic geometric problems given a single fixed conic (Articles 304–317).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 23. Problems of the Second Degree",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_23-notes",
+        "geometrie-sec_23-notes",
+        "geometrie-sec-23-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_23/summary": {
+      "id": "geometrie_der_lage/sec_23/summary",
+      "docname": "geometrie_der_lage/sec_23/summary",
+      "type": "summary",
+      "title": "Summary: § 23. Problems of the Second Degree",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_23/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Purely linear constructions of double elements of projectivities on a conic and all quadratic geometric problems given a single fixed conic (Articles 304–317).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 23. Problems of the Second Degree",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_23-summary",
+        "geometrie-sec_23-summary",
+        "geometrie-sec-23-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_24/de": {
+      "id": "geometrie_der_lage/sec_24/de",
+      "docname": "geometrie_der_lage/sec_24/de",
+      "type": "section",
+      "title": "§. 24. Polarsysteme im Raume.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_24/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Three-dimensional polarities, conjugate lines, self-polar tetrahedra, null systems (skew involutory correlations), and focal planes (Articles 318–327).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§. 24. Polarsysteme im Raume.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_24-de",
+        "geometrie-sec_24-de",
+        "geometrie-sec-24-de"
+      ]
+    },
+    "geometrie_der_lage/sec_24/index": {
+      "id": "geometrie_der_lage/sec_24/index",
+      "docname": "geometrie_der_lage/sec_24/index",
+      "type": "section",
+      "title": "§ 24. Polar Systems in Space",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_24/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Three-dimensional polarities, conjugate lines, self-polar tetrahedra, null systems (skew involutory correlations), and focal planes (Articles 318–327).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 24. Polar Systems in Space",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_24-en",
+        "geometrie-sec_24-en",
+        "geometrie-sec_24",
+        "geometrie-sec-24-en",
+        "geometrie-sec-24"
+      ]
+    },
+    "geometrie_der_lage/sec_24/notes": {
+      "id": "geometrie_der_lage/sec_24/notes",
+      "docname": "geometrie_der_lage/sec_24/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 24. Polar Systems in Space",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_24/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Three-dimensional polarities, conjugate lines, self-polar tetrahedra, null systems (skew involutory correlations), and focal planes (Articles 318–327).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 24. Polar Systems in Space",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_24-notes",
+        "geometrie-sec_24-notes",
+        "geometrie-sec-24-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_24/summary": {
+      "id": "geometrie_der_lage/sec_24/summary",
+      "docname": "geometrie_der_lage/sec_24/summary",
+      "type": "summary",
+      "title": "Summary: § 24. Polar Systems in Space",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_24/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Three-dimensional polarities, conjugate lines, self-polar tetrahedra, null systems (skew involutory correlations), and focal planes (Articles 318–327).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 24. Polar Systems in Space",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_24-summary",
+        "geometrie-sec_24-summary",
+        "geometrie-sec-24-summary"
+      ]
+    },
+    "geometrie_der_lage/sec_25/de": {
+      "id": "geometrie_der_lage/sec_25/de",
+      "docname": "geometrie_der_lage/sec_25/de",
+      "type": "section",
+      "title": "§ 25. Flächen II. Ordnung.",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_25/de.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Quadric surfaces as incidence loci of spatial polar systems, doubly ruled hyperboloids, reguli, and classification of non-ruled vs. ruled quadrics (Articles 328–335).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 25. Flächen II. Ordnung.",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_25-de",
+        "geometrie-sec_25-de",
+        "geometrie-sec-25-de"
+      ]
+    },
+    "geometrie_der_lage/sec_25/index": {
+      "id": "geometrie_der_lage/sec_25/index",
+      "docname": "geometrie_der_lage/sec_25/index",
+      "type": "section",
+      "title": "§ 25. Surfaces of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_25/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Quadric surfaces as incidence loci of spatial polar systems, doubly ruled hyperboloids, reguli, and classification of non-ruled vs. ruled quadrics (Articles 328–335).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "§ 25. Surfaces of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_25-en",
+        "geometrie-sec_25-en",
+        "geometrie-sec_25",
+        "geometrie-sec-25-en",
+        "geometrie-sec-25"
+      ]
+    },
+    "geometrie_der_lage/sec_25/notes": {
+      "id": "geometrie_der_lage/sec_25/notes",
+      "docname": "geometrie_der_lage/sec_25/notes",
+      "type": "notes",
+      "title": "Critical Notes: § 25. Surfaces of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_25/notes.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Quadric surfaces as incidence loci of spatial polar systems, doubly ruled hyperboloids, reguli, and classification of non-ruled vs. ruled quadrics (Articles 328–335).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Critical Notes: § 25. Surfaces of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_25-notes",
+        "geometrie-sec_25-notes",
+        "geometrie-sec-25-notes"
+      ]
+    },
+    "geometrie_der_lage/sec_25/summary": {
+      "id": "geometrie_der_lage/sec_25/summary",
+      "docname": "geometrie_der_lage/sec_25/summary",
+      "type": "summary",
+      "title": "Summary: § 25. Surfaces of the Second Order",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/sec_25/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Quadric surfaces as incidence loci of spatial polar systems, doubly ruled hyperboloids, reguli, and classification of non-ruled vs. ruled quadrics (Articles 328–335).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Summary: § 25. Surfaces of the Second Order",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie_der_lage-sec_25-summary",
+        "geometrie-sec_25-summary",
+        "geometrie-sec-25-summary"
+      ]
+    },
+    "geometrie_der_lage/summary": {
+      "id": "geometrie_der_lage/summary",
+      "docname": "geometrie_der_lage/summary",
+      "type": "summary",
+      "title": "Geometry of Position — Summary",
+      "url": "https://geometor.github.io/staudt/geometrie_der_lage/summary.html",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Book-level analytical summary of Karl Georg Christian von Staudt’s Geometrie der Lage (Nürnberg, 1847) across all twenty-five paragraphs (§§ 1–25) and the metric Appendix.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "Geometry of Position — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
+      "labels": [
+        "geometrie-der-lage-summary",
+        "geometrie-summary"
       ]
     },
     "geometrie_der_lage/title-de": {
@@ -1921,8 +3540,8 @@
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/title-de.html",
       "subtitle": "Karl Georg Christian von Staudt (Nürnberg, 1847)",
       "kicker": "GEOMETOR • staudt",
-      "description": "„Ich habe daher in gegenwärtiger Schrift versucht, die Geometrie der Lage zu einer selbstständigen Wissenschaft zu machen, welche des Messens nicht bedarf.“ Karl Georg Christian von Staudt, Geometrie der Lage (1847), Vorwort",
-      "description_source": "fallback",
+      "description": "Original 1847 Nuremberg German title page of Karl Georg Christian von Staudt’s Geometrie der Lage with full twenty-eight-unit German Inhaltsverzeichnis.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Geometrie der Lage",
       "facets": {
@@ -1940,13 +3559,13 @@
       "id": "geometrie_der_lage/vorwort/de",
       "docname": "geometrie_der_lage/vorwort/de",
       "type": "section",
-      "title": "Vorwort (Nürnberg, im August 1847)",
+      "title": "Vorwort",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/de.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Man hat in den neueren Zeiten wohl mit Recht die Geometrie der Lage von der Geometrie des Maßes unterschieden, indessen gleichwohl Sätze, in welchen von keiner Größe die Rede ist, gewöhnlich durch Betrachtung von Verhältnissen bewiesen.…",
-      "description_source": "fallback",
+      "description": "Karl Georg Christian von Staudt’s August 1847 Erlangen preface proclaiming the emancipation of the Geometry of Position from metrical measurement.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Vorwort (Nürnberg, im August 1847)",
+      "image_alt": "Vorwort",
       "facets": {
         "languages": [
           "English",
@@ -1954,6 +3573,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-vorwort-de",
         "geometrie-vorwort-de",
         "geometrie-unit-1-de"
       ]
@@ -1962,13 +3582,13 @@
       "id": "geometrie_der_lage/vorwort/index",
       "docname": "geometrie_der_lage/vorwort/index",
       "type": "section",
-      "title": "Preface (Nuremberg, August 1847)",
+      "title": "Preface (Vorwort)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/",
       "kicker": "GEOMETOR • staudt",
-      "description": "In modern times Geometrie der Lage (Geometry of Position) has rightly been distinguished from the Geometry of Magnitude (Geometrie des Maßes); nevertheless, propositions in which no magnitude whatever is mentioned have commonly still been…",
-      "description_source": "fallback",
+      "description": "Karl Georg Christian von Staudt’s August 1847 Erlangen preface proclaiming the emancipation of the Geometry of Position from metrical measurement.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Preface (Nuremberg, August 1847)",
+      "image_alt": "Preface (Vorwort)",
       "facets": {
         "languages": [
           "English",
@@ -1976,6 +3596,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-vorwort-en",
         "geometrie-vorwort-en",
         "geometrie-vorwort",
         "geometrie-unit-1-en"
@@ -1984,14 +3605,14 @@
     "geometrie_der_lage/vorwort/notes": {
       "id": "geometrie_der_lage/vorwort/notes",
       "docname": "geometrie_der_lage/vorwort/notes",
-      "type": "section",
-      "title": "Critical Notes: Preface (Vorwort, Nuremberg, August 1847)",
+      "type": "notes",
+      "title": "Critical Notes: Preface (Vorwort)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/notes.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Straightedge-Only Complexity (S = R): By forbidding compass circles from the outset (Vorwort), von Staudt restricts every construction to pure straightedge incidences (assert_straightedge_only(model) in geometor.staudt.projective). In…",
-      "description_source": "fallback",
+      "description": "Karl Georg Christian von Staudt’s August 1847 Erlangen preface proclaiming the emancipation of the Geometry of Position from metrical measurement.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Critical Notes: Preface (Vorwort, Nuremberg, August 1847)",
+      "image_alt": "Critical Notes: Preface (Vorwort)",
       "facets": {
         "languages": [
           "English",
@@ -1999,6 +3620,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-vorwort-notes",
         "geometrie-vorwort-notes",
         "geometrie-unit-1-notes"
       ]
@@ -2006,14 +3628,14 @@
     "geometrie_der_lage/vorwort/summary": {
       "id": "geometrie_der_lage/vorwort/summary",
       "docname": "geometrie_der_lage/vorwort/summary",
-      "type": "section",
-      "title": "Summary: Preface (Vorwort, Nuremberg, August 1847)",
+      "type": "summary",
+      "title": "Summary: Preface (Vorwort)",
       "url": "https://geometor.github.io/staudt/geometrie_der_lage/vorwort/summary.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "Methodological Autonomy (Vorwort): Von Staudt breaks decisively with Poncelet, Möbius, Steiner, and Chasles by refusing to prove projective theorems via metrical segment lengths or arithmetic cross-ratios.",
-      "description_source": "fallback",
+      "description": "Karl Georg Christian von Staudt’s August 1847 Erlangen preface proclaiming the emancipation of the Geometry of Position from metrical measurement.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image_alt": "Summary: Preface (Vorwort, Nuremberg, August 1847)",
+      "image_alt": "Summary: Preface (Vorwort)",
       "facets": {
         "languages": [
           "English",
@@ -2021,6 +3643,7 @@
         ]
       },
       "labels": [
+        "geometrie_der_lage-vorwort-summary",
         "geometrie-vorwort-summary",
         "geometrie-unit-1-summary"
       ]
@@ -2097,6 +3720,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Log"
+    },
+    "modules/api/geometor/staudt/assemble/index": {
+      "id": "modules/api/geometor/staudt/assemble/index",
+      "docname": "modules/api/geometor/staudt/assemble/index",
+      "type": "article",
+      "title": "geometor.staudt.assemble",
+      "url": "https://geometor.github.io/staudt/modules/api/geometor/staudt/assemble/",
+      "kicker": "GEOMETOR • staudt",
+      "description": "Deterministic source-first Book Codex assembler for von Staudt’s Geometrie der Lage (Nürnberg, 1847).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
+      "image_alt": "geometor.staudt.assemble"
     },
     "modules/api/geometor/staudt/cli/index": {
       "id": "modules/api/geometor/staudt/cli/index",
@@ -2656,7 +4291,7 @@
       "title": "Geometry of Position — Sources & Build",
       "url": "https://geometor.github.io/staudt/sources/geometrie_der_lage/",
       "kicker": "GEOMETOR • staudt",
-      "description": "Staudt’s foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements.",
+      "description": "Complete 236-scan archival witness of von Staudt’s 1847 Geometrie der Lage (Nürnberg: Fr. Korn, Internet Archive geometriederlage00stauuoft) compiled deterministically across 28 units and 4 synchronized tracks.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
@@ -2717,7 +4352,7 @@
       "title": "Geometrie der Lage (1847) & Beiträge zur Geometrie der Lage (1857)",
       "url": "https://geometor.github.io/staudt/sources/staudt-1847-1857.html",
       "kicker": "GEOMETOR • staudt",
-      "description": "German transcriptions of Staudt’s 1847 & 1857 foundational projective geometry treatises.",
+      "description": "Archival German witnesses of Karl Georg Christian von Staudt’s Geometrie der Lage (Nürnberg, 1847; IA geometriederlage00stauuoft, 236 scans) and Beiträge zur Geometrie der Lage (Nürnberg, 1857).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image_alt": "Geometrie der Lage (1847) & Beiträge zur Geometrie der Lage (1857)",
@@ -2785,6 +4420,8 @@
     "beitraege-sec-29": "beitraege_1857/sec_29/index",
     "beitraege-sec_29-notes": "beitraege_1857/sec_29/notes",
     "beitraege-sec_29-summary": "beitraege_1857/sec_29/summary",
+    "beitraege-1857-summary": "beitraege_1857/summary",
+    "beitraege-summary": "beitraege_1857/summary",
     "beitraege-1857-title-de": "beitraege_1857/title-de",
     "cite-euclid-elements": "bibliography/euclid-elements",
     "bibliography": "bibliography/index",
@@ -2808,101 +4445,398 @@
     "cite-tarski-1959": "concordance/tarski-1959",
     "cite-vailati-1895": "concordance/vailati-1895",
     "cite-veblen-1910": "concordance/veblen-1910",
+    "geometrie_der_lage-anhang-de": "geometrie_der_lage/anhang/de",
+    "geometrie-anhang-de": "geometrie_der_lage/anhang/de",
+    "geometrie_der_lage-anhang-en": "geometrie_der_lage/anhang/index",
+    "geometrie-anhang-en": "geometrie_der_lage/anhang/index",
+    "geometrie-anhang": "geometrie_der_lage/anhang/index",
+    "geometrie_der_lage-anhang-notes": "geometrie_der_lage/anhang/notes",
+    "geometrie-anhang-notes": "geometrie_der_lage/anhang/notes",
+    "geometrie_der_lage-anhang-summary": "geometrie_der_lage/anhang/summary",
+    "geometrie-anhang-summary": "geometrie_der_lage/anhang/summary",
     "geometrie-index": "geometrie_der_lage/index",
     "geometrie-der-lage-index": "geometrie_der_lage/index",
+    "geometrie_der_lage-inhalt-de": "geometrie_der_lage/inhalt/de",
+    "geometrie-inhalt-de": "geometrie_der_lage/inhalt/de",
+    "geometrie_der_lage-inhalt-en": "geometrie_der_lage/inhalt/index",
+    "geometrie-inhalt-en": "geometrie_der_lage/inhalt/index",
+    "geometrie-inhalt": "geometrie_der_lage/inhalt/index",
+    "geometrie_der_lage-inhalt-notes": "geometrie_der_lage/inhalt/notes",
+    "geometrie-inhalt-notes": "geometrie_der_lage/inhalt/notes",
+    "geometrie_der_lage-inhalt-summary": "geometrie_der_lage/inhalt/summary",
+    "geometrie-inhalt-summary": "geometrie_der_lage/inhalt/summary",
+    "geometrie_der_lage-sec_01-de": "geometrie_der_lage/sec_01/de",
     "geometrie-sec_01-de": "geometrie_der_lage/sec_01/de",
+    "geometrie-sec-01-de": "geometrie_der_lage/sec_01/de",
+    "geometrie_der_lage-sec_01-en": "geometrie_der_lage/sec_01/index",
     "geometrie-sec_01-en": "geometrie_der_lage/sec_01/index",
     "geometrie-sec_01": "geometrie_der_lage/sec_01/index",
     "geometrie-sec-01-en": "geometrie_der_lage/sec_01/index",
     "geometrie-sec-01": "geometrie_der_lage/sec_01/index",
+    "geometrie_der_lage-sec_01-notes": "geometrie_der_lage/sec_01/notes",
     "geometrie-sec_01-notes": "geometrie_der_lage/sec_01/notes",
+    "geometrie-sec-01-notes": "geometrie_der_lage/sec_01/notes",
+    "geometrie_der_lage-sec_01-summary": "geometrie_der_lage/sec_01/summary",
     "geometrie-sec_01-summary": "geometrie_der_lage/sec_01/summary",
+    "geometrie-sec-01-summary": "geometrie_der_lage/sec_01/summary",
+    "geometrie_der_lage-sec_02-de": "geometrie_der_lage/sec_02/de",
     "geometrie-sec_02-de": "geometrie_der_lage/sec_02/de",
+    "geometrie-sec-02-de": "geometrie_der_lage/sec_02/de",
+    "geometrie_der_lage-sec_02-en": "geometrie_der_lage/sec_02/index",
     "geometrie-sec_02-en": "geometrie_der_lage/sec_02/index",
     "geometrie-sec_02": "geometrie_der_lage/sec_02/index",
     "geometrie-sec-02-en": "geometrie_der_lage/sec_02/index",
     "geometrie-sec-02": "geometrie_der_lage/sec_02/index",
+    "geometrie_der_lage-sec_02-notes": "geometrie_der_lage/sec_02/notes",
     "geometrie-sec_02-notes": "geometrie_der_lage/sec_02/notes",
+    "geometrie-sec-02-notes": "geometrie_der_lage/sec_02/notes",
+    "geometrie_der_lage-sec_02-summary": "geometrie_der_lage/sec_02/summary",
     "geometrie-sec_02-summary": "geometrie_der_lage/sec_02/summary",
+    "geometrie-sec-02-summary": "geometrie_der_lage/sec_02/summary",
+    "geometrie_der_lage-sec_03-de": "geometrie_der_lage/sec_03/de",
     "geometrie-sec_03-de": "geometrie_der_lage/sec_03/de",
+    "geometrie-sec-03-de": "geometrie_der_lage/sec_03/de",
+    "geometrie_der_lage-sec_03-en": "geometrie_der_lage/sec_03/index",
     "geometrie-sec_03-en": "geometrie_der_lage/sec_03/index",
     "geometrie-sec_03": "geometrie_der_lage/sec_03/index",
     "geometrie-sec-03-en": "geometrie_der_lage/sec_03/index",
     "geometrie-sec-03": "geometrie_der_lage/sec_03/index",
+    "geometrie_der_lage-sec_03-notes": "geometrie_der_lage/sec_03/notes",
     "geometrie-sec_03-notes": "geometrie_der_lage/sec_03/notes",
+    "geometrie-sec-03-notes": "geometrie_der_lage/sec_03/notes",
+    "geometrie_der_lage-sec_03-summary": "geometrie_der_lage/sec_03/summary",
     "geometrie-sec_03-summary": "geometrie_der_lage/sec_03/summary",
+    "geometrie-sec-03-summary": "geometrie_der_lage/sec_03/summary",
+    "geometrie_der_lage-sec_04-de": "geometrie_der_lage/sec_04/de",
     "geometrie-sec_04-de": "geometrie_der_lage/sec_04/de",
+    "geometrie-sec-04-de": "geometrie_der_lage/sec_04/de",
+    "geometrie_der_lage-sec_04-en": "geometrie_der_lage/sec_04/index",
     "geometrie-sec_04-en": "geometrie_der_lage/sec_04/index",
     "geometrie-sec_04": "geometrie_der_lage/sec_04/index",
     "geometrie-sec-04-en": "geometrie_der_lage/sec_04/index",
     "geometrie-sec-04": "geometrie_der_lage/sec_04/index",
+    "geometrie_der_lage-sec_04-notes": "geometrie_der_lage/sec_04/notes",
     "geometrie-sec_04-notes": "geometrie_der_lage/sec_04/notes",
+    "geometrie-sec-04-notes": "geometrie_der_lage/sec_04/notes",
+    "geometrie_der_lage-sec_04-summary": "geometrie_der_lage/sec_04/summary",
     "geometrie-sec_04-summary": "geometrie_der_lage/sec_04/summary",
+    "geometrie-sec-04-summary": "geometrie_der_lage/sec_04/summary",
+    "geometrie_der_lage-sec_05-de": "geometrie_der_lage/sec_05/de",
     "geometrie-sec_05-de": "geometrie_der_lage/sec_05/de",
+    "geometrie-sec-05-de": "geometrie_der_lage/sec_05/de",
+    "geometrie_der_lage-sec_05-en": "geometrie_der_lage/sec_05/index",
     "geometrie-sec_05-en": "geometrie_der_lage/sec_05/index",
     "geometrie-sec_05": "geometrie_der_lage/sec_05/index",
     "geometrie-sec-05-en": "geometrie_der_lage/sec_05/index",
     "geometrie-sec-05": "geometrie_der_lage/sec_05/index",
+    "geometrie_der_lage-sec_05-notes": "geometrie_der_lage/sec_05/notes",
     "geometrie-sec_05-notes": "geometrie_der_lage/sec_05/notes",
+    "geometrie-sec-05-notes": "geometrie_der_lage/sec_05/notes",
+    "geometrie_der_lage-sec_05-summary": "geometrie_der_lage/sec_05/summary",
     "geometrie-sec_05-summary": "geometrie_der_lage/sec_05/summary",
+    "geometrie-sec-05-summary": "geometrie_der_lage/sec_05/summary",
+    "geometrie_der_lage-sec_06-de": "geometrie_der_lage/sec_06/de",
     "geometrie-sec_06-de": "geometrie_der_lage/sec_06/de",
+    "geometrie-sec-06-de": "geometrie_der_lage/sec_06/de",
     "geometrie-unit-2-de": "geometrie_der_lage/sec_06/de",
+    "geometrie_der_lage-sec_06-en": "geometrie_der_lage/sec_06/index",
     "geometrie-sec_06-en": "geometrie_der_lage/sec_06/index",
     "geometrie-sec_06": "geometrie_der_lage/sec_06/index",
     "geometrie-sec-06-en": "geometrie_der_lage/sec_06/index",
     "geometrie-sec-06": "geometrie_der_lage/sec_06/index",
     "geometrie-unit-2-en": "geometrie_der_lage/sec_06/index",
+    "geometrie_der_lage-sec_06-notes": "geometrie_der_lage/sec_06/notes",
     "geometrie-sec_06-notes": "geometrie_der_lage/sec_06/notes",
+    "geometrie-sec-06-notes": "geometrie_der_lage/sec_06/notes",
     "geometrie-unit-2-notes": "geometrie_der_lage/sec_06/notes",
+    "geometrie_der_lage-sec_06-summary": "geometrie_der_lage/sec_06/summary",
     "geometrie-sec_06-summary": "geometrie_der_lage/sec_06/summary",
+    "geometrie-sec-06-summary": "geometrie_der_lage/sec_06/summary",
     "geometrie-unit-2-summary": "geometrie_der_lage/sec_06/summary",
+    "geometrie_der_lage-sec_07-de": "geometrie_der_lage/sec_07/de",
     "geometrie-sec_07-de": "geometrie_der_lage/sec_07/de",
+    "geometrie-sec-07-de": "geometrie_der_lage/sec_07/de",
+    "geometrie_der_lage-sec_07-en": "geometrie_der_lage/sec_07/index",
     "geometrie-sec_07-en": "geometrie_der_lage/sec_07/index",
     "geometrie-sec_07": "geometrie_der_lage/sec_07/index",
     "geometrie-sec-07-en": "geometrie_der_lage/sec_07/index",
     "geometrie-sec-07": "geometrie_der_lage/sec_07/index",
+    "geometrie_der_lage-sec_07-notes": "geometrie_der_lage/sec_07/notes",
     "geometrie-sec_07-notes": "geometrie_der_lage/sec_07/notes",
+    "geometrie-sec-07-notes": "geometrie_der_lage/sec_07/notes",
+    "geometrie_der_lage-sec_07-summary": "geometrie_der_lage/sec_07/summary",
     "geometrie-sec_07-summary": "geometrie_der_lage/sec_07/summary",
+    "geometrie-sec-07-summary": "geometrie_der_lage/sec_07/summary",
+    "geometrie_der_lage-sec_08-de": "geometrie_der_lage/sec_08/de",
     "geometrie-sec_08-de": "geometrie_der_lage/sec_08/de",
+    "geometrie-sec-08-de": "geometrie_der_lage/sec_08/de",
+    "geometrie_der_lage-sec_08-en": "geometrie_der_lage/sec_08/index",
     "geometrie-sec_08-en": "geometrie_der_lage/sec_08/index",
     "geometrie-sec_08": "geometrie_der_lage/sec_08/index",
     "geometrie-sec-08-en": "geometrie_der_lage/sec_08/index",
     "geometrie-sec-08": "geometrie_der_lage/sec_08/index",
+    "geometrie_der_lage-sec_08-notes": "geometrie_der_lage/sec_08/notes",
     "geometrie-sec_08-notes": "geometrie_der_lage/sec_08/notes",
+    "geometrie-sec-08-notes": "geometrie_der_lage/sec_08/notes",
+    "geometrie_der_lage-sec_08-summary": "geometrie_der_lage/sec_08/summary",
     "geometrie-sec_08-summary": "geometrie_der_lage/sec_08/summary",
+    "geometrie-sec-08-summary": "geometrie_der_lage/sec_08/summary",
+    "geometrie_der_lage-sec_09-de": "geometrie_der_lage/sec_09/de",
     "geometrie-sec_09-de": "geometrie_der_lage/sec_09/de",
+    "geometrie-sec-09-de": "geometrie_der_lage/sec_09/de",
     "geometrie-unit-3-de": "geometrie_der_lage/sec_09/de",
+    "geometrie_der_lage-sec_09-en": "geometrie_der_lage/sec_09/index",
     "geometrie-sec_09-en": "geometrie_der_lage/sec_09/index",
     "geometrie-sec_09": "geometrie_der_lage/sec_09/index",
     "geometrie-sec-09-en": "geometrie_der_lage/sec_09/index",
     "geometrie-sec-09": "geometrie_der_lage/sec_09/index",
     "geometrie-unit-3-en": "geometrie_der_lage/sec_09/index",
+    "geometrie_der_lage-sec_09-notes": "geometrie_der_lage/sec_09/notes",
     "geometrie-sec_09-notes": "geometrie_der_lage/sec_09/notes",
+    "geometrie-sec-09-notes": "geometrie_der_lage/sec_09/notes",
     "geometrie-unit-3-notes": "geometrie_der_lage/sec_09/notes",
+    "geometrie_der_lage-sec_09-summary": "geometrie_der_lage/sec_09/summary",
     "geometrie-sec_09-summary": "geometrie_der_lage/sec_09/summary",
+    "geometrie-sec-09-summary": "geometrie_der_lage/sec_09/summary",
     "geometrie-unit-3-summary": "geometrie_der_lage/sec_09/summary",
+    "geometrie_der_lage-sec_10-de": "geometrie_der_lage/sec_10/de",
+    "geometrie-sec_10-de": "geometrie_der_lage/sec_10/de",
+    "geometrie-sec-10-de": "geometrie_der_lage/sec_10/de",
+    "geometrie_der_lage-sec_10-en": "geometrie_der_lage/sec_10/index",
+    "geometrie-sec_10-en": "geometrie_der_lage/sec_10/index",
+    "geometrie-sec_10": "geometrie_der_lage/sec_10/index",
+    "geometrie-sec-10-en": "geometrie_der_lage/sec_10/index",
+    "geometrie-sec-10": "geometrie_der_lage/sec_10/index",
+    "geometrie_der_lage-sec_10-notes": "geometrie_der_lage/sec_10/notes",
+    "geometrie-sec_10-notes": "geometrie_der_lage/sec_10/notes",
+    "geometrie-sec-10-notes": "geometrie_der_lage/sec_10/notes",
+    "geometrie_der_lage-sec_10-summary": "geometrie_der_lage/sec_10/summary",
+    "geometrie-sec_10-summary": "geometrie_der_lage/sec_10/summary",
+    "geometrie-sec-10-summary": "geometrie_der_lage/sec_10/summary",
+    "geometrie_der_lage-sec_11-de": "geometrie_der_lage/sec_11/de",
+    "geometrie-sec_11-de": "geometrie_der_lage/sec_11/de",
+    "geometrie-sec-11-de": "geometrie_der_lage/sec_11/de",
+    "geometrie_der_lage-sec_11-en": "geometrie_der_lage/sec_11/index",
+    "geometrie-sec_11-en": "geometrie_der_lage/sec_11/index",
+    "geometrie-sec_11": "geometrie_der_lage/sec_11/index",
+    "geometrie-sec-11-en": "geometrie_der_lage/sec_11/index",
+    "geometrie-sec-11": "geometrie_der_lage/sec_11/index",
+    "geometrie_der_lage-sec_11-notes": "geometrie_der_lage/sec_11/notes",
+    "geometrie-sec_11-notes": "geometrie_der_lage/sec_11/notes",
+    "geometrie-sec-11-notes": "geometrie_der_lage/sec_11/notes",
+    "geometrie_der_lage-sec_11-summary": "geometrie_der_lage/sec_11/summary",
+    "geometrie-sec_11-summary": "geometrie_der_lage/sec_11/summary",
+    "geometrie-sec-11-summary": "geometrie_der_lage/sec_11/summary",
+    "geometrie_der_lage-sec_12-de": "geometrie_der_lage/sec_12/de",
+    "geometrie-sec_12-de": "geometrie_der_lage/sec_12/de",
+    "geometrie-sec-12-de": "geometrie_der_lage/sec_12/de",
+    "geometrie_der_lage-sec_12-en": "geometrie_der_lage/sec_12/index",
+    "geometrie-sec_12-en": "geometrie_der_lage/sec_12/index",
+    "geometrie-sec_12": "geometrie_der_lage/sec_12/index",
+    "geometrie-sec-12-en": "geometrie_der_lage/sec_12/index",
+    "geometrie-sec-12": "geometrie_der_lage/sec_12/index",
+    "geometrie_der_lage-sec_12-notes": "geometrie_der_lage/sec_12/notes",
+    "geometrie-sec_12-notes": "geometrie_der_lage/sec_12/notes",
+    "geometrie-sec-12-notes": "geometrie_der_lage/sec_12/notes",
+    "geometrie_der_lage-sec_12-summary": "geometrie_der_lage/sec_12/summary",
+    "geometrie-sec_12-summary": "geometrie_der_lage/sec_12/summary",
+    "geometrie-sec-12-summary": "geometrie_der_lage/sec_12/summary",
+    "geometrie_der_lage-sec_13-de": "geometrie_der_lage/sec_13/de",
+    "geometrie-sec_13-de": "geometrie_der_lage/sec_13/de",
+    "geometrie-sec-13-de": "geometrie_der_lage/sec_13/de",
+    "geometrie_der_lage-sec_13-en": "geometrie_der_lage/sec_13/index",
+    "geometrie-sec_13-en": "geometrie_der_lage/sec_13/index",
+    "geometrie-sec_13": "geometrie_der_lage/sec_13/index",
+    "geometrie-sec-13-en": "geometrie_der_lage/sec_13/index",
+    "geometrie-sec-13": "geometrie_der_lage/sec_13/index",
+    "geometrie_der_lage-sec_13-notes": "geometrie_der_lage/sec_13/notes",
+    "geometrie-sec_13-notes": "geometrie_der_lage/sec_13/notes",
+    "geometrie-sec-13-notes": "geometrie_der_lage/sec_13/notes",
+    "geometrie_der_lage-sec_13-summary": "geometrie_der_lage/sec_13/summary",
+    "geometrie-sec_13-summary": "geometrie_der_lage/sec_13/summary",
+    "geometrie-sec-13-summary": "geometrie_der_lage/sec_13/summary",
+    "geometrie_der_lage-sec_14-de": "geometrie_der_lage/sec_14/de",
+    "geometrie-sec_14-de": "geometrie_der_lage/sec_14/de",
+    "geometrie-sec-14-de": "geometrie_der_lage/sec_14/de",
+    "geometrie_der_lage-sec_14-en": "geometrie_der_lage/sec_14/index",
+    "geometrie-sec_14-en": "geometrie_der_lage/sec_14/index",
+    "geometrie-sec_14": "geometrie_der_lage/sec_14/index",
+    "geometrie-sec-14-en": "geometrie_der_lage/sec_14/index",
+    "geometrie-sec-14": "geometrie_der_lage/sec_14/index",
+    "geometrie_der_lage-sec_14-notes": "geometrie_der_lage/sec_14/notes",
+    "geometrie-sec_14-notes": "geometrie_der_lage/sec_14/notes",
+    "geometrie-sec-14-notes": "geometrie_der_lage/sec_14/notes",
+    "geometrie_der_lage-sec_14-summary": "geometrie_der_lage/sec_14/summary",
+    "geometrie-sec_14-summary": "geometrie_der_lage/sec_14/summary",
+    "geometrie-sec-14-summary": "geometrie_der_lage/sec_14/summary",
+    "geometrie_der_lage-sec_15-de": "geometrie_der_lage/sec_15/de",
+    "geometrie-sec_15-de": "geometrie_der_lage/sec_15/de",
+    "geometrie-sec-15-de": "geometrie_der_lage/sec_15/de",
+    "geometrie_der_lage-sec_15-en": "geometrie_der_lage/sec_15/index",
+    "geometrie-sec_15-en": "geometrie_der_lage/sec_15/index",
+    "geometrie-sec_15": "geometrie_der_lage/sec_15/index",
+    "geometrie-sec-15-en": "geometrie_der_lage/sec_15/index",
+    "geometrie-sec-15": "geometrie_der_lage/sec_15/index",
+    "geometrie_der_lage-sec_15-notes": "geometrie_der_lage/sec_15/notes",
+    "geometrie-sec_15-notes": "geometrie_der_lage/sec_15/notes",
+    "geometrie-sec-15-notes": "geometrie_der_lage/sec_15/notes",
+    "geometrie_der_lage-sec_15-summary": "geometrie_der_lage/sec_15/summary",
+    "geometrie-sec_15-summary": "geometrie_der_lage/sec_15/summary",
+    "geometrie-sec-15-summary": "geometrie_der_lage/sec_15/summary",
+    "geometrie_der_lage-sec_16-de": "geometrie_der_lage/sec_16/de",
+    "geometrie-sec_16-de": "geometrie_der_lage/sec_16/de",
+    "geometrie-sec-16-de": "geometrie_der_lage/sec_16/de",
+    "geometrie_der_lage-sec_16-en": "geometrie_der_lage/sec_16/index",
+    "geometrie-sec_16-en": "geometrie_der_lage/sec_16/index",
+    "geometrie-sec_16": "geometrie_der_lage/sec_16/index",
+    "geometrie-sec-16-en": "geometrie_der_lage/sec_16/index",
+    "geometrie-sec-16": "geometrie_der_lage/sec_16/index",
+    "geometrie_der_lage-sec_16-notes": "geometrie_der_lage/sec_16/notes",
+    "geometrie-sec_16-notes": "geometrie_der_lage/sec_16/notes",
+    "geometrie-sec-16-notes": "geometrie_der_lage/sec_16/notes",
+    "geometrie_der_lage-sec_16-summary": "geometrie_der_lage/sec_16/summary",
+    "geometrie-sec_16-summary": "geometrie_der_lage/sec_16/summary",
+    "geometrie-sec-16-summary": "geometrie_der_lage/sec_16/summary",
+    "geometrie_der_lage-sec_17-de": "geometrie_der_lage/sec_17/de",
+    "geometrie-sec_17-de": "geometrie_der_lage/sec_17/de",
+    "geometrie-sec-17-de": "geometrie_der_lage/sec_17/de",
+    "geometrie_der_lage-sec_17-en": "geometrie_der_lage/sec_17/index",
+    "geometrie-sec_17-en": "geometrie_der_lage/sec_17/index",
+    "geometrie-sec_17": "geometrie_der_lage/sec_17/index",
+    "geometrie-sec-17-en": "geometrie_der_lage/sec_17/index",
+    "geometrie-sec-17": "geometrie_der_lage/sec_17/index",
+    "geometrie_der_lage-sec_17-notes": "geometrie_der_lage/sec_17/notes",
+    "geometrie-sec_17-notes": "geometrie_der_lage/sec_17/notes",
+    "geometrie-sec-17-notes": "geometrie_der_lage/sec_17/notes",
+    "geometrie_der_lage-sec_17-summary": "geometrie_der_lage/sec_17/summary",
+    "geometrie-sec_17-summary": "geometrie_der_lage/sec_17/summary",
+    "geometrie-sec-17-summary": "geometrie_der_lage/sec_17/summary",
+    "geometrie_der_lage-sec_18-de": "geometrie_der_lage/sec_18/de",
     "geometrie-sec_18-de": "geometrie_der_lage/sec_18/de",
+    "geometrie-sec-18-de": "geometrie_der_lage/sec_18/de",
+    "geometrie_der_lage-sec_18-en": "geometrie_der_lage/sec_18/index",
     "geometrie-sec_18-en": "geometrie_der_lage/sec_18/index",
     "geometrie-sec_18": "geometrie_der_lage/sec_18/index",
     "geometrie-sec-18-en": "geometrie_der_lage/sec_18/index",
     "geometrie-sec-18": "geometrie_der_lage/sec_18/index",
+    "geometrie_der_lage-sec_18-notes": "geometrie_der_lage/sec_18/notes",
     "geometrie-sec_18-notes": "geometrie_der_lage/sec_18/notes",
+    "geometrie-sec-18-notes": "geometrie_der_lage/sec_18/notes",
+    "geometrie_der_lage-sec_18-summary": "geometrie_der_lage/sec_18/summary",
     "geometrie-sec_18-summary": "geometrie_der_lage/sec_18/summary",
+    "geometrie-sec-18-summary": "geometrie_der_lage/sec_18/summary",
+    "geometrie_der_lage-sec_19-de": "geometrie_der_lage/sec_19/de",
     "geometrie-sec_19-de": "geometrie_der_lage/sec_19/de",
+    "geometrie-sec-19-de": "geometrie_der_lage/sec_19/de",
+    "geometrie_der_lage-sec_19-en": "geometrie_der_lage/sec_19/index",
     "geometrie-sec_19-en": "geometrie_der_lage/sec_19/index",
     "geometrie-sec_19": "geometrie_der_lage/sec_19/index",
     "geometrie-sec-19-en": "geometrie_der_lage/sec_19/index",
     "geometrie-sec-19": "geometrie_der_lage/sec_19/index",
+    "geometrie_der_lage-sec_19-notes": "geometrie_der_lage/sec_19/notes",
     "geometrie-sec_19-notes": "geometrie_der_lage/sec_19/notes",
+    "geometrie-sec-19-notes": "geometrie_der_lage/sec_19/notes",
+    "geometrie_der_lage-sec_19-summary": "geometrie_der_lage/sec_19/summary",
     "geometrie-sec_19-summary": "geometrie_der_lage/sec_19/summary",
+    "geometrie-sec-19-summary": "geometrie_der_lage/sec_19/summary",
+    "geometrie_der_lage-sec_20-de": "geometrie_der_lage/sec_20/de",
+    "geometrie-sec_20-de": "geometrie_der_lage/sec_20/de",
+    "geometrie-sec-20-de": "geometrie_der_lage/sec_20/de",
+    "geometrie_der_lage-sec_20-en": "geometrie_der_lage/sec_20/index",
+    "geometrie-sec_20-en": "geometrie_der_lage/sec_20/index",
+    "geometrie-sec_20": "geometrie_der_lage/sec_20/index",
+    "geometrie-sec-20-en": "geometrie_der_lage/sec_20/index",
+    "geometrie-sec-20": "geometrie_der_lage/sec_20/index",
+    "geometrie_der_lage-sec_20-notes": "geometrie_der_lage/sec_20/notes",
+    "geometrie-sec_20-notes": "geometrie_der_lage/sec_20/notes",
+    "geometrie-sec-20-notes": "geometrie_der_lage/sec_20/notes",
+    "geometrie_der_lage-sec_20-summary": "geometrie_der_lage/sec_20/summary",
+    "geometrie-sec_20-summary": "geometrie_der_lage/sec_20/summary",
+    "geometrie-sec-20-summary": "geometrie_der_lage/sec_20/summary",
+    "geometrie_der_lage-sec_21-de": "geometrie_der_lage/sec_21/de",
+    "geometrie-sec_21-de": "geometrie_der_lage/sec_21/de",
+    "geometrie-sec-21-de": "geometrie_der_lage/sec_21/de",
+    "geometrie_der_lage-sec_21-en": "geometrie_der_lage/sec_21/index",
+    "geometrie-sec_21-en": "geometrie_der_lage/sec_21/index",
+    "geometrie-sec_21": "geometrie_der_lage/sec_21/index",
+    "geometrie-sec-21-en": "geometrie_der_lage/sec_21/index",
+    "geometrie-sec-21": "geometrie_der_lage/sec_21/index",
+    "geometrie_der_lage-sec_21-notes": "geometrie_der_lage/sec_21/notes",
+    "geometrie-sec_21-notes": "geometrie_der_lage/sec_21/notes",
+    "geometrie-sec-21-notes": "geometrie_der_lage/sec_21/notes",
+    "geometrie_der_lage-sec_21-summary": "geometrie_der_lage/sec_21/summary",
+    "geometrie-sec_21-summary": "geometrie_der_lage/sec_21/summary",
+    "geometrie-sec-21-summary": "geometrie_der_lage/sec_21/summary",
+    "geometrie_der_lage-sec_22-de": "geometrie_der_lage/sec_22/de",
+    "geometrie-sec_22-de": "geometrie_der_lage/sec_22/de",
+    "geometrie-sec-22-de": "geometrie_der_lage/sec_22/de",
+    "geometrie_der_lage-sec_22-en": "geometrie_der_lage/sec_22/index",
+    "geometrie-sec_22-en": "geometrie_der_lage/sec_22/index",
+    "geometrie-sec_22": "geometrie_der_lage/sec_22/index",
+    "geometrie-sec-22-en": "geometrie_der_lage/sec_22/index",
+    "geometrie-sec-22": "geometrie_der_lage/sec_22/index",
+    "geometrie_der_lage-sec_22-notes": "geometrie_der_lage/sec_22/notes",
+    "geometrie-sec_22-notes": "geometrie_der_lage/sec_22/notes",
+    "geometrie-sec-22-notes": "geometrie_der_lage/sec_22/notes",
+    "geometrie_der_lage-sec_22-summary": "geometrie_der_lage/sec_22/summary",
+    "geometrie-sec_22-summary": "geometrie_der_lage/sec_22/summary",
+    "geometrie-sec-22-summary": "geometrie_der_lage/sec_22/summary",
+    "geometrie_der_lage-sec_23-de": "geometrie_der_lage/sec_23/de",
+    "geometrie-sec_23-de": "geometrie_der_lage/sec_23/de",
+    "geometrie-sec-23-de": "geometrie_der_lage/sec_23/de",
+    "geometrie_der_lage-sec_23-en": "geometrie_der_lage/sec_23/index",
+    "geometrie-sec_23-en": "geometrie_der_lage/sec_23/index",
+    "geometrie-sec_23": "geometrie_der_lage/sec_23/index",
+    "geometrie-sec-23-en": "geometrie_der_lage/sec_23/index",
+    "geometrie-sec-23": "geometrie_der_lage/sec_23/index",
+    "geometrie_der_lage-sec_23-notes": "geometrie_der_lage/sec_23/notes",
+    "geometrie-sec_23-notes": "geometrie_der_lage/sec_23/notes",
+    "geometrie-sec-23-notes": "geometrie_der_lage/sec_23/notes",
+    "geometrie_der_lage-sec_23-summary": "geometrie_der_lage/sec_23/summary",
+    "geometrie-sec_23-summary": "geometrie_der_lage/sec_23/summary",
+    "geometrie-sec-23-summary": "geometrie_der_lage/sec_23/summary",
+    "geometrie_der_lage-sec_24-de": "geometrie_der_lage/sec_24/de",
+    "geometrie-sec_24-de": "geometrie_der_lage/sec_24/de",
+    "geometrie-sec-24-de": "geometrie_der_lage/sec_24/de",
+    "geometrie_der_lage-sec_24-en": "geometrie_der_lage/sec_24/index",
+    "geometrie-sec_24-en": "geometrie_der_lage/sec_24/index",
+    "geometrie-sec_24": "geometrie_der_lage/sec_24/index",
+    "geometrie-sec-24-en": "geometrie_der_lage/sec_24/index",
+    "geometrie-sec-24": "geometrie_der_lage/sec_24/index",
+    "geometrie_der_lage-sec_24-notes": "geometrie_der_lage/sec_24/notes",
+    "geometrie-sec_24-notes": "geometrie_der_lage/sec_24/notes",
+    "geometrie-sec-24-notes": "geometrie_der_lage/sec_24/notes",
+    "geometrie_der_lage-sec_24-summary": "geometrie_der_lage/sec_24/summary",
+    "geometrie-sec_24-summary": "geometrie_der_lage/sec_24/summary",
+    "geometrie-sec-24-summary": "geometrie_der_lage/sec_24/summary",
+    "geometrie_der_lage-sec_25-de": "geometrie_der_lage/sec_25/de",
+    "geometrie-sec_25-de": "geometrie_der_lage/sec_25/de",
+    "geometrie-sec-25-de": "geometrie_der_lage/sec_25/de",
+    "geometrie_der_lage-sec_25-en": "geometrie_der_lage/sec_25/index",
+    "geometrie-sec_25-en": "geometrie_der_lage/sec_25/index",
+    "geometrie-sec_25": "geometrie_der_lage/sec_25/index",
+    "geometrie-sec-25-en": "geometrie_der_lage/sec_25/index",
+    "geometrie-sec-25": "geometrie_der_lage/sec_25/index",
+    "geometrie_der_lage-sec_25-notes": "geometrie_der_lage/sec_25/notes",
+    "geometrie-sec_25-notes": "geometrie_der_lage/sec_25/notes",
+    "geometrie-sec-25-notes": "geometrie_der_lage/sec_25/notes",
+    "geometrie_der_lage-sec_25-summary": "geometrie_der_lage/sec_25/summary",
+    "geometrie-sec_25-summary": "geometrie_der_lage/sec_25/summary",
+    "geometrie-sec-25-summary": "geometrie_der_lage/sec_25/summary",
+    "geometrie-der-lage-summary": "geometrie_der_lage/summary",
+    "geometrie-summary": "geometrie_der_lage/summary",
     "geometrie-der-lage-title-de": "geometrie_der_lage/title-de",
+    "geometrie_der_lage-vorwort-de": "geometrie_der_lage/vorwort/de",
     "geometrie-vorwort-de": "geometrie_der_lage/vorwort/de",
     "geometrie-unit-1-de": "geometrie_der_lage/vorwort/de",
+    "geometrie_der_lage-vorwort-en": "geometrie_der_lage/vorwort/index",
     "geometrie-vorwort-en": "geometrie_der_lage/vorwort/index",
     "geometrie-vorwort": "geometrie_der_lage/vorwort/index",
     "geometrie-unit-1-en": "geometrie_der_lage/vorwort/index",
+    "geometrie_der_lage-vorwort-notes": "geometrie_der_lage/vorwort/notes",
     "geometrie-vorwort-notes": "geometrie_der_lage/vorwort/notes",
     "geometrie-unit-1-notes": "geometrie_der_lage/vorwort/notes",
+    "geometrie_der_lage-vorwort-summary": "geometrie_der_lage/vorwort/summary",
     "geometrie-vorwort-summary": "geometrie_der_lage/vorwort/summary",
     "geometrie-unit-1-summary": "geometrie_der_lage/vorwort/summary",
     "glossary": "glossary",

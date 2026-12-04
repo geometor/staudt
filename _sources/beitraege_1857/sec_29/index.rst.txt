@@ -4,6 +4,7 @@
 :order: 3
 :folio: § 29
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Construction of the rational harmonic scale P_{p/q} by iterated quadrangle additions and intrinsic real projective abscissae without metric distance (Articles 403–404).
 
 .. _beitraege-sec_29-en:
 .. _beitraege-sec_29:

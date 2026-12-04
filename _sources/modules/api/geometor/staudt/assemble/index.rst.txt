@@ -1,0 +1,98 @@
+geometor.staudt.assemble
+========================
+
+.. py:module:: geometor.staudt.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for von Staudt's *Geometrie der Lage* (Nürnberg, 1847).
+
+   Assembles 100% of ``docsrc/geometrie_der_lage/`` directly from ``resources/geometrie_der_lage/``
+   on every ``publish assemble`` invocation:
+
+   - Book Root ``.. collection::`` container page (``index.rst``) from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - Authentic 1847 German title page (``title-de.rst``) derived from ``apparatus/title-de.rst``
+     with synchronized track metadata and full 28-unit German *Inhaltsverzeichnis*
+   - Book-root analytical summary (``summary.rst``) compiled from ``summaries/index.rst``
+   - All 28 treatise units (``vorwort``, ``inhalt``, ``sec_01``–``sec_25``, ``anhang``) across
+     4 synchronized tracks:
+
+     - ``index.rst`` (faithful scholarly English translation from ``en/<slug>.rst``)
+     - ``de.rst`` (de-paginated diplomatic 1847 German compiled directly from
+       ``folios/<NNNN>.rst`` across 221 unique printed pages, with lossless mid-page
+       ``start_marker`` / ``end_marker`` splitting, cross-folio prose & hyphenation healing,
+       and cross-folio 2-column ``.. list-table::`` duality merging)
+     - ``summary.rst`` (analytical summary from ``summaries/<slug>.rst``)
+     - ``notes.rst`` (scholarly commentary from ``notes/<slug>.rst`` plus deterministic
+       **Archival Folio Provenance** table linking every folio to Internet Archive
+       ``geometriederlage00stauuoft`` and GitHub witness files)
+
+   Usage::
+
+       python -m geometor.staudt.assemble --check
+       python -m geometor.staudt.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.staudt.assemble.EDITION_SLUG
+   geometor.staudt.assemble.BOOK_DOCSRC
+   geometor.staudt.assemble.UNIT_TRACKS
+   geometor.staudt.assemble.ROOT_TRACKS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.staudt.assemble.default_repo_root
+   geometor.staudt.assemble.compile_unit_de_body
+   geometor.staudt.assemble.assemble_edition
+   geometor.staudt.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'geometrie_der_lage'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'geometrie_der_lage'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | German: de | Summary: summary | Notes: notes'
+
+
+.. py:data:: ROOT_TRACKS
+   :value: 'English: index | German: title-de | Summary: summary'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/staudt`` repository.
+
+
+.. py:function:: compile_unit_de_body(unit: dict[str, Any], folios_dir: pathlib.Path) -> str
+
+   Compile de-paginated diplomatic 1847 German RST body for one unit from ``folios/<NNNN>.rst``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble ``docsrc/geometrie_der_lage/`` deterministically from ``resources/geometrie_der_lage/``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.staudt.assemble``.
+
+

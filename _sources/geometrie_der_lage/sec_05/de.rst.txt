@@ -1,24 +1,73 @@
 :layout: book
 :canonical_id: § 5
 :breadcrumb_title: § 5
-:order: 6
-:folio: § 5
+:order: 7
+:type: section
+:language: de
+:excerpt: Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).
+:folios: 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045
+:folio: 1847 p. 23–30
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
+.. _geometrie_der_lage-sec_05-de:
 .. _geometrie-sec_05-de:
+.. _geometrie-sec-05-de:
 
-.. folio:: § 5
-   :page: 22
+§. 5. Unendlich ferne Elemente.
+===============================
 
-§ 5. Einförmige Grundgebilde und Perspektivität (Art. 45–53)
-============================================================
+.. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), § 5 (S. 23–30)
 
-.. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), § 5 (Art. 45–53)
+.. rst-class:: german-source
 
-**Art. 45 (§ 5).** Als **einförmige Grundgebilde** (:term:`Grundgebilde erster Stufe <grundgebilde>`) unterscheiden wir:
+**54.** Aus den Sätzen des vorletzten §. ist zu ersehen, dass in vielen Fällen ein Punkt durch eine Richtung, eine Gerade aber durch eine Stellung vertreten wird, und dass also zu den Elementen einer Geraden auch noch ihre Richtung, zu den Elementen einer Ebene aber auch noch ihre Stellung und alle in derselben enthaltenen Richtungen gehören. Zwei Gerade, welche in einerlei Ebene liegen, haben entweder einen Punkt gemein oder einerlei Richtung. Zwei Ebenen haben entweder eine Gerade gemein oder einerlei Stellung. Eine Ebene enthält von einer nicht in ihr liegenden Geraden entweder nur einen Punkt oder nur die Richtung. Es wird hiernach nicht unzweckmässig seyn für Richtung und Stellung noch andere Ausdrücke einzuführen, welche an das, was sie vertreten, unmittelbar erinnern und Sätze, welche nur besondere Modifikationen von andern sind, auch als solche bezeichnen.
 
-1. Das **gerade Gebilde** (die Punktreihe auf einem geraden Träger :math:`\ell`).
-2. Das **ebene Strahlbüschel** (alle Geraden einer Ebene durch einen festen Mittelpunkt :math:`S`).
-3. Das **Ebenenbüschel** (alle Ebenen durch eine feste Achse :math:`g`).
+**55.** Wenn in einer Ebene die eine von zwei sich schneidenden Geraden um einen ausserhalb der andern befindlichen Punkt in unverändertem Sinne gedreht wird, so rückt der Schnittpunkt in der andern (festen) Geraden immer weiter fort, bis er bei der parallelen Lage der beiden Geraden sich ganz verliert. Von parallelen Geraden sagt man daher, dass sie in einem unendlich fernen (uneigentlichen) Punkte sich schneiden. Wird die Drehung im vorigen Sinne fortgesetzt, so kommt der Schnittpunkt der beiden Geraden auf der entgegengesetzten Seite zum Vorschein und gelangt am Ende, wenn die sich drehende Gerade einen Strahlenbüschel beschrieben hat, wieder an seine anfängliche Stelle. Eine Gerade erscheint hiernach, wenn man ihr einen unendlich fernen Punkt zuschreibt, in welchem sie von allen zu ihr parallelen Geraden und Ebenen geschnitten, als eine geschlossene Linie, daher alsdann unter vier Punkten in ihr nur zwei Paar getrennte sind.
 
-Zwei Grundgebilde heißen **perspektivisch** aufeinander bezogen, wenn das eine ein unmittelbarer Schnitt oder Schein des anderen ist.
+**56.** Von allen unendlich fernen Punkten einer Ebene wird gesagt, dass sie in einer unendlich fernen (uneigentlichen) Linie liegen, welche, weil sie von einer jeden (andern) mit ihr in einerlei Ebene liegenden Geraden in einem Punkte geschnitten wird, selbst eine Gerade heisst. Gleichwie in jeder Richtung ein unendlich ferner Punkt liegt, so liegt in jeder Stellung eine unendlich ferne Gerade, in welcher alle Ebenen, die diese Stellung haben, sich schneiden.
+
+Parallelstrahlenbüschel, welche in einerlei Ebene liegen, haben einen Strahl, nämlich die unendlich ferne Gerade, welche von jedem der Büschel den uneigentlichen Mittelpunkt enthält, mit einander gemein.
+
+**57.** Von allen unendlich fernen Punkten und Linien wird gesagt, dass sie in einer unendlich fernen (uneigentlichen) Fläche liegen, welche, weil sie von einer jeden nicht in ihr liegenden Geraden in einem Punkte und von jeder (andern) Ebene in einer Geraden geschnitten wird, selbst eine Ebene heisst. Alle Parallelebenenbüschel haben hiernach ein Element, nämlich die unendlich ferne Ebene, in welcher alle ihre uneigentlichen Axen liegen, mit einander gemein. Eine Gerade, welche sich bewegt, ohne ihre Richtung zu ändern, dreht sich um einen unendlich fernen Punkt, eine Ebene aber, welche sich bewegt, ohne ihre Stellung zu ändern, um eine unendlich ferne Axe.
+
+Ein unendlich ferner Punkt liegt in einer unendlich fernen Geraden, wenn die Stellung, welcher diese Gerade entspricht, die Richtung enthält, welcher jener Punkt entspricht. Ein unendlich fernes (uneigentliches) gerades Gebilde entspricht also dem Inbegriffe von allen Richtungen, welche in einer und derselben Stellung enthalten sind, ein unendlich ferner (uneigentlicher) Strahlenbüschel aber dem Inbegriffe von allen Stellungen, welche eine und dieselbe Richtung enthalten. Zu den Elementen eines Parallelstrahlenbündels gehören auch die unendlich ferne Ebene und jede unendlich ferne Gerade, welche durch seinen (uneigentlichen) Mittelpunkt geht.
+
+**58.** Durch die in diesem §. aufgestellte Ansicht, welche im Gegensatze zur gewöhnlichen die perspektivische heissen soll, werden oft anscheinend ganz verschiedene Sätze in eine Aussage zusammengefasst und die Ausnahmen beseitigt, welche ausserdem der Aufstellung allgemeiner Gesetze häufig im Wege stehen würden.
+
+Der Satz, dass eine Gerade durch zwei Punkte bestimmt sey, begreift zwei besondere Fälle in sich, indem der eine von den beiden Punkten oder auch beide im Unendlichen liegen können. Eine eigentliche Gerade ist nämlich auch durch einen Punkt und ihre Richtung, eine Stellung (unendlich ferne Gerade) aber durch zwei Richtungen bestimmt.
+
+Von dem Satze, dass durch eine Gerade und einen ausserhalb derselben befindlichen Punkt eine Ebene bestimmt ist, ist der besondere Fall, in welchem der gegebene Punkt im Unendlichen liegt (statt des Punktes eine Richtung gegeben ist), in 36 und der besondere Fall, in welchem die gegebene Gerade im Unendlichen liegt (statt einer eigentlichen Geraden die Stellung der Ebene gegeben ist), in 38 enthalten. Liegen die gegebenen Elemente beide im Unendlichen, so ist die durch sie bestimmte Ebene die unendlich ferne Ebene selbst.
+
+**59.** Zwei Grundgebilde heissen auf einander bezogen, wenn jedem Elemente eines jeden ein Element des andern zugewiesen ist, welches jenem entsprechend heisst. Wenn also von beliebig vielen Gebilden das zweite auf das erste und jedes folgende auf eines der vorhergehenden bezogen ist, so sind alle auf einander bezogen.
+
+Die einfachste Art, ein gerades Gebilde :math:`s` und einen Ebenenbüschel, dessen Axe das erstere Gebilde nicht schneidet, auf einander zu beziehen, besteht darin, dass man das gerade Gebilde als einen Schnitt des Ebenenbüschels (mit der Geraden :math:`s`) betrachtet. Es liegt alsdann jeder Punkt des geraden Gebildes in der ihm entsprechenden Ebene des Büschels. Ist von einem Ebenenbüschel ein Strahlenbüschel und von diesem ein gerades Gebilde ein Schnitt, so ist auch das gerade Gebilde ein Schnitt des Ebenenbüschels.
+
+In zwei Strahlenbüscheln, welche Schnitte eines und desselben Ebenenbüschels sind, entsprechen einander je zwei Strahlen, welche in einer und derselben Ebene des Ebenenbüschels liegen, in zwei Strahlenbüscheln aber, welche Scheine eines und desselben geraden Gebildes sind, je zwei Strahlen, welche einen und denselben Punkt des geraden Gebildes projiciren.
+
+**60.** Betrachtet man ein ebenes System :math:`S` als Schnitt eines Strahlenbündels :math:`S_1`, dessen Mittelpunkt nämlich ausserhalb der Ebene :math:`S` liegt, und also den Strahlenbündel als einen Schein des ebenen Systems, so entspricht jedem Gebilde in :math:`S_1` ein Gebilde in :math:`S`, welches vom erstern die Spur ist, und jedem Gebilde in :math:`S` ein Gebilde in :math:`S_1`, welches das erstere projicirt. Ist :math:`S_1` ein gewöhnlicher Strahlenbündel und :math:`S` eine eigentliche Ebene, so entspricht der zu dieser Ebene parallelen Ebene :math:`P` des Bündels die unendlich ferne Gerade des ebenen Systems, jeder andern Ebene eine eigentliche Gerade, jedem Ebenenbüschel, dessen Axe in der Ebene :math:`P` liegt, ein Parallelstrahlenbüschel, jedem andern Ebenenbüschel ein gewöhnlicher Strahlenbüschel u. s. w. Ist :math:`S_1` ein Parallelstrahlenbündel, so entspricht jedem eigentlichen Elemente ein eigentliches Element und jedem uneigentlichen Elemente ein uneigentliches Element. Wenn endlich :math:`S` die unendlich ferne Ebene ist, so entspricht jedem Strahle des Bündels ein unendlich ferner Punkt, jeder Ebene eine unendlich ferne Gerade, jedem Strahlenbüschel ein unendlich fernes gerades Gebilde und jedem Ebenenbüschel ein unendlich ferner Strahlenbüschel.
+
+Nennt man in zwei gewöhnlichen Strahlenbündeln je zwei Strahlen, welche einerlei Richtung haben, einander entsprechend, so betrachtet man die Strahlenbündel als Scheine eines und desselben ebenen Systems, dessen Träger nämlich die unendlich ferne Ebene ist. Merkt man bei der Bewegung einer eigentlichen Geraden nur auf die Aenderung ihrer Richtung, so betrachtet man die (uneigentliche) Linie, welche ihr unendlich ferner Punkt beschreibt.
+
+**61.** Jede Gerade wird durch je zwei in ihr befindliche Punkte :math:`A, B` in zwei Strecken :math:`AB, A \cdot B` (oder :math:`AB, B \cdot A`) getheilt, von welchen jede die Ergänzung der andern heissen soll. Eine Strecke ist also entweder eine endliche oder ins Unendliche oder durch das Unendliche gehende oder im Unendlichen liegende Strecke. Eine eigentliche Gerade wird durch zwei eigentliche Punkte in eine Strecke der ersten und eine Strecke der dritten Art, durch einen eigentlichen und ihren unendlich fernen Punkt aber in zwei Strecken der zweiten Art (in zwei Halbstrahlen) getheilt. Jedes Stück einer unendlich fernen Geraden ist eine Strecke der vierten Art.
+
+Nach der perspektivischen Ansicht sind Halbstrahlen und Halbebenen nicht Elemente sondern Stücke von Gebilden, daher auch in der Folge unter einem Büschel ein Strahlen- oder Ebenenbüschel und unter einer Kegelfläche, wenn sie nicht ausdrücklich eine einfache genannt wird, eine Fläche im Strahlenbündel zu verstehen ist. Eine Cylinderfläche ist eine (uneigentliche) Kegelfläche, deren Mittelpunkt im Unendlichen liegt.
+
+**62.** Nach der perspektivischen Ansicht wird jeder Büschel durch je zwei seiner Elemente in ein Paar Nebenwinkel getheilt, so dass es fünf Arten von ebenen Winkeln und vier Arten von Flächenwinkeln giebt.
+
+Zwei Gerade, welche in einem eigentlichen Punkte sich schneiden, bilden mit einander zwei ebene Winkel der ersten Art (eigentliche ebene Winkel). Ein Parallelstrahlenbüschel wird durch zwei eigentliche Strahlen in einen ebenen Winkel der zweiten Art (Parallelstreifen) und einen ebenen Winkel der vierten Art, welcher den unendlich fernen Strahl in sich enthält, durch einen eigentlichen Strahl und den unendlich fernen Strahl aber in zwei ebene Winkel der dritten Art (Halbebenen) getheilt. Je zwei unendlich ferne Gerade sind die Schenkel von zwei ebenen Winkeln der fünften Art.
+
+Zwei Ebenen, welche in einer eigentlichen Geraden sich schneiden, bilden mit einander zwei Flächenwinkel der ersten Art (eigentliche Flächenwinkel). Ein Parallelebenenbüschel wird durch zwei eigentliche Ebenen in einen Flächenwinkel der zweiten Art (Parallelraum) und in einen Flächenwinkel der vierten Art, welcher die unendlich ferne Ebene in sich enthält, durch eine eigentliche Ebene und die unendlich ferne Ebene aber in zwei Flächenwinkel der dritten Art getheilt.
+
+Ist ein ebenes System :math:`S` ein Schnitt von einem Strahlenbündel :math:`S_1`, so entspricht jeder Strecke in :math:`S` ein ebener Winkel in :math:`S_1`, jedem Winkel in :math:`S` ein Flächenwinkel in :math:`S_1`, jedem ebenen Winkel in :math:`S_1` eine Strecke in :math:`S` und jedem Flächenwinkel in :math:`S_1` ein Winkel in :math:`S`.
+
+**63.** Hat man von zwei nicht in einerlei Ebene liegenden Geraden die eine als Axe, aus welcher und die andere als Projektionslinie, auf welche projicirt werden soll, angenommen, so versteht man unter der Projektion eines Punktes den Schnittpunkt der Projektionslinie mit der Ebene, welche aus der angenommenen Axe jenen Punkt projicirt. Die Projektion einer Strecke, welche mit der Projektionsaxe nicht in einerlei Ebene liegt, ist der Schnitt der Projektionslinie mit dem Flächenwinkel, welcher jene Strecke projicirt. Liegt eine Linie mit der Projektionsaxe in einerlei Ebene, so ist ihre Projektion nur ein Punkt. Wenn die Projektionsaxe im Unendlichen liegt und also nach einer bestimmten Stellung projicirt wird, so ist die Projektion einer jeden endlichen Strecke, deren Richtung in jener Stellung nicht enthalten ist, ebenfalls eine endliche Strecke.
+
+Ein gerades Gebilde und seine Projektion auf eine andere Gerade aus einer Axe, welche mit keiner von den beiden erstern Geraden in einerlei Ebene liegt, sind nichts anderes als Schnitte eines und desselben Ebenenbüschels mit zwei Geraden. Liegen diese in einerlei Ebene, so sind die geraden Gebilde zugleich Schnitte eines und desselben Strahlenbüschels, so dass es alsdann einerlei ist, ob man sie aus jener Axe oder aus deren Spur in jener Ebene auf einander projicirt.
+
+**64.** Unter der Projektion eines Gebildes auf eine Ebene (Projektionsebene) aus einem ausserhalb derselben gegebenen Mittelpunkte (Projektionscentrum) versteht man den Schnitt der Projektionsebene mit dem aus jenem Mittelpunkte genommenen Scheine des Gebildes. Die Projektion einer Strecke, welche mit dem Projektionscentrum nicht in einer und derselben Geraden liegt, ist also der Schnitt der Projektionsebene mit dem ebenen Winkel, welcher jene Strecke projicirt. Die Projektion eines ebenen Winkels, welcher mit dem Projektionscentrum nicht in einerlei Ebene liegt, ist der Schnitt der Projektionsebene mit dem Flächenwinkel, welcher jenen ebenen Winkel projicirt. Liegt eine gerade Linie mit dem Projektionscentrum in einer und derselben Geraden, so ist ihre Projektion nur ein Punkt. Liegt eine Fläche mit dem Projektionscentrum in einerlei Ebene, so ist ihre Projektion nur eine Linie.
+
+Ein ebenes System und seine Projektion auf eine andere Ebene aus einem ausserhalb beider Ebenen befindlichen Punkte sind nichts anderes als Schnitte eines und desselben Strahlenbündels mit zwei Ebenen. Wenn diese Ebenen zu einander parallel sind oder der Mittelpunkt des Strahlenbündels im Unendlichen liegt (also nach einer bestimmten Richtung projicirt wird) oder beides zugleich der Fall ist, so entspricht jedem eigentlichen Punkte einer jeden von den beiden Ebenen ein eigentlicher Punkt in der andern, jeder endlichen Strecke eine endliche Strecke, jedem gewöhnlichen Strahlenbüschel ein gewöhnlicher Strahlenbüschel, jedem Parallelstrahlenbüschel ein Parallelstrahlenbüschel u. s. w. Wenn aber die Ebenen in einer eigentlichen Geraden sich schneiden und das Projektionscentrum ein eigentlicher Punkt ist, so entspricht der unendlich fernen Geraden einer jeden von den beiden Ebenen eine eigentliche Gerade in der andern, daher es alsdann nur ein Paar einander entsprechende Parallelstrahlenbüschel giebt, und weder zwei einander entsprechende Strecken noch zwei einander entsprechende Winkel nothwendig von einerlei Art sind.
+
+**65.** In dem Satze, dass eine Fläche und eine Linie in einem Punkte sich schneiden, wenn die ihm zunächstliegenden Theile der Linie auf entgegengesetzten Seiten der Fläche liegen, wird vorausgesetzt, dass man unter den beiden Seiten der Fläche zwei körperliche Räume sich denken könne, welche in der Fläche, aber nicht zugleich in einer andern durch jenen Punkt gehenden Fläche zusammenstossen. Um daher zu entscheiden, ob eine Ebene :math:`E` und eine ausserhalb derselben befindliche Linie :math:`L`, welche durch einen und denselben unendlich fernen Punkt :math:`P` gehen, in diesem Punkte sich schneiden oder berühren, nehme man irgend eine Ebene :math:`F` an, welche nicht durch :math:`P` geht. Wenn nun die Linie :math:`L` im Punkte :math:`P` von einem der beiden Flächenwinkel :math:`EF, E \cdot F` in den andern übergeht, so ist :math:`P` ein Schnittpunkt, im entgegengesetzten Falle aber ein Berührungspunkt der Ebene :math:`E` und der Linie :math:`L`.
+
+Zwei zu einander parallele Halbstrahlen :math:`AP, BP` treffen die unendlich ferne Ebene in einem und demselben Punkte und zwar auf einerlei oder entgegengesetzten Seiten, je nachdem sie einstimmig- oder entgegengesetzt-parallel sind. Die gebrochene Linie :math:`APB` wird nämlich im Punkte :math:`P` von der unendlichen fernen Ebene im erstern Falle berührt, im letztern aber geschnitten. Ein Strahlenkegel wird durch das in ihm liegende Stück der unendlich fernen Ebene in zwei Halbstrahlenkegel getheilt, welche auf entgegengesetzten Seiten ihrer gemeinschaftlichen unendlich fernen Grundfläche liegen.

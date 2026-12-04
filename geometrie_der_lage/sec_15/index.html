@@ -1,0 +1,347 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>§ 15. Elements of Return (Cusps &amp; Inflections) — Geometry of Position • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/staudt/geometrie_der_lage/sec_15/" />
+  <meta name="description" content="Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212)." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="§ 15. Elements of Return (Cusps &amp; Inflections) — Geometry of Position • GEOMETOR" />
+  <meta property="og:description" content="Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212)." />
+  <meta property="og:url" content="https://geometor.github.io/staudt/geometrie_der_lage/sec_15/" />
+  <meta property="og:image" content="https://geometor.github.io/staudt/_static/social/geometrie_der_lage.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Karl Georg Christian von Staudt — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="§ 15. Elements of Return (Cusps &amp; Inflections) — Geometry of Position • GEOMETOR" />
+  <meta name="twitter:description" content="Singular points, cusps, stationary tangents, inflection points, and von Staudt’s combinatorial sign-triple calculus for space curves (Articles 197–212)." />
+  <meta name="twitter:image" content="https://geometor.github.io/staudt/_static/social/geometrie_der_lage.png" />
+  <meta name="twitter:image:alt" content="Karl Georg Christian von Staudt — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="1847 p. 110–118">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR staudt"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">staudt</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Geometry of Position</a>
+        </li>
+        <li>
+          <a href="../../beitraege_1857/index.html"  >Contributions to the Geometry of Position</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="geometrie_der_lage/sec_15/index" data-folio="1847 p. 110–118" data-canonical-id="§ 15" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Geometry of Position</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">§ 15</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_14/index.html" title="§ 14. On Solids &amp; Related Forms">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">English</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="de.html">German</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16. Involutions"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="elements-of-return-cusps-inflections">
+        <span id="id2"></span><span id="id1"></span><span id="geometrie-sec-15"></span><span id="geometrie-sec-15-en"></span><span id="geometrie-der-lage-sec-15-en"></span><h1>§ 15. Elements of Return (Cusps &amp; Inflections)<a class="headerlink" href="#elements-of-return-cusps-inflections" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Karl Georg Christian von Staudt — <em>Geometrie der Lage</em> (Nürnberg, 1847), § 15 (pp. 110–118)</p>
+        <p><strong>197.</strong> Suppose that a point <span class="math notranslate nohighlight">\(P\)</span> moves along a straight line <span class="math notranslate nohighlight">\(P\)</span>, or that the straight line <span class="math notranslate nohighlight">\(P\)</span> turns in the plane <span class="math notranslate nohighlight">\(P\)</span> about the point <span class="math notranslate nohighlight">\(P\)</span>, or that the plane <span class="math notranslate nohighlight">\(P\)</span> turns about the straight line <span class="math notranslate nohighlight">\(P\)</span>, or that in this manner two of the three elements <span class="math notranslate nohighlight">\(P\)</span>, or all three simultaneously, are in motion. Now if the point <span class="math notranslate nohighlight">\(P\)</span> has moved and at the position <span class="math notranslate nohighlight">\(B\)</span> has reversed the sense of its motion along the straight line <span class="math notranslate nohighlight">\(P\)</span>, then the point <span class="math notranslate nohighlight">\(B\)</span> shall be called a <em>point of return</em> (<em>Rückkehrpunkt</em>) of the line described by the point <span class="math notranslate nohighlight">\(P\)</span>, or also, when this line is curved (the straight line <span class="math notranslate nohighlight">\(P\)</span> having turned about the point <span class="math notranslate nohighlight">\(P\)</span> at the same time), a <em>cusp</em> (<em>Spitze</em>) thereof. If the straight line <span class="math notranslate nohighlight">\(P\)</span> has turned and at the position <span class="math notranslate nohighlight">\(B\)</span> has reversed the sense of its rotation, then the straight line <span class="math notranslate nohighlight">\(B\)</span> is a <em>ray of return</em> (<em>Rückkehrstrahl</em>) of the ruled surface described by the straight line <span class="math notranslate nohighlight">\(P\)</span>. If, finally, the plane <span class="math notranslate nohighlight">\(P\)</span> has turned and at the position <span class="math notranslate nohighlight">\(B\)</span> has reversed the sense of its rotation, then the plane <span class="math notranslate nohighlight">\(B\)</span> is a <em>plane of return</em> (<em>Rückkehrebene</em>) of the pencil of planes described by the plane <span class="math notranslate nohighlight">\(P\)</span>. The center of a ray of return in a pencil of rays osculating a plane curve is also called a <em>point of inflection</em> (<em>Wendepunkt</em>) of this curve.</p>
+        <p><strong>198.</strong> If we denote by <span class="math notranslate nohighlight">\(-\)</span> the case in which an element <span class="math notranslate nohighlight">\(B\)</span> is not an element of return, and by <span class="math notranslate nohighlight">\(+\)</span> the case in which it is an element of return, then with respect to every point <span class="math notranslate nohighlight">\(B\)</span> of a plane curve <span class="math notranslate nohighlight">\(s\)</span> and the corresponding ray <span class="math notranslate nohighlight">\(B\)</span> of the pencil of rays <span class="math notranslate nohighlight">\(s\)</span> osculating it, one of the four cases</p>
+        <div class="math notranslate nohighlight">
+        \[-\;-, \quad -\;+, \quad +\;-, \quad +\;+\]</div>
+        <p>must occur. The point <span class="math notranslate nohighlight">\(B\)</span> is in the first case an ordinary point of the curve, in the second an ordinary point of inflection, in the third an ordinary cusp, and in the fourth—in which both the point <span class="math notranslate nohighlight">\(B\)</span> is a point of return of the curve <span class="math notranslate nohighlight">\(s\)</span> and the ray <span class="math notranslate nohighlight">\(B\)</span> is a ray of return of the pencil <span class="math notranslate nohighlight">\(s\)</span>—a cusp and a point of inflection simultaneously. In the <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{first}\\\text{third}\end{smallmatrix}\right\}\)</span> case the curve <span class="math notranslate nohighlight">\(s\)</span> is <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{touched}\\\text{cut}\end{smallmatrix}\right\}\)</span> at the point <span class="math notranslate nohighlight">\(B\)</span> by the straight line <span class="math notranslate nohighlight">\(B\)</span>, but <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{cut}\\\text{touched}\end{smallmatrix}\right\}\)</span> at it by every other straight line passing through the point <span class="math notranslate nohighlight">\(B\)</span>. In the <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{second}\\\text{fourth}\end{smallmatrix}\right\}\)</span> case the curve is <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{cut}\\\text{touched}\end{smallmatrix}\right\}\)</span> at this point by every straight line passing through the point <span class="math notranslate nohighlight">\(B\)</span>. In the first case the curve is called <em>convex</em> (<em>erhaben</em>) at the point <span class="math notranslate nohighlight">\(B\)</span> on the side on which it is touched by the straight line <span class="math notranslate nohighlight">\(B\)</span>, and <em>concave</em> (<em>hohl</em>) on the opposite side.</p>
+        <p>If to the curve <span class="math notranslate nohighlight">\(s\)</span> in one of two reciprocal plane systems there corresponds the pencil of rays <span class="math notranslate nohighlight">\(s_1\)</span> in the other, and hence to the pencil of rays <span class="math notranslate nohighlight">\(s\)</span> there corresponds the curve <span class="math notranslate nohighlight">\(s_1\)</span>, and if with respect to the point <span class="math notranslate nohighlight">\(B\)</span> and the ray <span class="math notranslate nohighlight">\(B\)</span> the case <span class="math notranslate nohighlight">\(xy\)</span> occurs, then with respect to the point <span class="math notranslate nohighlight">\(B_1\)</span> of the curve <span class="math notranslate nohighlight">\(s_1\)</span> corresponding to this straight line and the associated ray of the pencil <span class="math notranslate nohighlight">\(s_1\)</span> the case <span class="math notranslate nohighlight">\(yx\)</span> occurs; therefore the number of points of inflection in each of the two curves is equal to the number of points of return in the other. In collinear systems there is never any difference in this respect between two corresponding cases.</p>
+        <p>If <span class="math notranslate nohighlight">\(xy\)</span> denotes a combination of the signs <span class="math notranslate nohighlight">\(-, +\)</span>, then by <span class="math notranslate nohighlight">\(\overline{xy}\)</span> shall be understood the sign <span class="math notranslate nohighlight">\(-\)</span> or <span class="math notranslate nohighlight">\(+\)</span>, according as the number of <span class="math notranslate nohighlight">\(-\)</span> signs contained in the combination is an odd or an even number.</p>
+        <p><strong>199.</strong> If a curved line in a plane forms a corner, then at the corner point it is either touched or cut by the straight lines that osculate it there, or touched by the one and cut by the other. In the latter case the corner point is at the same time a point of inflection.</p>
+        <p>If, of two consecutive arcs <span class="math notranslate nohighlight">\(AB, BC\)</span>, the one is concave on one side of the line and the other on the opposite side, then the point <span class="math notranslate nohighlight">\(B\)</span> must be a point of inflection of the line.</p>
+        <p><strong>200.</strong> If in a plane one <span class="math notranslate nohighlight">\(P\)</span> of two intersecting straight lines, turning about a point <span class="math notranslate nohighlight">\(P\)</span> situated outside the other straight line <span class="math notranslate nohighlight">\(Q\)</span>, describes a pencil of rays, then the point of intersection <span class="math notranslate nohighlight">\(Q\)</span> of the two straight lines describes a line. Every point of return of this line lies on a ray of return of that pencil. It is presupposed here that the point <span class="math notranslate nohighlight">\(P\)</span> either is fixed or moves only along the straight line <span class="math notranslate nohighlight">\(P\)</span> turning about it, and that the straight line <span class="math notranslate nohighlight">\(Q\)</span> either does not turn at all or turns only about the point <span class="math notranslate nohighlight">\(Q\)</span> moving along it.</p>
+        <p><strong>201.</strong> Let <span class="math notranslate nohighlight">\(xy\)</span> again denote the case that occurs with respect to a point <span class="math notranslate nohighlight">\(B\)</span> of a plane curve <span class="math notranslate nohighlight">\(s\)</span> and the associated ray <span class="math notranslate nohighlight">\(B\)</span> of the pencil of rays <span class="math notranslate nohighlight">\(s\)</span> osculating it.</p>
+        <table class="duality-columns docutils align-default">
+        <colgroup>
+        <col style="width: 50.0%" />
+        <col style="width: 50.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p>If a point describes the curve <span class="math notranslate nohighlight">\(s\)</span>, then the straight line joining it to a fixed point <span class="math notranslate nohighlight">\(S\)</span> describes a pencil of rays which is a projection of the curve. With respect to that ray of this pencil which projects the point <span class="math notranslate nohighlight">\(B\)</span>, the case <span class="math notranslate nohighlight">\(x\)</span>, or <span class="math notranslate nohighlight">\(\overline{xy}\)</span>, or <span class="math notranslate nohighlight">\(y\)</span> occurs, according as the point <span class="math notranslate nohighlight">\(S\)</span> lies outside the straight line <span class="math notranslate nohighlight">\(B\)</span>, or is a point of this straight line distinct from the point <span class="math notranslate nohighlight">\(B\)</span>, or is the point <span class="math notranslate nohighlight">\(B\)</span> itself.</p></td>
+        <td><p>If a ray describes the pencil <span class="math notranslate nohighlight">\(s\)</span>, then its trace in any fixed straight line <span class="math notranslate nohighlight">\(S_1\)</span> describes a line which is a section of the pencil of rays. With respect to that point of this line which is the trace of the ray <span class="math notranslate nohighlight">\(B\)</span>, the case <span class="math notranslate nohighlight">\(y\)</span>, or <span class="math notranslate nohighlight">\(\overline{xy}\)</span>, or <span class="math notranslate nohighlight">\(x\)</span> occurs, according as the straight line <span class="math notranslate nohighlight">\(S_1\)</span> intersects the straight line <span class="math notranslate nohighlight">\(B\)</span> at a point distinct from the point <span class="math notranslate nohighlight">\(B\)</span>, or at the point <span class="math notranslate nohighlight">\(B\)</span>, or is the straight line <span class="math notranslate nohighlight">\(B\)</span> itself.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>202.</strong> Every closed form contained in a one-dimensional fundamental form has an even number of elements of return. If, for instance, a point has moved along a fixed straight line starting from <span class="math notranslate nohighlight">\(A\)</span> and has reversed the sense of its motion <span class="math notranslate nohighlight">\(n\)</span> times, then at the end it has moved in the initial sense when <span class="math notranslate nohighlight">\(n\)</span> is an even number, and in the opposite sense in the contrary case. Now if the line described by the point is closed, then the point <span class="math notranslate nohighlight">\(A\)</span>, as a point lying in it, is in the former of the two cases not a point of return, whereas in the latter case it is a point of return; and consequently in every case the total number of points of return is an even number.</p>
+        <p><strong>203.</strong> A closed plane curve <span class="math notranslate nohighlight">\(s\)</span>, which is therefore osculated by a closed pencil of rays <span class="math notranslate nohighlight">\(s\)</span>, has an even or an odd number of</p>
+        <table class="duality-columns docutils align-default">
+        <colgroup>
+        <col style="width: 50.0%" />
+        <col style="width: 50.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p>points of inflection, according as it is of even or odd order.</p></td>
+        <td><p>points of return, according as the pencil of rays <span class="math notranslate nohighlight">\(s\)</span> is of even or odd order.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>For if the curve has <span class="math notranslate nohighlight">\(m\)</span> points of inflection and is cut in <span class="math notranslate nohighlight">\(n\)</span> points by a straight line <span class="math notranslate nohighlight">\(u\)</span> that neither passes through any of these points nor belongs to the pencil of rays <span class="math notranslate nohighlight">\(s\)</span>, then (201) the section of this pencil by the straight line <span class="math notranslate nohighlight">\(u\)</span> contains <span class="math notranslate nohighlight">\(m + n\)</span> points of return, from which one may conclude (202) that the numbers <span class="math notranslate nohighlight">\(m, n\)</span> are either both even or both odd.</p>
+        <p><strong>204.</strong> If with respect to a point <span class="math notranslate nohighlight">\(B\)</span> of a plane curve and the associated ray <span class="math notranslate nohighlight">\(B\)</span> of the pencil of rays osculating it the case <span class="math notranslate nohighlight">\(xy\)</span> occurs, and <span class="math notranslate nohighlight">\(\overline{xy}\)</span> is denoted by <span class="math notranslate nohighlight">\(y_1\)</span> (set <span class="math notranslate nohighlight">\(= y_1\)</span>), then from the combination <span class="math notranslate nohighlight">\(xy_1\)</span>—in which the sign <span class="math notranslate nohighlight">\(-\)</span> signifies cutting and the sign <span class="math notranslate nohighlight">\(+\)</span> signifies touching—one can immediately recognize whether the curve is cut or touched at the point <span class="math notranslate nohighlight">\(B\)</span> by a straight line passing through this point. The first sign in the combination refers to a straight line distinct from <span class="math notranslate nohighlight">\(B\)</span>, and the second to the line <span class="math notranslate nohighlight">\(B\)</span> itself. Conversely, if one wishes to derive the combination <span class="math notranslate nohighlight">\(xy\)</span> from the combination <span class="math notranslate nohighlight">\(xy_1\)</span>, one need only observe that <span class="math notranslate nohighlight">\(y = \overline{xy_1}\)</span>. Let, for example, <span class="math notranslate nohighlight">\(xy_1 = -\;-\)</span>, so that the curve is cut at the point <span class="math notranslate nohighlight">\(B\)</span> by every straight line passing through <span class="math notranslate nohighlight">\(B\)</span>; then <span class="math notranslate nohighlight">\(xy = -\;+\)</span>, and consequently the point <span class="math notranslate nohighlight">\(B\)</span> is an ordinary point of inflection. The propositions contained in 198 are thereby brought under a single simple law.</p>
+        <p><strong>205.</strong> With respect to a point <span class="math notranslate nohighlight">\(B\)</span> of a twisted curve <span class="math notranslate nohighlight">\(s\)</span>, the associated ray <span class="math notranslate nohighlight">\(B\)</span> of the ruled surface osculating it, and the associated plane of the pencil of planes osculating both forms, one of the eight cases</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}-\;-\;-, \quad -\;-\;+, \quad -\;+\;-, \quad -\;+\;+ \\
+        +\;-\;-, \quad +\;-\;+, \quad +\;+\;-, \quad +\;+\;+\end{split}\]</div>
+        <p>must occur. In the first case the point <span class="math notranslate nohighlight">\(B\)</span> is called an ordinary point of the curve.</p>
+        <p>If the case that occurs is denoted by <span class="math notranslate nohighlight">\(xyz\)</span>, and to the pencil of planes <span class="math notranslate nohighlight">\(s\)</span> in one of two reciprocal systems there corresponds the curve <span class="math notranslate nohighlight">\(s_1\)</span> in the other, then with respect to the point <span class="math notranslate nohighlight">\(B_1\)</span> of the curve <span class="math notranslate nohighlight">\(s_1\)</span> corresponding to the plane <span class="math notranslate nohighlight">\(B\)</span>, the associated ray of the ruled surface osculating it, and the associated plane of the pencil of planes osculating both forms, the case <span class="math notranslate nohighlight">\(zyx\)</span> occurs.</p>
+        <p><strong>206.</strong> If with respect to the ray <span class="math notranslate nohighlight">\(B\)</span> of a developable ruled surface and the plane <span class="math notranslate nohighlight">\(B\)</span> of the pencil of planes osculating it the case <span class="math notranslate nohighlight">\(yz\)</span> occurs, and <span class="math notranslate nohighlight">\(\overline{yz} = z^1\)</span> is set, then from the combination <span class="math notranslate nohighlight">\(yz^1\)</span>—in which the sign <span class="math notranslate nohighlight">\(-\)</span> signifies cutting and the sign <span class="math notranslate nohighlight">\(+\)</span> signifies touching—one recognizes whether the surface is cut or touched along the straight line <span class="math notranslate nohighlight">\(B\)</span> by a plane passing through this straight line. The second sign in the combination refers to the plane <span class="math notranslate nohighlight">\(B\)</span>, and the first to any other plane passing through the straight line <span class="math notranslate nohighlight">\(B\)</span>.</p>
+        <p>It is altogether indifferent here whether a ray describing the surface turns about a fixed point or about a point moving along it. In the former case, in which the surface is a conical surface, the proposition corresponds to that contained in 204.</p>
+        <p><strong>207.</strong> If with respect to the point <span class="math notranslate nohighlight">\(B\)</span> of a twisted curve <span class="math notranslate nohighlight">\(s\)</span>, the ray <span class="math notranslate nohighlight">\(B\)</span> of the ruled surface <span class="math notranslate nohighlight">\(s\)</span> osculating it, and the plane <span class="math notranslate nohighlight">\(B\)</span> of the pencil of planes <span class="math notranslate nohighlight">\(s\)</span> osculating both forms the case <span class="math notranslate nohighlight">\(xyz\)</span> occurs, and <span class="math notranslate nohighlight">\(\overline{xy} = y_1\)</span>, <span class="math notranslate nohighlight">\(\overline{xyz}\)</span> (or <span class="math notranslate nohighlight">\(\overline{y_1z}) = z_1\)</span>, then from the combination <span class="math notranslate nohighlight">\(xy_1z_1\)</span>—in which the sign <span class="math notranslate nohighlight">\(-\)</span> signifies cutting and the sign <span class="math notranslate nohighlight">\(+\)</span> signifies touching—one recognizes whether the curve is cut or touched at the point <span class="math notranslate nohighlight">\(B\)</span> by a plane passing through this point. The last sign in the combination refers to the plane <span class="math notranslate nohighlight">\(B\)</span>, the middle sign to another plane <span class="math notranslate nohighlight">\(b\)</span> passing through the straight line <span class="math notranslate nohighlight">\(B\)</span>, and the first sign to a plane <span class="math notranslate nohighlight">\(a\)</span> that intersects the straight line <span class="math notranslate nohighlight">\(B\)</span> at the point <span class="math notranslate nohighlight">\(B\)</span>. If, for example, <span class="math notranslate nohighlight">\(xyz = -\;-\;-\)</span> and consequently <span class="math notranslate nohighlight">\(xy_1z_1 = -\;+\;-\)</span>, then the curve is cut at the point <span class="math notranslate nohighlight">\(B\)</span> by the planes <span class="math notranslate nohighlight">\(a, B\)</span>, but touched by the plane <span class="math notranslate nohighlight">\(b\)</span>. If <span class="math notranslate nohighlight">\(xyz = -\;+\;+\)</span> and consequently <span class="math notranslate nohighlight">\(xy_1z_1 = -\;-\;-\)</span>, then the curve is cut at the point <span class="math notranslate nohighlight">\(B\)</span> by every plane passing through the point <span class="math notranslate nohighlight">\(B\)</span>.</p>
+        <p>If one wishes to derive the combination <span class="math notranslate nohighlight">\(xyz\)</span> from the combination <span class="math notranslate nohighlight">\(xy_1z_1\)</span>, one need only observe that <span class="math notranslate nohighlight">\(y = \overline{xy_1}\)</span> and <span class="math notranslate nohighlight">\(z = \overline{y_1z_1}\)</span>. If, for example, the curve is touched at the point <span class="math notranslate nohighlight">\(B\)</span> by the plane <span class="math notranslate nohighlight">\(B\)</span>, but cut by every other plane passing through it, so that <span class="math notranslate nohighlight">\(xy_1z_1 = -\;-\;+\)</span>, then <span class="math notranslate nohighlight">\(xyz = -\;+\;-\)</span>.</p>
+        <p><strong>208.</strong> Let <span class="math notranslate nohighlight">\(xyz\)</span> again denote the case that occurs with respect to a point <span class="math notranslate nohighlight">\(B\)</span> of a twisted curve <span class="math notranslate nohighlight">\(s\)</span>, the ray <span class="math notranslate nohighlight">\(B\)</span> of the ruled surface osculating it, and the plane <span class="math notranslate nohighlight">\(B\)</span> of the pencil of planes osculating both forms.</p>
+        <table class="duality-columns docutils align-default">
+        <colgroup>
+        <col style="width: 50.0%" />
+        <col style="width: 50.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p>If a point <span class="math notranslate nohighlight">\(P\)</span> describes the curve <span class="math notranslate nohighlight">\(s\)</span>, then the plane <span class="math notranslate nohighlight">\(hP\)</span> joining the point to a fixed straight line describes the pencil of planes that projects the curve from the axis <span class="math notranslate nohighlight">\(h\)</span>.</p></td>
+        <td><p>If a plane <span class="math notranslate nohighlight">\(P\)</span> describes the pencil of planes <span class="math notranslate nohighlight">\(s\)</span>, then its trace <span class="math notranslate nohighlight">\(hP\)</span> on a fixed straight line <span class="math notranslate nohighlight">\(h\)</span> describes the line in which the pencil of planes is cut by the straight line <span class="math notranslate nohighlight">\(h\)</span>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p>With respect to the plane <span class="math notranslate nohighlight">\(hB\)</span> of this pencil—namely, the plane projecting the point <span class="math notranslate nohighlight">\(B\)</span> of the curve—the case <span class="math notranslate nohighlight">\(x\)</span>, or <span class="math notranslate nohighlight">\(\overline{xy}\)</span>, or <span class="math notranslate nohighlight">\(y\)</span>, or <span class="math notranslate nohighlight">\(z\)</span>, or <span class="math notranslate nohighlight">\(\overline{yz}\)</span>, or <span class="math notranslate nohighlight">\(\overline{xyz}\)</span> occurs, according as the straight line <span class="math notranslate nohighlight">\(h\)</span> intersects the plane <span class="math notranslate nohighlight">\(B\)</span> at a point situated outside the straight line <span class="math notranslate nohighlight">\(B\)</span>, or at a point of the straight line <span class="math notranslate nohighlight">\(B\)</span> distinct from the point <span class="math notranslate nohighlight">\(B\)</span>, or at the point <span class="math notranslate nohighlight">\(B\)</span>, or is the straight line <span class="math notranslate nohighlight">\(B\)</span>, or is another straight line of the plane <span class="math notranslate nohighlight">\(B\)</span> passing through the point <span class="math notranslate nohighlight">\(B\)</span>, or is a straight line of the plane <span class="math notranslate nohighlight">\(B\)</span> not passing through the point <span class="math notranslate nohighlight">\(B\)</span>. In the last three cases the plane <span class="math notranslate nohighlight">\(hB\)</span> coincides with the plane <span class="math notranslate nohighlight">\(B\)</span>.</p></td>
+        <td><p>With respect to the point <span class="math notranslate nohighlight">\(hB\)</span> of this line—namely, the point of intersection of the straight line <span class="math notranslate nohighlight">\(h\)</span> with the plane <span class="math notranslate nohighlight">\(B\)</span>—the case <span class="math notranslate nohighlight">\(z\)</span>, or <span class="math notranslate nohighlight">\(\overline{yz}\)</span>, or <span class="math notranslate nohighlight">\(y\)</span>, or <span class="math notranslate nohighlight">\(x\)</span>, or <span class="math notranslate nohighlight">\(\overline{xy}\)</span>, or <span class="math notranslate nohighlight">\(\overline{xyz}\)</span> occurs, according as the straight line <span class="math notranslate nohighlight">\(h\)</span> intersects the plane <span class="math notranslate nohighlight">\(B\)</span> at a point situated outside the straight line <span class="math notranslate nohighlight">\(B\)</span>, or at a point of the straight line <span class="math notranslate nohighlight">\(B\)</span> distinct from the point <span class="math notranslate nohighlight">\(B\)</span>, or lies in the plane <span class="math notranslate nohighlight">\(B\)</span> without passing through the point <span class="math notranslate nohighlight">\(B\)</span>, or is the straight line <span class="math notranslate nohighlight">\(B\)</span>, or is another straight line of the plane <span class="math notranslate nohighlight">\(B\)</span> passing through the point <span class="math notranslate nohighlight">\(B\)</span>, or is a straight line passing through the point <span class="math notranslate nohighlight">\(B\)</span> but situated outside the plane <span class="math notranslate nohighlight">\(B\)</span>. In the last three cases the point <span class="math notranslate nohighlight">\(hB\)</span> coincides with the point <span class="math notranslate nohighlight">\(B\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>If, for example, <span class="math notranslate nohighlight">\(h\)</span> is the straight line <span class="math notranslate nohighlight">\(B\)</span>, and the point <span class="math notranslate nohighlight">\(P\)</span> upon passing through the point <span class="math notranslate nohighlight">\(B\)</span> passes from one side of the plane <span class="math notranslate nohighlight">\(B\)</span> to the other side of this plane and in the plane <span class="math notranslate nohighlight">\(hP\)</span> from one side of the straight line <span class="math notranslate nohighlight">\(h\)</span> to the other side of this straight line—or also if neither the one nor the other is the case—then the plane <span class="math notranslate nohighlight">\(B\)</span> must be a plane of return of the pencil <span class="math notranslate nohighlight">\(h\)</span>.</p>
+        <p><strong>209.</strong> Assuming that <span class="math notranslate nohighlight">\(s, B, xyz\)</span> have the preceding meaning, then</p>
+        <table class="duality-columns docutils align-default">
+        <colgroup>
+        <col style="width: 50.0%" />
+        <col style="width: 50.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p>the curve <span class="math notranslate nohighlight">\(s\)</span> and the ruled surface <span class="math notranslate nohighlight">\(s\)</span> are projected from every point <span class="math notranslate nohighlight">\(M\)</span> by a conical surface <span class="math notranslate nohighlight">\(S\)</span> and the pencil of planes <span class="math notranslate nohighlight">\(S\)</span> osculating it. With respect to the ray <span class="math notranslate nohighlight">\(MB\)</span> of the conical surface—namely, the ray projecting the point <span class="math notranslate nohighlight">\(B\)</span>—and its associated plane <span class="math notranslate nohighlight">\(MB\)</span> of the pencil of planes <span class="math notranslate nohighlight">\(S\)</span>, the case <span class="math notranslate nohighlight">\(yz\)</span>, or <span class="math notranslate nohighlight">\(\overline{xy}z\)</span>, or <span class="math notranslate nohighlight">\(x\overline{yz}\)</span>, or <span class="math notranslate nohighlight">\(xy\)</span> occurs, according as the point <span class="math notranslate nohighlight">\(M\)</span> is the point <span class="math notranslate nohighlight">\(B\)</span>, or another point of the straight line <span class="math notranslate nohighlight">\(B\)</span>, or a point of the plane <span class="math notranslate nohighlight">\(B\)</span> situated outside this straight line, or lies outside this plane. In the first three cases the plane <span class="math notranslate nohighlight">\(MB\)</span> coincides with the plane <span class="math notranslate nohighlight">\(B\)</span>, and in the first two the straight line <span class="math notranslate nohighlight">\(MB\)</span> also coincides with the straight line <span class="math notranslate nohighlight">\(B\)</span>.</p></td>
+        <td><p>the ruled surface <span class="math notranslate nohighlight">\(s\)</span> and the pencil of planes <span class="math notranslate nohighlight">\(s\)</span> are cut by every plane <span class="math notranslate nohighlight">\(N\)</span> in a curve <span class="math notranslate nohighlight">\(K\)</span> and the pencil of rays <span class="math notranslate nohighlight">\(K\)</span> osculating it. With respect to the point <span class="math notranslate nohighlight">\(NB\)</span> of the curve <span class="math notranslate nohighlight">\(K\)</span>—namely, the point in which the plane <span class="math notranslate nohighlight">\(N\)</span> is intersected by the straight line <span class="math notranslate nohighlight">\(B\)</span>—and its associated ray of the pencil <span class="math notranslate nohighlight">\(K\)</span>, the case <span class="math notranslate nohighlight">\(xy\)</span>, or <span class="math notranslate nohighlight">\(x\overline{yz}\)</span>, or <span class="math notranslate nohighlight">\(\overline{xy}z\)</span>, or <span class="math notranslate nohighlight">\(yz\)</span> occurs, according as the plane <span class="math notranslate nohighlight">\(N\)</span> is the plane <span class="math notranslate nohighlight">\(B\)</span>, or another plane passing through the straight line <span class="math notranslate nohighlight">\(B\)</span>, or intersects this straight line at the point <span class="math notranslate nohighlight">\(B\)</span>, or intersects it at another point. In the first three cases the point <span class="math notranslate nohighlight">\(NB\)</span> coincides with the point <span class="math notranslate nohighlight">\(B\)</span>, and in the first two the straight line <span class="math notranslate nohighlight">\(NB\)</span> also coincides with the straight line <span class="math notranslate nohighlight">\(B\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <table class="duality-columns docutils align-default">
+        <colgroup>
+        <col style="width: 50.0%" />
+        <col style="width: 50.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p><strong>210.</strong> A curve of <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{even}\\\text{odd}\end{smallmatrix}\right\}\)</span> order is projected from every point lying on it that is not a point of return of the curve by an angular surface of <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{odd}\\\text{even}\end{smallmatrix}\right\}\)</span> order, and from every point of return by an angular surface of <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{even}\\\text{odd}\end{smallmatrix}\right\}\)</span> order.</p></td>
+        <td><p>A pencil of planes of <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{even}\\\text{odd}\end{smallmatrix}\right\}\)</span> order osculating a ruled surface is cut by every plane belonging to it that is not a plane of return of the pencil in a pencil of rays of <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{odd}\\\text{even}\end{smallmatrix}\right\}\)</span> order, and by every plane of return in a pencil of rays of <span class="math notranslate nohighlight">\(\left\{\begin{smallmatrix}\text{even}\\\text{odd}\end{smallmatrix}\right\}\)</span> order.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>For if a plane passing through the point <span class="math notranslate nohighlight">\(S\)</span> of the curve, but not through the straight line osculating the curve at this point, cuts the curve in <span class="math notranslate nohighlight">\(n\)</span> points, then it cuts the surface projecting the curve from the point <span class="math notranslate nohighlight">\(S\)</span> in <span class="math notranslate nohighlight">\(n\)</span> or <span class="math notranslate nohighlight">\(n - 1\)</span> rays, according as the point <span class="math notranslate nohighlight">\(S\)</span> is a point of return or not a point of return of the curve.</p>
+        <p><strong>211.</strong> The number <span class="math notranslate nohighlight">\(m\)</span> of points of return of a closed twisted curve <span class="math notranslate nohighlight">\(s\)</span> is an even or an odd number, according as the ruled surface <span class="math notranslate nohighlight">\(s\)</span> osculating the curve is of even or odd order. The same holds for the number <span class="math notranslate nohighlight">\(n\)</span> of planes of return of the pencil of planes <span class="math notranslate nohighlight">\(s\)</span> osculating the ruled surface <span class="math notranslate nohighlight">\(s\)</span>.</p>
+        <p>For by 209 the ruled surface <span class="math notranslate nohighlight">\(s\)</span> is cut by every plane passing through no ray of it in a curve having <span class="math notranslate nohighlight">\(n\)</span> points of inflection, from which (203) the latter proposition follows. Thereby, however, the former (reciprocal) proposition is also proved. 167.</p>
+        <p><strong>212.</strong> The number <span class="math notranslate nohighlight">\(r\)</span> of rays of return of a closed ruled surface <span class="math notranslate nohighlight">\(s\)</span> osculating a twisted curve is an even number if the curve <span class="math notranslate nohighlight">\(s\)</span> and the pencil of planes osculating it are either both of even or both of odd order. If, however, one of these two forms is of even order and the other of odd order, then <span class="math notranslate nohighlight">\(r\)</span> is an odd number.</p>
+        <p>If the curve <span class="math notranslate nohighlight">\(s\)</span> is cut in <span class="math notranslate nohighlight">\(n\)</span> points by a plane passing neither through an extraordinary point of the curve nor through a ray of the ruled surface <span class="math notranslate nohighlight">\(s\)</span>, then (209) the curve <span class="math notranslate nohighlight">\(K\)</span> in which the ruled surface <span class="math notranslate nohighlight">\(s\)</span> is cut by that plane has <span class="math notranslate nohighlight">\(n + r\)</span> points of return, from which one may conclude (203) that the pencil of rays osculating the curve <span class="math notranslate nohighlight">\(K\)</span>, and hence also (165) the pencil of planes <span class="math notranslate nohighlight">\(s\)</span>, is of even or odd order according as <span class="math notranslate nohighlight">\(n + r\)</span> is an even or an odd number.</p>
+        <div class="toctree-wrapper compound">
+        </div>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../sec_14/index.html" title="§ 14. On Solids &amp; Related Forms">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Geometry of Position</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../sec_16/index.html" title="§ 16. Involutions"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0125.png" target="_blank" rel="noopener" title="View Folio 0125 PNG" data-folio="0125">0125</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0126.png" target="_blank" rel="noopener" title="View Folio 0126 PNG" data-folio="0126">0126</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0127.png" target="_blank" rel="noopener" title="View Folio 0127 PNG" data-folio="0127">0127</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0128.png" target="_blank" rel="noopener" title="View Folio 0128 PNG" data-folio="0128">0128</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0129.png" target="_blank" rel="noopener" title="View Folio 0129 PNG" data-folio="0129">0129</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0130.png" target="_blank" rel="noopener" title="View Folio 0130 PNG" data-folio="0130">0130</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0131.png" target="_blank" rel="noopener" title="View Folio 0131 PNG" data-folio="0131">0131</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0132.png" target="_blank" rel="noopener" title="View Folio 0132 PNG" data-folio="0132">0132</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0133.png" target="_blank" rel="noopener" title="View Folio 0133 PNG" data-folio="0133">0133</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Geometry of Position</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.106-initial-codex/index.html">Initial Bilingual Book Codices & Straightedge-Only Symbolic Engine (v0.1.0)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
+        <li><a href="../../types/person.html">person</a></li>
+        <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/section.html">section</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/staudt" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/staudt/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1847–1857 Public Domain; 2026 GEOMETOR Critical Apparatus & Symbolic Library.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

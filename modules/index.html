@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -100,7 +100,7 @@
           <div class="book-nav-center">
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="api/geometor/staudt/cli/index.html" title="geometor.staudt.cli"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="api/geometor/staudt/assemble/index.html" title="geometor.staudt.assemble"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
@@ -116,6 +116,7 @@
         <h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
         <div class="toctree-wrapper compound">
         <ul>
+        <li class="toctree-l1"><a class="reference internal" href="api/geometor/staudt/assemble/index.html">geometor.staudt.assemble</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/staudt/cli/index.html">geometor.staudt.cli</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/staudt/concordance/index.html">geometor.staudt.concordance</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/staudt/pasch/index.html">geometor.staudt.pasch</a></li>
@@ -156,67 +157,70 @@
         <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.get_repo_root" title="geometor.staudt.get_repo_root"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_repo_root</span></code></a>() → pathlib.Path</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.assemble_edition" title="geometor.staudt.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Assemble <code class="docutils literal notranslate"><span class="pre">docsrc/geometrie_der_lage/</span></code> deterministically from <code class="docutils literal notranslate"><span class="pre">resources/geometrie_der_lage/</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.get_repo_root" title="geometor.staudt.get_repo_root"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_repo_root</span></code></a>() → pathlib.Path</p></td>
         <td><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/staudt</span></code> repository.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.load_concordance" title="geometor.staudt.load_concordance"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_concordance</span></code></a>([repo_root]) → list[ConcordanceEntry]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.load_concordance" title="geometor.staudt.load_concordance"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_concordance</span></code></a>([repo_root]) → list[ConcordanceEntry]</p></td>
         <td><p>Load structured cross-repository concordance entries from <code class="docutils literal notranslate"><span class="pre">resources/staudt/concordance.json</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.load_sources_manifest" title="geometor.staudt.load_sources_manifest"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_sources_manifest</span></code></a>([repo_root]) → list[SourceWitness]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.load_sources_manifest" title="geometor.staudt.load_sources_manifest"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_sources_manifest</span></code></a>([repo_root]) → list[SourceWitness]</p></td>
         <td><p>Load archival primary source metadata from <code class="docutils literal notranslate"><span class="pre">resources/staudt/sources_manifest.json</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.verify_source_witnesses" title="geometor.staudt.verify_source_witnesses"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_source_witnesses</span></code></a>([repo_root]) → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.verify_source_witnesses" title="geometor.staudt.verify_source_witnesses"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_source_witnesses</span></code></a>([repo_root]) → dict[str, Any]</p></td>
         <td><p>Verify existence, byte size, and SHA-256 digest of every primary source witness.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.demonstrate_euclid_i16_pasch_gap" title="geometor.staudt.demonstrate_euclid_i16_pasch_gap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_euclid_i16_pasch_gap</span></code></a>() → tuple[geometor.model.Model, dict[str, Any]]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.demonstrate_euclid_i16_pasch_gap" title="geometor.staudt.demonstrate_euclid_i16_pasch_gap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_euclid_i16_pasch_gap</span></code></a>() → tuple[geometor.model.Model, dict[str, Any]]</p></td>
         <td><p>Construct Euclid <code class="docutils literal notranslate"><span class="pre">I.16</span></code> (Exterior Angle Theorem) and verify the Pasch order step.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.demonstrate_euclid_i21_pasch_gap" title="geometor.staudt.demonstrate_euclid_i21_pasch_gap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_euclid_i21_pasch_gap</span></code></a>() → tuple[geometor.model.Model, dict[str, Any]]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.demonstrate_euclid_i21_pasch_gap" title="geometor.staudt.demonstrate_euclid_i21_pasch_gap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_euclid_i21_pasch_gap</span></code></a>() → tuple[geometor.model.Model, dict[str, Any]]</p></td>
         <td><p>Prove Euclid <code class="docutils literal notranslate"><span class="pre">I.21</span></code>'s unstated ray-exit assumption directly from Pasch's <em>IV. Grundsatz</em>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.demonstrate_pasch_axiom" title="geometor.staudt.demonstrate_pasch_axiom"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_pasch_axiom</span></code></a>(model, A, B, C, line_P, line_Q) → PaschAuditResult</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.demonstrate_pasch_axiom" title="geometor.staudt.demonstrate_pasch_axiom"><code class="xref py py-obj docutils literal notranslate"><span class="pre">demonstrate_pasch_axiom</span></code></a>(model, A, B, C, line_P, line_Q) → PaschAuditResult</p></td>
         <td><p>Audit and verify Pasch's <em>IV. Grundsatz</em> (1882, § 2, p. 21) &amp; <em>10. Lehrsatz</em> (p. 25) on <span class="math notranslate nohighlight">\(\triangle ABC\)</span>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.assert_straightedge_only" title="geometor.staudt.assert_straightedge_only"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assert_straightedge_only</span></code></a>(model) → None</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.assert_straightedge_only" title="geometor.staudt.assert_straightedge_only"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assert_straightedge_only</span></code></a>(model) → None</p></td>
         <td><p>Assert that <code class="docutils literal notranslate"><span class="pre">model</span></code> contains zero compass circles (<code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.geometry.Circle</span></code>).</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.is_between" title="geometor.staudt.is_between"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_between</span></code></a>(A, B, C) → bool</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.is_between" title="geometor.staudt.is_between"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_between</span></code></a>(A, B, C) → bool</p></td>
         <td><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff <code class="docutils literal notranslate"><span class="pre">C</span></code> lies strictly between <code class="docutils literal notranslate"><span class="pre">A</span></code> and <code class="docutils literal notranslate"><span class="pre">B</span></code> (Pasch § 1 Grundsatz V–VIII).</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.is_collinear" title="geometor.staudt.is_collinear"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_collinear</span></code></a>(A, B, C) → bool</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.is_collinear" title="geometor.staudt.is_collinear"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_collinear</span></code></a>(A, B, C) → bool</p></td>
         <td><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff points <code class="docutils literal notranslate"><span class="pre">A</span></code>, <code class="docutils literal notranslate"><span class="pre">B</span></code>, <code class="docutils literal notranslate"><span class="pre">C</span></code> are collinear in exact SymPy algebra.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.pair_separates" title="geometor.staudt.pair_separates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pair_separates</span></code></a>(A, B, C, D) → bool</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.pair_separates" title="geometor.staudt.pair_separates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pair_separates</span></code></a>(A, B, C, D) → bool</p></td>
         <td><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> iff collinear point-pair <code class="docutils literal notranslate"><span class="pre">{A,</span> <span class="pre">B}</span></code> projectively separates <code class="docutils literal notranslate"><span class="pre">{C,</span> <span class="pre">D}</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.point_from_abscissa" title="geometor.staudt.point_from_abscissa"><code class="xref py py-obj docutils literal notranslate"><span class="pre">point_from_abscissa</span></code></a>(P0, P1, Pinf, coord) → sympy.geometry.Point</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.point_from_abscissa" title="geometor.staudt.point_from_abscissa"><code class="xref py py-obj docutils literal notranslate"><span class="pre">point_from_abscissa</span></code></a>(P0, P1, Pinf, coord) → sympy.geometry.Point</p></td>
         <td><p>Return the exact collinear <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.geometry.Point</span></code> whose projective abscissa is <code class="docutils literal notranslate"><span class="pre">coord</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.projective_abscissa" title="geometor.staudt.projective_abscissa"><code class="xref py py-obj docutils literal notranslate"><span class="pre">projective_abscissa</span></code></a>(P0, P1, Pinf, X) → sympy.Expr</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.projective_abscissa" title="geometor.staudt.projective_abscissa"><code class="xref py py-obj docutils literal notranslate"><span class="pre">projective_abscissa</span></code></a>(P0, P1, Pinf, X) → sympy.Expr</p></td>
         <td><p>Compute von Staudt's exact projective abscissa (<em>Beiträge</em> § 29, art. 404) of <code class="docutils literal notranslate"><span class="pre">X</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.construct_harmonic_fourth_straightedge" title="geometor.staudt.construct_harmonic_fourth_straightedge"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_harmonic_fourth_straightedge</span></code></a>(model, A, B, C) → sympy.geometry.Point</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.construct_harmonic_fourth_straightedge" title="geometor.staudt.construct_harmonic_fourth_straightedge"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_harmonic_fourth_straightedge</span></code></a>(model, A, B, C) → sympy.geometry.Point</p></td>
         <td><p>Construct the fourth harmonic point <code class="docutils literal notranslate"><span class="pre">D</span></code> to <code class="docutils literal notranslate"><span class="pre">(A,</span> <span class="pre">B;</span> <span class="pre">C,</span> <span class="pre">D)</span> <span class="pre">=</span> <span class="pre">-1</span></code> using <strong>only a straightedge</strong>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.prove_symbolic_quadrangle_uniqueness" title="geometor.staudt.prove_symbolic_quadrangle_uniqueness"><code class="xref py py-obj docutils literal notranslate"><span class="pre">prove_symbolic_quadrangle_uniqueness</span></code></a>() → dict[str, sympy.Expr]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.prove_symbolic_quadrangle_uniqueness" title="geometor.staudt.prove_symbolic_quadrangle_uniqueness"><code class="xref py py-obj docutils literal notranslate"><span class="pre">prove_symbolic_quadrangle_uniqueness</span></code></a>() → dict[str, sympy.Expr]</p></td>
         <td><p>Prove over free symbolic coordinates in <code class="docutils literal notranslate"><span class="pre">SymPy</span></code> that <code class="docutils literal notranslate"><span class="pre">D</span></code> is independent of the quadrangle.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.verify_quadrangle_independence" title="geometor.staudt.verify_quadrangle_independence"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_quadrangle_independence</span></code></a>(A, B, C, quad1, quad2) → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.verify_quadrangle_independence" title="geometor.staudt.verify_quadrangle_independence"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_quadrangle_independence</span></code></a>(A, B, C, quad1, quad2) → dict[str, Any]</p></td>
         <td><p>Verify in SymPy that two completely distinct auxiliary quadrangles construct the identical point <code class="docutils literal notranslate"><span class="pre">D</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.construct_harmonic_scale" title="geometor.staudt.construct_harmonic_scale"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_harmonic_scale</span></code></a>(model, P0, P1, Pinf[, max_n]) → dict[int, sympy.geometry.Point]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.construct_harmonic_scale" title="geometor.staudt.construct_harmonic_scale"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_harmonic_scale</span></code></a>(model, P0, P1, Pinf[, max_n]) → dict[int, sympy.geometry.Point]</p></td>
         <td><p>Construct the Möbius–von Staudt harmonic integer scale <code class="docutils literal notranslate"><span class="pre">P_{-1},</span> <span class="pre">P_0,</span> <span class="pre">P_1,</span> <span class="pre">...,</span> <span class="pre">P_n</span></code> by straightedge.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.construct_parallel_straightedge" title="geometor.staudt.construct_parallel_straightedge"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_parallel_straightedge</span></code></a>(model, A, B, rail_U0, ...) → sympy.geometry.Line</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.construct_parallel_straightedge" title="geometor.staudt.construct_parallel_straightedge"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_parallel_straightedge</span></code></a>(model, A, B, rail_U0, ...) → sympy.geometry.Line</p></td>
         <td><p>Construct the line through <code class="docutils literal notranslate"><span class="pre">R</span></code> parallel to <code class="docutils literal notranslate"><span class="pre">[AB]</span></code> using <strong>only an unmarked straightedge</strong>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.construct_von_staudt_addition" title="geometor.staudt.construct_von_staudt_addition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_von_staudt_addition</span></code></a>(model, P0, P1, Pinf, X, Y, *) → sympy.geometry.Point</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.construct_von_staudt_addition" title="geometor.staudt.construct_von_staudt_addition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_von_staudt_addition</span></code></a>(model, P0, P1, Pinf, X, Y, *) → sympy.geometry.Point</p></td>
         <td><p>Construct the projective sum <code class="docutils literal notranslate"><span class="pre">S</span> <span class="pre">=</span> <span class="pre">X</span> <span class="pre">+</span> <span class="pre">Y</span></code> on <code class="docutils literal notranslate"><span class="pre">(P0,</span> <span class="pre">P1,</span> <span class="pre">Pinf)</span></code> using <strong>only a straightedge</strong>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.construct_von_staudt_multiplication" title="geometor.staudt.construct_von_staudt_multiplication"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_von_staudt_multiplication</span></code></a>(model, P0, P1, ...) → sympy.geometry.Point</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.construct_von_staudt_multiplication" title="geometor.staudt.construct_von_staudt_multiplication"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_von_staudt_multiplication</span></code></a>(model, P0, P1, ...) → sympy.geometry.Point</p></td>
         <td><p>Construct the projective product <code class="docutils literal notranslate"><span class="pre">P</span> <span class="pre">=</span> <span class="pre">X</span> <span class="pre">*</span> <span class="pre">Y</span></code> on <code class="docutils literal notranslate"><span class="pre">(P0,</span> <span class="pre">P1,</span> <span class="pre">Pinf)</span></code> using <strong>only a straightedge</strong>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.staudt.verify_golden_throw_identity" title="geometor.staudt.verify_golden_throw_identity"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_golden_throw_identity</span></code></a>(P0, P1, Pinf) → dict[str, Any]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.staudt.verify_golden_throw_identity" title="geometor.staudt.verify_golden_throw_identity"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_golden_throw_identity</span></code></a>(P0, P1, Pinf) → dict[str, Any]</p></td>
         <td><p>Verify over <span class="math notranslate nohighlight">\(\mathbb{Q}(\phi)\)</span> that von Staudt's straightedge product &amp; sum satisfy <span class="math notranslate nohighlight">\(P_\phi \cdot P_\phi = P_\phi + P_1\)</span>.</p></td>
         </tr>
         </tbody>
@@ -226,8 +230,14 @@
         <h2>Package Contents<a class="headerlink" href="#package-contents" title="Link to this heading">¶</a></h2>
         <dl class="py data">
         <dt class="sig sig-object py" id="geometor.staudt.__version__">
-        <span class="sig-prename descclassname"><span class="pre">geometor.staudt.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.1.5'</span></span><a class="headerlink" href="#geometor.staudt.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.staudt.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.2.0'</span></span><a class="headerlink" href="#geometor.staudt.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.staudt.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">geometor.staudt.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.staudt.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble <code class="docutils literal notranslate"><span class="pre">docsrc/geometrie_der_lage/</span></code> deterministically from <code class="docutils literal notranslate"><span class="pre">resources/geometrie_der_lage/</span></code>.</p>
+        </dd></dl>
 
         <dl class="py class">
         <dt class="sig sig-object py" id="geometor.staudt.ConcordanceEntry">
@@ -679,7 +689,7 @@
             <a class="book-toc-link" href="../index.html">Karl Georg Christian von Staudt</a>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="api/geometor/staudt/cli/index.html" title="geometor.staudt.cli"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="api/geometor/staudt/assemble/index.html" title="geometor.staudt.assemble"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -716,9 +726,12 @@
         <li><a href="../types/book.html">book</a></li>
         <li><a href="../types/book_title.html">book_title</a></li>
         <li><a href="../types/log.html">log</a></li>
+        <li><a href="../types/notes.html">notes</a></li>
         <li><a href="../types/person.html">person</a></li>
         <li><a href="../types/reference.html">reference</a></li>
+        <li><a href="../types/section.html">section</a></li>
         <li><a href="../types/source_record.html">source_record</a></li>
+        <li><a href="../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -740,13 +753,14 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

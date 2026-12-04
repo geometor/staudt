@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74) — Geometry of Position • GEOMETOR</title>
+  <title>§ 6. The Law of Reciprocity (Duality) — Geometry of Position • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/staudt/geometrie_der_lage/sec_06/" />
-  <meta name="description" content="Art. 66. Four points E, F, G, H lying in one plane, no three of which are collinear, determine six connecting lines called sides (Seiten), which group into three pairs of opposite sides:" />
+  <meta name="description" content="Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74) — Geometry of Position • GEOMETOR" />
-  <meta property="og:description" content="Art. 66. Four points E, F, G, H lying in one plane, no three of which are collinear, determine six connecting lines called sides (Seiten), which group into three pairs of opposite sides:" />
+  <meta property="og:title" content="§ 6. The Law of Reciprocity (Duality) — Geometry of Position • GEOMETOR" />
+  <meta property="og:description" content="Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78)." />
   <meta property="og:url" content="https://geometor.github.io/staudt/geometrie_der_lage/sec_06/" />
   <meta property="og:image" content="https://geometor.github.io/staudt/_static/social/geometrie_der_lage.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,22 +23,22 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="Karl Georg Christian von Staudt — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74) — Geometry of Position • GEOMETOR" />
-  <meta name="twitter:description" content="Art. 66. Four points E, F, G, H lying in one plane, no three of which are collinear, determine six connecting lines called sides (Seiten), which group into three pairs of opposite sides:" />
+  <meta name="twitter:title" content="§ 6. The Law of Reciprocity (Duality) — Geometry of Position • GEOMETOR" />
+  <meta name="twitter:description" content="Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt’s parallel two-column incidence proofs (Articles 66–78)." />
   <meta name="twitter:image" content="https://geometor.github.io/staudt/_static/social/geometrie_der_lage.png" />
   <meta name="twitter:image:alt" content="Karl Georg Christian von Staudt — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif" data-folio="§ 6">
+<body class="is-book-page book-theme-classical-serif" data-folio="1847 p. 30–36">
   <header>
     <div class="logo">
       <a href="../../index.html" title="Home">
@@ -86,7 +86,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="geometrie_der_lage/sec_06/index" data-folio="§ 6" data-canonical-id="§ 6" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="geometrie_der_lage/sec_06/index" data-folio="1847 p. 30–36" data-canonical-id="§ 6" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -97,7 +97,7 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_05/index.html" title="§ 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_05/index.html" title="§ 5. Infinitely Distant Elements">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -115,92 +115,147 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_07/index.html" title="§ 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_07/index.html" title="§ 7. On Complete n-Gons, n-Laterals &amp; Desargues’s Theorem"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <span class="folio-anchor" id="folio-§ 6" data-folio="§ 6" data-page="29"></span><section class="level-1" id="complete-plane-quadrangles-and-harmonic-forms-arts-6674">
-        <h1>§ 6. Complete Plane Quadrangles and Harmonic Forms (arts. 66–74)<a class="headerlink" href="#complete-plane-quadrangles-and-harmonic-forms-arts-6674" title="Link to this heading">¶</a></h1>
-        <p class="rubric">Karl Georg Christian von Staudt — <em>Geometrie der Lage</em> (1847), § 6 (arts. 66–74)</p>
-        <p><strong>Art. 66.</strong> Four points <span class="math notranslate nohighlight">\(E, F, G, H\)</span> lying in one plane, no three of which are collinear, determine six connecting lines called <em>sides</em> (<em>Seiten</em>), which group into three pairs of <em>opposite sides</em>:</p>
-        <div class="math notranslate nohighlight">
-        \[([EF], [GH]), \qquad ([FG], [HE]), \qquad ([EG], [FH]).\]</div>
-        <p>Such a configuration is called a <a class="term-ref glossary-term" id="occ-term-vollstaendiges-viereck-1" href="../../glossary.html#term-vollstaendiges-viereck" data-term="vollstaendiges-viereck" title="Bilingual Mathematical &amp; Axiomatic Glossary: Von Staudt’s pure synthetic science of spatial incidence, order, harmonic separation, and polarity (1847 § 1), developed without any…">complete plane quadrangle</a> (<em>vollständiges ebenes Viereck</em>), and the three points in which its three pairs of opposite sides meet are called its <strong>diagonal points</strong> (<em>Diagonalpunkte</em>). Dually, four coplanar lines, no three concurrent, form a <em>complete plane quadrilateral</em> (<em>vollständiges ebenes Vierseit</em>) having six vertices grouped into three opposite pairs joined by three <em>diagonals</em>.</p>
-        <p><strong>Art. 67.</strong> Let a straight carrier line <span class="math notranslate nohighlight">\(\ell\)</span> pass through two diagonal points <span class="math notranslate nohighlight">\(A = [EF] \cap [GH]\)</span> and <span class="math notranslate nohighlight">\(B = [FG] \cap [HE]\)</span> of a complete plane quadrangle <span class="math notranslate nohighlight">\(EFGH\)</span>, and let the remaining two opposite sides <span class="math notranslate nohighlight">\([EG]\)</span> and <span class="math notranslate nohighlight">\([FH]\)</span> meet <span class="math notranslate nohighlight">\(\ell\)</span> in <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> respectively. Then the four collinear points <span class="math notranslate nohighlight">\(A, C, B, D\)</span> are called <strong>four harmonic points</strong> (<a class="term-ref glossary-term" id="occ-term-harmonisches-gebilde-1" href="../../glossary.html#term-harmonisches-gebilde" data-term="harmonisches-gebilde" title="Bilingual Mathematical &amp; Axiomatic Glossary: Von Staudt’s pure synthetic science of spatial incidence, order, harmonic separation, and polarity (1847 § 1), developed without any…">harmonisches Gebilde</a>), and <span class="math notranslate nohighlight">\(D\)</span> is called the <strong>fourth harmonic point</strong> (<em>der vierte harmonische Punkt</em>) to <span class="math notranslate nohighlight">\(A, B, C\)</span>, conjugate to <span class="math notranslate nohighlight">\(C\)</span> with respect to the pair <span class="math notranslate nohighlight">\((A, B)\)</span>.</p>
-        <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 460" role="img" aria-label="Von Staudt §§ 7–8 (Art. 93): Complete Quadrangle Harmonic Fourth &amp; Desarguesian Uniqueness" width="780" height="460" data-graphic-id="unit2_complete_quadrangle_harmonic" data-svg-scope="s-5ff646c9">
-          <style>
-            svg[data-svg-scope="s-5ff646c9"] { color: currentColor }
-            svg[data-svg-scope="s-5ff646c9"] .line-primary { stroke: currentColor; stroke-width: 2.0; stroke-linecap: round; fill: none; opacity: 0.92 }
-            svg[data-svg-scope="s-5ff646c9"] .line-guide { stroke: currentColor; stroke-width: 1.15; stroke-dasharray: 5 4; fill: none; opacity: 0.52 }
-            svg[data-svg-scope="s-5ff646c9"] .line-secondary { stroke: #2b7bba; stroke-width: 1.45; stroke-dasharray: 3 3; fill: none; opacity: 0.78 }
-            svg[data-svg-scope="s-5ff646c9"] .line-accent { stroke: #d95f02; stroke-width: 2.25; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-5ff646c9"] .line-result { stroke: #1b9e77; stroke-width: 2.4; stroke-linecap: round; fill: none }
-            svg[data-svg-scope="s-5ff646c9"] .conic-locus { stroke: #d95f02; stroke-width: 2.3; fill: none }
-            svg[data-svg-scope="s-5ff646c9"] .poly-fill { fill: currentColor; fill-opacity: 0.06; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round }
-            svg[data-svg-scope="s-5ff646c9"] .poly-accent { fill: #2b7bba; fill-opacity: 0.09; stroke: #2b7bba; stroke-width: 1.5; stroke-linejoin: round }
-            svg[data-svg-scope="s-5ff646c9"] .pt-given { fill: currentColor; stroke: #ffffff; stroke-width: 1.3 }
-            svg[data-svg-scope="s-5ff646c9"] .pt-aux { fill: #2b7bba; stroke: #ffffff; stroke-width: 1.2 }
-            svg[data-svg-scope="s-5ff646c9"] .pt-result { fill: #d95f02; stroke: #ffffff; stroke-width: 1.6 }
-            svg[data-svg-scope="s-5ff646c9"] .pt-emerald { fill: #1b9e77; stroke: #ffffff; stroke-width: 1.5 }
-            svg[data-svg-scope="s-5ff646c9"] .glyph-label { font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif; font-size: 15px; font-style: italic; fill: currentColor; paint-order: stroke; stroke: rgba(255,255,255,0.82); stroke-width: 3.2px; stroke-linejoin: round }
-            svg[data-svg-scope="s-5ff646c9"] .diagram-caption { font-family: "Libertinus Sans", system-ui, sans-serif; font-size: 13px; fill: currentColor; opacity: 0.82 }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-5ff646c9"] .glyph-label { stroke: rgba(20,22,26,0.88) }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-5ff646c9"] .pt-given, body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-5ff646c9"] .pt-aux, body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-5ff646c9"] .pt-result, body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-5ff646c9"] .pt-emerald { stroke: #181a1f }
-          </style>
-          <title>Von Staudt §§ 7–8 (Art. 93): Complete Quadrangle Harmonic Fourth &amp; Desarguesian Uniqueness</title>
-          <desc>Upper quadrangle EFGH and lower quadrangle E&#x27;F&#x27;G&#x27;H&#x27; sharing A, B, C both intersect line AB in the unique fourth harmonic conjugate D = (-6, 0).</desc>
-          <line x1="92.85" y1="252.68" x2="687.15" y2="252.68" class="line-primary" />
-          <line x1="387.73" y1="252.68" x2="478.46" y2="71.22" class="line-guide" />
-          <line x1="659.93" y1="252.68" x2="478.46" y2="71.22" class="line-guide" />
-          <line x1="387.73" y1="252.68" x2="478.46" y2="161.95" class="line-guide" />
-          <line x1="659.93" y1="252.68" x2="478.46" y2="161.95" class="line-guide" />
-          <line x1="478.46" y1="71.22" x2="478.46" y2="252.68" class="line-secondary" />
-          <line x1="523.83" y1="116.59" x2="115.54" y2="252.68" class="line-accent" />
-          <line x1="387.73" y1="252.68" x2="523.83" y2="388.78" class="line-guide" />
-          <line x1="659.93" y1="252.68" x2="523.83" y2="388.78" class="line-guide" />
-          <line x1="387.73" y1="252.68" x2="501.15" y2="320.73" class="line-guide" />
-          <line x1="659.93" y1="252.68" x2="501.15" y2="320.73" class="line-guide" />
-          <line x1="523.83" y1="388.78" x2="478.46" y2="252.68" class="line-secondary" />
-          <line x1="557.85" y1="354.76" x2="115.54" y2="252.68" class="line-result" />
-          <circle cx="387.73" cy="252.68" r="4.2" class="pt-given" />
-          <text x="383.73" y="270.68" text-anchor="middle" class="glyph-label">A</text>
-          <circle cx="659.93" cy="252.68" r="4.2" class="pt-given" />
-          <text x="663.93" y="270.68" text-anchor="middle" class="glyph-label">B</text>
-          <circle cx="478.46" cy="252.68" r="4.2" class="pt-given" />
-          <text x="483.46" y="270.68" text-anchor="start" class="glyph-label">C</text>
-          <circle cx="115.54" cy="252.68" r="5.2" class="pt-result" />
-          <text x="115.54" y="240.68" text-anchor="middle" class="glyph-label">D</text>
-          <circle cx="478.46" cy="71.22" r="4.2" class="pt-aux" />
-          <text x="478.46" y="61.22" text-anchor="middle" class="glyph-label">E</text>
-          <circle cx="478.46" cy="161.95" r="4.2" class="pt-aux" />
-          <text x="486.46" y="164.95" text-anchor="start" class="glyph-label">G</text>
-          <circle cx="442.17" cy="143.80" r="4.2" class="pt-aux" />
-          <text x="432.17" y="138.80" text-anchor="end" class="glyph-label">F</text>
-          <circle cx="523.83" cy="116.59" r="4.2" class="pt-aux" />
-          <text x="531.83" y="110.59" text-anchor="start" class="glyph-label">H</text>
-          <circle cx="523.83" cy="388.78" r="4.2" class="pt-emerald" />
-          <text x="529.83" y="403.78" text-anchor="start" class="glyph-label">E&#x27;</text>
-          <circle cx="501.15" cy="320.73" r="4.2" class="pt-emerald" />
-          <text x="510.15" y="325.73" text-anchor="start" class="glyph-label">G&#x27;</text>
-          <circle cx="469.39" cy="334.34" r="4.2" class="pt-emerald" />
-          <text x="459.39" y="346.34" text-anchor="end" class="glyph-label">F&#x27;</text>
-          <circle cx="557.85" cy="354.76" r="4.2" class="pt-emerald" />
-          <text x="567.85" y="364.76" text-anchor="start" class="glyph-label">H&#x27;</text>
-          <text x="390.00" y="442.00" text-anchor="middle" class="diagram-caption">Geometrie der Lage §§ 7–8 (Art. 93): Independent quadrangles EFGH and E&#x27;F&#x27;G&#x27;H&#x27; determine the identical harmonic fourth D with (A, B; C, D) = −1</text>
-        </svg>
-        <figcaption><strong>Pure Straightedge Harmonic Fourth (1847 § 6, art. 67 &amp; § 8, art. 93):</strong> Given collinear <span class="math notranslate nohighlight">\(A, B, C\)</span>, choose <span class="math notranslate nohighlight">\(E\)</span> off <span class="math notranslate nohighlight">\(\ell\)</span> and <span class="math notranslate nohighlight">\(G\)</span> on <span class="math notranslate nohighlight">\([CE]\)</span>, intersect <span class="math notranslate nohighlight">\(F = [AE] \cap [BG]\)</span> and <span class="math notranslate nohighlight">\(H = [BE] \cap [AG]\)</span>, and draw <span class="math notranslate nohighlight">\([FH]\)</span> cutting <span class="math notranslate nohighlight">\(\ell\)</span> in the unique harmonic fourth <span class="math notranslate nohighlight">\(D\)</span>.</figcaption>
-        </figure>
-        <p><strong>Art. 70 (Spatial Proof of Uniqueness).</strong> <em>Given three distinct collinear points</em> <span class="math notranslate nohighlight">\(A, B, C\)</span>, <em>the fourth harmonic point</em> <span class="math notranslate nohighlight">\(D\)</span> <em>constructed by a complete plane quadrangle</em> <span class="math notranslate nohighlight">\(EFGH\)</span> <em>depends solely upon</em> <span class="math notranslate nohighlight">\(A, B, C\)</span> <em>and is entirely independent of the choice of the plane and of the quadrangle</em>.</p>
-        <p><em>Proof.</em> Suppose first that a second quadrangle <span class="math notranslate nohighlight">\(E'F'G'H'\)</span> lies in a <strong>different plane</strong> <span class="math notranslate nohighlight">\(\alpha'\)</span> passing through the same carrier line <span class="math notranslate nohighlight">\(\ell = [AB]\)</span>, with <span class="math notranslate nohighlight">\([E'F'] \cap [G'H'] = A\)</span>, <span class="math notranslate nohighlight">\([F'G'] \cap [H'E'] = B\)</span>, and <span class="math notranslate nohighlight">\([E'G']\)</span> passing through <span class="math notranslate nohighlight">\(C\)</span>. Because <span class="math notranslate nohighlight">\([EG]\)</span> and <span class="math notranslate nohighlight">\([E'G']\)</span> meet at <span class="math notranslate nohighlight">\(C\)</span>, the lines <span class="math notranslate nohighlight">\([EE']\)</span> and <span class="math notranslate nohighlight">\([GG']\)</span> lie in one plane and meet at a spatial center <span class="math notranslate nohighlight">\(S\)</span> outside both <span class="math notranslate nohighlight">\(\alpha\)</span> and <span class="math notranslate nohighlight">\(\alpha'\)</span>. Projecting <span class="math notranslate nohighlight">\(\alpha\)</span> onto <span class="math notranslate nohighlight">\(\alpha'\)</span> from <span class="math notranslate nohighlight">\(S\)</span>:</p>
-        <ul class="simple">
-        <li><p>Plane <span class="math notranslate nohighlight">\(SEE'A\)</span> meets <span class="math notranslate nohighlight">\(\alpha'\)</span> in <span class="math notranslate nohighlight">\([AE']\)</span>, and plane <span class="math notranslate nohighlight">\(SGG'B\)</span> meets <span class="math notranslate nohighlight">\(\alpha'\)</span> in <span class="math notranslate nohighlight">\([BG']\)</span>; since <span class="math notranslate nohighlight">\(F = [AE] \cap [BG]\)</span>, ray <span class="math notranslate nohighlight">\([SF]\)</span> passes through <span class="math notranslate nohighlight">\(F' = [AE'] \cap [BG']\)</span>.</p></li>
-        <li><p>Likewise ray <span class="math notranslate nohighlight">\([SH]\)</span> passes through <span class="math notranslate nohighlight">\(H' = [BE'] \cap [AG']\)</span>.</p></li>
-        <li><p>Therefore the plane <span class="math notranslate nohighlight">\(SFH\)</span> contains both <span class="math notranslate nohighlight">\([FH]\)</span> and <span class="math notranslate nohighlight">\([F'H']\)</span>, so both lines meet the common intersection line <span class="math notranslate nohighlight">\(\ell = \alpha \cap \alpha'\)</span> in the <strong>exact same point</strong> <span class="math notranslate nohighlight">\(D = D'\)</span>.</p></li>
-        </ul>
-        <p>If a third quadrangle <span class="math notranslate nohighlight">\(E''F''G''H''\)</span> lies in the <strong>same</strong> plane <span class="math notranslate nohighlight">\(\alpha\)</span> as <span class="math notranslate nohighlight">\(EFGH\)</span>, both yield the same point <span class="math notranslate nohighlight">\(D\)</span> as the auxiliary quadrangle <span class="math notranslate nohighlight">\(E'F'G'H'\)</span> in the second plane <span class="math notranslate nohighlight">\(\alpha'\)</span>, hence <span class="math notranslate nohighlight">\(D'' = D' = D\)</span>. <span class="math notranslate nohighlight">\(\blacksquare\)</span></p>
-        <p><strong>Art. 72.</strong> In every harmonic tetrad <span class="math notranslate nohighlight">\((A, B; C, D)\)</span>, the roles of the two conjugate pairs <span class="math notranslate nohighlight">\((A, B)\)</span> and <span class="math notranslate nohighlight">\((C, D)\)</span> are completely symmetric, and within each pair the two elements may be interchanged; moreover, <span class="math notranslate nohighlight">\((A, B)\)</span> and <span class="math notranslate nohighlight">\((C, D)\)</span> invariably <a class="term-ref glossary-term" id="occ-term-getrennte-paare-1" href="../../glossary.html#term-getrennte-paare" data-term="getrennte-paare" title="Bilingual Mathematical &amp; Axiomatic Glossary: Von Staudt’s pure synthetic science of spatial incidence, order, harmonic separation, and polarity (1847 § 1), developed without any…">separate one another</a>.</p>
+        <section class="level-1" id="the-law-of-reciprocity-duality">
+        <span id="geometrie-unit-2-en"></span><span id="id2"></span><span id="id1"></span><span id="geometrie-sec-06"></span><span id="geometrie-sec-06-en"></span><span id="geometrie-der-lage-sec-06-en"></span><h1>§ 6. The Law of Reciprocity (Duality)<a class="headerlink" href="#the-law-of-reciprocity-duality" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Karl Georg Christian von Staudt — <em>Geometrie der Lage</em> (Nürnberg, 1847), § 6 (pp. 30–36)</p>
+        <p><strong>66.</strong> Even the earliest theorems of geometry reveal a certain <a class="term-ref glossary-term" id="occ-term-reciprocitaet-1" href="../../glossary.html#term-reciprocitaet" data-term="reciprocitaet" title="Bilingual Mathematical &amp; Axiomatic Glossary: Von Staudt’s pure synthetic science of spatial incidence, order, harmonic separation, and polarity (1847 § 1), developed without any…">Law of Reciprocity</a> or duality, according to which in space the point and the plane stand opposite to one another (are reciprocal concepts), and every theorem in which no distinction is made between proper and improper elements finds its counterpart in another that proceeds from the former when one interchanges point and plane (and hence also rectilinear range and pencil of planes, segment and dihedral angle, and so forth) with one another. Ordinarily two such theorems are placed side by side like the two faces of a single proposition, e.g.:</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\alpha_1\)</span>) By two points <span class="math notranslate nohighlight">\(A, B\)</span> a straight line <span class="math notranslate nohighlight">\(AB\)</span> is determined, namely that which passes through both points.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\alpha_2\)</span>) By two planes <span class="math notranslate nohighlight">\(A, B\)</span> a straight line <span class="math notranslate nohighlight">\(AB\)</span> is determined, namely that in which the two planes intersect each other.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\beta_1\)</span>) By a straight line <span class="math notranslate nohighlight">\(a\)</span> and a point <span class="math notranslate nohighlight">\(B\)</span> situated outside it, a plane <span class="math notranslate nohighlight">\(aB\)</span> is determined that joins the straight line with the point.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\beta_2\)</span>) By a straight line <span class="math notranslate nohighlight">\(a\)</span> and a plane <span class="math notranslate nohighlight">\(B\)</span> not passing through it, a point <span class="math notranslate nohighlight">\(aB\)</span> is determined in which the straight line and the plane intersect each other.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\gamma_1\)</span>) By three points <span class="math notranslate nohighlight">\(A, B, C\)</span> not lying in one and the same straight line, a plane <span class="math notranslate nohighlight">\(ABC\)</span> is determined that passes through the three points.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\gamma_2\)</span>) By three planes <span class="math notranslate nohighlight">\(A, B, C\)</span> not passing through one and the same straight line, a point <span class="math notranslate nohighlight">\(ABC\)</span> is determined in which the three planes intersect each other.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\delta_1\)</span>) Two straight lines that have a point in common also lie in the same plane.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\delta_2\)</span>) Two straight lines that lie in the same plane also have a point in common.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>67.</strong> The preceding propositions lead to the following problems (postulates):</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\alpha_1\)</span>) To draw a straight line through two given points.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\alpha_2\)</span>) To find the line of intersection of two given planes.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\beta_1\)</span>) To lay a plane through a given straight line and a given point situated outside it.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\beta_2\)</span>) To find the point of intersection of a given plane with a straight line not lying in it.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\gamma_1\)</span>) To lay a plane through three given points not lying in one and the same straight line.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\gamma_2\)</span>) To find the point of intersection of three given planes not intersecting in one and the same straight line.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\delta_1\)</span>) To lay a plane through two given straight lines having a point in common with each other.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\delta_2\)</span>) To find the point of intersection of two given straight lines lying in the same plane.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>If one lays through a given proper point a plane that contains two given directions, one has laid a plane through three given points, two of which lie at infinity. If one knows of two straight lines that they are parallel to one another, then their point of intersection is also given by either one of the two.</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><strong>68.</strong> If <span class="math notranslate nohighlight">\(A, B, C, D\)</span> are four points and the straight lines <span class="math notranslate nohighlight">\(AB, CD\)</span> intersect each other, then the four points lie in the same plane, whence then the straight lines <span class="math notranslate nohighlight">\(AC, BD\)</span> as well as the straight lines <span class="math notranslate nohighlight">\(AD, BC\)</span> also intersect each other.</p></td>
+        <td><p>If <span class="math notranslate nohighlight">\(A, B, C, D\)</span> are four planes and the straight lines <span class="math notranslate nohighlight">\(AB, CD\)</span> intersect each other, then the four planes pass through one and the same point, whence then the straight lines <span class="math notranslate nohighlight">\(AC, BD\)</span> as well as the straight lines <span class="math notranslate nohighlight">\(AD, BC\)</span> also intersect each other.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>69.</strong> If among arbitrarily many straight lines every two intersect each other, yet not all</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p>intersect in <em>one</em> point, then all lie in the same plane.</p></td>
+        <td><p>lie in the same plane, then all intersect in <em>one</em> point.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>70.</strong> Just as a configuration consisting of the elements <span class="math notranslate nohighlight">\(A, B, C, D\)</span> is ordinarily denoted by <span class="math notranslate nohighlight">\(ABCD\)</span>, so a configuration consisting of the elements <span class="math notranslate nohighlight">\(SA, SB, SC, SD\)</span> shall be denoted by <span class="math notranslate nohighlight">\(S(ABCD)\)</span>. If <span class="math notranslate nohighlight">\(A, B, C, D\)</span> are</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p>points, then <span class="math notranslate nohighlight">\(S\)</span> must be either a point or a straight line.</p></td>
+        <td><p>planes, then <span class="math notranslate nohighlight">\(S\)</span> must be either a plane or a straight line.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>71.</strong> If in a given plane, through a given point lying in it, a straight line is to be drawn that shall intersect a straight line given outside the plane and not passing through that point, then one will either find the point of intersection of the given plane with the given straight line and then draw a straight line through this point and the given point, or one will lay a plane through the given point and the given straight line and then find the line of intersection of this plane with the given plane. Each of these two modes of solution may be placed opposite the other, while the problem itself stands opposite to itself.</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><strong>72.</strong> Through a given point to draw a straight line that intersects two given straight lines, neither of which passes through the given point, and which also do not both lie in one and the same plane with it. — Lay a plane through the given point and one of the given straight lines; the problem is thereby reduced to the preceding one.</p></td>
+        <td><p>In a given plane to draw a straight line that intersects two given straight lines, neither of which lies in the given plane, and which also do not both have one and the same point in common with it. — Find the point of intersection of the given plane with one of the given straight lines; the problem is thereby reduced to the preceding one.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>If a straight line is to be drawn that intersects three given straight lines, no two of which lie in the same plane, then one will either take an arbitrary point on one of the given straight lines and then draw through it a straight line intersecting the other two; or one will—which is the reciprocal procedure—lay an arbitrary plane through one of the given straight lines and then draw in it a straight line intersecting the other two.</p>
+        <p><strong>73.</strong> When two configurations are related to one another and an element of the one configuration coincides with (is identical to) the element of the other corresponding to it, it shall be said of this element that it is correspondingly common (self-corresponding) to the two configurations.</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p>In two plane systems that are sections of one and the same bundle of rays, any two elements correspond to each other that are the traces of one and the same element of the bundle. The line of intersection of the two planes corresponds to itself; the same holds of every point situated on this straight line. Accordingly, the two plane systems have a rectilinear range (all points of it) correspondingly common.</p></td>
+        <td><p>In two bundles of rays that are apparent projections of one and the same plane system, any two elements correspond to each other that project one and the same element of the plane system. The ray common to the two bundles corresponds to itself; the same holds of every plane passing through it. Accordingly, the two bundles of rays have a pencil of planes (all elements of it) correspondingly common.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><strong>74.</strong> Two pencils of rays that are sections of one and the same pencil of planes either have one ray correspondingly common, or are at the same time apparent projections of one and the same rectilinear range, according as they are concentric or not concentric.</p></td>
+        <td><p>Two pencils of rays that are apparent projections of one and the same rectilinear range either have one ray correspondingly common, or are at the same time sections of one and the same pencil of planes, according as they lie in the same plane or do not lie in the same plane.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>75.</strong> The system of all conceivable</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p>points in space is divided by two planes <span class="math notranslate nohighlight">\(A, B\)</span> into two systems having the two planes (as carriers of points) as their common boundaries, one of which is contained in the angle <span class="math notranslate nohighlight">\(AB\)</span> and the other in the angle <span class="math notranslate nohighlight">\(A \cdot B\)</span>.</p></td>
+        <td><p>planes in space is divided by two points <span class="math notranslate nohighlight">\(P, Q\)</span> into two systems having the bundles of planes <span class="math notranslate nohighlight">\(P, Q\)</span> as their common boundaries, one of which intersects the segment <span class="math notranslate nohighlight">\(PQ\)</span> and the other the segment <span class="math notranslate nohighlight">\(P \cdot Q\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>If two elements are separated by two others, then the latter are also separated by the former. For example, if one of the two points <span class="math notranslate nohighlight">\(P, Q\)</span> lies in the angle <span class="math notranslate nohighlight">\(AB\)</span> and the other in the angle <span class="math notranslate nohighlight">\(A \cdot B\)</span>, then one of the two planes <span class="math notranslate nohighlight">\(A, B\)</span> also intersects the segment <span class="math notranslate nohighlight">\(PQ\)</span> and the other the segment <span class="math notranslate nohighlight">\(P \cdot Q\)</span>.</p>
+        <p><strong>76.</strong> In the plane the point and the straight line, and in the bundle of rays the ray and the plane, stand opposite to one another. For example:</p>
+        <p>The system of all</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p>points situated in one and the same plane is divided by two straight lines <span class="math notranslate nohighlight">\(A, B\)</span> into two systems having the two straight lines as their common boundaries, one of which is contained in the angle <span class="math notranslate nohighlight">\(AB\)</span> and the other in the angle <span class="math notranslate nohighlight">\(A \cdot B\)</span>.</p></td>
+        <td><p>straight lines situated in one and the same plane is divided by two points <span class="math notranslate nohighlight">\(A, B\)</span> into two systems having the two pencils of rays <span class="math notranslate nohighlight">\(A, B\)</span> as their common boundaries, one of which intersects the segment <span class="math notranslate nohighlight">\(AB\)</span> and the other the segment <span class="math notranslate nohighlight">\(A \cdot B\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>The system of all</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p>rays belonging to a bundle of rays is divided by two planes <span class="math notranslate nohighlight">\(A, B\)</span> into two systems having the planes (pencils of rays) <span class="math notranslate nohighlight">\(A, B\)</span> as their common boundaries, one of which is contained in the angle <span class="math notranslate nohighlight">\(AB\)</span> and the other in the angle <span class="math notranslate nohighlight">\(A \cdot B\)</span>.</p></td>
+        <td><p>planes belonging to a bundle of rays is divided by two rays <span class="math notranslate nohighlight">\(A, B\)</span> into two systems having the pencils of planes <span class="math notranslate nohighlight">\(A, B\)</span> as their common boundaries, one of which intersects the angle <span class="math notranslate nohighlight">\(AB\)</span> and the other the angle <span class="math notranslate nohighlight">\(A \cdot B\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><strong>77.</strong> <span class="math notranslate nohighlight">\(\alpha_1\)</span>) If two points (as centers) are taken in a plane, then every third point of the plane that does not lie in one and the same straight line with those two is determined by the two rays that project it from the assumed points.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\alpha_2\)</span>) If two straight lines are taken in a plane, then every third straight line of the plane that does not pass through the point of intersection of the former two is determined by its traces in the assumed straight lines.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\alpha_3\)</span>) If two rays are taken as axes in a bundle of rays, then every third ray of it that does not lie in one and the same plane with those two is determined by the two planes that project it from the assumed axes.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\alpha_4\)</span>) If two planes are taken in a bundle of rays, then every third plane of it that does not pass through the line of intersection of the former two is determined by its traces (rays) in the assumed planes.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        <p>In what follows, of four such associated theorems—two of which belong to the geometry of the plane and two to the geometry of the bundle of rays—ordinarily only the former two will be stated, since the latter two proceed from them when one regards a plane system as a section of a bundle of rays, and thus substitutes for the expressions <em>point</em>, <em>straight line</em>, <em>rectilinear range</em>, and so on, the expressions <em>ray</em>, <em>plane</em>, <em>pencil of rays</em>, and so on. If one places point and plane opposite to one another, then <span class="math notranslate nohighlight">\(\alpha_4\)</span> is the reciprocal of <span class="math notranslate nohighlight">\(\alpha_1\)</span>, and <span class="math notranslate nohighlight">\(\alpha_3\)</span> is the reciprocal of <span class="math notranslate nohighlight">\(\alpha_2\)</span>.</p>
+        <p><strong>78.</strong> The simplest ways of determining the elements of a spatial system by the elements of other fundamental forms are contained in the following propositions:</p>
+        <table class="duality-columns docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\alpha_1\)</span>) If a straight line and a point that determines a plane with the straight line are taken, then every point situated outside this plane is determined by the plane and the ray that project it from the assumed straight line and the assumed point.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\alpha_2\)</span>) If a straight line and a plane that intersect in a point are taken, then every plane not passing through this point is determined by its traces in the assumed straight line and the assumed plane.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\beta_1\)</span>) If three straight lines are taken in a plane that do not intersect in one and the same point, then every point situated outside that plane is determined by the three planes that project it from the assumed straight lines.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\beta_2\)</span>) If three straight lines are taken that do not lie in the same plane but pass through one and the same point, then every plane not passing through this point is determined by its traces in the three assumed straight lines.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\gamma_1\)</span>) If two points are taken, then every straight line that does not lie in one and the same plane with both is determined by the two planes that project it from the assumed points.</p></td>
+        <td><p><span class="math notranslate nohighlight">\(\gamma_2\)</span>) If two planes are taken, then every straight line that does not intersect both in one and the same point is determined by its traces in the assumed planes.</p></td>
+        </tr>
+        </tbody>
+        </table>
         <div class="toctree-wrapper compound">
         </div>
         </section>
@@ -210,7 +265,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_05/index.html" title="§ 5. Uniform Fundamental Forms and Perspectivity (arts. 45–53)">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_05/index.html" title="§ 5. Infinitely Distant Elements">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -220,11 +275,17 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_07/index.html" title="§ 7. Perspective Projection of Harmonic Tetrads (arts. 75–84)"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_07/index.html" title="§ 7. On Complete n-Gons, n-Laterals &amp; Desargues’s Theorem"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://github.com/geometor/staudt/blob/main/resources/staudt/sources/staudt_1847_geometrie_der_lage_de.txt#L127" target="_blank" rel="noopener" title="View Folio § 6 (p. 29)" data-folio="§ 6">§ 6</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0045.png" target="_blank" rel="noopener" title="View Folio 0045 PNG" data-folio="0045">0045</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0046.png" target="_blank" rel="noopener" title="View Folio 0046 PNG" data-folio="0046">0046</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0047.png" target="_blank" rel="noopener" title="View Folio 0047 PNG" data-folio="0047">0047</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0048.png" target="_blank" rel="noopener" title="View Folio 0048 PNG" data-folio="0048">0048</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0049.png" target="_blank" rel="noopener" title="View Folio 0049 PNG" data-folio="0049">0049</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0050.png" target="_blank" rel="noopener" title="View Folio 0050 PNG" data-folio="0050">0050</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/staudt/main/resources/geometrie_der_lage/folios/0051.png" target="_blank" rel="noopener" title="View Folio 0051 PNG" data-folio="0051">0051</a>
           </nav>
         </div>
       </footer>
@@ -282,9 +343,12 @@
         <li><a href="../../types/book.html">book</a></li>
         <li><a href="../../types/book_title.html">book_title</a></li>
         <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/notes.html">notes</a></li>
         <li><a href="../../types/person.html">person</a></li>
         <li><a href="../../types/reference.html">reference</a></li>
+        <li><a href="../../types/section.html">section</a></li>
         <li><a href="../../types/source_record.html">source_record</a></li>
+        <li><a href="../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -306,13 +370,14 @@
 
   <script src="../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

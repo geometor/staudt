@@ -3,8 +3,8 @@
 :year: 1847
 :era: German Critical Text
 :languages: German
-:excerpt: German transcriptions of Staudt's 1847 & 1857 foundational projective geometry treatises.
-:description: German transcriptions of Staudt's 1847 & 1857 foundational projective geometry treatises.
+:excerpt: Archival German witnesses of Karl Georg Christian von Staudt's Geometrie der Lage (Nürnberg, 1847; IA geometriederlage00stauuoft, 236 scans) and Beiträge zur Geometrie der Lage (Nürnberg, 1857).
+:description: Archival German witnesses of Karl Georg Christian von Staudt's Geometrie der Lage (Nürnberg, 1847; IA geometriederlage00stauuoft, 236 scans) and Beiträge zur Geometrie der Lage (Nürnberg, 1857).
 :citation_key: staudt_1847_1857
 
 .. _source-staudt-1847-1857:
@@ -12,15 +12,19 @@
 Geometrie der Lage (1847) & Beiträge zur Geometrie der Lage (1857)
 ==================================================================
 
-German transcriptions of Staudt's 1847 & 1857 foundational projective geometry treatises.
+Archival German witnesses of Karl Georg Christian von Staudt's foundational 1847 and 1857 projective geometry treatises:
 
-**Publisher**: Bauer und Raspe, Nuremberg
+* **1847 Primary Witness (*Geometrie der Lage*)**: *Geometrie der Lage*, Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung (original 1847 Bauer und Raspe sheets, VI + 216 pp., Arts. 1–360 + *Berichtigung*, zero printed diagrams). Digitized from the University of Toronto Library copy (call no. ``QA 471 S 8 1847a``, accession ``887494``) on the Internet Archive as `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__ (**236 total scans** = **221 unique printed pages** across 28 units + **15 excluded leaves**: covers/flyleaves/Duopage notice ``0001``–``0007``, ``0009``–``0011``, ``0236``; spine-creased pp. 124–125 captures ``0139``–``0140`` superseded by clean rescans ``0141``–``0142``; and motion-blurred turning-leaf captures ``0229``–``0230`` over pp. 212–213 superseded by ``0231``–``0232``). See :doc:`Geometry of Position — Sources & Build </sources/geometrie_der_lage/index>` for the complete 15-leaf ledger.
+* **1857 Companion Witness (*Beiträge zur Geometrie der Lage, Zweites Heft*)**: Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung / Bauer und Raspe, 1857 (§§ 19, 20, 29 — *Die Rechnung mit Würfen*), archived under ``resources/staudt/sources/`` with SHA-256 verification.
 
-**Local Path**: ``resources/``
+**Publisher**: Verlag der Friedr. Korn'schen Buchhandlung / Bauer und Raspe, Nürnberg
+
+**Local Paths**: ``resources/geometrie_der_lage/`` (236 archival folio scans & transcriptions) · ``resources/staudt/sources/``
 
 **Rights**: Public Domain (1847 / 1857)
 
-* **Origin URL**: `https://geometor.github.io/staudt/ <https://geometor.github.io/staudt/>`_
+* **Internet Archive Witness (1847)**: `https://archive.org/details/geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__
+* **Digital Codex Portal**: `https://geometor.github.io/staudt/ <https://geometor.github.io/staudt/>`__
 
 .. citation-formats::
 
