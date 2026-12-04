@@ -1,0 +1,9 @@
+- **IA Scan**: ``0203``
+- **Printed Page**: ``186``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 314 (end), Art. 315 (start: intro + dual-column definition of imaginary elements + bottom paragraph, continuing onto p. 187)
+- **Layout**: Mixed — single column (top, Art. 314 end and Art. 315 intro), 2-column duality layout separated by a vertical rule (Art. 315 definition of imaginary points/rays), single column (bottom 4 lines). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirten``, ``eben so``, ``desshalb``, ``daranknüpfen``, ``abstrahirt``, ``seyen``, ``mit einander``, ``heissen``, ``erstern``, ``reciproke``.
+  - One turned letterpress sort silently emended: line 37 ``Orduung`` (turned ``n``) → ``Ordnung``.
+  - Cross-folio continuity: continues Art. 314 from p. 185 (folio ``0202``) and breaks mid-sentence in Art. 315 (``... II. Ordnung drei``) onto p. 187 (folio ``0204``).

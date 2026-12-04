@@ -1,0 +1,15 @@
+Folio 0147 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0147.png``
+- **Printed page**: 130
+- **Section**: ``sec_17`` (§. 17. Involutorische Systeme.)
+- **Articles**: Conclusion of Art. 232, start of Art. 233.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line continues mid-word ``dels A ...`` from ``Bün-`` at the bottom of p. 129 (``0146.png``).
+  - Bottom sentence of Art. 233 breaks after ``zwei einander`` and concludes at the top of p. 131 (``0148.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``Axe``, ``diess``, ``projicirt``, ``unparer``, ``unpare``, ``muss``, ``seyn``, ``sey``.
+  - Von Staudt's supplementary dihedral-angle notation ``V \cdot V_1`` (contrasted with ``VV_1``) preserved in Art. 233.
+  - No diagrams or woodcuts (``graphics: []``).

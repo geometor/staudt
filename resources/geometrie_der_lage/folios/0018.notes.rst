@@ -1,0 +1,6 @@
+- **IA Scan**: ``0018`` (leaf 17)
+- **Printed Page**: 3 (centered ``3`` at top; gathering signature ``1*`` at bottom right)
+- **Section**: ``sec_01``
+- **Role**: ``content``
+- **Articles**: ``6.`` (cont.), ``7.``, ``8.`` (begins; continues on folio ``0019``)
+- **Notes**: Contains three inline braced dual-term pairs (``{ einerlei / entgegengesetzten }``, ``{ schneidet / berührt }`` × 2). Preserves 1847 orthography (``Theile``, ``Seite (n)``, ``andern``, ``herum liegende``, ``Theil``, ``heisst``, ``seyn``, ``dass``, ``engern``, ``in einander``). Typographical note: in Article 6 paragraph 2 final line, ``Berührungspunkt`` is printed with a turned ``u`` sort (``Berührungspnnkt``), normalized here to ``Berührungspunkt``. Gathering signature ``1*`` at bottom right. No diagrams (``graphics: []``).

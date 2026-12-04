@@ -1,0 +1,6 @@
+- **IA Scan**: ``0023`` (leaf 22)
+- **Printed Page**: 8 (centered ``8`` at top)
+- **Section**: ``sec_02``
+- **Role**: ``content``
+- **Articles**: ``19.`` (cont.), ``20.``, ``21.`` (begins; continues on folio ``0024``)
+- **Notes**: Contains two inline braced dual-term pairs in Article 20 (``{ parer / unparer }`` and ``{ parmal / unparmal }``). Preserves 1847 orthography (``ausserhalb``, ``so wie``, ``dass``, ``Axe``, ``projicire``, ``Verwechslung``, ``parmal``, ``mit einander``, ``letztern``, ``ausser``, ``heisst``, ``seyn``, ``Theil``, ``Curve``, ``giebt``). Typographical notes: turned ``u`` sorts occur in ``ausserhalb`` (line 2: ``ansserhalb``) and ``ausser`` (line 21: ``ansser``), normalized here to ``ausserhalb`` / ``ausser``; chipped ``b`` in ``beiden`` (line 9). No diagrams (``graphics: []``).

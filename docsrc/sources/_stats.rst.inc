@@ -14,8 +14,8 @@
      - Bindings
    * - :doc:`Geometry of Position </geometrie_der_lage/index>`
      - 1847
-     - —
-     - 12
+     - 236
+     - 28
      - EN · DE · Summary · Notes
      - —
      - —
@@ -30,8 +30,8 @@
      - —
    * - **Total**
      - —
-     - **—**
-     - **15**
+     - **236**
+     - **31**
      - —
      - **—**
      - **—**

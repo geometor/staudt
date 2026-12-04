@@ -1,0 +1,13 @@
+.. note:: Printed page ``9`` (§. 2., Articles 21 cont.–23).
+
+Punkte der Linie geht. Gewöhnlich versteht man unter einer doppelt gekrümmten oder gewundenen Curve eine Linie, von welcher kein Stück eben ist.
+
+**22.** Der Inbegriff von allen Strahlen, welche einen gemeinschaftlichen Mittelpunkt haben und in einer und derselben Ebene liegen, heisst ein Strahlenbüschel. Ein Halbstrahlenbüschel ist der Inbegriff von allen Halbstrahlen, welche von einem und demselben Punkte ausgehen und in einerlei Ebene liegen. Bei einem Gebilde der erstern Art erscheint die Ebene als eine vollkommne, bei einem Gebilde der letztern Art aber als eine einfache Winkelfläche. Unter vier Elementen eines Gebildes der einen oder andern Art sind nur zwei Paar getrennte.
+
+Jede von zwei Schenkeln begrenzte ebene Winkelfläche heisst auch ein ebener Winkel. Ein Halbstrahlenbüschel wird durch n Halbstrahlen in n einfache, ein Strahlenbüschel durch n Strahlen in n vollkommne ebene Winkel getheilt. Jede gebrochene :math:`\left\{\begin{smallmatrix}\text{einfache}\\\text{vollkommne}\end{smallmatrix}\right\}` Winkelfläche ist aus :math:`\left\{\begin{smallmatrix}\text{einfachen}\\\text{vollkommnen}\end{smallmatrix}\right\}` ebenen Winkeln zusammengesetzt. Unter einer Kegelfläche versteht man gewöhnlich eine krumme Winkelfläche.
+
+**23.** Der Inbegriff von allen Ebenen (Elementen), welche durch eine und dieselbe Gerade (Axe) denkbar sind, heisst ein Ebenenbüschel. Alle Halbebenen (Elemente), welche von einer und derselben Geraden (Kante) begrenzt sind, bilden einen Halbebenenbüschel.
+
+Ein einfacher Flächenwinkel ist ein Theil von einem Halbebenenbüschel und also so beschaffen, dass jede Halbebene, welche von seiner Kante begrenzt ist und durch irgend einen Punkt in ihm geht, ganz in denselben fällt. Man kann einen solchen Winkel auch als einen einfachen Winkelraum betrachten, dessen Mantel aus zwei Halbebenen zusammengesetzt ist. Ein vollkommner Flächenwinkel ist ein Theil von einem Ebenenbüschel oder ein von zwei Ebenen begrenzter vollkommner Winkelraum. Die beiden Grenzen eines Flächenwinkels heissen seine Schenkel.
+
+Ein Halbebenenbüschel wird durch n Halbebenen in n einfache, ein Ebenenbüschel aber durch n Ebenen in n vollkommne Flächen-

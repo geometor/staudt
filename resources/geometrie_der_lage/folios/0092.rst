@@ -1,0 +1,19 @@
+:folio: 0092
+:page: 77
+:section: sec_11
+:language: de
+
+cher, weil sie drei Ecken bildet, drei unter sich nicht zusammenhängende Strahlenbüschel sich anschmiegen, ist ein Strahlenbüschel, welcher drei nicht mit einander zusammenhängenden Curven sich anschmiegt. Es folgt hieraus, dass jeder Strahlenbüschel, welcher keinen Winkel als Stück in sich enthält und folglich von einer krummen Linie das Reciproke ist, einer oder mehrern Curven sich anschmiegt. In der Regel wird aber, wenn von einem stetigen Gebilde, welches einem andern, oder welchem ein anderes Gebilde sich anschmiegt, die Rede ist, vorausgesetzt, dass auch in dem andern keine Unterbrechung der Stetigkeit statt finde.
+
+Sind ein ebenes System und ein Strahlenbündel zu einander reciprok, so entspricht jeder Curve ein Ebenenbüschel, welcher der Kegelfläche sich anschmiegt, die dem jener Curve sich anschmiegenden Strahlenbüschel entspricht.
+
+**146.** Jede Regelfläche, welche entweder eine Kegelfläche ist, oder einer gewundenen Curve sich anschmiegt, heisst abwickelbar.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Eine Curve und die ihr sich anschmiegende Regelfläche werden (142) aus jedem Punkte, welcher, im Falle die Curve eben ist, ausserhalb ihrer Ebene liegt, durch eine Kegelfläche und den derselben sich anschmiegenden Ebenenbüschel projicirt.
+     - Eine abwickelbare Regelfläche :math:`s` und der ihr sich anschmiegende Ebenenbüschel :math:`s` werden von jeder Ebene :math:`U`, welche, im Falle die Fläche eine Kegelfläche ist, nicht durch den Mittelpunkt derselben geht, in einer Curve und den derselben sich anschmiegenden Strahlenbüschel geschnitten.
+
+Nimmt man nämlich an, dass zwei zusammengehörige Elemente :math:`P` der Gebilde :math:`s` und also auch ihre Spuren :math:`p` in der Ebene :math:`U` sich bewegen, so bewegt sich der Punkt :math:`p` in der Geraden :math:`p`, während diese Gerade um jenen Punkt sich dreht, woraus man schliessen kann, dass der Punkt :math:`p` eine Curve und die Gerade :math:`p` den derselben sich anschmiegenden Strahlenbüschel beschreibt. Ob hiebei der Punkt :math:`P` fest ist oder ebenfalls sich bewegt, ist ganz gleichgültig und kann auch an der Bewegung der Elemente :math:`p` nicht erkannt werden. Der Fall, in welchem die Regelfläche :math:`s` einer Curve sich anschmiegt und die schneidende Ebene durch eine Gerade der Regelfläche geht, kann vorläufig noch ausser

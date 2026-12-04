@@ -1,0 +1,18 @@
+:folio: 0055
+:page: 40
+:section: sec_07
+:language: de
+
+jedem Eckpunkte eines jeden ein Eckpunkt des andern, welcher jenem entsprechend (homolog) heisst, und dadurch auch jeder Seiten eines jeden eine Seite des andern zugewiesen ist. Analoges gilt von nSeiten, nKanten u. s. w.
+
+.. list-table::
+   :class: duality-columns
+
+   * - Wenn zwei auf einander bezogene Dreiecke in zwei Ebenen liegen, deren Schnittlinie mit keiner der sechs Seiten zusammenfällt, aber je zwei homologe Seiten sich schneiden (in einerlei Ebene liegen), so sind die beiden Dreiecke Schnitte eines und desselben Dreikants.
+     - Wenn zwei auf einander bezogene Dreikante zwei Strahlenbündeln angehören, deren gemeinschaftlicher Strahl mit keiner der sechs Kanten zusammenfällt, aber je zwei homologe Kanten sich schneiden (einen Punkt gemein haben), so sind die beiden Dreikante Scheine eines und desselben Dreiechs.
+   * - **88.** Wenn zwei auf einander bezogene vollständige ebene Vierecke in zwei Ebenen liegen, deren Schnittlinie durch keinen der acht Eckpunkte geht, und fünf Seiten des einen Vierecks die homologen Seiten des andern schneiden, so sind die beiden Vierecke Schnitte eines und desselben vollständigen Vierkants, daher auch ihre beiden übrigen Seiten sich schneiden.
+     - Wenn zwei auf einander bezogene vollständige Vierseite zwei Strahlenbündeln angehören, deren gemeinschaftlicher Strahl in keiner der acht Seiten liegt, und fünf Kanten des einen Vierseits die homologen Kanten des andern schneiden, so sind die beiden Vierseite Scheine eines und desselben vollständigen ebenen Vierseits, daher auch ihre beiden übrigen Kanten sich schneiden.
+
+Folgt aus 87, wenn man bemerkt, dass Dreikante, welche zwei Kanten gemein haben, concentrisch sind, Dreiecke aber, welche zwei Seiten gemein haben, in einerlei Ebene liegen.
+
+**89.** Zwei in einerlei Ebene liegende nEcke oder nSeite, welche auf einander bezogen sind, heissen zu einander perspektivisch (perspektivisch liegend), wenn sie von einem und demselben dritten ebenen nEcke oder nSeite :math:`N` die Projektionen (aus zwei Punkten :math:`M, M_1`) sind, und also die Geraden, deren jede ein Paar homologe Eckpunkte jener Gebilde verbindet, alle durch einen und denselben Punkt (die Spur der Geraden :math:`MM_1`) gehen,

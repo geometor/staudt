@@ -1,0 +1,16 @@
+Folio 0125 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0125.png``
+- **Printed page**: 110
+- **Section**: ``sec_15`` (start of ``§. 15. Rückkehrelemente.``)
+- **Articles**: Art. 197, start of Art. 198.
+- **Dual-column layouts**: None. Contains two inline braced dual-term pairs in Art. 198 (``{ersten / dritten}`` and ``{berührt / geschnitten}``).
+- **Layout**: Centered two-line section heading ``§. 15.`` / ``Rückkehrelemente.`` at top of page; centered display line ``- -, - +, + -, + +`` in Art. 198.
+- **Cross-folio continuity**:
+  - Bottom line of Art. 198 breaks mid-sentence (``von jeder andern durch den``) onto p. 111 (``0126.png``, ``Punkt B gehenden...``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``heisst``, ``Statt finden``, ``andern``.
+  - Art. 198 line 12 prints ``des Büschel s`` (missing genitive ``-s``, sic for ``des Büschels s``); preserved verbatim.
+  - Polymorphic geometric notation ``P`` (simultaneously point, line, plane) and ``B`` preserved exactly.
+  - No diagrams or woodcuts (``graphics: []``).

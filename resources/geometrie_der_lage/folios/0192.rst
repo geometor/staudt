@@ -1,0 +1,14 @@
+:folio: 0192
+:page: 175
+:section: sec_22
+:language: de
+
+Geraden und der Strahlenbüschel :math:`s_1` der Inbegriff von zwei Büscheln erster Ordnung ist.
+
+**II.** Wenn die Gerade :math:`d` von den sechs Seiten des vollständigen Vierecks :math:`ABCD` nur in vier Punkten geschnitten wird, oder zwei einander zugeordnete Schnittpunkte durch zwei andere solche Punkte getrennt sind, so giebt es keine Curve II. Ordnung, welche durch die vier Punkte :math:`A, B, C, D` geht und die Gerade :math:`d` berührt, und eben so keine Curve II. Ordnung, welche die vier Geraden :math:`a, b, c, d` berührt und durch den Punkt :math:`D` geht. Im erstern Falle besteht nämlich jede Linie II. Ordnung, welche durch die Punkte :math:`A, B, C, D` und einen Ordnungspunkt des involutorischen geraden Gebildes :math:`d` geht, also mit dieser Geraden nur einen Punkt gemein hat, aus zwei Geraden. Im letztern Falle aber enthält das involutorische Gebilde keinen sich selbst zugeordneten Punkt.
+
+**III.** Schneidet die Gerade :math:`d` zwei Seiten :math:`AB, CD` des vollständigen Vierecks :math:`ABCD` in einem und demselben Punkte, die übrigen Seiten aber in vier verschiedenen Punkten, so giebt es *eine* Curve II. Ordnung :math:`s`, welche durch die vier Punkte :math:`A, B, C, D` geht und die Gerade :math:`d` berührt, und eben so eine Curve II. Ordnung :math:`s_1`, welche die vier Geraden :math:`a, b, c, d` berührt und durch den Punkt :math:`D` geht Der Berührungspunkt :math:`N` der Curve :math:`s` mit der Geraden :math:`d` liegt in der Geraden, welche den Schnittpunkt von :math:`AC` und :math:`BD` mit dem Schnittpunkte von :math:`AD` und :math:`BC` verbindet. Die Curve :math:`s_1` wird im Punkte :math:`D` von der Geraden :math:`DN` berührt.
+
+**IV.** Wenn das involutorische Gebilde :math:`d` zwei Ordnungspunkte enthält, aber in keinem derselben zwei Seiten des Vierecks :math:`ABCD` schneidet, so sind die Punkte :math:`A, B, C, D` die Schnittpunkte von zwei Curven II. Ordnung, welche die Gerade :math:`d` berühren, und die Geraden :math:`a, b, c, d` die gemeinschaftlichen Tangenten von zwei Curven, welche durch den Punkt :math:`D` gehen.
+
+**300.** Wenn von zwei Dreiecken :math:`ABC, DPP_1`, welche weder einen Eckpunkt noch eine Seite mit einander gemein haben, irgend eine von folgenden drei Aussagen gilt, so gelten auch nach dem Beweise des vorigen Satzes die beiden übrigen.

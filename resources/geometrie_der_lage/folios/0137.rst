@@ -1,0 +1,26 @@
+:folio: 0137
+:page: 122
+:section: sec_16
+:language: de
+
+auch dem geraden Gebilde :math:`A_1CBA`, welches vom erstern eine Projektion aus dem Punkte :math:`G` ist, mithin auch (119) dem geraden Gebilde :math:`ABCA_1` projektivisch ist, so entspricht dem Punkte :math:`A_1` des geraden Gebildes :math:`u` der Strahl :math:`HA` des Büschels :math:`H`, woraus (215) der Satz folgt.
+
+**Anm.** Der Begriff :math:`n` Eck wird in diesem § wieder in der Bedeutung von 79 genommen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **222.** Die Seiten eines vollständigen ebenen Vierecks :math:`EFGH` werden (221) von einer jeden Geraden, welche mit ihm in einerlei Ebene liegt, aber durch keinen seiner Eckpunkte geht, in einer Involution, nämlich je zwei Gegenseiten in zwei einander zugeordneten Punkten geschnitten.
+     - Die Eckpunkte eines vollständigen Vierseits werden aus jedem Punkte, welcher mit ihm in einerlei Ebene, aber in keiner seiner Seiten liegt, durch eine Involution, nämlich je zwei Gegenpunkte durch zwei einander zugeordnete Strahlen projicirt.
+
+Wenn also zwei Vierecke aufeinander bezogen sind, und eine Gerade, welche durch keinen Eckpunkt derselben geht, von den vier Seiten und einer Diagonale des einen in denselben Punkten geschnitten wird, in welchen die homologen Seiten und irgend eine Diagonale des andern sich schneiden, so wird sie auch von den beiden übrigen Diagonalen in einem und demselben Punkte geschnitten. Ein besonderer Fall von diesem Satze heisst:
+
+Wenn zu den vier Seiten eines Vierecks die vier Seiten eines andern der Ordnung nach parallel sind, und überdiess zu einer Diagonale des erstern irgend eine Diagonale des letztern parallel ist, so sind auch die beiden übrigen Diagonalen zu einander parallel.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **223.** Sind zwei Punkte :math:`M, N` durch je zwei Gegenseiten eines Vierecks harmonisch getrennt, so sind sie entweder auch durch die beiden Diagonalen harmonisch getrent, oder sie liegen
+     - Sind zwei Gerade durch je zwei Gegenpunkte eines Vierecks harmonisch getrennt, so sind sie entweder auch durch die beiden Punkte, in deren jedem ein Paar Gegenseiten sich

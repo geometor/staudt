@@ -1,0 +1,22 @@
+:folio: 0113
+:page: 98
+:section: sec_13
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - beschriebene Strecke) in zwei Figuren getheilt. Jede Strecke, welche einen Punkt der einen dieser Figuren mit einem Punkte der andern verbindet, und die Linie :math:`f` nicht schneidet, wird von jener Geraden geschnitten.
+     - Nebenwinkel eines jeden um die Figur :math:`F` beschriebenen Winkels) in zwei Systeme getheilt. Jede Gerade des einen dieser Systeme bildet mit jeder Geraden des andern zwei Winkel, von welchen der eine die Figur :math:`F`, der andere aber jenen Punkt in sich enthält.
+
+**182.** Das System von allen in einer und derselben Ebene befindlichen Geraden wird durch drei Punkte :math:`A, B, C`, welche nicht in einer und derselben Geraden liegen, in vier Systeme getheilt, deren jedes vom Umfange eines Dreiecks ausgeschlossen ist. Je zwei Gerade, welche einem und demselben von den vier Systemen angehören, können durch einen Winkel verbunden werden, welcher keinen der drei Punkte in sich enthält, während je zwei Gerade, welche verschiedenen Systemen angehören, durch jene Punkte getrennt sind.
+
+Bezeichnet man die vier Dreiecke, welche die drei Punkte :math:`A, B, C` zu Eckpunkten haben, durch :math:`ABC, AB \cdot C, AC \cdot B, BC \cdot A`, so kann man durch dieselben Ausdrücke auch die vier Systeme von Geraden bezeichnen. Dem Systeme :math:`BC \cdot A` von Geraden, welches nämlich vom Umfange des Dreiecks :math:`BC \cdot A` ausgeschlossen ist, gehört jede Gerade an, welche die beiden Seiten :math:`AB, AC` des Dreiecks :math:`ABC` schneidet.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **183.** Eine Ebene wird als System von Punkten durch :math:`n` Gerade, von welchen keine drei durch einen und denselben Punkt gehen, in :math:`\frac{n(n - 1)}{2} + 1` Systeme getheilt. Ist :math:`n > 2`, so ist jedes dieser Systeme eine geradlinige Figur, welche lauter ausspringende Winkel hat und von keiner der :math:`n` Geraden ein Stück in sich enthält. Je-
+     - Das System von allen in einer und derselben Ebene befindlichen Geraden wird durch :math:`n` Punkte, von welchen keine drei in einer und derselben Geraden liegen, in :math:`\frac{n(n - 1)}{2} + 1` Systeme getheilt. Ist :math:`n > 2`, so ist jedes dieser Systeme vom Umfange einer geradlinigen Figur ausgeschlossen, welche lauter ausspringende Winkel hat,

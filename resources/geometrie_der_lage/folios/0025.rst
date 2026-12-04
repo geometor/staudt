@@ -1,0 +1,15 @@
+.. note:: Printed page ``10`` (§. 2., Articles 23 cont.–26).
+
+winkel getheilt. Unter vier Elementen eines Büschels der einen oder andern Art sind nur zwei Paar getrennte.
+
+**24.** Ein einfacher Winkel heisst hohl, wenn die Ergänzungen seiner Schenkel ausserhalb desselben liegen; — flach oder auch gestreckt, wenn seine Schenkel zu einer Geraden oder Ebene sich ergänzen; — erhaben, wenn er die Ergänzungen seiner Schenkel in sich enthält. Die Schenkel eines flachen Winkel sind zugleich die Schenkel seines Scheitelwinkels. Durch zwei seiner Elemente wird ein Halbstrahlen- oder Halbebenenbüschel entweder in zwei gestreckte oder in einen hohlen und einen erhabenen Winkel getheilt.
+
+Ein hohler ebener Winkel kann von einer durch seine Spitze gehenden Ebene höchstens in einem Halbstrahle und also nur dann geschnitten werden, wenn seine Schenkel auf entgegengesetzten Seiten der Ebene liegen. Der Schnitt eines hohlen Flächenwinkels mit einer Ebene, welche seine Kante und also auch seine beiden Schenkel schneidet, ist ein hohler ebener Winkel.
+
+**25.** Zwei hohle Winkel heissen Nebenwinkel zu einander, wenn sie einen Schenkel gemein haben und ihre beiden übrigen Schenkel zu einer Geraden oder Ebene sich ergänzen.
+
+Ein Strahlen- oder auch Ebenenbüschel wird durch zwei Elemente a, b in zwei vollkommne Winkel ab, a·b getheilt, welche Nebenwinkel zu einander heissen sollen. Unter den vier einfachen Winkeln, aus welchen zwei solche Winkel bestehen, sind vier Paar Nebenwinkel und zwei Paar Scheitelwinkel.
+
+Sind a, b, c drei Elemente eines Büschels, so ist der Winkel ab, welcher das Element c nicht in sich enthält, im Sinne abc, welcher mit dem von bca oder cab ganz einerlei ist, der Winkel a·b aber, welcher das Element c in sich enthält, in dem dem erstern entgegengesetzten Sinne, welcher durch acb oder cba oder bac angedeutet werden kann, beschrieben.
+
+**26.** Das gerade Gebilde, der Strahlenbüschel (oder auch Halbstrahlenbüschel) und der Ebenenbüschel (oder auch Halbebenenbüschel) sollen die einförmigen Grundgebilde oder die Grundgebilde der ersten Stufe heissen. Der Punkt kommt im geraden Gebilde, die Ebene aber im Ebenenbüschel als Element vor. Die

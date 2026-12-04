@@ -1,0 +1,8 @@
+- **IA Scan**: ``0208``
+- **Printed Page**: ``191``
+- **Section**: ``sec_24`` (§. 24. Polarsysteme im Raume.)
+- **Articles**: Art. 319 (end), Art. 320, Art. 321 (definition of *Nullsystem* vs. *gewöhnliches Polarsystem*), Art. 322 (start, continuing onto p. 192)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirt``, ``heissen``, ``andern``, ``ausser``, ``poläre``.
+  - Cross-folio continuity: concludes Art. 319 from p. 190 (folio ``0207``) and continues Art. 322 mid-sentence onto p. 192 (folio ``0209``).

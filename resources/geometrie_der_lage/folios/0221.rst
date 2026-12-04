@@ -1,0 +1,14 @@
+:folio: 0221
+:page: 204
+:section: anhang
+:language: de
+
+welche jenen entsprechen sollen, nach Belieben annehmen. Es ist alsdann nur noch festzusetzen, welche von beiden Seiten der Geraden :math:`A_1B_1` einer bestimmten Seite der Geraden :math:`AB` entsprechen soll. Sind die unendlichen Strecken :math:`AB, A_1B_1` einander gleich, so werden die Systeme congruent.
+
+**337.** Zwei congruente Strahlenbüschel, welche in einerlei Ebene, aber weder perspektivisch liegen noch concentrisch sind, erzeugen entweder einen Kreis oder eine Hyperbel, deren Assymptoten zu einander senkrecht sind. — Wenn in einer Ebene der Mittelpunkt eines Winkels, ohne dass dieser seine Grösse ändert, in einer festen Geraden sich bewegt, während der eine Schenkel um einen festen (eigentlichen) Punkt sich dreht, so beschreibt der andere Schenkel einen parabolischen Strahlenbüschel. Der Mittelpunkt des Winkels und der unendlich ferne Punkt des andern Schenkels sind nämlich homologe Punkte von zwei zu einander projektivischen geraden Gebilden, welche Schnitte von zwei congruenten Strahlenbüscheln sind.
+
+**338.** Wenn man in einer Geraden einen Punkt als Mittelpunkt annimmt und je zwei Punkte, welche von ihm gleichweit abstehen, einander zugeordnet nennt, so sind die Punkte der Geraden involutorisch so gepaart, dass je zwei einander zugeordnete Strecken einander gleich sind. Der Mittelpunkt und der unendlich ferne Punkt sind die Ordnungspunkte eines solchen involutorischen Gebildes, welches centrisch oder auch symmetrisch genannt werden kann. In einer eigentlichen Geraden ist hiernach der unendlich ferne Punkt von jedem Punkte durch je zwei Punkte, welche von diesem gleichweit abstehen, harmonisch getrennt.
+
+Die drei Geraden, welche die Eckpunkte eines endlichen Dreiecks mit den Mittelpunkten der ihnen gegenüberliegenden Seiten verbinden, schneiden sich (102) in einem Punkte. — Die beiden Punkte, in welchen die Assymptoten einer Hyperbel von einer dritten Tangente derselben geschnitten werden, stehen (250) vom Berührungspunkte dieser Tangente gleichweit ab.
+
+**339.** Sind in einem involutorischen Strahlenbüschel je zwei einander zugeordnete Winkel einander gleich, so hat der Büschel entweder zwei zu einander senkrechte Ordnungsstrahlen (Axen), oder es sind je zwei einander zugeordnete Strahlen zu einander

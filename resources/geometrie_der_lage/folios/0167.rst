@@ -1,0 +1,18 @@
+:folio: 0167
+:page: 150
+:section: sec_20
+:language: de
+
+(264) jenen Strahlenbüscheln erster Ordnung projektivisch, so dass nämlich durch je zwei einander entsprechende Punkte :math:`A, A_1` der Curven und die Tangenten :math:`a, a_1` an diesem Punkte vier einander entsprechende Elemente :math:`PA, Q_1A_1, ua, v_1a_1` der Gebilde :math:`P, Q_1, u, v_1` bestimmt sind.
+
+**266.** Will man zwei gegebene Curven II. Ordnung projektivisch aufeinander beziehen, so darf man nur nach 264 und 265
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - auf einen Strahlenbüschel, dessen Mittelpunkt in der einen Curve liegt, einen Strahlenbüschel, dessen Mittelpunkt in der andern liegt, projektivisch beziehen und alsdann je zwei Punkte der Curven, welche aus den Mittelpunkten der Büschel durch homologe Strahlen projicirt werden, einander entsprechend nennen.
+     - auf ein gerades Gebilde, welches die eine Curve berührt, ein gerades Gebilde, welches die andere berührt, projektivisch beziehen und alsdann je zwei Tangenten der Curven, welche die geraden Gebilde in homologen Punkten schneiden, einander entsprechend nennen.
+
+   * - **267.** Wenn der Mittelpunkt eines Strahlenbüschels ein gemeinschaftlicher Punkt von zwei Curven II. Ordnung ist, und man je zwei Punkte der Curven, welche durch einen und denselben Strahl des Büschels projicirt werden, einander entsprechend nennt, so sind die Curven projektivisch aufeinander bezogen. Haben die Curven in jenem Punkte eine gemeinschaftliche Tangente, so sind sie zu einander perspektivisch, daher alsdann die Punkte, in deren jedem ein Paar homologe Tangenten derselben sich schneiden, alle in einer und derselben Geraden liegen.
+     - Wenn eine Gerade :math:`u` eine gemeinschaftliche Tangente von zwei Curven II. Ordnung ist, und man je zwei Tangenten der Curven, welche jene Gerade in einem und demselben Punkte schneiden einander entsprechend nennt, so sind die Curven (266) projektivisch aufeinander bezogen. Berühren die Curven jene Gerade in einem und demselben Punkte, so sind sie zu einander perspektivisch, daher alsdann die Strahlen, deren jeder ein Paar homologe Punkte derselben verbindet, alle in einem und demselben Punkte sich schneiden.

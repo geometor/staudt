@@ -1,0 +1,9 @@
+- **IA Scan**: ``0207``
+- **Printed Page**: ``190``
+- **Section**: ``sec_24`` (§. 24. Polarsysteme im Raume.)
+- **Articles**: Art. 318, Art. 319 (start, continuing onto p. 191)
+- **Layout**: Centered two-line section heading ``§. 24.`` / ``Polarsysteme im Raume.``; single column for Art. 318 and opening of Art. 319, followed by a two-column duality block (vertical rule separating two dual pairs of definitions) and a full-width paragraph at the bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``andern``, ``heisst``, ``conjugirt``.
+  - Faint letterpress impression on the ``r`` of ``der Geraden`` in the penultimate line of the right-hand duality column.
+  - Cross-folio continuity: begins §. 24 cleanly at top of p. 190 and continues Art. 319 mid-sentence onto p. 191 (folio ``0208``).

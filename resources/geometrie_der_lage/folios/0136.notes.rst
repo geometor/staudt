@@ -1,0 +1,16 @@
+Folio 0136 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0136.png``
+- **Printed page**: 121
+- **Section**: ``sec_16`` (§. 16. Involutionen.)
+- **Articles**: Conclusion of Art. 219, Art. 220, start of Art. 221.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 120 (``0135.png``).
+  - Bottom sentence of Art. 221 breaks mid-sentence (``KEFA, also``) onto p. 122 (``0137.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``andern``, ``ausserhalb``, ``projicirt``, ``projiciren``, ``erstern``, ``letztern``, ``seyn``, ``Eben so``, ``eben so``.
+  - Em-dashes ``—`` preserved in Art. 219 and Art. 221.
+  - Turned-letter printer sorts silently rectified in text and logged here: Art. 221 line 13 prints turned ``u`` (``n``) in ``Strahl u``; line 14 prints turned ``u`` (``n``) in ``Gerade u`` and in ``Da nnn`` (for ``Da nun``). Line 15 has lightly inked ``i`` and ``e`` in ``Gebilde``.
+  - No diagrams or woodcuts (``graphics: []``).

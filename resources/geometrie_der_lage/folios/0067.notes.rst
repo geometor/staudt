@@ -1,0 +1,8 @@
+- **IA Scan**: ``0067``
+- **Printed Page**: ``52``
+- **Section**: ``sec_09`` (§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.)
+- **Articles**: Art. 108 (end), Art. 109, Art. 110 (start: statement + case I., continuing onto p. 53)
+- **Layout**: Upper 2-column duality block separated by a vertical rule (Art. 108 para. 2 end + Art. 109, rendered via ``.. list-table::`` with ``:class: duality-columns``), followed by full-width prose (Art. 109 proof remark; Art. 110 intro and I.). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``perspektivisch``, ``concentrisch``, ``auf einander``, ``andern``, ``seyn``.
+  - Cross-folio continuity: completes Art. 108 from p. 51 (folio ``0066``) and ends cleanly at the close of Art. 110 I. before case II. on p. 53 (folio ``0068``).

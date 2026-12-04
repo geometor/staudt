@@ -1,0 +1,8 @@
+- **IA Scan**: ``0094``
+- **Printed Page**: ``79``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 147 (end), Art. 148 (complete, full-width lead-in + dual-column), Art. 149 (start, continuing onto p. 80)
+- **Layout**: Single column with a dual-column duality block in Art. 148. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Reciproke``, ``Curve``, ``diess``, ``projicirt``, ``Axe``, ``so eben``.
+  - Cross-folio continuity: continues Art. 147 from p. 78 (folio ``0093``) and breaks mid-clause in Art. 149 after ``nur`` onto p. 80 (folio ``0095``).

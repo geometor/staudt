@@ -1,0 +1,8 @@
+- **IA Scan**: ``0195``
+- **Printed Page**: ``178``
+- **Section**: ``sec_23`` (§. 22 conclusion; §. 23. Aufgaben vom zweiten Grade. — start)
+- **Articles**: Art. 303 (end), §. 23 heading, Art. 304 (start, continuing onto p. 179)
+- **Layout**: Single column with centered section-closing horizontal rule separating §. 22 and §. 23. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirt``, ``eben so``, ``Eben so``, ``schliessen``, ``Axe``, ``concentrisch``, ``andern``, ``projiciren``.
+  - Cross-folio continuity: concludes Art. 303 and §. 22 from p. 177 (folio ``0194``); opens §. 23 and breaks mid-sentence in Art. 304 (``... und mit der gegebenen``) onto p. 179 (folio ``0196``).

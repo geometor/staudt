@@ -1,0 +1,17 @@
+Folio 0137 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0137.png``
+- **Printed page**: 122
+- **Section**: ``sec_16`` (§. 16. Involutionen.)
+- **Articles**: Conclusion of Art. 221 + Anmerkung, Art. 222 (Desargues's Involution Theorem, dual-column + two corollaries), start of Art. 223 (dual-column continuing onto p. 123).
+- **Dual-column layouts**: Two dual-column blocks separated by centered vertical rules (Art. 222 statement; Art. 223 opening, continuing at top of p. 123 / ``0138.png``).
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 121 (``0136.png``).
+  - Both columns of Art. 223 break mid-sentence onto p. 123 (``0138.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``letztern``, ``Projektion``, ``projicirt``, ``andern``, ``heisst``, ``überdiess``, ``zu einander``.
+  - Turned-letter printer sort silently rectified in text and logged here: line 1 prints ``anch`` (turned ``u``) for ``auch``.
+  - ``Anm.`` remark between Art. 221 and Art. 222 is printed in smaller type with letterspaced ``A n m.`` and ``§`` without trailing period.
+  - Art. 223 left column line 6 prints ``getrent`` (single ``n``, sic for ``getrennt``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

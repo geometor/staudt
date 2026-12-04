@@ -1,0 +1,23 @@
+:folio: 0051
+:page: 36
+:section: sec_07
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - Strahl bestimmt, welche ihn aus der angenommenen Geraden und dem angenommenen Punkte projiciren.
+     - Geraden und der angenommenen Ebene bestimmt.
+   * - :math:`\beta_1`) Werden in einer Ebene drei Gerade angenommen, welche nicht in einem und demselben Punkte sich schneiden, so ist jeder ausserhalb jener Ebene befindliche Punkt durch die drei Ebenen bestimmt, welche ihn aus den angenommenen Geraden projiciren.
+     - :math:`\beta_2`) Werden drei Gerade angenommen, welche nicht in einerlei Ebene liegen, aber durch einen und denselben Punkt gehen, so ist jede nicht durch diesen Punkt gehende Ebene durch ihre Spuren in den drei angenommenen Geraden bestimmt.
+   * - :math:`\gamma_1`) Werden zwei Punkte angenommen, so ist jede Gerade, welche nicht mit beiden in einer und derselben Ebene liegt, durch die beiden Ebenen bestimmt, welche sie aus den angenommenen Punkten projiciren.
+     - :math:`\gamma_2`) Werden zwei Ebenen angenommen, so ist jede Gerade, welche nicht beide in einem und demselben Punkte schneidet, durch ihre Spuren in den angenommenen Ebenen bestimmt.
+
+----
+
+§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.
+==================================================================
+
+**79.** Unter einem ebenen nEcke versteht man häufig nur den Inbegriff von :math:`n` in einerlei Ebene liegenden Punkten (Eckpunkten) und den :math:`n` Geraden (Seiten), deren jede zwei aufeinanderfolgende Eckpunkte verbindet. Man denkt sich hiebei die :math:`n` Punkte in einer bestimmten Aufeinanderfolge, so dass auf den letzten wieder der erste folgt, und setzt voraus, dass keine drei aufeinanderfolgende in einer und derselben Geraden liegen.
+
+Die :math:`2n` Elemente des ebenen nEcks :math:`A_1 A_2 A_3 \ldots A_n` sind der Ordnung nach der Punkt :math:`A_1`, die Gerade :math:`A_1 A_2`, der Punkt :math:`A_2`, die Gerade :math:`A_2 A_3` u. s. w. Dem ersten Elemente heisst das :math:`(n + 1)^{\text{te}}`, dem zweitem das :math:`(n + 2)^{\text{te}}` u. s. w. gegenüberliegend, so dass also, wenn :math:`n` eine pare Zahl ist, jedem Eckpunkte ein

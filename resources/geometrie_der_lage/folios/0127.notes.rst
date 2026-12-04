@@ -1,0 +1,16 @@
+Folio 0127 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0127.png``
+- **Printed page**: 112
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 200, Art. 201 (intro + dual-column theorem), Art. 202, opening line of Art. 203.
+- **Dual-column layouts**: One side-by-side duality passage in Art. 201 separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``der`` completing ``Je-`` from p. 111 (``0126.png``).
+  - Bottom line of Art. 203 breaks mid-word ``geschlos-`` onto p. 113 (``0128.png``, ``sener``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``hiebei``, ``sey``, ``Curve``, ``Statt findet``, ``projicirt``, ``ausserhalb``, ``pare``, ``z. B.``, ``n mal``, ``erstern``, ``letztern``.
+  - Overbar notation ``\overline{xy}`` clearly printed in both columns of Art. 201.
+  - Art. 202 line 1 prints ``Jedes geschlossene Gebilde, welche in einem einförmigen Grundgebilde`` (sic: ``welche`` for neuter ``welches``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

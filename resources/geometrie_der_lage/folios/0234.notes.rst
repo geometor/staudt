@@ -1,0 +1,10 @@
+- **IA Scan**: ``0234``
+- **Printed Page**: ``215``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 359, Art. 360 (start: absolute imaginary circle at infinity and dual sphere/focal-quadric problems, continuing onto p. 216)
+- **Layout**: Single column for Art. 359 and the main theorem of Art. 360 (with two braced dual-term pairs: ``Punkte / Gerade`` and ``Richtungen / Stellungen``), followed by a two-column duality block (vertical rule) with two dual problem pairs at the bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``Hauptaxe``, ``projicirt``, ``Axe``, ``durch die Geraden FP`` (printed ``Geraden``), ``zu einander``, ``conjugirt``, ``heisst``, ``dies``, ``sei``, ``ausserhalb``.
+  - Turned ``u`` letterpress sort in the upper braced term of Art. 360 (``Pnnkte`` for ``Punkte``) silently normalized to ``Punkte``.
+  - Unparenthesized trailing cross-reference ``333.`` in the first paragraph of the left duality column preserved verbatim.
+  - Cross-folio continuity: starts Art. 359 cleanly at top of p. 215 and breaks both duality columns of Art. 360 (including mid-word ``Te-`` in right column) onto p. 216 (folio ``0235``).

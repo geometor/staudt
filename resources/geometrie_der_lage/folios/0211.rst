@@ -1,0 +1,14 @@
+:folio: 0211
+:page: 194
+:section: sec_24
+:language: de
+
+punkten keine vier in einerlei Ebene liegen, ist ein Nullsystem bestimmt, in welchem jeder Eckpunkt des Fünfecks der Pol (Nullpunkt) der Ebene ist, welche ihn mit den benachbarten Eckpunkten verbindet.
+
+Bezieht man nämlich zwei räumliche Systeme projectivisch so aufeinander, dass den Punkten :math:`A, B, C, D, E` des einen die Ebenen :math:`EAB, ABC, BCD, CDE, DEA` des andern entsprechen, so entsprechen auch diesen Ebenen des erstern die Punkte :math:`A, B, C, D, E` des letztern, woraus man (133) schliessen kann, dass je zwei homologe Elemente einander doppelt entsprechen. Da nun die Gerade :math:`DE`, welche den Punkt :math:`D` mit dem Punkte :math:`E` verbindet, der Schnittlinie der Ebenen :math:`CDE, DEA`, also sich selbst zugeordnet ist, so ist der Punkt :math:`P`, in welchem diese Gerade die Ebene :math:`ABC` schneidet, der Ebene :math:`BDE` und mithin auch die Gerade :math:`BP`, welche den Punkt :math:`B` mit dem Punkte :math:`P` verbindet und zugleich die Schnittlinie der Ebenen :math:`ABC, BDE` ist, sich selbst zugeordnet. Da dies aber auch von den Geraden :math:`BA, BC` gilt, so ist (324) das Polarsystem ein Nullsystem.
+
+In einem Nullsysteme ist jedem vollständigen nFlache ein vollständiges nEck zugeordnet, so dass die Eckpunkte eines jeden von den beiden Gebilden in den ihnen zugeordneten Flächen des andern liegen.
+
+**326.** Wenn in zwei reciproken Systemen den Eckpunkten eines Tetraeders :math:`ABCD` die ihnen gegenüberliegenden Flächen entsprechen, so liegen die Systeme involutorisch.
+
+Entsprechen nämlich den Punkten :math:`A, B, C, D` des einen Systems die Ebenen :math:`BCD, ACD, ABD, ABC` des andern, so entsprechen auch diesen Ebenen des erstern die Punkte :math:`A, B, C, D` des letztern. Wenn ferner der Ebene :math:`ABP` des erstern Systems, welche durch die Schnittlinie der Ebenen :math:`ABC, ABD` geht und mithin die Gerade :math:`CD` in einem Punkte :math:`P` schneidet, der Punkt :math:`Q` des letztern entspricht, welcher also in der Geraden :math:`CD` liegt, so muss, weil der Ebenenbüschel :math:`AB(CDPQ)` dem geraden Gebilde :math:`CDPQ` und also auch (118) dem geraden Gebilde :math:`DCQP` projectivisch ist, der Ebene :math:`ABQ` des erstern Systems der Punkt :math:`P` des letztern und mithin dem Punkte :math:`Q` des erstern, in welchem die Ebene :math:`ABQ` die Gerade :math:`CD` schneidet, die Ebene :math:`ABP` des

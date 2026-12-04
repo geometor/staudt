@@ -1,0 +1,15 @@
+:folio: 0182
+:page: 165
+:section: sec_21
+:language: de
+
+§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.
+============================================================================================
+
+**284.** Zwei Curven II. Ordnung haben (258) höchstens vier Punkte, die ihnen sich anschmiegenden Strahlenbüschel höchstens vier Strahlen mit einander gemein. Berühren zwei Curven II. Ordnung eine Gerade in einem und demselben Punkte, so haben sie höchstens noch zwei Punkte mit einander gemein und höchstens noch zwei gemeinschaftliche Tangenten. Berühren zwei Curven II. Ordnung zwei Gerade in denselben zwei Punkten, so haben sie weder einen dritten Punkt mit einander gemein noch eine dritte gemeinschaftliche Tangente.
+
+Wenn zwei Curven II. Ordnung, welche zwei Gerade in denselben zwei Punkten berühren, perspektivisch so aufeinander bezogen werden, dass je zwei homologe Tangenten die eine gemeinschaftliche Tangente in einem und demselben Punkte schneiden, so liegen je zwei homologe Punkte mit dem Berührungspunkte der andern in einer und derselben Geraden. Da nämlich die andere gemeinschaftliche Tangente und also auch ihr Berührungspunkt sich selbst entspricht, so muss dieser Punkt das Projektionscentrum der zu einander perspektivischen Systeme seyn. Es folgt daher auch aus 271, dass in ihren gemeinschaftlichen Punkten entweder die eine von den beiden Curven die andere von innen oder jede die andere von aussen berührt, je nachdem sie nämlich in einen und denselben oder nicht in einen und denselben von den beiden Winkeln beschrieben sind, welche ihre gemeinschaftlichen Tangenten mit einander bilden.
+
+**285.** Die Anzahl :math:`m` der gemeinschaftlichen Punkte zweier Curven :math:`s, k` II. Ordnung, welche in einerlei Ebene liegen, ist eine pare oder unpare Zahl, je nachdem die Anzahl :math:`n` ihrer gemeinschaftlichen Tangenten eine pare oder unpare Zahl ist.
+
+Es sey :math:`r` die Anzahl der Punkte, in welchen die Curven sich berühren, so ist :math:`m - r` die Anzahl ihrer Schnittpunkte und :math:`n - r` die Anzahl derjenigen gemeinschaftlichen Tangenten, deren jede die Curven entweder in zwei verschiedenen Punkten oder in einem Schnittpunkte berührt. Bemerkt man nun, dass das System

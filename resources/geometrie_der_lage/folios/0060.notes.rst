@@ -1,0 +1,8 @@
+- **IA Scan**: ``0060``
+- **Printed Page**: ``45``
+- **Section**: ``sec_08`` (§. 8. Harmonische Gebilde.)
+- **Articles**: Art. 95 (end), Art. 96 (8-fold permutation symmetry of harmonic tetrads), Art. 97, Art. 98 (start, continuing onto p. 46)
+- **Layout**: Mostly single column with a 2-column duality block separated by a vertical rule in Art. 97 para. 2 (rendered via ``.. list-table::`` with ``:class: duality-columns``). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``diess``, ``sey``, ``construiren``, ``zu einander``, ``perspektivische``, ``letztern``, ``heissen``.
+  - Cross-folio continuity: completes Art. 95 from p. 44 (folio ``0059``) and breaks mid-sentence in Art. 98 onto p. 46 (folio ``0061``).

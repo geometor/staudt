@@ -1,0 +1,9 @@
+- **IA Scan**: ``0222``
+- **Printed Page**: ``205``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 339 (end), Art. 340, Art. 341, Art. 342 (start, continuing onto p. 206)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``erstern``, ``letztern``, ``heissen``, ``zu einander``, ``beziehlich``, ``congruent``, ``Axe``, ``Symmetrallinie``, ``gleichweit``, ``centrischen``, ``einschliessen``, ``halbirt``, ``heisst``, ``conjugirt``, ``Curve``.
+  - Missing comma after ``Geraden liegen`` in Art. 340 line 6 preserved verbatim.
+  - Cross-folio continuity: concludes Art. 339 from p. 204 (folio ``0221``) and breaks mid-word ``Gera-`` in Art. 342 onto p. 206 (folio ``0223``).

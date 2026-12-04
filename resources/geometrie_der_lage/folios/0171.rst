@@ -1,0 +1,14 @@
+:folio: 0171
+:page: 154
+:section: sec_20
+:language: de
+
+welches aus dem Punkte :math:`S`, einem Punkte :math:`P` der Curve :math:`s`, dem homologen Punkte :math:`P_1` der Curve :math:`s_1` und einem Punkte :math:`R` der Geraden :math:`u` besteht, ist (136) dem Strahlenbüschel :math:`haa_1u` projektivisch.
+
+**II.** Wenn der Punkt :math:`S` ein von :math:`T` verschiedener Punkt der Geraden :math:`u` ist, so schneiden sich die Curven :math:`s, s_1` im Punkte :math:`T`. — Schneidet eine durch den Punkt :math:`S` gehende Gerade die eine Curve in den Punkten :math:`C, D` und die andere in den Punkten :math:`C_1, D_1`, so ist (112) von den einander entsprechenden Strecken :math:`CD, C_1D_1` keine ganz in der andern enthalten.
+
+**III.** Wenn der Punkt :math:`S` mit dem Punkte :math:`T` zusammenfällt, so wird in diesem Punkte die Curve :math:`s` von der Curve :math:`s_1` auf der hohlen oder erhabenen Seite berührt, je nachdem der Winkel :math:`au` den Winkel :math:`a_1u` oder dieser den erstern in sich enthält. — Schneidet eine durch den Punkt :math:`S` gehende Gerade die Curven :math:`s, s_1` in den Punkten :math:`c, c_1` und die Geraden :math:`a, a_1` in den Punkten :math:`A, A_1`, so liegt von den einander entsprechenden Strecken :math:`CA, C_1A_1` keine ganz in der andern.
+
+**272.** Wenn zwei collineäre ebene Systeme einen Strahlenbüschel :math:`S` und also auch ein gerades Gebilde :math:`u` entsprechend gemein haben, so entspricht jeder durch den Punkt :math:`S` gehenden Curve :math:`s` des einen Systems eine ebenfalls durch diesen Punkt gehende Curve :math:`s_1` des andern. Wenn ferner :math:`S` ein gewöhnlicher Punkt der Curven ist, in welchem sie also von einem Strahle :math:`v` des Büschels :math:`S` berührt, von allen übrigen Strahlen desselben aber geschnitten werden, und dem Punkte :math:`A` des erstern Systems, welcher in keiner der Geraden :math:`u, v` liegt, der Punkt :math:`A_1` des letztern entspricht, so entspricht der Strecke :math:`AS`, welche die Curve :math:`s` auf der hohlen Seite trifft, die Strecke :math:`A_1S`, welche die Curve :math:`s_1` auf der hohlen Seite trifft, woraus hervorgeht, dass die Curven die Gerade :math:`v` auf einerlei oder entgegengesetzten Seiten berühren, je nachdem die Systeme einstimmig- oder entgegengesetzt-perspektivisch sind. Sind die Systeme einstimmig-perspektivisch, so hat man folgende Fälle zu unterscheiden.
+
+**I.** Wenn die Gerade :math:`u` nicht durch den Punkt :math:`S` geht, so wird die Curve :math:`s` von der Curve :math:`s_1` auf der hohlen oder erhabenen Seite berührt, je nachdem der Schnittpunkt :math:`R` von :math:`AA_1` und

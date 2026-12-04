@@ -1,0 +1,13 @@
+- **IA Scan**: ``0068``
+- **Printed Page**: ``53``
+- **Section**: ``sec_09`` (§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.)
+- **Articles**: Art. 110 (end: cases II., III., IV.), Art. 111 (start, continuing onto p. 54)
+- **Layout**: Single-column prose through Art. 110 II.–IV.; bottom block transitions into a 2-column duality layout separated by a vertical rule for Art. 111 (rendered via ``.. list-table::`` with ``:class: duality-columns``). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Two 1847 wrong-sort misprints (``h`` for ``k``) preserved verbatim:
+
+    1. Art. 110 II. penultimate line prints ``Punht`` (for ``Punkt``).
+    2. Art. 110 IV. line 5 prints ``hann`` (for ``kann``).
+
+  - Preserved 1847 orthography verbatim: ``auf einander``, ``erstern``, ``letztern``, ``projicire``, ``ausserhalb``, ``seyn``, ``projiciren``, ``andern``, ``substituirt``, ``concentrische``.
+  - Cross-folio continuity: continues Art. 110 from p. 52 (folio ``0067``) and breaks both columns of Art. 111 onto p. 54 (folio ``0069``).

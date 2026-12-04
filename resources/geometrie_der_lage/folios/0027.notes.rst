@@ -1,0 +1,6 @@
+- **IA Scan**: ``0027`` (leaf 26)
+- **Printed Page**: 12 (centered ``12`` at top)
+- **Section**: ``sec_02`` (concludes)
+- **Role**: ``content``
+- **Articles**: ``28.`` (cont.), ``29.``, ``30.``
+- **Notes**: Concludes §. 2. Preserves 1847 orthography (``Axe``, ``projicirt``, ``dass``, ``seyn``, ``seyen``, ``andern``, ``heissen``, ``erstern``, ``letztern``, ``ausserhalb``). In Article 30 final paragraph, ``einen`` is set in letterspaced emphasis (*Sperrdruck*), rendered here as ``*einen*``. Note the broken word continuation ``hen,`` from folio ``0026`` (``ge-``). No diagrams (``graphics: []``).

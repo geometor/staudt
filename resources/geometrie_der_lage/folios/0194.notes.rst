@@ -1,0 +1,10 @@
+- **IA Scan**: ``0194``
+- **Printed Page**: ``177``
+- **Section**: ``sec_22`` (§. 22. Von den Linien II. Ordnung überhaupt.)
+- **Articles**: Art. 302 (end), Art. 303 (start: dual-column statement + proof, continuing onto p. 178)
+- **Layout**: Mixed — single column (top, Art. 302 proof), 2-column duality layout separated by a vertical rule (Art. 303 statement), single column (Art. 303 proof). Printer's signature ``12`` at bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``eben so``, ``überdiess``, ``conjugirt``, ``zu einander``, ``projiciren``, ``letztern``.
+  - Projectivity relation symbol rendered with ``\barwedge`` (``N(ABMP) \barwedge N(ABSP_1)``, ``abMP \barwedge dceP_1``).
+  - One turned letterpress sort silently emended: line 10 ``conjngirt`` (turned ``u``) → ``conjugirt``.
+  - Cross-folio continuity: continues Art. 302 from p. 176 (folio ``0193``) and breaks mid-sentence in Art. 303 proof (``... welchem der Punkt``) onto p. 178 (folio ``0195``).

@@ -1,0 +1,17 @@
+:folio: 0154
+:page: 137
+:section: sec_19
+:language: de
+
+ander zugeordnete Elemente des einen Systems mit einander vertauscht, so dass alsdann den Elementen :math:`A, A_1` die Elemente :math:`a_1, a` entsprechen, so sind die beiden Systeme zu einander reciprok und involutorisch liegend. Und wenn ein ebenes System und ein Strahlenbündel zu einander reciprok sind und involutorisch liegen, so erscheint die Ebene als Träger eines Polarsystems, in welchem jedes von zwei einander zugeordneten Elementen durch das dem andern entsprechende Element des Strahlenbündels projicirt wird.
+
+----
+
+§. 19. Curven und Kegelflächen II. Ordnung.
+===========================================
+
+**246.** In einem ebenen Polarsysteme giebt es (nach 235 und 236) entweder gar kein Element, welches sich selbst conjugirt ist, oder es giebt eine Curve :math:`s` parer Ordnung, welche dem ihr sich anschmiegenden Strahlenbüschel zugeordnet ist, so dass nämlich jeder Punkt, welcher der Curve angehört, in seiner Polare liegt, die in ihm der Curve sich anschmiegt, jeder Punkt aber, welcher jener Curve (der Ordnungscurve des Polarsystems) nicht angehört, ausserhalb seiner Polare liegt. Die Curve hat mit keiner Geraden mehr als zwei Punkte gemein und wird in jedem in ihr befindlichen Punkte von der Polare dieses Punktes berührt, von jeder andern durch denselben Punkt gehenden Geraden aber in ihm und in noch einem Punkte geschnitten.
+
+Das von der Curve :math:`s` eingeschlossene System :math:`F` von Punkten ist dem von ihr ausgeschlossenen Systeme von Geraden zugeordnet. Von jedem Polardreiecke enthält die Figur :math:`F` einen Eckpunkt; die ihm gegenüberliegende Seite hat mit der Curve :math:`s` keinen Punkt gemein. Jedem geraden Gebilde :math:`V`, welches die Curve :math:`s` in zwei Punkten :math:`A, B` schneidet, ist ein Strahlenbüschel :math:`V` zugeordnet, welches mit dem Strahlenbüschel :math:`s` zwei Strahlen :math:`A, B` gemein hat. Durch diese Strahlen sind je zwei conjugirte Strahlen des Büschels :math:`V`, durch jene Punkte je zwei conjugirte Punkte des geraden Gebildes :math:`V` harmonisch getrennt.
+
+**247.** Jede geschlossene :math:`\left\{\begin{smallmatrix}\text{ebene Curve}\\\text{Kegelfläche}\end{smallmatrix}\right\}`, welche die Ordnungs-

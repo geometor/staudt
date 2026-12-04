@@ -1,0 +1,17 @@
+:folio: 0163
+:page: 146
+:section: sec_19
+:language: de
+
+:math:`AL` (oder :math:`CD` und :math:`AF`) in der Geraden :math:`MN` liegt, so sind die geraden Gebilde :math:`BKMA, BCNL` und also auch die Strahlenbüschel :math:`D(BCEA), F(BCEA)` zu einander projektivisch, woraus der Satz folgt.
+
+**260.** Wenn von einer Curve II. Ordnung fünf Punkte :math:`A, B, C, D, E` gegeben sind, so ist durch jede Gerade :math:`p`, welche durch den Punkt :math:`A` geht, ein Punkt :math:`F` der Curve bestimmt, welcher nämlich aus dem Punkte :math:`A` durch die Gerade :math:`p` projicirt wird. Man erhält den Punkt :math:`F`, wenn man den Schnittpunkt von :math:`AB` und :math:`DE` mit dem Schnittpunkte von :math:`CD` und :math:`p` durch eine Gerade verbindet und alsdann aus dem Punkte, in welchem diese Gerade die Gerade :math:`BC` schneidet, den Punkt :math:`E` auf die Gerade :math:`p` projicirt. Soll der Punkt :math:`F` mit dem Punkte :math:`A` zusammenfallen und also die Gerade :math:`p` die Curve im Punkte :math:`A` berühren, so muss sie durch denjenigen Punkt der Geraden :math:`CD` gehen, welcher mit dem Schnittpunkte von :math:`AB` und :math:`DE` und dem Schnittpunkte von :math:`BC` und :math:`EA` in einer und derselben Geraden liegt. Umgekehrt findet man, wenn von einer Curve II. Ordnung fünf Tangenten :math:`a, b, c, d, e` gegeben sind, die Berührungspunkte dieser Tangenten, wenn man in irgend einem der Fünfseite :math:`abcde, abced` u. s. w. aus jedem Eckpunkte auf die ihm gegenüberliegende Seite den Schnittpunkt der beiden Diagonalen projicirt, von welchen keine durch jenen Eckpunkt geht und auch keine die ihm benachbarten Eckpunkte verbindet.
+
+Aehnliche Aufgaben vom ersten Grade, welche nämlich auf die in 67 enthaltenen sich zurückführen lassen, bieten sich dar, wenn von einer Curve II. Ordnung vier Punkte und die Tangente an einem dieser Punkte oder vier Tangenten und der Berührungspunkt einer dieser Tangenten u. s. w. gegeben sind.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **261.** Wenn die :math:`n` Seiten :math:`a_1, a_2, a_3, \ldots a_n` eines ebenen :math:`n` Ecks um feste Punkte :math:`A_1, A_2, A_3 \ldots A_n` sich drehen, während :math:`n - 1` Eckpunkte :math:`a_1a_2, a_2a_3 \ldots a_{n-1}a_n` in festen Geraden sich bewegen, so bewegt sich der letzte Eckpunkt entweder auch in ei-
+     - Wenn die :math:`n` Eckpunkte eines ebenen :math:`n` Ecks in festen Geraden sich bewegen, während :math:`n - 1` Seiten desselben um feste Punkte sich drehen, so dreht sich die letzte Seite entweder auch um einen festen Punkt, oder es beschreibt der Punkt,

@@ -1,0 +1,11 @@
+.. note:: Printed page ``19`` (§. 4., Articles 44 cont.–47).
+
+seiner Kanten ein nKant genannt, so dass also ein ebenes nEck aus jedem ausserhalb seiner Ebene befindlichen Punkte, so wie auch nach jeder Richtung, welche in seiner Ebene nicht enthalten ist, durch ein nKant projicirt wird.
+
+**45.** Der unbegrenzte Raum wird durch drei Ebenen, welche in einem Punkte sich schneiden, in acht einfache oder vier vollkommne Dreikante getheilt. Durch vier Ebenen, welche durch seinen Mittelpunkt gehen, von welchen aber keine drei in einer und derselben Geraden sich schneiden, wird ein gewöhnlicher Strahlenbündel in vier Dreikante und drei Vierkante getheilt. Die vierte Ebene wird nämlich durch die drei Strahlen, in welchen die drei erstern Ebenen sie schneiden, in drei Winkel getheilt, deren jeder eines von den vier Dreikanten, welche die drei erstern Ebenen mit einander bilden, in ein Dreikant und ein Vierkant theilt.
+
+**46.** Ein Körper, welcher von ebenen Flächen eingeschlossen ist, wird ebenflächig und nach der Anzahl n seiner Flächen, welche sämmtlich geradlinige Figuren sind, ein n Flach genannt. In jeder Kante eines Polyeders (ebenflächigen Körpers) stossen zwei seiner Flächen, in jedem Eckpunkte aber drei oder mehrere Flächen (eine Raumecke bildend) und eben so viele Kanten zusammen.
+
+Der Mantel einer Pyramide, der ein nEck zur Grundfläche dient, ist aus n Dreiecken zusammengesetzt, welche die Seiten des nEcks zu Grundlinien und einen ausserhalb seiner Ebene befindlichen Punkt zur gemeinschaftlichen Spitze haben. Wird von einer Pyramide durch eine zu ihrer Grundfläche parallele Ebene ein Stück abgeschnitten, welches selbst wieder eine Pyramide ist, so bleibt eine abgestumpfte Pyramide übrig, deren Deckfläche zur Grundfläche parallel ist und deren Seitenflächen Trapeze sind. Ein nseitiges Strahlenprisma und ein Parallelraum, dessen Stellung die Richtung des erstern Gebildes nicht enthält, durchschneiden sich in einem nseitigen Prisma, dessen Mantel nämlich aus n Parallelogrammen zusammengesetzt ist.
+
+**47.** Betrachtet man irgend eines von den vier Dreiecken, welche ein Tetraeder (Vierflach) begrenzen, als Grundfläche und also die übrigen als Seitenflächen, so erscheint der Körper als

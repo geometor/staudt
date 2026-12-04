@@ -1,0 +1,10 @@
+- **IA Scan**: ``0042``
+- **Printed Page**: ``27``
+- **Section**: ``sec_05`` (§. 5. Unendlich ferne Elemente.)
+- **Articles**: Art. 60 (end), Art. 61, Art. 62 (continuing onto p. 28)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Aenderung``, ``getheilt``, ``andern``, ``heissen``, ``perspektivischen``, ``Cylinderfläche``, ``giebt``, ``mit einander``.
+  - Complementary projective segment notation ``A·B`` / ``B·A`` rendered with centered dot as ``:math:`A \cdot B``` / ``:math:`B \cdot A```.
+  - Turned ``n`` letterpress sort in Art. 60 line 3 (``unendliche`` / ``uncudlich`` for ``unendlich``) silently emended to ``unendlich`` in the diplomatic text.
+  - Cross-folio continuity: completes Art. 60 from p. 26 (folio ``0041``) and breaks mid-sentence in Art. 62 onto p. 28 (folio ``0043``).

@@ -1,0 +1,16 @@
+Folio 0150 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0150.png``
+- **Printed page**: 133
+- **Section**: ``sec_18`` (§. 18. Polarsystem in der Ebene und im Strahlenbündel.)
+- **Articles**: Conclusion of Art. 236, Art. 237, Art. 238, start of Art. 239.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line continues mid-word ``geordnet, ...`` from ``zu-`` at the bottom of p. 132 (``0149.png``).
+  - Bottom sentence of Art. 239 breaks after ``sowohl die beiden Punkte als`` and continues onto p. 134 (``0151.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``heissen``, ``zu einander``, ``eben so``, ``andern``, ``sey``, ``erstern``.
+  - Projective triangle region dot notation preserved: ``ABC, BC \cdot A``, ``AB \cdot C, AC \cdot B``.
+  - Original print omits the article ``der`` in ``auch der andere in Polare des erstern liegt`` (Art. 239, bottom lines); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

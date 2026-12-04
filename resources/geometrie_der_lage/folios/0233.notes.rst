@@ -1,0 +1,8 @@
+- **IA Scan**: ``0233``
+- **Printed Page**: ``214``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 356 (end, circular sections of triaxial ellipsoid), Art. 357, Art. 358
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``andern``, ``einschliesst``, ``concentrischen``, ``Drehungscylindern``, ``sey``, ``conjugirt``, ``Assymptotenkegel`` / ``Assymptotenkegels`` (double ``s`` throughout Art. 358), ``Axen``, ``Curve``, ``sei``, ``gleichweit``, ``Schaar``, ``Parallelepipedon``, ``Halbirungslinien``.
+  - Cross-folio continuity: concludes Art. 356 from p. 213 (folio ``0232``); Art. 358 ends cleanly at the bottom of p. 214.

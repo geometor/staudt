@@ -1,0 +1,14 @@
+:folio: 0217
+:page: 200
+:section: sec_25
+:language: de
+
+che nicht in einerlei Ebene liegen, als Ordnungslinien annehmen. Im erstern Falle sind je zwei einander zugeordnete Punkte der Fläche durch den Punkt :math:`S` und einen Punkt der Ebene :math:`U`, in letztern Falle aber durch einen Punkt der Geraden :math:`s` und einen Punkt der Geraden :math:`u` harmonisch getrennt.
+
+**332.** Es sind eine Kegelfläche II. Ordnung, eine Ebene :math:`U`, welche die Kegelfläche in einer Curve :math:`s` schneidet, und ein Punkt :math:`A`, welcher weder in dieser Ebene noch in der Kegelfläche liegt, gegeben; man soll eine Fläche II. Ordnung finden, welche die gegebene Kegelfläche in der gegebenen Curve :math:`s` berührt und überdiess durch den gegebenen Punkt :math:`A` geht.
+
+Es werde die Ebene :math:`U` von der Geraden, welche den Mittelpunkt :math:`S` der gegebenen Kegelfläche mit dem Punkte :math:`A` verbindet in dem Punkte :math:`P` geschnitten. Es sei ferner :math:`LMN` in Hinsicht auf die Curve :math:`s` ein Polardreieck, von dessen drei Eckpunkten keiner in der Polare :math:`p` des Punktes :math:`P` liegt. Wenn nun das Tetraeder :math:`LMNS` als Polartetraeder angenommen und dem Punkte :math:`A` die Ebene :math:`Ap` zugeordnet wird, so ist dadurch ein Polarsystem bestimmt, dessen Ordnungsfläche :math:`F` die gegebene Kegelfläche in der gegebenen Curve berührt und durch den gegebenen Punkt :math:`A` geht.
+
+Die Gerade :math:`SP` schneidet die Fläche :math:`F` in dem Punkte :math:`A` und in dem Punkte :math:`B`, welcher zu den drei Punkten :math:`S, A, P` der vierte harmonische Punkt ist. Schneiden zwei Gerade, von welchen die eine durch den Punkt :math:`A` und die andere durch den Punkt :math:`B` geht, die Ebene :math:`U` in zwei einander conjugirten Punkten, welche mit dem Punkte :math:`P` in einer Geraden liegen, so schneiden sie sich selbst (254) in einem Punkte der Fläche :math:`F`. Ist statt des Punktes :math:`A` der gesuchten Fläche eine ihr sich anschmiegende Ebene :math:`A_1` gegeben, welche nicht durch den Punkt :math:`S` geht und die Ebene :math:`U` in einer sich nicht selbst conjugirten Geraden :math:`p` schneidet, so findet man den Pol :math:`A` der Ebene :math:`A_1`, wenn man auf dieselbe den Pol :math:`P` der Geraden :math:`p` aus dem Punkte :math:`S` projicirt.
+
+Die Kegelfläche und die gegebene Curve können auch imaginär sein. Wenn nämlich ein ebenes Polarsystem :math:`U`, welches in einem räumlichen Polarsysteme enthalten ist, keine (reele) Ordnungscurve hat, so sagt man, dass die Ordnungsfläche des letz-

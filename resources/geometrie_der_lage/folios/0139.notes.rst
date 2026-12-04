@@ -1,0 +1,18 @@
+Folio 0139 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0139.png``
+- **Printed page**: 124
+- **Section**: ``sec_16`` (§. 16. Involutionen.)
+- **Articles**: Conclusion of Art. 224 (proof + dual-column corollary), start of Art. 225 (Pappus's hexagon theorem and dual, dual-column continuing onto p. 125).
+- **Dual-column layouts**: Two side-by-side duality blocks separated by centered vertical rules (corollary of Art. 224; opening of Art. 225, continuing at top of p. 125 / ``0140.png``).
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 123 (``0138.png``).
+  - Both columns of Art. 225 break mid-sentence onto p. 125 (``0140.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``projicirt``, ``in einanderfallen``, ``erstern``.
+  - Em-dash ``—`` preserved in Art. 224 proof.
+  - Corollary of Art. 224 left column line 1 prints ``Die geraden Gebilden s, s_1`` (sic: ``Gebilden`` for nominative plural ``Gebilde``); preserved verbatim.
+  - Turned-letter printer sort silently rectified in text and logged here: Art. 225 left column line 4 prints ``anfeinanderfolgende`` (turned ``u``) for ``aufeinanderfolgende``.
+  - Scan condition: narrow vertical spine-gutter band along the right edge of the text block slightly softens 1–2 characters per line; all readings are clear and unambiguous from context, grammar, and geometric duality.
+  - No diagrams or woodcuts (``graphics: []``).

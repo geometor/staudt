@@ -1,0 +1,20 @@
+:folio: 0105
+:page: 90
+:section: sec_13
+:language: de
+
+§. 13. Von den ebenen Figuren und den ihnen verwandten Gebilden.
+================================================================
+
+**169.** Jedes Stück einer Ebene, welches als der Schnitt eines Strahlenkegels betrachtet werden kann, soll eine ebene Figur heissen. Gleichwie nun in einem Strahlenkegel keine Winkelfläche unparer Ordnung, so ist auch in einer ebenen Figur keine Linie unparer Ordnung enthalten.
+
+Ist von einem gewöhnlichen Strahlenbündel ein eigentliches ebenes System ein Schnitt, so entspricht jedem Strahlenkegel, dessen Mantel von der zum ebenen Systeme parallelen Ebene des Strahlenbündels weder berührt noch geschnitten wird, eine eigentliche (endliche) Figur. Wird der Mantel eines Strahlenkegels von jener Ebene in einem Strahle berührt, so geht die ihm entsprechende Figur ins Unendliche. Wird ein Strahlenkegel durch jene Ebene (einen in ihr befindlichen Winkel) in zwei Theile getheilt, so wird die ihm entsprechende Figur durch die in ihr befindliche unendlich ferne Strecke in zwei Theile getheilt, welche, weil ihr Zusammenhang im Unendlichen liegt, nach der gewöhnlichen Ansicht nicht zusammenhängen.
+
+Jede ebene Figur, deren Umfang mit irgend einer Geraden :math:`a`, welche in der nämlichen Ebene liegt, keinen Punkt gemein hat, kann, wenn sie auch keine eigentliche Figur ist, doch als die Projektion einer eigentlichen Figur betrachtet werden. Projicirt man nämlich die Figur aus irgend einem ausserhalb ihrer Ebene befindlichen eigentlichen Punkte :math:`M`, so erhält man einen Strahlenkegel, welcher von jeder zur Ebene :math:`Ma` parallelen Ebene in einer eigentlichen Figur geschnitten wird.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **170.** Eine Ebene wird (16) als System von Punkten durch jede in ihr befindliche Linie :math:`f` parer Ordnung, welche durch keinen Punkt öfter als einmal geht, in zwei Systeme getheilt, von welchen das eine eine von der Linie :math:`f` eingeschlossene Figur ist (keine Linie unparer
+     - Durch jeden Strahlenbüschel :math:`f_1` parer Ordnung, in welchem kein Strahl öfter als einmal zu zählen ist, wird das System von allen mit ihm in einerlei Ebene befindlichen Geraden in zwei Systeme getheilt, von welchen das eine, welches von dem Büschel :math:`f_1` ausgeschlossen heissen soll, kei-

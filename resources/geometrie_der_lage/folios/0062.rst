@@ -1,0 +1,22 @@
+:folio: 0062
+:page: 47
+:section: sec_08
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - übrigen Seiten des einen als auch durch die übrigen Seiten des andern Dreiecks harmonisch getrennt.
+     - punkte des einen als auch durch die übrigen Eckpunkte des andern Dreiecks harmonisch getrennt.
+   * - Projicirt man den Punkt :math:`S` aus jedem Eckpunkte des Dreiecks :math:`A_1 B_1 C_1` auf die diesem Eckpunkte gegenüberliegende Seite, so erhält man die Eckpunkte eines Dreiecks :math:`A_2 B_2 C_2`, welches mit den beiden Dreiecken :math:`ABC, A_1 B_1 C_1` perspektivisch liegt, und in das letztere beschrieben ist. Je drei homologe Seiten der drei Dreiecke schneiden sich in einem und demselben Punkte, weil es in jeder Seite des Dreiecks :math:`A_1 B_1 C_1` nur einen Punkt giebt, welcher durch die beiden übrigen Seiten desselben vom Punkte :math:`S` harmonisch getrennt ist.
+     - Projicirt man jeden Punkt, in welchem die Gerade :math:`u` von einer Seite des Dreiecks :math:`ABC` geschnitten wird, aus dem dieser Seite gegenüberliegenden Eckpunkte, so erhält man die Seiten eines Dreiecks :math:`A^1 B^1 C^1`, welches mit den beiden Dreiecken :math:`ABC, A_1 B_1 C_1` perspektivisch liegt, und um das erstere beschrieben ist. Je drei homologe Eckpunkte der drei Dreiecke liegen in einer und derselben Geraden, weil es durch jeden Eckpunkt des Dreiecks :math:`ABC` nur eine Gerade giebt, welche durch die beiden übrigen Eckpunkte desselben von der Geraden :math:`u` harmonisch getrennt ist.
+
+Durch irgend eines von den beiden Dreiecken :math:`ABC, A_1 B_1 C_1` und irgend eines von den beiden Elementen :math:`S, u` ist auch das andere Dreieck, so wie auch das andere der erwähnten Elemente bestimmt.
+
+**101.** Wenn von zwei zu einander perspektivischen Tetraedern das eine :math:`ABCD` um das andere :math:`A_1 B_1 C_1 D_1` und also dieses in das erstere beschrieben ist, so dass nämlich die Eckpunkte :math:`A_1, B_1, C_1, D_1` beziehlich in den Flächen :math:`BCD, ACD, ABD, ABC` liegen, so ist (99)
+
+.. list-table::
+   :class: duality-columns
+
+   * - der Punkt :math:`S`, welcher mit je zwei homologen Eckpunkten in einer und derselben Geraden liegt, von jedem Punkte, in welchem ein Paar homologe Kan-
+     - die Ebene :math:`U`, welche je zwei homologe Flächen in einer und derselben Geraden schneidet, von jeder Ebene, welche ein Paar homologe Kanten verbindet, so-

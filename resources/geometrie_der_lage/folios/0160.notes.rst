@@ -1,0 +1,14 @@
+Folio 0160 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0160.png``
+- **Printed page**: 143
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Art. 256 (dual-column Steiner conic generation + proof + cone dual), Art. 257 (dual-column Pascal & Brianchon hexagon theorems).
+- **Dual-column layouts**: Two side-by-side duality blocks separated by centered vertical rules (Art. 256 at top and Art. 257 at bottom).
+- **Cross-folio continuity**:
+  - Art. 256 opens cleanly at the top of p. 143.
+  - Art. 257 closes with its dual-column enunciations at the bottom of p. 143; its proof follows at the top of p. 144 (``0161.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``projektivische``, ``concentrische``, ``perspektivisch``, ``Curve``, ``andern``, ``seyen``, ``projicirt``, ``Ordnungscurve``, ``conjugirten``, ``Eben so``, ``Axen``, ``concentrisch``.
+  - No diagrams or woodcuts (``graphics: []``).

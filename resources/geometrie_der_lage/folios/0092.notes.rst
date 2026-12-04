@@ -1,0 +1,10 @@
+- **IA Scan**: ``0092``
+- **Printed Page**: ``77``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 145 (end), Art. 146 (start: definition, dual-column theorem, start of proof, continuing onto p. 78)
+- **Layout**: Single column at top and bottom, with a dual-column duality block in the middle of Art. 146. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``mit einander``, ``Curven``, ``Reciproke``, ``mehrern``, ``andern``, ``statt finde``, ``zu einander``, ``reciprok``, ``Curve``, ``heisst``, ``ausserhalb``, ``projicirt``, ``schliessen``, ``hiebei``, ``ausser``.
+  - Two printer's turned-letter errors silently emended: Art. 145 para. 1 line 7 ``eiuem`` → ``einem``; Art. 146 left col. line 7 ``uud`` → ``und``.
+  - Preserved original grammatical case in Art. 146 right col.: ``in einer Curve und den derselben sich anschmiegenden Strahlenbüschel`` [sic: ``den`` for ``dem``].
+  - Cross-folio continuity: continues mid-word ``wel-cher`` from p. 76 (folio ``0091``) and breaks mid-phrase in Art. 146 after ``ausser`` onto p. 78 (folio ``0093``).

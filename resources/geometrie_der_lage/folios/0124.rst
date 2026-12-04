@@ -1,0 +1,15 @@
+:folio: 0124
+:page: 109
+:section: sec_14
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Theile getheilt. Ist :math:`n > 3`, so ist jeder der Raumtheile ein Polyeder, welches lauter ausspringende Winkel und lauter dreikantige Ecken hat, und durch keine der :math:`n` Ebenen selbst wieder getheilt wird. Jede Ecke eines jeden dieser Polyeder ist von einer Ecke eines andern die Scheitelecke.
+     - ist jedes dieser Systeme von der Oberfläche eines Polyeders ausgeschlossen, welches lauter ausspringende Winkel und lauter dreieckige Flächen hat, und diejenigen von den :math:`n` Punkten, wel- nicht Eckpunkte desselben sind, in sich enthält. In jedem Dreiecke, welches drei der :math:`n` Punkte zu Eckpunkten hat, stossen zwei der Polyeder aneinander.
+
+Um sich zu überzeugen, dass für jeden Werth von :math:`n` die Anzahl der Raumtheile der Anzahl der Ebenen mehr der Anzahl ihrer Schnittpunkte gleich sey, darf man nur bemerken, dass diess für :math:`n = 3` (auch für :math:`n = 1` und :math:`n = 2`) der Fall ist, und dass, wenn zu :math:`m` Ebenen noch eine hinzukommt, dadurch die Anzahl der Ebenen um :math:`1`, die Anzahl ihrer Schnittpunkte um :math:`\frac{m(m - 1)}{2}` und die Anzahl der Raumtheile um die Summe :math:`1 + \frac{m(m - 1)}{2}` sich vermehrt, indem die letzte Ebene (183) durch die Spuren der :math:`m` erstern in :math:`1 + \frac{m(m - 1)}{2}` Theile getheilt wird, deren jeder einen der vorigen Raumtheile selbst wieder in zwei Theile theilt.
+
+Durch :math:`r + 1` Ebenen, von welchen keine drei durch eine und dieselbe Gerade und keine vier durch einen und denselben Punkt gehen, wird also der Raum in :math:`r + 1 + \frac{(r + 1)r(r - 1)}{2.3} = \frac{r(rr + 5)}{6} + 1` Theile getheilt. Ist unter den Ebenen die unendlich ferne Ebene, so dass :math:`r` also die Anzahl der übrigen bezeichnet, so ist die Anzahl der ins Unendliche gehenden Raumtheile :math:`= r(r - 1) + 2` und also die Anzahl der endlichen :math:`= \frac{(r - 1)(r - 2)(r - 3)}{2.3}`.

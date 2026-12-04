@@ -1,0 +1,4 @@
+- **IA Scan**: ``0009`` (leaf 8)
+- **Printed Page**: unnumbered verso of title page (p. [ii])
+- **Role**: ``blank`` (skipped)
+- **Notes**: Blank verso of the title leaf carrying the oval University of Toronto Library stamp (``LIBRARY / MAR 18 1964 / UNIVERSITY OF TORONTO``), accession number ``887494``, and handwritten call number ``QA / 471 / S8 / 1847a``. Faint mirrored show-through from the title page recto. No printed book text or graphics.

@@ -1,0 +1,15 @@
+:folio: 0087
+:page: 72
+:section: sec_11
+:language: de
+
+fernes Element entspricht. Zwei zu einander collineäre eigentliche ebene Systeme sind also affin, wenn der unendlich fernen Geraden der einen Ebene die unendlich ferne Gerade der andern, folglich jedem Parallelstrahlenbüschel ein Parallelstrahlenbüschel, jedem Parallelstreifen ein Parallelstreifen, jedem Parallelogramme ein Parallelogramm entspricht u. s. w. Zwei collineäre räumliche Systeme sind affin, wenn sie die unendlich ferne Ebene entsprechend gemein haben, folglich jedem eigentlichen ebenen Systeme ein demselben affines System, jedem Parallelraume ein Parallelraum, jedem Parallelepipedon ein Parallelepipedon entspricht u. s. w. Sind zwei perspektivische räumliche Systeme affin, so muss entweder ihr Projektionscentrum im Unendlichen liegen, oder ihre Spurebene die unendlich ferne Ebene oder beides zugleich der Fall seyn.
+
+Will man zwei eigentliche ebene Systeme collineär so aufeinander beziehen, dass sie affin sind, so kann man zu drei nicht in einer und derselben Geraden liegenden eigentlichen Punkten :math:`A, B, C` des einen Systems drei solche Punkte :math:`A_1, B_1, C_1` des andern nach Belieben annehmen. Den unendlich fernen Punkten der Geraden :math:`AB, AC` müssen die unendlich fernen Punkte der Geraden :math:`A_1 B_1, A_1 C_1` entsprechen. Sollen zwei räumliche Systeme projektivisch so aufeinander bezogen werden, dass sie affin sind, so kann man zu vier nicht in einerlei Ebene liegenden eigentlichen Punkten des einen Systems vier solche Punkte des andern nach Belieben annehmen.
+
+----
+
+§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.
+=================================================================
+
+**139.** Nimmt man den Begriff Büschel im weitern Sinne, so kann man jede stetige Aufeinanderfolge von Geraden, welche in einerlei Ebene liegen, einen Strahlenbüschel und jede stetige Aufeinanderfolge von Ebenen einen Ebenenbüschel nennen. Es entspricht alsdann in zwei reciproken ebenen Systemen jeder Linie (stetigen Aufeinanderfolge von Punkten) ein Strahlenbüschel, in zwei reciproken räumlichen Systemen aber jeder Linie ein Ebenen-

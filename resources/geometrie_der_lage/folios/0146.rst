@@ -1,0 +1,14 @@
+:folio: 0146
+:page: 129
+:section: sec_17
+:language: de
+
+Punkte der Geraden :math:`u` verbindet, ihrer Ergänzung, und jeder Flächenwinkel, welchen eine Ebene des Büschels :math:`s` mit einer Ebene des Büschels :math:`u` bildet, seinem Nebenwinkel.
+
+**231.** Wenn in zwei collineären Systemen, welche zwei nicht in einerlei Ebene liegende gerade Gebilde :math:`s, u` entsprechend gemein haben, irgend zwei homologe Punkte einander doppelt entsprechen und also durch einen Punkt der Geraden :math:`s` und einen Punkt der Geraden :math:`u` harmonisch getrennt sind, so gilt diess (230) von je zwei homologen Punkten, daher die Systeme involutorisch liegen. In jeder Ebene, welche durch die eine von den beiden Ordnungslinien :math:`s, u` eines solchen involutorischen Systems geht, erscheint die Spur der andern als Ordnungspunkt, in jedem Strahlenbündel aber, welchem eine von den beiden Ordnunglinien angehört, die Ebene, welche die andere projicirt, als Ordnungsebene.
+
+Jede gewundene Curve, welche einen Punkt :math:`M` der Geraden :math:`s` mit einem Punkte :math:`N` der Geraden :math:`u` verbindet, bildet mit der ihr zugeordneten Curve eine involutorische Curve unparer Ordnung, welche im Punkte :math:`M` von jeder Ebene des Büschels :math:`s` geschnitten, von der Ebene :math:`Mu` aber berührt wird. Ist eine Linie von zwei Punkten einer und derselben Ordnungslinie oder von zwei einander zugeordneten Punkten begrenzt, so bildet sie mit der ihr zugeordneten Linie eine involutorische Linie parer Ordnung.
+
+In jedem involutorischen Körper, welcher einem involutorischen Systeme der obigen Art angehört, sind unendlich viele Flächen enthalten, deren jede den Körper in zwei einander zugeordnete Theile theilt und durch das in ihm liegende Stück der einen Ordnungslinie in zwei einander zugeordnete Theile getheilt wird.
+
+**232.** Will man zwei räumliche Systeme collineär so aufeinander beziehen, dass sie involutorisch aber nicht perspektivisch liegen, so darf man nur zwei nicht concentrische Strahlenbündel :math:`A, A_1` projektivisch so auf einander beziehen, dass zwei Ebenen, welche durch die Gerade :math:`AA_1` gehen, einander doppelt entsprechen, und alsdann die Strahlenbündel :math:`A, A_1` selbst als zwei einander doppelt entsprechende Gebilde der räumlichen Systeme betrachten. Jedem Punkts :math:`P`, in welchem ein Strahl :math:`AP` des Bün-

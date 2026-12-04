@@ -1,0 +1,9 @@
+- **IA Scan**: ``0040``
+- **Printed Page**: ``25``
+- **Section**: ``sec_05`` (§. 5. Unendlich ferne Elemente.)
+- **Articles**: Art. 57 (end), Art. 58, Art. 59 (start, continuing onto p. 26)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``perspektivische``, ``heissen``, ``zusammengefasst``, ``ausserdem``, ``sey``, ``ausserhalb``, ``auf einander``.
+  - Turned ``n`` letterpress sort in Art. 57 line 4 (``derselbeu`` for ``derselben``) silently emended to ``derselben`` in the diplomatic text.
+  - Cross-folio continuity: completes Art. 57 from p. 24 (folio ``0039``) and breaks mid-word ``Ebenen-`` in Art. 59 onto p. 26 (folio ``0041``).

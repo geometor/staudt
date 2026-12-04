@@ -1,0 +1,15 @@
+Folio 0158 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0158.png``
+- **Printed page**: 141
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 251, Art. 252 (dual-column), start of Art. 253 (dual-column).
+- **Dual-column layouts**: Two consecutive side-by-side duality rows separated by a centered vertical rule (Art. 252 following a full-width lead-in clause, and Art. 253 continuing onto p. 142 / ``0159.png``).
+- **Cross-folio continuity**:
+  - Top line completes the proof of Art. 251 begun on p. 140 (``0157.png``).
+  - Both columns of Art. 253 break at the page bottom (right column mid-word ``proji-``) and finish at the top of p. 142 (``0159.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``conjugirt``, ``eben so``, ``erstern``, ``andern``, ``projektivisch``, ``perspektivisch``, ``projicirt``.
+  - Comma before parenthetical clause preserved verbatim: ``sich schneiden, (die Pole der beiden erstern Diagonalen)``.
+  - No diagrams or woodcuts (``graphics: []``).

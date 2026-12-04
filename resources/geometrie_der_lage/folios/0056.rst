@@ -1,0 +1,16 @@
+:folio: 0056
+:page: 41
+:section: sec_07
+:language: de
+
+die Punkte aber, in deren jedem ein Paar homologe Seiten sich schneiden, alle in einer und derselben Geraden (der Spur der Ebene :math:`N`) liegen.
+
+**90.** Wenn zwei auf einander bezogene Dreiecke :math:`ABC, A_1 B_1 C_1` in einerlei Ebene liegen, aber kein Element mit einander gemein haben, und
+
+.. list-table::
+   :class: duality-columns
+
+   * - die drei Punkte, in deren jedem ein Paar homologe Seiten sich schneiden, in einer und derselben Geraden :math:`u` liegen, welche von keinem der beiden Dreiecke eine Seite ist, so liegen die Dreiecke perspektivisch, daher auch die drei Geraden, deren jede ein Paar homologe Eckpunkte verbindet, in einem Punkte sich schneiden. — Projicirt man nämlich das Dreieck :math:`ABC` auf irgend eine andere durch die Gerade :math:`u` gehende Ebene, so erhält man ein drittes Dreieck :math:`A_2 B_2 C_2`, von welchem (nach 87) auch das Dreieck :math:`A_1 B_1 C_1` eine Projektion ist.
+     - die drei Geraden, deren jede ein Paar homologe Eckpunkte verbindet, in einem und demselben Punkte :math:`S` sich schneiden, welcher von keinem der beiden Dreiecke ein Eckpunkt ist, so liegen die Dreiecke perspektivisch, daher auch die drei Punkte, in deren jedem ein Paar homologe Seiten sich schneiden, in einer Geraden liegen. — Projicirt man nämlich das Dreieck :math:`ABC` aus irgend einem Punkte :math:`M` und das Dreieck :math:`A_1 B_1 C_1` aus einem andern Punkte :math:`M_1` der Geraden :math:`MS`, so erhält man zwei Dreikante, welche (87) Scheine eines und desselben dritten Dreiecks :math:`A_2 B_2 C_2` sind.
+
+Es kommen in den obigen Sätzen, welche im Grunde nur durch die Form der Aussage sich von einander unterscheiden, zehn Punkte und zehn Gerade vor, welche die Spuren von den zehn Kanten und den zehn Flächen eines vollständigen Fünfecks im Raume und daher auch die Eckpunkte und Seiten von zehn Paar perspektivischen Dreiecken sind. Anstatt zu sagen: die drei Punkte :math:`D, E, F`, in welchen die Seiten :math:`AB, AC, BC` des Dreiecks :math:`ABC` von den homologen Seiten des Dreiecks :math:`A_1 B_1 C_1` geschnitten werden, liegen in einer Geraden, kann man auch sagen: die drei Geraden, deren jede ein Paar homologe Eckpunkte der Dreiecke :math:`BB_1D, CC_1E` verbindet, schneiden sich in einem Punkte.

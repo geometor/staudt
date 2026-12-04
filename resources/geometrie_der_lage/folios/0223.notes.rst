@@ -1,0 +1,10 @@
+- **IA Scan**: ``0223``
+- **Printed Page**: ``206``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 342 (end), Art. 343 (Newton-Gauss line & nine-point conic/circle), Art. 344 (start, continuing onto p. 207)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``gleichweit``, ``conjugirte``, ``andern``, ``zu einander``, ``Axe``, ``diess``, ``Axen``, ``conjugirt``, ``projicirt``, ``Hauptaxe``, ``halbirt``, ``Assymtotenwinkel`` (double ``s``, omitting ``p``), ``schliesst``, ``grösseres``.
+  - Extraneous comma inside the line name ``A_1, B`` (Art. 342 para 2 line 8, for ``A_1B``) preserved diplomatically.
+  - Two turned ``u`` letterpress sorts — ``dnrch`` (for ``durch``, Art. 343 para 2 line 5) and ``Eckpnnkte`` (for ``Eckpunkte``, Art. 344 line 1) — silently normalized to ``durch`` and ``Eckpunkte``.
+  - Cross-folio continuity: concludes Art. 342 from p. 205 (folio ``0222``) and continues Art. 344 mid-sentence onto p. 207 (folio ``0224``).

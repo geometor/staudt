@@ -1,0 +1,10 @@
+- **IA Scan**: ``0235``
+- **Printed Page**: ``216``
+- **Section**: ``anhang`` (*Anhang.* + *Berichtigung.*)
+- **Articles**: Art. 360 (conclusion of *Anhang.* and the 1847 treatise) + *Berichtigung.* (erratum for Art. 277)
+- **Layout**: Full-page two-column duality block (vertical rule), closed by a centered ornamental tapered horizontal rule above the centered smaller-type ``Berichtigung.`` block at the foot of the page. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Halbirungsebenen``, ``letztern``, ``erstern``, ``Axe``, ``lässt``, ``giebt``, ``mit einander``, ``Halbirungslinien``, ``acht anderen Ebenen`` (printed ``anderen``), ``acht letzteren Ebenen`` (printed ``letzteren``), ``Genüge leistet``.
+  - Trailing comma after ``FD,`` in the last line of the right duality column (``FA, FB, FC, FD, geht.``) preserved diplomatically.
+  - Sole published erratum in the 1847 edition: ``Berichtigung. In 277 ist 2n+1 statt n+1 und 2n statt n zu lesen.``
+  - Final printed page of the volume; followed by blank back flyleaf on folio ``0236``.

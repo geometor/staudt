@@ -1,0 +1,9 @@
+- **IA Scan**: ``0215``
+- **Printed Page**: ``198``
+- **Section**: ``sec_25`` (§ 25. Flächen II. Ordnung.)
+- **Articles**: Art. 328 (end), Art. 329 (start, continuing onto p. 199)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``einschliesst``, ``andern``, ``Schaar``, ``seien``, ``projektivisch`` (with ``k``), ``aufeinander``, ``eben so``, ``erstern``, ``letztern``, ``schliessen``, ``sei``.
+  - Missing comma after ``Punkt cr geht`` in Art. 329 para 2 line 9 preserved verbatim.
+  - Cross-folio continuity: concludes Art. 328 from p. 197 (folio ``0214``) and continues Art. 329 mid-sentence onto p. 199 (folio ``0216``).

@@ -1,0 +1,14 @@
+:folio: 0118
+:page: 103
+:section: sec_14
+:language: de
+
+6) Din Dreieck der zweiten, zwei Dreiecke der vierten und ein Dreieck der fünften Art.
+7) Ein endliches Dreieck und drei Dreiecke der fünften Art.
+8) Vier Dreiecke der fünften Art.
+
+Denkt man sich ein Tetraeder und eine Ebene, so wird die Ebene entweder mit der Oberfläche des Tetraeders gar keinen Punkt gemein haben, oder diese Fläche in einem Eckpunkte oder in einer Kante oder in einem Dreiecke berühren, oder eine oder zwei oder drei oder vier Kanten des Tetraeders schneiden. Nimmt man nun an, dass die Ebene die unendlich ferne Ebene sey, so führt diess auf die obigen acht Arten von Tetraedern.
+
+**189.** Der unbegrenzte Raum wird durch vier Ebenen, welche nicht durch einen und denselben Punkt gehen, in acht Tetraeder, jedes von den vier Dreikanten nämlich, welche drei der vier Ebenen mit einander bilden, durch seinen Schnitt mit der vierten Ebene in zwei Tetraeder getheilt. Die acht Tetraeder bilden zwei Gruppen, von welchen jede aus vier Tetraedern besteht, so dass je zwei Tetraeder, welche einer und derselben Gruppe angehören, ein Paar Gegenkanten mit einander gemein haben, je zwei Tetraeder aber, welche nicht einer und derselben Gruppe angehören, in einem Dreiecke an einanderstossen und zusammen ein Dreikant erfüllen. Verbindet man zwei ausserhalb der vier Ebenen befindliche Punkte durch eine Strecke und dann auch durch deren Ergänzung, so wird entweder die eine dieser Strecken von keiner der vier Ebenen und also die andere von jeder derselben, oder jede von zweien, oder die eine von einer und die andere von den drei übrigen geschnitten werden, je nachdem nämlich jene Punkte in einem und demselben Tetraeder oder in zwei Tetraedern einer und derselben Gruppe oder nicht in einer und derselben Gruppe liegen.
+
+Schneiden sich je drei der vier Ebenen in einem eigentlichen Punkte, so besteht die eine Gruppe aus einem endlichen Tetraeder und drei Tetraedern der achten Art, die andere aber aus vier Tetraedern der siebenten Art. Schneiden sich drei von den vier Ebenen in drei zu einander parallelen Geraden, so besteht jede von den beiden Gruppen aus einem Tetraeder der zweiten und drei Tetraeder der sechsten Art. Sind zwei der vier Ebe-

@@ -1,0 +1,26 @@
+:folio: 0184
+:page: 167
+:section: sec_21
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - entweder auch keine gemeinschaftliche Tangente oder vier gemeinschaftliche Tangenten.
+     - der auch keinen Punkt mit einander gemein oder sie schneiden sich in vier Punkten.
+
+Es kommt hier nur darauf an, ob die eine oder keine von den beiden Curven :math:`s, k` die andere einschliesst. Im letztern Falle wird das System von allen in der Ebene befindlichen Geraden durch die beiden Strahlenbüschel :math:`s, k` in fünf Systeme getheilt.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **289.** Wenn zwei Curven II. Ordnung :math:`s, k` drei gemeinschaftliche Tangenten haben, so haben sie entweder (285) auch drei Punkte oder nur einen Punkt mit einander gemein.
+     - Wenn zwei Curven II. Ordnung drei Punkte mit einander gemein haben, so haben sie entweder auch drei gemeinschaftliche Tangenten oder nur eine gemeinschaftliche Tangente.
+
+Da die Anzahl der Punkte, welche die Curven :math:`s, k` mit einander gemein haben, eine unpare Zahl ist, so müssen sie in einem Punkte sich berühren. Sind nun die beiden Curven in ein und dasselbe von den vier Dreiecken beschrieben, welche ihre gemeinschaftlichen Tangenten mit einander bilden, so schneiden sie sich in zwei Punkten. Sind aber die Curven nicht in ein und dasselbe Dreieck beschrieben, so haben sie nur jenen Punkt mit einander gemein.
+
+**290.** Haben zwei Curven II. Ordnung zwei Punkte mit einander gemein, so haben sie auch nach 285, 287 und 288 zwei gemeinschaftliche Tangenten, und umgekehrt. Sind nun die Curven in einen und denselben von den beiden Winkeln beschrieben, welche ihre gemeinschaftlichen Tangenten mit einander bilden, so muss entweder die eine die andere in zwei Punkten von innen berühren oder sie müssen sich in zwei Punkten schneiden. Im letztern Falle kann man ferner unterscheiden, ob die Curven jede ihrer gemeinschaftlichen Tangenten in zwei verschiedenen Punkten oder ob sie die eine in einem ihrer Schnittpunkte berühren. Sind die Curven nicht in einen und denselben Winkel beschrieben, so berühren sie sich in zwei Punkten von aussen.
+
+**291.** Nach 285 und 290 ist die Anzahl :math:`m` der gemeinschaftlichen Punkte zweier Curven II. Ordnung, welche nämlich in einerlei Ebene liegen, entweder der Anzahl :math:`n` ihrer gemein-

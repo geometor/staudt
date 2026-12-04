@@ -1,0 +1,4 @@
+- **IA Scan**: ``0001``
+- **Printed Page**: none
+- **Role**: ``cover`` (skipped)
+- **Notes**: Dark textured outer backing / bookbinding surface scan preceding the front cover. No printed text or graphics.

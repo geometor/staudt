@@ -1,0 +1,16 @@
+Folio 0121 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0121.png``
+- **Printed page**: 106
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Conclusion of Art. 193 (three dual-column blocks with bridging clauses), start of Art. 194.
+- **Dual-column layouts**: Three side-by-side duality blocks separated by centered vertical rules within Art. 193.
+- **Cross-folio continuity**:
+  - Top line continues mid-sentence from p. 105 (``0120.png``).
+  - Cross-page dittography: the final word ``zwei`` on p. 106 is accidentally repeated as the first word ``zwei`` on p. 107 (``0122.png``); both occurrences are preserved verbatim.
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``getheilt``, ``ausserhalb``, ``Axe``, ``I. Ordnung``, ``reciproken``.
+  - Right column of first dual-column block, line 8, has an uninked/missing ``e`` in ``Sy-st me`` (clearly ``Systeme``); restored silently in text and noted here.
+  - Greek case labels ``α)``, ``β)``, ``α_1)``, ``β_1)`` and combinations ``αα_1``, ``αβ_1``, ``βα_1``, ``ββ_1`` rendered in math mode.
+  - No diagrams or woodcuts (``graphics: []``).

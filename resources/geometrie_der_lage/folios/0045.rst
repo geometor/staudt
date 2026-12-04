@@ -1,0 +1,23 @@
+:folio: 0045
+:page: 30
+:section: sec_06
+:language: de
+
+und eine ausserhalb derselben befindliche Linie :math:`L`, welche durch einen und denselben unendlich fernen Punkt :math:`P` gehen, in diesem Punkte sich schneiden oder berühren, nehme man irgend eine Ebene :math:`F` an, welche nicht durch :math:`P` geht. Wenn nun die Linie :math:`L` im Punkte :math:`P` von einem der beiden Flächenwinkel :math:`EF, E \cdot F` in den andern übergeht, so ist :math:`P` ein Schnittpunkt, im entgegengesetzten Falle aber ein Berührungspunkt der Ebene :math:`E` und der Linie :math:`L`.
+
+Zwei zu einander parallele Halbstrahlen :math:`AP, BP` treffen die unendlich ferne Ebene in einem und demselben Punkte und zwar auf einerlei oder entgegengesetzten Seiten, je nachdem sie einstimmig- oder entgegengesetzt-parallel sind. Die gebrochene Linie :math:`APB` wird nämlich im Punkte :math:`P` von der unendlichen fernen Ebene im erstern Falle berührt, im letztern aber geschnitten. Ein Strahlenkegel wird durch das in ihm liegende Stück der unendlich fernen Ebene in zwei Halbstrahlenkegel getheilt, welche auf entgegengesetzten Seiten ihrer gemeinschaftlichen unendlich fernen Grundfläche liegen.
+
+----
+
+§. 6. Gesetz der Reciprocität.
+==============================
+
+**66.** Schon die ersten Sätze der Geometrie lassen ein gewisses Gesetz der Reciprocität oder Dualität erkennen, nach welchem im Raume der Punkt und die Ebene einander gegenüberstehen (reciproke Begriffe sind), und jeder Satz, in welchem zwischen eigentlichen und uneigentlichen Elementen kein Unterschied gemacht wird, seine Ergänzung in einem andern findet, der aus dem erstern hervorgeht, wenn man Punkt und Ebene (also auch gerades Gebilde und Ebenenbüschel, Strecke und Flächenwinkel u. s. w.) mit einander vertauscht. Gewöhnlich werden zwei solche Sätze wie die beiden Seiten eines Satzes neben einander gestellt z. B.
+
+.. list-table::
+   :class: duality-columns
+
+   * - :math:`\alpha_1`) Durch zwei Punkte :math:`A, B` ist eine Gerade :math:`AB` bestimmt, welche nämlich durch beide Punkte geht.
+     - :math:`\alpha_2`) Durch zwei Ebenen :math:`A, B` ist eine Gerade :math:`AB` bestimmt, in welcher nämlich die beiden Ebenen sich schneiden.
+   * - :math:`\beta_1`) Durch eine Gerade :math:`a` und einen ausserhalb derselben be-
+     - :math:`\beta_2`) Durch eine Gerade :math:`a` und eine nicht durch sie gehende

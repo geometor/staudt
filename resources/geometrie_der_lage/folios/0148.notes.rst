@@ -1,0 +1,17 @@
+Folio 0148 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0148.png``
+- **Printed page**: 131
+- **Section**: ``sec_18`` (concludes ``sec_17`` at top, opens ``§. 18. Polarsystem in der Ebene und im Strahlenbündel.``)
+- **Articles**: Conclusion of Art. 233, Art. 234, start of Art. 235.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line concludes the final paragraph of Art. 233 begun on p. 130 (``0147.png``).
+  - Bottom sentence of Art. 235 breaks after ``Liegt ein Punkt in seiner`` and continues onto p. 132 (``0149.png``).
+- **Typographical & orthographic observations**:
+  - Quire signature mark ``9*`` printed in the bottom margin.
+  - Centered horizontal rule separates §. 17 from the two-line centered heading ``§. 18.`` / ``Polarsystem in der Ebene und im Strahlenbündel.``.
+  - 1847 orthography preserved verbatim: ``parer``, ``reciproke``, ``andern``, ``erstern``, ``letztern``, ``diess``, ``heisst``.
+  - Original print omits genitive ``s`` in ``ein Strahl des Büschel A`` (followed on the next line by ``des Büschels B``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

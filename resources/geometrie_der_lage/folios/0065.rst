@@ -1,0 +1,20 @@
+:folio: 0065
+:page: 50
+:section: sec_09
+:language: de
+
+- :math:`\delta`) zwei Ebenenbüschel, wenn sie Scheine eines und desselben Strahlenbüschels sind.
+
+**105.** Projicirt man in einer Ebene
+
+.. list-table::
+   :class: duality-columns
+
+   * - ein gerades Gebilde :math:`u` aus zwei Punkten :math:`S_1, S_2` auf eine und dieselbe andere Gerade :math:`v`, so erhält man zwei zu einander projektivische gerade Gebilde :math:`u_1, u_2`, welche in einer und derselben Geraden :math:`v` liegen und einen oder zwei Punkte entsprechend gemein haben, je nachdem die Geraden :math:`u, v, S_1 S_2` in einem Punkte oder in drei Punkten sich schneiden.
+     - zwei gerade Gebilde, welche Schnitte eines und desselben Strahlenbüschels sind, aus einem und demselben andern Punkte, so erhält man zwei zu einander projektivische Strahlenbüschel, welche concentrisch sind und einen oder zwei Strahlen entsprechend gemein haben, je nachdem der Schnittpunkt der geraden Gebilde mit den beiden Mittelpunkten der drei Büschel in einer oder nicht in einer und derselben Geraden liegt.
+
+Dem Punkte :math:`A_1` des Gebildes :math:`u_1` entspricht der Punkt :math:`A_2` des Gebildes :math:`u_2`, wenn die Strahlen :math:`S_1 A_1, S_2 A_2` die Gerade :math:`u` in einem und demselben Punkte :math:`A` schneiden. Die drei Gebilde :math:`u, u_1, u_2` haben also den Punkt :math:`uv`, die beiden Gebilde :math:`u_1, u_2` aber, wenn die Gerade :math:`v` von der Geraden :math:`S_1 S_2` in einem von :math:`uv` verschiedenen Punkte geschnitten wird, auch noch diesen Punkt entsprechend gemein.
+
+**106.** Wenn zwei projektivische einförmige Gebilde drei Elemente entsprechend gemein haben, so haben sie alle ihre Elemente entsprechend gemein.
+
+Es ist hier hinreichend, zwei projektivische gerade Gebilde zu betrachten, welche in einer und derselben Geraden liegen. Haben nun die Gebilde die Punkte :math:`A, B` und jeden Punkt der Strecke :math:`AB` entsprechend gemein, so haben sie auch (103) jeden Punkt, welcher von einem Punkte dieser Strecke durch die Punkte :math:`A, B` harmonisch getrennt ist, nämlich jeden Punkt der Strecke :math:`B \cdot A` entsprechend gemein. Würden aber die Gebilde keine stetige Aufeinanderfolge von Elementen, jedoch mehr als zwei einzelne Elemente entsprechend gemein haben, so würde, wenn :math:`A, B` zwei aufeinanderfolgende sind, die eine von den beiden Strecken

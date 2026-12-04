@@ -1,0 +1,21 @@
+:folio: 0102
+:page: 87
+:section: sec_12
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Punkt gehen, einer oder einigen Winkelflächen angehören und also keinen Winkelraum erfüllen.
+     - serhalb desselben befindliche Ebene mit einander gemein haben, einem oder einigen Strahlenbüscheln angehören.
+
+**163.** Zu jeder Regelfläche :math:`R` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung gehört ein Ebenenbündel :math:`R` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, welcher nämlich der Inbegriff von allen Ebenen ist, deren jede durch eine Gerade der Regelfläche geht.
+
+Es sey :math:`a` eine Gerade, so dass weder die Regelfläche :math:`R` und die Gerade :math:`a` noch der Ebenenbündel :math:`R` und der Ebenenbüschel :math:`a` von den im Vorigen erwähnten Regeln eine Ausnahme machen. Bemerkt man nun, dass zu jedem Punkte, welchen die Fläche :math:`R` mit der Geraden :math:`a` gemein hat, weil in ihm diese Gerade von einer Geraden :math:`r` der Fläche geschnitten wird, eine Ebene :math:`ar` gehört, welche der Ebenenbündel :math:`R` mit dem Ebenenbüschel :math:`a` gemein hat, so folgt der Satz.
+
+**164.** Wenn in einem einförmigen Grundgebilde ein Element :math:`P` sich bewegt hat und während der Bewegung mit dem festen Elemente :math:`B` zusammengefallen ist, ohne hiebei den Sinn der Bewegung geändert zu haben, so soll gesagt werden, dass das Element :math:`P` über das Element :math:`B` sich hinwegbewegt habe.
+
+Beschreibt in einem einförmigen Grundgebilde :math:`u` ein Element :math:`P` ein Gebilde :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, so bewegt es sich, von welchem festen Elemente die Bewegung ausgehen mag, über jedes andere feste Element des einförmigen Grundgebildes :math:`\left\{\begin{smallmatrix}\text{parmal}\\\text{unparmal}\end{smallmatrix}\right\}` hinweg.
+
+Da hier statt eines Büschels sein Schnitt mit einer Geraden betrachtet werden kann, so kann man annehmen, dass :math:`u` eine Gerade sey. Beschreibt aber in einer Geraden ein Punkt :math:`P` von :math:`A` ausgehend eine geschlossene Linie, welche eine nicht durch :math:`A` gehende Ebene :math:`n` mal schneidet, so muss er über die Spur der Ebene :math:`n` mal sich hinwegbewegen, woraus der Satz folgt. Wenn z. B. ein Punkt zuerst die Strecke :math:`ABC` und alsdann die Strecke

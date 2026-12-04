@@ -1,0 +1,6 @@
+- **IA Scan**: ``0035`` (leaf 34)
+- **Printed Page**: 20 (centered ``20`` at top)
+- **Section**: ``sec_04``
+- **Role**: ``content``
+- **Articles**: ``47.`` (cont.), ``48.``, ``49.`` (begins; Euler's polyhedron formula proof continues on folio ``0036``)
+- **Notes**: Preserves 1847 orthography (``getheilt``, ``erstern``, ``zu einander``, ``andern``, ``Theile``, ``u. s. w.``). Article 49 states Euler's polyhedron theorem (``E + F = K + 2``) and begins von Staudt's spanning-tree proof using ``E − 1`` edges. Sentence breaks across page bottom onto folio ``0036`` (p. 21). No diagrams (``graphics: []``).

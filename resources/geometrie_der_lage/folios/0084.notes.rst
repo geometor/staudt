@@ -1,0 +1,9 @@
+- **IA Scan**: ``0084``
+- **Printed Page**: ``69``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 132 (end), Art. 133 (complete), Art. 134 (start, full-width lead-in + 1-line dual-column block, continuing onto p. 70)
+- **Layout**: Single column with a 1-line dual-column duality block at bottom for Art. 134. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``collineär``, ``reciprok``, ``andern``, ``Axe``, ``aufeinander``, ``von einander``, ``mit einander``, ``seyen``, ``nEck``, ``nFlach``, ``nEcks``, and lowercase ``nflachs`` (in Art. 133 para. 3).
+  - Five printer's typographical errors silently emended in Art. 133: para. 1 ``andesn`` → ``andern``; para. 2 ``Puukt`` → ``Punkt``, ``anuehmen`` → ``annehmen``, ``eiu`` → ``ein``, ``zugewien`` → ``zugewiesen``.
+  - Cross-folio continuity: continues mid-word ``räum-liche`` from p. 68 (folio ``0083``) and breaks mid-word in both columns of Art. 134 (``entspre-`` / ``entspre-``) onto p. 70 (folio ``0085``).

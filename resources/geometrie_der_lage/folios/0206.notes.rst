@@ -1,0 +1,8 @@
+- **IA Scan**: ``0206``
+- **Printed Page**: ``189``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 317 (conclusion of §. 23)
+- **Layout**: Single column concluding with a centered horizontal closing rule. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirt``, ``giebt``, ``sey``, ``überdiess``, ``eben so``, ``projicirt``, ``ausserhalb``, ``andern``.
+  - Cross-folio continuity: concludes Art. 317 and §. 23 from p. 188 (folio ``0205``); §. 24 starts fresh at the top of p. 190 (folio ``0207``).

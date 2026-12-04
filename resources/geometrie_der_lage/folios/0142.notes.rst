@@ -1,0 +1,16 @@
+Folio 0142 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0142.png``
+- **Printed page**: 125
+- **Section**: ``sec_17`` (concludes ``sec_16`` at top, opens ``§. 17. Involutorische Systeme.`` mid-page)
+- **Articles**: Conclusion of Art. 225 (dual-column ending + full-width remark and Desargues-triad summary), Art. 226, start of Art. 227.
+- **Dual-column layouts**: Top 4-line dual-column continuation concluding Art. 225 from p. 124 (``0141.png``).
+- **Cross-folio continuity**:
+  - Top left and right columns complete the sentences broken at the bottom of p. 124 (``0141.png``).
+  - Bottom sentence of Art. 227 breaks after ``so gilt diess (136)`` and continues on p. 126 (``0143.png``).
+- **Typographical & orthographic observations**:
+  - Centered horizontal rule separates §. 16 from the two-line centered heading ``§. 17.`` / ``Involutorische Systeme.``.
+  - 1847 orthography preserved verbatim: ``projicirt``, ``projektivisch``, ``aufeinander``, ``andern``, ``erstern``, ``Theile``, ``perspektivisch``, ``überdiess``, ``collineär``, ``diess``.
+  - Turned letterpress sort in Art. 227 line 2: ``entsprecheude`` (inverted ``n``) normalized to ``entsprechende``.
+  - No diagrams or woodcuts (``graphics: []``).

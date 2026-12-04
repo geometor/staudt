@@ -1,0 +1,16 @@
+Folio 0141 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0141.png``
+- **Printed page**: 124
+- **Section**: ``sec_16`` (concluding portion of §. 16 prior to §. 17 on p. 125)
+- **Articles**: Continuation of Art. 224 (full-width proof + dual-column corollary), start of Art. 225 (dual-column Pappus/Brianchon-type hexagon theorems).
+- **Dual-column layouts**: Two side-by-side duality rows separated by a centered vertical rule (unnumbered corollary of Art. 224 and beginning of Art. 225, both continuing seamlessly into the top of p. 125 / ``0142.png``).
+- **Cross-folio continuity**:
+  - Top line continues mid-sentence from p. 123 (``gerade Gebilde s aus dem Punkte B_1 ...``).
+  - Both columns of Art. 225 break mid-sentence at the page bottom and conclude at the top of p. 125 (``0142.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``projicirt``, ``in einanderfallen``, ``perspektivisch``, ``erstern``, ``aufeinanderfolgende``.
+  - Original print reads ``Die geraden Gebilden s, s_1`` (left column, first dual row) and ``unter welche keine zwei`` (right column, Art. 225); both preserved verbatim.
+  - Subscript notation: ``B_1``, ``s_1``, ``A_1``, ``P_2``, ``P_1``, ``S_1``, ``p_1``, ``up_1``, ``C_1``.
+  - No diagrams or woodcuts (``graphics: []``).

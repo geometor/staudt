@@ -1,0 +1,17 @@
+:folio: 0227
+:page: 210
+:section: anhang
+:language: de
+
+Gebilde congruent sind, so darf man nur entweder die unendlich ferne Ebene als Ordnungsebene und einen eigentlichen Punkt :math:`M` als Ordnungspunkt, oder eine eigentliche Ebene :math:`S` als Ordnungsebene und den unendlich fernen Punkt, welcher in der zur Ebene :math:`S` senkrechten Richtung liegt, als Ordnungspunkt, oder eine eigentliche Gerade :math:`a` und die unendlich ferne Gerade, welche in der zur erstern senkrechten Stellung liegt, als Ordnungslinien annehmen. Im ersten Falle sind je zwei Punkte, welche mit dem Mittelpunkte :math:`M` in einer Geraden liegen und von ihm gleichweit abstehen, im zweiten Falle je zwei Punkte, welche in einer zur Symmetralebene :math:`S` senkrechten Geraden liegen und von der Ebene :math:`S` gleichweit abstehen, im dritten Falle je zwei Punkte, welche in einer zur Axe :math:`a` senkrechten Geraden liegen und von der Axe gleichweit abstehen, einander zugeordnet. Zwei einander zugeordnete Körper sind im ersten und zweiten Falle symmetrisch gleich, im dritten aber congruent.
+
+**349.** Wird in einem gewöhnlichen Strahlenbündel jedem Strahle die zu ihm senkrechte Ebene zugeordnet, so soll derselbe rechtwinklig heissen. In einem solchen Polarsysteme sind also auch je zwei conjugirte Elemente zu einander senkrecht.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Sind in einem vollständigen Vierkante zwei einander nicht gegenüberliegende Seiten zu den ihnen gegenüberliegenden Seiten beziehlich senkrecht, so sind auch (244) die beiden übrigen Seiten zu einander senkrecht.
+     - Sind in einem vollständigen Vierseite zwei einander nicht gegenüberliegende Kanten zu den ihnen gegenüberliegenden Kanten beziehlich senkrecht, so sind auch die beiden übrigen Kanten zu einander senkrecht.
+
+**350.** Wenn zwei concentrische Strahlenbüschel in zwei Ebenen liegen, welche unter schiefen Winkeln sich schneiden, so ist zu jedem Strahle des einen Büschels ein Strahl des andern senkrecht. Nennt man je zwei solche Strahlen einander entsprechend, so sind (252) die Büschel projektivisch auf einander bezogen, daher die Ebenen, deren jede die Büschel in zwei zu einander senkrechten Strahlen schneidet, alle eine Kegelfläche II. Ordnung berühren. — Drehen sich zwei zu einander senkrechte Ebenen um zwei feste Axen, welche unter schiefen Winkeln sich schneiden, so beschreibt ihre Schnittlinie eine Kegelfläche II. Ordnung.

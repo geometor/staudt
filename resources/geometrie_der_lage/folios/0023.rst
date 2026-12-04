@@ -1,0 +1,13 @@
+.. note:: Printed page ``8`` (§. 2., Articles 19 cont.–21).
+
+nicht in einer und derselben Geraden liegen, also auch durch eine Gerade und einen ausserhalb derselben befindlichen Punkt, so wie auch durch zwei sich schneidende Gerade ist eine Ebene möglich. Von der Ebene, welche eine Gerade a mit einem ausserhalb derselben befindlichen Punkte P verbindet, soll gesagt werden, dass sie aus der Axe a den Punkt P oder aus dem Mittelpunkte P die Gerade a projicire.
+
+Wird eine Ebene um eine in ihr liegende Gerade als feste Axe gedreht, bis sie mit Verwechslung ihrer beiden Hälften (der beiden Halbebenen) die ursprüngliche Stelle wieder einnimmt, so fällt sie nach und nach mit jeder durch jene Gerade gehenden Ebene zusammen.
+
+**20.** Eine Winkelfläche :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird (17) von einer jeden durch ihren Mittelpunkt gehenden Ebene :math:`\left\{\begin{smallmatrix}\text{parmal}\\\text{unparmal}\end{smallmatrix}\right\}` geschnitten; die Schnittlinien sind Strahlen. Eine geschlossene einfache Kegelfläche wird von einer jeden durch ihre Spitze gehenden Ebene parmal geschnitten.
+
+Zwei Ebenen, welche durch einen und denselben Punkt gehen, schneiden sich in einer Geraden, welche ebenfalls durch jenen Punkt geht, ausserhalb welcher aber (19) die beiden Ebenen keinen Punkt mit einander gemein haben. Drei Ebenen, welche durch einen und denselben Punkt gehen, schneiden sich entweder in einer Geraden oder in drei Geraden. Im letztern Falle haben die drei Ebenen ausser jenem Punkte, welcher ihr Schnittpunkt heisst, weil in ihm jede der Ebenen die Schnittlinie der beiden übrigen schneidet, keinen Punkt mit einander gemein.
+
+**21.** Jedes Gebilde, welches ganz in einer und derselben Ebene liegt, wird ein ebenes Gebilde, jedes Stück einer Ebene, so wie auch die Ebene selbst, eine ebene Fläche genannt. Eine Fläche heisst gebrochen, wenn sie aus ebenen Flächen zusammengesetzt ist, ohne eben zu seyn; — krumm, wenn kein Theil derselben eben ist; — gemischt, wenn sie aus ebenen und krummen Flächen zusammengesetzt ist.
+
+Eine krumme Linie (Curve) heisst einfach gekrümmt, wenn sie ganz in einer und derselben Ebene liegt; — doppelt gekrümmt aber, wenn es keine Ebene giebt, welche durch alle

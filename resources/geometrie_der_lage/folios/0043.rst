@@ -1,0 +1,14 @@
+:folio: 0043
+:page: 28
+:section: sec_05
+:language: de
+
+schneiden, bilden mit einander zwei Flächenwinkel der ersten Art (eigentliche Flächenwinkel). Ein Parallelebenenbüschel wird durch zwei eigentliche Ebenen in einen Flächenwinkel der zweiten Art (Parallelraum) und in einen Flächenwinkel der vierten Art, welcher die unendlich ferne Ebene in sich enthält, durch eine eigentliche Ebene und die unendlich ferne Ebene aber in zwei Flächenwinkel der dritten Art getheilt.
+
+Ist ein ebenes System :math:`S` ein Schnitt von einem Strahlenbündel :math:`S_1`, so entspricht jeder Strecke in :math:`S` ein ebener Winkel in :math:`S_1`, jedem Winkel in :math:`S` ein Flächenwinkel in :math:`S_1`, jedem ebenen Winkel in :math:`S_1` eine Strecke in :math:`S` und jedem Flächenwinkel in :math:`S_1` ein Winkel in :math:`S`.
+
+**63.** Hat man von zwei nicht in einerlei Ebene liegenden Geraden die eine als Axe, aus welcher und die andere als Projektionslinie, auf welche projicirt werden soll, angenommen, so versteht man unter der Projektion eines Punktes den Schnittpunkt der Projektionslinie mit der Ebene, welche aus der angenommenen Axe jenen Punkt projicirt. Die Projektion einer Strecke, welche mit der Projektionsaxe nicht in einerlei Ebene liegt, ist der Schnitt der Projektionslinie mit dem Flächenwinkel, welcher jene Strecke projicirt. Liegt eine Linie mit der Projektionsaxe in einerlei Ebene, so ist ihre Projektion nur ein Punkt. Wenn die Projektionsaxe im Unendlichen liegt und also nach einer bestimmten Stellung projicirt wird, so ist die Projektion einer jeden endlichen Strecke, deren Richtung in jener Stellung nicht enthalten ist, ebenfalls eine endliche Strecke.
+
+Ein gerades Gebilde und seine Projektion auf eine andere Gerade aus einer Axe, welche mit keiner von den beiden erstern Geraden in einerlei Ebene liegt, sind nichts anderes als Schnitte eines und desselben Ebenenbüschels mit zwei Geraden. Liegen diese in einerlei Ebene, so sind die geraden Gebilde zugleich Schnitte eines und desselben Strahlenbüschels, so dass es alsdann einerlei ist, ob man sie aus jener Axe oder aus deren Spur in jener Ebene auf einander projicirt.
+
+**64.** Unter der Projektion eines Gebildes auf eine Ebene (Projektionsebene) aus einem ausserhalb derselben gegebenen Mittelpunkte (Projektionscentrum) versteht man den Schnitt der Pro-

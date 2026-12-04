@@ -1,0 +1,17 @@
+Folio 0119 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0119.png``
+- **Printed page**: 104
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Conclusion of Art. 189, Art. 190, Art. 191, start of Art. 192.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``nen`` completing ``Ebe-`` from p. 103 (``0118.png``).
+  - Bottom line of Art. 192 breaks mid-word ``Kör-`` onto p. 105 (``0120.png``, ``pers``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``andern``, ``so dass``, ``z. B.``, ``aneinanderstossen``, ``mit einander``, ``Axen``, ``diess``, ``ausserhalb``.
+  - Line 1 prints ``auz zwei Tetraedern`` (printer's slip ``z`` for ``s``, sic for ``aus``); preserved verbatim.
+  - Line 4 prints final period inside closing parenthesis: ``(einfache Dreikante.)``; preserved verbatim.
+  - Dot notation in Art. 190 (``AB·CD``, ``AC·BD``, ``AD·BC``, ``ABC·D``, ``ABD·C``, ``ACD·B``, ``BCD·A``) rendered with ``\cdot``; all eight subscripted triples in Art. 191 verified visually.
+  - No diagrams or woodcuts (``graphics: []``).

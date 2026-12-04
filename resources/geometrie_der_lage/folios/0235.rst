@@ -1,0 +1,17 @@
+:folio: 0235
+:page: 216
+:section: anhang
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - berühre, von dessen sechs Kanten keine im Unendlichen liegt. — Die vier Flächen des Tetraeders bilden zwölf Flächenwinkel, deren Halbirungsebenen die Seiten von zwölf vollständigen Vierkanten sind. Die Mittelpunkte dieser Vierkante sind die vier Eckpunkte des Tetraeders und acht andere Punkte. Wenn nun :math:`M` irgend einen der acht letztern Punkte bezeichnet, so kommt es darauf an, ob er im Unendlichen oder nicht im Unendlichen liegt. Im erstern Falle ist die Gerade :math:`DM` die Axe eines Drehungskegels, welcher die Ebenen :math:`DAB, DAC, DBC` und die durch den Punkt :math:`D` gehende, zur Ebene :math:`ABC` parallele Ebene :math:`P` berührt. Im letztern Falle ist der Punkt :math:`M` der Mittelpunkt einer Kugel, welche die vier Flächen des Tetraeders :math:`ABCD` berührt. Die Aufgabe lässt daher fünf oder sechs oder sieben oder acht Auflösungen zu, je nachdem es drei oder zwei oder einen oder keinen Drehungskegel giebt, welcher die vier Ebenen :math:`DAB, DAC, DBC, P` berührt.
+     - traeders :math:`ABCD` gehe und einen gegebenen Brennpunkt :math:`F` habe, der in keiner Kante des Tetraeders liegt. — Die vier Geraden :math:`FA, FB, FC, FD` bilden mit einander zwölf ebene Winkel, deren Halbirungslinien die Kanten des Tetraeders in den zwölf Eckpunkten von zwölf vollständigen Vierseiten schneiden. Die Träger dieser Vierseite sind die vier Flächen des Tetraeders und acht anderen Ebenen. Ist nun :math:`E` irgend eine der acht letzteren Ebenen, so kommt es darauf an, ob sie durch den Punkt :math:`F` oder nicht durch ihn geht. Im erstern Falle ist die Ebene :math:`E` zur Axe eines Drehungskegels senkrecht, dessen Mantel durch die vier Geraden :math:`FA, FB, FC, FD` geht. Im letztern Falle ist die Ebene :math:`E` die Polare des Punktes :math:`F` in Hinsicht auf eine Fläche, welche der Aufgabe Genüge leistet. Die Aufgabe lässt daher fünf oder sechs oder sieben oder acht Auflösungen zu, je nachdem es drei oder zwei oder einen oder keinen Drehungskegel giebt, dessen Mantel durch die vier Geraden :math:`FA, FB, FC, FD,` geht.
+
+----
+
+**Berichtigung.**
+
+In 277 ist :math:`2n+1` statt :math:`n+1` und :math:`2n` statt :math:`n` zu lesen.

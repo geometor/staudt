@@ -1,0 +1,14 @@
+:folio: 0172
+:page: 155
+:section: sec_20
+:language: de
+
+:math:`u` vom Punkte :math:`A_1` durch die Punkte :math:`S, A` oder vom Punkte :math:`A` durch die Punkte :math:`S, A_1` getrennt ist. — Jedes gerade Gebilde :math:`SPP_1Q`, welches aus dem Punkte :math:`S` noch einem Punkte :math:`P` der Curve :math:`s`, dem entsprechenden Punkte :math:`P_1` der Curve :math:`s_1` und einem Punkte :math:`Q` der Geraden :math:`u` besteht, ist dem Gebilde :math:`SAA_1R` projektivisch.
+
+**II.** Wenn die Geraden :math:`u, v` im Punkte :math:`S` sich schneiden, so schneiden sich in diesem Punkte auch die beiden Curven. — Kein Winkel, welcher einen Punkt der Geraden :math:`u` zum Mittelpunkt und zwei Tangenten der einen Curve zu Schenkeln hat, liegt ganz in dem ihm entsprechenden Winkel.
+
+**III.** Wenn die Gerade :math:`u` mit der Geraden :math:`v` zusammenfällt, so wird (271) die Curve :math:`s` von der Curve :math:`s_1` auf der hohlen oder erhabenen Seite berührt, je nachdem die Strecke :math:`AS` die Strecke :math:`A_1S` oder diese die erstere in sich enthält.
+
+**273.** Es seyen :math:`k, k_1, k_2, k_3` homologe Curven von vier zu einander perspektivischen Systemen, welche in einerlei Ebene liegen und ein und dasselbe gerade Gebilde :math:`u` entsprechend gemein. Wenn nun die Curven die Gerade :math:`u` im Punkte :math:`T` berühren, von jeder andern durch diesen Punkt gehenden Geraden aber in ihm geschnitten werden, und das gemeinschaftliche Projektionscentrum von :math:`k` und :math:`k_1` der Punkt :math:`T`, das von :math:`k` und :math:`k_2` ein anderer Punkt :math:`T_1` der Geraden :math:`u`, das von :math:`k` und :math:`k_3` ein ausserhalb der Geraden :math:`u` befindlicher Punkt :math:`T_2`, folglich das von :math:`k_1` und :math:`k_2` ein dritter Punkt der Geraden :math:`u`, das von :math:`k_1` und :math:`k_3` ein dritter Punkt der Geraden :math:`TT_2` und das von :math:`k_2` und :math:`k_3` ein dritter Punkt der Geraden :math:`T_1T_2` ist, so kann im Punkte :math:`T`, in welchem die Curven :math:`k, k_1` sich berühren, die Curve :math:`k_2`, welche beide in ihm schneidet, nicht zwischen den beiden erstern, und die Curve :math:`k_3`, weil sie die drei erstern in :math:`T` berührt, nicht zwischen zweien derselben durchgehen. Es ist hiedurch bewiesen, dass die Curven :math:`s, s_1` im zweiten der in 271 näher betrachteten Fälle inniger als im ersten und im dritten inniger als im zweiten sich aneinander anschmiegen. Eben so kann diess von den Curven :math:`s, s_1` in 272 bewiesen werden.
+
+Man kann auch sagen, dass im zweiten Falle ein Berührungspunkt der Curven mit einem Schnittpunkte, im dritten aber

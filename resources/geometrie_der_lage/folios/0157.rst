@@ -1,0 +1,23 @@
+:folio: 0157
+:page: 140
+:section: sec_19
+:language: de
+
+Punkt gehende Gerade, im letztern aber durch die Gerade :math:`u` in zwei einander zugeordnete Theile getheilt.
+
+**250.** Ein :math:`n` Eck (79) heisst in eine Curve beschrieben, wenn alle seine Eckpunkte in der Curve liegen. Jedem einer Curve II. Ordnung einbeschriebenen vollständigen :math:`n` Ecke ist ein um dieselbe beschriebenes vollständiges :math:`n` Seit zugeordnet, dessen Seiten die Polaren von den Eckpunkten und dessen Eckpunkte die Pole von den Seiten des ersten Gebildes sind.
+
+Jedes Dreieck :math:`EFG`, welches in eine Curve II. Ordnung beschrieben ist, liegt mit dem Dreiecke :math:`efg`, dessen Seiten :math:`fg, ge, ef` die Curve in den Eckpunkten :math:`E, F, G` des erstern berühren, perspektivisch.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Je zwei Eckpunkte des einbeschriebenen Dreiecks sind durch die Polare des dritten Eckpunktes und durch die Gerade, welche diesen Punkt mit dem Pole der ihm gegenüberliegenden Seite verbindet, harmonisch getrennt.
+     - Je zwei Seiten des umbeschriebenen Dreiecks sind durch den Pol der dritten Seite und durch den Punkt, in welchem diese Seite von der Polare des ihr gegenüberliegenden Eckpunktes geschnitten wird, harmonisch getrennt.
+
+Da nämlich (235) die Gerade :math:`Gg` die Polare des Punktes :math:`A` ist, in welchem die Geraden :math:`EF, ef` sich schneiden, so sind (246) die Punkte :math:`E, F` durch den Punkt :math:`A` und durch den Schnittpunkt von :math:`EF` und :math:`gG` und also auch (94) die Punkte :math:`e, f` durch die Punkte :math:`A, G` harmonisch getrennt, daher auch (93) die Geraden :math:`Ee, Ff, Gg` in einem und demselben Punkte sich schneiden müssen. Dasselbe folgt auch aus 242.
+
+**251.** Die drei Punkte, in deren jedem ein Paar Gegenseiten eines in eine Curve II. Ordnung beschriebenen vollständigen Vierecks :math:`ABCD` sich sichneiden, sind die Eckpunkte eines Polardreiecks, von dessen drei Seiten jede durch ein Paar Gegenpunkte des dem vollständigen Vierecke zugeordneten vollständigen Vierseits :math:`abcd` geht.
+
+Es werde die Gerade :math:`AB` von der Geraden :math:`CD` im Punkte :math:`P` und von der Geraden :math:`p`, welche den Schnittpunkt von :math:`AC` und :math:`BD` mit dem Schnittpunkte von :math:`AD` und :math:`BC` verbindet, im Punkte :math:`Q` geschnitten, so sind (94) die Punkte :math:`P, Q` durch die Punkte

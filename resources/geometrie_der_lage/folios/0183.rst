@@ -1,0 +1,26 @@
+:folio: 0183
+:page: 166
+:section: sec_21
+:language: de
+
+von allen in der Ebene befindlichen Geraden durch den Strahlenbüschel :math:`s` in zwei Systeme getheilt wird, und dass eine Gerade, welche den Strahlenbüschel :math:`k` beschreibt, in jeder der erwähnten :math:`n - r` Tangenten von einem der beiden Systeme in das andere übergeht, so folgt, dass :math:`n - r` eine pare Zahl sey, gleich wie :math:`m - r` eine pare Zahl ist. Es sind also :math:`m, n, r` entweder drei pare oder drei unpare Zahlen.
+
+**286.** Versteht man unter einem :math:`n` Ecke eine von :math:`n` Strecken eingeschlossene Figur, so heisst ein :math:`n` Eck in eine Curve II. Ordnung oder auch diese um das :math:`n` Eck beschrieben, wenn das :math:`n` Eck von der Curve eingeschlossen ist und alle seine Eckpunkte in derselben liegen. Umgekehrt heisst eine Curve II. Ordnung in ein :math:`n` Eck oder auch das :math:`n` Eck um die Curve beschrieben, wenn diese alle Seiten des :math:`n` Ecks berührt, und also in dem :math:`n` Ecke liegt. Jedes :math:`n` Eck, welches in oder um eine Curve II. Ordnung beschrieben ist, hat lauter ausspringende Winkel.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **287.** Wenn zwei Curven II. Ordnung :math:`s, k` vier gemeinschaftliche Tangenten :math:`a, b, c, d` haben, so schneiden sie sich entweder in vier Punkten oder sie haben gar keinen Punkt mit einander gemein.
+     - Wenn zwei Curven II. Ordnung in vier Punkten sich schneiden, so haben sie entweder vier gemeinschaftliche Tangenten oder gar keine gemeinschaftliche Tangente.
+
+Durch die Geraden :math:`a, b, c, d` wird die Ebene in drei Vierecke und vier Dreiecke getheilt. Sind nun die Curven :math:`s, k` in ein und dasselbe Viereck beschrieben, so müssen sie sich in vier Punkten schneiden. Sind aber die Curven nicht in ein und dasselbe Viereck beschrieben, so haben sie keinen Punkt mit einander gemein.
+
+Zwei Curven II. Ordnung, welche vier gemeinschaftliche Tangenten haben, berühren (284) keine dieser Geraden in einem und demselben Punkte. Eben so werden zwei Curven II. Ordnung, welche vier Punkte mit einander gemein haben, in keinem dieser Punkte von einer und derselben Geraden berührt.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **288.** Haben zwei Curven II. Ordnung :math:`s, k` keinen Punkt mit einander gemein, so haben sie
+     - Haben zwei Curven II. Ordnung keine gemeinschaftliche Tangente, so haben sie entwe-

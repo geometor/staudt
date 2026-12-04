@@ -1,0 +1,9 @@
+- **IA Scan**: ``0174``
+- **Printed Page**: ``157``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 274 (end), Art. 275 (start, continuing onto p. 158)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``diess``, ``aufeinander``, ``Projektionscentrum``, ``ausserhalb``, ``seyen``, ``projicirt``, ``andern``, ``erstern``, ``letztern``.
+  - Preserved missing comma in original print: line 2 ``Strahlen p, q deren Pole P, Q``.
+  - Cross-folio continuity: continues Art. 274 from p. 156 (folio ``0173``) and breaks mid-sentence in Art. 275 (``... anschmiegt, wenn``) onto p. 158 (folio ``0175``).

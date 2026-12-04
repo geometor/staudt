@@ -1,0 +1,10 @@
+- **IA Scan**: ``0093``
+- **Printed Page**: ``78``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 146 (end), Art. 147 (start, continuing onto p. 79)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``reciprok``, ``reciproke``, ``reciproken``, ``Curve``, ``ausserhalb``, ``projicirt``, ``sey``, ``Axe``.
+  - Grammatical slip in Art. 147 line 2 preserved verbatim: ``einen Ebenenbüschel`` [sic: accusative for nominative ``ein Ebenenbüschel``].
+  - Printer's wrong-sort defect in Art. 147 para. 2 line 7: printed ``beflndlichen`` (``l`` for ``i``), silently emended to ``befindlichen``.
+  - Cross-folio continuity: continues mid-phrase ``ausser Acht`` from p. 77 (folio ``0092``); Art. 147 continues with a final paragraph on p. 79 (folio ``0094``).

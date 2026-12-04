@@ -1,0 +1,10 @@
+- **IA Scan**: ``0231``
+- **Printed Page**: ``212``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 353 (end, focal lines and cyclic planes of quadric cones), Art. 354 (start, continuing onto p. 213)
+- **Layout**: Full-width opening lines, two-column duality block (vertical rule), full-width remark closing Art. 353, and single-column opening of Art. 354 at the bottom. Clean rescan of p. 212 following the motion-blurred turning-page scan ``0229``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirt``, ``zu einander``, ``ausserhalb``, ``projicirt``, ``Halbirungsebenen``, ``halbiren``, ``Axe``, ``Halbirungslinien``.
+  - Preserved von Staudt's centered-dot complementary angle notation :math:`F \cdot G` and :math:`H \cdot J`.
+  - Misplaced comma in right column line 6 (``Die Flächenwinkel H, J H·J`` for ``HJ, H·J``) and missing comma after ``Mittelpunkt der Kegelfläche`` (right column line 9) preserved diplomatically.
+  - Cross-folio continuity: concludes Art. 353 from p. 211 (folio ``0228``) and continues Art. 354 mid-sentence onto p. 213 (clean scan on folio ``0232``).

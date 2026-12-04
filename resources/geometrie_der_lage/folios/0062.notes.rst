@@ -1,0 +1,9 @@
+- **IA Scan**: ``0062``
+- **Printed Page**: ``47``
+- **Section**: ``sec_08`` (§. 8. Harmonische Gebilde.)
+- **Articles**: Art. 100 (end), Art. 101 (start, continuing onto p. 48)
+- **Layout**: Upper 2-column duality block (two paragraphs of Art. 100), full-width closing remark of Art. 100 and lead-in of Art. 101, and lower 2-column duality block (start of Art. 101). Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Circumscribed triangle in Art. 100 para. 2 right column uses superscript numerals ``A¹ B¹ C¹`` (distinct from subscripts ``A₁ B₁ C₁``, ``A₂ B₂ C₂``); rendered as ``:math:`A^1 B^1 C^1```.
+  - Preserved 1847 orthography verbatim: ``andern``, ``Projicirt``, ``perspektivisch``, ``giebt``, ``so wie``, ``zu einander``, ``beziehlich``.
+  - Cross-folio continuity: continues both columns of Art. 100 from p. 46 (folio ``0061``) and breaks both columns of Art. 101 (``Kan-`` / ``so-``) onto p. 48 (folio ``0063``).

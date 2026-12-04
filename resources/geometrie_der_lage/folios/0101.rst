@@ -1,0 +1,19 @@
+:folio: 0101
+:page: 86
+:section: sec_12
+:language: de
+
+schreibt dieselbe einen Büschel erster Ordnung. Ein Ebenenbündel erster Ordnung ist der Inbegriff von allen Ebenen, welche durch einen und denselben Punkt gehen.
+
+Substituirt man in einem Büschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, welcher aus Winkeln zusammengesetzt ist, für einen dieser Winkel seinen Nebenwinkel, so erhält man (154) einen Büschel :math:`\left\{\begin{smallmatrix}\text{unparer}\\\text{parer}\end{smallmatrix}\right\}` Ordnung.
+
+**161.** Betrachtet man nur Gebilde, welche in einerlei Ebene liegen, so ist in der Regel die Anzahl der
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Punkte, welche eine Linie :math:`s` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung mit einer Geraden gemein hat, eine :math:`\left\{\begin{smallmatrix}\text{pare}\\\text{unpare}\end{smallmatrix}\right\}` Zahl. Die Geraden, welche in Hinsicht auf die Linie :math:`s` von der Regel eine Ausnahme machen, gehören einem Strahlenbüschel an, welcher mit keinem Strahlenbüschel erster Ordnung, dessen Mittelpunkt :math:`M` ausserhalb der Linie :math:`s` liegt, ein Stück gemein hat.
+     - Strahlen, welche ein Strahlenbüschel :math:`s` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung mit einem Strahlenbüschel erster Ordnung gemein hat, eine :math:`\left\{\begin{smallmatrix}\text{pare}\\\text{unpare}\end{smallmatrix}\right\}` Zahl. Die Mittelpunkte der Büschel erster Ordnung, welche in Hinsicht auf den Büschel :math:`s` von der Regel eine Ausnahme machen, liegen in einer Linie, welche mit keiner ausserhalb des Büschels :math:`s` befindlichen Geraden ein Stück gemein hat.
+   * - **162.** Die Anzahl der Punkte, welche eine Fläche :math:`U` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung mit einer Geraden gemein hat, ist in der Regel eine :math:`\left\{\begin{smallmatrix}\text{pare}\\\text{unpare}\end{smallmatrix}\right\}` Zahl, so dass die Geraden, welche in Hinsicht auf die Fläche :math:`U` von der Regel eine Ausnahme machen, und durch einen und denselben ausserhalb der Fläche befindlichen
+     - Die Anzahl der Ebenen, welche ein Ebenenbündel :math:`U` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung mit einem Ebenenbüschel erster Ordnung gemein hat, ist in der Regel eine :math:`\left\{\begin{smallmatrix}\text{pare}\\\text{unpare}\end{smallmatrix}\right\}` Zahl, so dass die Axen aller Ebenenbüschel erster Ordnung, welche in Hinsicht auf den Ebenenbündel :math:`U` von der Regel eine Ausnahme machen, und eine aus-

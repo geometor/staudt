@@ -1,0 +1,8 @@
+- **IA Scan**: ``0211``
+- **Printed Page**: ``194``
+- **Section**: ``sec_24`` (§. 24. Polarsysteme im Raume.)
+- **Articles**: Art. 325 (end), Art. 326 (start, continuing onto p. 195)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``projectivisch``, ``aufeinander``, ``andern``, ``erstern``, ``letztern``, ``schliessen``, ``dies``, ``nFlache``, ``nEck``, ``reciproken``.
+  - Cross-folio continuity: completes Art. 325 from p. 193 (folio ``0210``) and continues Art. 326 mid-sentence onto p. 195 (folio ``0212``).

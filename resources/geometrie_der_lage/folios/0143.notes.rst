@@ -1,0 +1,15 @@
+Folio 0143 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0143.png``
+- **Printed page**: 126
+- **Section**: ``sec_17`` (§. 17. Involutorische Systeme.)
+- **Articles**: Conclusion of Art. 227, start of Art. 228.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes the final sentence of Art. 227 begun on p. 125 (``0142.png``).
+  - Bottom sentence of Art. 228 breaks after ``Linie A_1B_1A`` and continues at the top of p. 127 (``0144.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``andern``, ``Curve``, ``unparer``, ``pare``, ``parer``, ``Theile``, ``getheilt``, ``ausserhalb``.
+  - Preserved ``im Punkt S`` (without dative ``-e``) verbatim alongside ``im Punkte T`` on the next line.
+  - No diagrams or woodcuts (``graphics: []``).

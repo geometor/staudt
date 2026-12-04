@@ -1,0 +1,9 @@
+- **IA Scan**: ``0081``
+- **Printed Page**: ``66``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 129 (end of III. + concluding paragraph), Art. 130 (complete), Art. 131 (start, continuing onto p. 67)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``letztern``, ``collineären``, ``reciproken``, ``reciprok``, ``andern``, ``hievon``, ``nEck``, ``nSeit``, ``nEcks``, ``nSeits``, ``seyen``, ``seyn``, ``von einander``, ``u. s. w.``.
+  - Authorial/typesetting slips preserved diplomatically: line 2 ``jenen Punkten`` [sic: context refers to the rays of pencils ``A, B``]; Art. 130 para. 3 ``aus n Eckpunkten`` [sic: printed ``n`` without ``- 1``, though each side of a complete ``n``-side carries ``n - 1`` vertices matching ``n - 1 Seiten``].
+  - Cross-folio continuity: continues mid-phrase from p. 65 (folio ``0080``) and breaks mid-phrase in Art. 131 after ``Strahle des`` onto p. 67 (folio ``0082``).

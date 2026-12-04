@@ -1,0 +1,15 @@
+- **IA Scan**: ``0049``
+- **Printed Page**: ``34``
+- **Section**: ``sec_06`` (§. 6. Gesetz der Reciprocität.)
+- **Articles**: Art. 74 (end), Art. 75, Art. 76
+- **Layout**: Four 2-column duality blocks separated by vertical rules (end of Art. 74; Art. 75; Art. 76 planar duality; Art. 76 bundle duality), with shared full-width lead-ins and remark paragraphs. Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Complementary segment/angle notation rendered with centered dot: ``A \cdot B``, ``P \cdot Q``.
+  - Three authentic 1847 printer's slips preserved verbatim:
+
+    1. Art. 76 first dual-column block right column omits final period after ``schneidet``.
+    2. Art. 76 second dual-column block left column prints ``ge-`` / ``heilt`` (dropped ``t`` for ``getheilt``).
+    3. Art. 76 second dual-column block right column prints ``Ebenbüschel`` (dropped ``en`` for ``Ebenenbüschel``).
+
+  - Preserved 1847 orthography verbatim: ``concentrisch``, ``getheilt``, ``Ebenenbündel``.
+  - Cross-folio continuity: completes Art. 74 from p. 33 (folio ``0048``) and ends cleanly at the end of Art. 76.

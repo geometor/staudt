@@ -1,0 +1,13 @@
+.. note:: Printed page ``12`` (§. 2., Articles 28 cont.–30).
+
+hen, im Strahlenbündel aber als der Inbegriff von allen Geraden, welche in einerlei Ebene liegen.
+
+Das Grundgebilde der dritten Stufe ist das räumliche System oder der unbegrenzte Raum, in welchem unendlich viele Grundgebilde der ersten und zweiten Stufe denkbar sind. Jede Ebene ist der Träger eines ebenen Systems, jeder Punkt der Mittelpunkt eines Strahlenbündels, jede Gerade der Träger eines geraden Gebildes und die Axe eines Ebenenbüschels.
+
+**29.** Wenn zwei Linien aus einem als Spitze angenommenen Punkte durch eine und dieselbe einfache Winkelfläche projicirt werden, so sagt man, dass die beiden Linien von jenem Standpunkte aus betrachtet nur eine und dieselbe Linie zu seyn scheinen oder dem Scheine nach einerlei seyen. Ein Gebilde im Halbstrahlen- oder auch Strahlenbündel soll daher ein Schein von einem andern Gebilde heissen, wenn jedes Element des erstern Gebildes aus seiner Spitze oder seinem Mittelpunkte ein Element des letztern projicirt, und jedes Element des letztern durch ein Element des erstern projicirt wird.
+
+Der Schein einer begrenzten geraden Linie, aus einer nicht in derselben Geraden befindlichen Spitze genommen, ist ein hohler ebener Winkel, welchen die gerade Linie spannt. Der Schein einer ebenen Figur, aus einem ausserhalb der Ebene befindlichen Mittelpunkte genommen, ist ein Strahlenkegel, von welchem die ebene Figur ein Schnitt ist.
+
+**30.** Der Schein einer unbegrenzten geraden Linie, aus einer nicht in ihr liegenden Spitze genommen, ist ein flacher ebener Winkel. Der Winkel kann nämlich nicht erhaben seyn, weil jedes Element desselben die Gerade schneidet und also keine zwei seiner Elemente zu einem Strahle sich ergänzen. Der Winkel kann aber auch nicht hohl seyn, weil, was als Grundsatz angenommen werden darf, eine Gerade oder ein flacher ebener Winkel nicht ganz in einem hohlen ebenen Winkel liegen kann.
+
+Da die Schenkel des Winkels als Grenzen desselben die Gerade nicht schneiden, so folgt, dass jeder Strahlenbüschel, welcher mit einer Geraden in einerlei Ebene liegt, aber seinen Mittelpunkt ausserhalb der Geraden hat, *einen* Strahl enthält, welcher die Gerade nicht schneidet.

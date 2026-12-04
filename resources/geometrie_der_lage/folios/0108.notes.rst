@@ -1,0 +1,15 @@
+Folio 0108 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0108.png``
+- **Printed page**: 93
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation of Art. 173, Art. 174, Art. 175, start of Art. 176.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Bottom line of Art. 176 breaks mid-word (``angenom-``) onto p. 94 (``0109.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``so dass``, ``projicirt``, ``erstern``, ``letztern``, ``concentrische``, ``andern``, ``mit einander``.
+  - Von Staudt's dot notation for complementary segments/triangles in Art. 174 (``AB·C``, ``AC·B``, ``BC·A``, ``B·C``, ``C·B``, ``A·C``, ``A·B``) rendered via ``\cdot`` in math mode.
+  - Subscript indices ``p_1, q_1`` and ``pq, pq_1, p_1q, p_1q_1`` in Art. 175.
+  - No diagrams or woodcuts (``graphics: []``).

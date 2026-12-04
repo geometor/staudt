@@ -1,0 +1,14 @@
+:folio: 0188
+:page: 171
+:section: sec_21
+:language: de
+
+Gerade :math:`S_1C_1` der Geraden :math:`SC`, also sich selbst. Eben so leicht findet man, wenn eine Gerade gegeben ist, welche die Systeme entsprechend gemein haben, einen sich selbst entsprechenden Punkt.
+
+**295.** Wenn man in einer Ebene zwei Polarsysteme annimmt und je zwei Punkte :math:`V_1, V_2` der Ebene, welche von einer und derselben Geraden :math:`V` die Pole in Hinsicht auf jene Systeme sind, einander entsprechend nennt, so hat man offenbar drei Systeme :math:`\Sigma, \Sigma_1, \Sigma_2` projektivisch so aufeinander bezogen, dass die beiden letztern dem erstern reciprok, also unter sich collineär sind und mithin entweder einen Strahlenbüschel :math:`S` und ein durch seinen Mittelpunkt gehendes gerades Gebilde :math:`u`, oder einen Strahlenbüschel :math:`S` und ein nicht durch seinen Mittelpunkt gehendes gerades Gebilde :math:`u`, oder nur die Eckpunkte und Seiten eines Dreiecks :math:`PQR`, oder nur zwei Punkte :math:`P, Q` und zwei Gerade :math:`PQ, p`, welche im Punkte :math:`Q` sich schneiden, oder nur einen Punkt :math:`P` und eine durch ihn gehende Gerade :math:`p`, oder nur einen Punkt :math:`P` und eine nicht durch ihn gehende Gerade :math:`p` entsprechend gemein haben.
+
+Im ersten Falle berühren sich die Ordnungscurven :math:`s, k` der Polarsysteme im Punkte :math:`S` so innig, dass der Pol einer jeden durch den Punkt :math:`S` gehenden Geraden in Hinsicht auf beide derselbe ist.
+
+Im zweiten Falle haben die Polarsysteme unendlich viele Polardreiecke mit einander gemein. Die Curven :math:`s, k` berühren sich (280) entweder in zwei Punkten, oder sie haben gar keinen Punkt mit einander gemein.
+
+Im dritten Falle haben die Polarsysteme nur das Polardreieck :math:`PQR` mit einander gemein. Die Curven :math:`s, k` schneiden sich entweder in vier Punkten oder haben gar keinen Punkt mit einander gemein. Gehen nämlich beide Curven durch den Punkt :math:`A`, so muss dieser, wenn nicht der zweite Fall Statt finden soll, ausserhalb der drei Geraden :math:`PQ, PR, QR` liegen. Sucht man nun zu dem Punkte :math:`P, A` und dem Schnittpunkte von :math:`PA` und :math:`QR` den vierten harmonischen Punkt :math:`B`, so hat man noch einen gemeinschaftlichen Punkt der beiden Curven. Eben so kann man aber in jeder von den beiden Geraden :math:`QA, RA` einen Punkt finden, in welchem die Curven sich schneiden.

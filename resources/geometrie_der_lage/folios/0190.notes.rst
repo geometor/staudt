@@ -1,0 +1,8 @@
+- **IA Scan**: ``0190``
+- **Printed Page**: ``173``
+- **Section**: ``sec_22`` (§. 22. Von den Linien II. Ordnung überhaupt.)
+- **Articles**: Art. 296 (end: dual-column), Art. 297 (complete), Art. 298 (start: intro + dual-column statement, proof continues on p. 174)
+- **Layout**: Mixed — 2-column duality layout (top, Art. 296), single column (Arts. 297–298 intro), 2-column duality layout (bottom, Art. 298). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``zu einander``, ``concentrisch``, ``andern``, ``mit einander``, ``in einander``.
+  - Cross-folio continuity: continues Art. 296 from p. 172 (folio ``0189``) and continues Art. 298 proof onto p. 174 (folio ``0191``).

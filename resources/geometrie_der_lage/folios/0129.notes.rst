@@ -1,0 +1,16 @@
+Folio 0129 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0129.png``
+- **Printed page**: 114
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 205, Art. 206, start of Art. 207.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Bottom sentence of Art. 207 breaks mid-sentence (``so wird``) onto p. 115 (``0130.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Statt findet``, ``Statt``, ``reciproken``, ``Curve``, ``andern``, ``Combination``, ``erstern``, ``z. B.``.
+  - Turned-letter printer sort silently rectified in text and logged here: paragraph 1, line 7 prints ``Ebenenbüschəls`` (turned ``e``) for ``Ebenenbüschels``.
+  - Art. 206 prints superscript ``z^1`` (both in ``\overline{yz} = z^1`` and ``yz^1``), contrasting with subscript ``y_1, z_1`` in Art. 204 and Art. 207; preserved verbatim.
+  - Overbars ``\overline{yz}`` (Art. 206) and ``\overline{xy}``, ``\overline{xyz}``, ``\overline{y_1z}`` (Art. 207) verified visually and algebraically against the worked examples at the bottom of the page.
+  - No diagrams or woodcuts (``graphics: []``).

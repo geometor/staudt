@@ -1,0 +1,14 @@
+:folio: 0089
+:page: 74
+:section: sec_11
+:language: de
+
+als Elemente der erstern Fläche, so entspricht derselben der Ebenenbündel :math:`R_1`, dem jede Ebene angehört, welche durch eine Gerade der Regelfläche :math:`R_1` geht.
+
+**141.** Jeder Punkt :math:`B` in einer Curve :math:`s` kann als der Endpunkt eines Stücks :math:`AB` und als der Anfangspunkt eines Stückes :math:`BC` betrachtet werden, so dass keines von diesen beiden Stücken der Curve von einer durch den Punkt :math:`B` gehenden Ebene in mehr als zwei Punkten und, im Falle die Curve eben ist, von einer durch :math:`B` gehenden Geraden in mehr als einem Punkte geschnitten wird. Projicirt man nun die Curve :math:`AB` (das Stück :math:`AB` der Curve :math:`s`) aus dem Mittelpunkte :math:`B`, so erhält man eine Winkelfläche (eine Kegelfläche oder einen ebenen Winkel), deren Anfangsschenkel die Gerade :math:`BA` ist, während jeder in ihr liegende Strahl durch einen in der Curve :math:`AB` befindlichen Punkt geht.
+
+Von dem Endschenkel der Winkelfläche soll gesagt werden, dass er der Curve :math:`AB` im Punkte :math:`B` sich anschmiege oder aus dem Punkte :math:`B` den mit diesem Punkte zusammenfallenden Punkt der Curve projicire. Wenn der Anfangsschenkel der Winkelfläche, welche aus dem Mittelpunkte :math:`B` die Curve :math:`BC` projicirt, von dem Endschenkel der erstern Winkelfläche verschieden ist, und es also zwei Gerade giebt, welche im Punkte :math:`B` der Curve :math:`ABC` sich anschmiegen, so bildet diese in jenem Punkte eine Ecke.
+
+Eben so giebt es, wenn :math:`abc` eine Kegelfläche ist, entweder eine oder zwei Ebenen, welche ihr im Strahle :math:`b` sich anschmiegen, je nachdem nämlich der Endschenkel des Flächenwinkels, welcher aus der Axe :math:`b` das Stück :math:`ab` der Fläche projicirt, mit dem Anfangsschenkel des Flächenwinkels, welcher aus derselben Axe das Stück :math:`bc` projicirt, zusammenfällt, oder von demselben verschieden ist.
+
+Ist :math:`AB` eine gewundene Curve, so versteht man unter der ihr im Punkte :math:`B` sich anschmiegenden Ebene, den Endschenkel des Flächenwinkels, welcher die Curve aus der ihr im Punkte :math:`B` sich anschmiegenden Geraden projicirt. Fällt diese Ebene mit der Ebene, welche im Punkte :math:`B` der Curve :math:`BC` sich anschmiegt, nicht zusammen, so giebt es durch diesen Punkt zwei Ebenen, welche in ihm der Curve :math:`ABC` sich anschmiegen. Von einer

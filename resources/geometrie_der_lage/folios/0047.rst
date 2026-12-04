@@ -1,0 +1,34 @@
+:folio: 0047
+:page: 32
+:section: sec_06
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - gen die vier Punkte in einerlei Ebene, daher alsdann auch die Geraden :math:`AC, BD`, so wie auch die Geraden :math:`AD, BC` sich schneiden.
+     - die vier Ebenen durch einen und denselben Punkt, daher alsdann auch die Geraden :math:`AC, BD`, so wie auch die Geraden :math:`AD, BC` sich schneiden.
+
+**69.** Wenn von beliebig vielen Geraden je zwei sich schneiden, aber nicht alle in
+
+.. list-table::
+   :class: duality-columns
+
+   * - *einem* Punkte sich schneiden, so liegen alle in einerlei Ebene.
+     - einerlei Ebene liegen, so schneiden sich alle in *einem* Punkte.
+
+**70.** Gleichwie ein Gebilde, welches aus den Elementen :math:`A, B, C, D` besteht, gewöhnlich durch :math:`ABCD` bezeichnet wird, so soll ein Gebilde, welches aus den Elementen :math:`SA, SB, SC, SD` besteht, durch :math:`S(ABCD)` bezeichnet werden. Sind :math:`A, B, C, D`
+
+.. list-table::
+   :class: duality-columns
+
+   * - Punkte, so muss :math:`S` entweder ein Punkt oder eine Gerade seyn.
+     - Ebenen, so muss :math:`S` entweder eine Ebene oder eine Gerade seyn.
+
+**71.** Soll in einer gegebenen Ebene durch einen in ihr gegebenen Punkt eine Gerade gezogen werden, welche eine ausserhalb der Ebene gegebene, nicht durch jenen Punkt gehende Gerade schneide, so wird man entweder den Schnittpunkt der gegebenen Ebene mit der gegebenen Geraden suchen und alsdann durch diesen und den gegebenen Punkt eine Gerade ziehen, oder man wird durch den gegebenen Punkt und die gegebene Gerade eine Ebene legen und alsdann die Schnittlinie dieser Ebene mit der gegebenen Ebene suchen. Jede von diesen beiden Auflösungsarten kann der andern, die Aufgabe aber sich selbst gegenüber gestellt werden.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **72.** Durch einen gegebenen Punkt eine Gerade zu ziehen, welche zwei gegebene Gerade, von welchen keine durch den gegebenen Punkt geht, und welche auch nicht beide mit ihm in einer und derselben Ebene liegen, schneide. — Man lege durch den gegebenen Punkt und die eine von den gegebenen Geraden eine Ebene, so ist die
+     - In einer gegebenen Ebene eine Gerade zu ziehen, welche zwei gegebene Gerade, von welchen keine in der gegebenen Ebene liegt, und welche auch nicht beide mit ihr einen und denselben Punkt gemein haben, schneide. — Man suche den Schnittpunkt der gegebenen Ebene mit der einen von den gegebenen Geraden, so ist die

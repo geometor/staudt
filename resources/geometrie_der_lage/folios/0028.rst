@@ -1,0 +1,19 @@
+.. note:: Printed page ``13`` (§. 3., Articles 31–34).
+
+§. 3. Von den Parallelen.
+-------------------------
+
+**31.** Zwei Gerade, welche in einerlei Ebene liegen, ohne sich zu schneiden, heissen zu einander parallel. Der zwischen zwei solchen Geraden (Schenkeln) liegende Theil einer Ebene soll ein Parallelstreifen heissen.
+
+Zwei in einerlei Ebene liegende Gerade müssen entweder sich schneiden oder zu einander parallel seyn. Wenn zwei Gerade sich nicht schneiden, so sind sie entweder zu einander parallel oder sie liegen nicht in einerlei Ebene, je nachdem nämlich eine Ebene, welche die eine von den beiden Geraden mit irgend einem Punkte der andern verbindet, durch die andere geht oder die andere schneidet. 19.
+
+**32.** Durch jeden ausserhalb einer Geraden befindlichen Punkt giebt es (30) eine zur erstern parallele Gerade. Da hiernach zwei sich schneidende Gerade nicht zu einer und derselben dritten Geraden parallel seyn können, so muss, wenn drei Gerade in einerlei Ebene liegen, einer von folgenden vier Fällen statt finden:
+
+a) Die Geraden schneiden sich in drei Punkten.
+b) Die Geraden schneiden sich alle drei in einem Punkte.
+c) Zwei von den drei Geraden sind zu einander parallel, werden aber beide von der dritten geschnitten.
+d) Die Geraden sind alle drei, zu einander parallel.
+
+**33.** Schneiden sich drei Ebenen in drei Geraden, so schneiden sich diese entweder alle drei in einem Punkte oder sie sind alle drei zu einander parallel. Wenn nämlich irgend zwei von den drei Geraden sich schneiden und also die drei Ebenen einen Punkt mit einander gemein haben, so geht durch diesen (20) auch die dritte Gerade.
+
+**34.** Werden zwei zu einander parallele Gerade und noch eine dritte Gerade angenommen, so ist diese entweder zu jeder von den beiden erstern oder zu keiner derselben parallel. Liegen nämlich die drei Geraden in einerlei Ebene, so folgt der Satz aus 32. Wenn aber die Geraden nicht alle drei in einer und derselben Ebene liegen, so müssen zwei Ebenen, welche die bei-

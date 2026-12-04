@@ -1,0 +1,20 @@
+:folio: 0179
+:page: 162
+:section: sec_20
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - in der Curve noch in der Polare des erstern noch mit dem erstern in einer und derselben Tangente der Curve liegt, ist eine andere Curve II. Ordnung :math:`k` bestimmt, welche durch den letztern Punkt geht und die Bedingung erfüllt, dass der Pol einer jeden durch den erstern Punkt gehenden Geraden in Hinsicht auf beide Curven derselbe sey.
+     - Curve berührt noch durch den Pol der erstern geht, noch die erstere in einem Punkte der Curve schneidet, ist eine andere Curve II. Ordnung :math:`k` bestimmt, welche die letztere Gerade berührt und die Bedingung erfüllt, dass die Polare eines jeden in der erstern Geraden befindlichen Punktes in Hinsicht auf beide Curven dieselbe sey.
+
+Durch die Curve :math:`s` und die Gerade :math:`h` ist auch der Pol :math:`H` dieser Geraden und umgekehrt durch die Curve :math:`s` und den Punkt :math:`H` die Polare :math:`h` dieses Punktes gegeben. Da nun das gerade Gebilde :math:`h` und der Strahlenbüschel :math:`H` eben so, wie sie in Hinsicht auf die Curve :math:`s` einander zugeordnet sind, auch in Hinsicht auf die Curve :math:`k` einander zugeordnet seyn sollen, die im Punkte :math:`P` dieser Curve sich anschmiegende Gerade :math:`p` durch den Pol der Geraden :math:`PH` gehen und umgekehrt der Berührungspunkt der Tangente :math:`p` in der Polare des Punktes :math:`ph` liegen muss, mithin durch jedes von den beiden Elementen das andere bestimmt ist, so folgt der Satz aus 240.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - In jeder Geraden, welche die eine von den beiden Curven in einem Punkte berührt und die andere in zwei Punkten schneidet, sind diese Punkte durch jenen Punkt und durch die Spur der Geraden :math:`h` harmonisch getrennt. Schneidet eine Gerade die Gerade :math:`h` im Punkte :math:`F`, die eine Curve in den Punkten :math:`A, A_1` und die andere in den Punkten :math:`G, G_1`, so ist :math:`F.AA_1.GG_1` eine Involution. Der Punkt, in welchem jene Gerade von der Po-
+     - Die Schenkel eines jeden Winkels, welcher um die eine von den beiden Curven beschrieben ist und seinen Mittelpunkt in der andern hat, sind durch die Gerade, welche in diesem Punkte die andere berührt, und durch die Gerade, welche aus demselben Punkte den Punkt :math:`H` projicirt, harmonisch getrennt. Schneiden sich zwei Tangenten :math:`a, a_1` der einen Curve und zwei Tangenten :math:`g, g_1` der andern Curve in einem und demselben

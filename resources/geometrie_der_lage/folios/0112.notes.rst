@@ -1,0 +1,18 @@
+Folio 0112 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0112.png``
+- **Printed page**: 97
+- **Quire signature**: ``7`` (bottom margin)
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Conclusion of Art. 180, start of Art. 181 (introductory paragraph + 3-row dual-column passage continuing onto p. 98).
+- **Dual-column layouts**: Three dual-column paragraph pairs separated by a centered vertical rule; the third row breaks mid-sentence in both columns onto p. 98 (``0113.png``).
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 96 (``0111.png``).
+  - Bottom dual-column clauses break mid-sentence onto p. 98 (``0113.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``u. s. w.``, ``sey``, ``letztern``, ``erstern``, ``andern``, ``ausserhalb``, ``so dass``.
+  - Art. 181 line 3 prints ``und den sie umhüllenden Strahlenbüschel g`` (sic: ``den`` for dative ``dem``); preserved verbatim.
+  - Stray ink fleck before ``F`` in left column line 4 (``Figur F``) is not a symbol.
+  - Diagonal faint printing/paper crease across middle-lower scan does not obscure text.
+  - No diagrams or woodcuts (``graphics: []``).

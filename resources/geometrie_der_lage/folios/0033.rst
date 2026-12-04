@@ -1,0 +1,18 @@
+.. note:: Printed page ``18`` (§. 3., Article 42 cont.; §. 4., Articles 43–44).
+
+ebenenbüschel projicirt. Jedes begrenzte Stück der Geraden wird im erstern Falle durch einen Parallelstreifen, im letztern aber durch einen Parallelraum projicirt, welchen dasselbe spannt.
+
+Ein ebenes System wird nach einer Richtung, welche in ihm nicht enthalten ist, durch einen Parallelstrahlenbündel projicirt, von welchem das ebene System ein Schnitt ist. Jedem Punkte der Ebene entspricht ein Strahl des Bündels, jeder Geraden eine Ebene, jeder begrenzten geraden Linie ein Parallelstreifen, jedem Parallelstreifen ein Parallelraum, jedem ebenen Winkel ein Flächenwinkel, jeder Linie eine Cylinderfläche und jeder Figur ein Strahlencylinder, dessen Mantel dem Umfange der Figur entspricht.
+
+Die Ebene kann man als eine unbegrenzte, die Halbebene als eine einseitig begrenzte und den Parallelstreifen als eine von zwei Schenkeln begrenzte Cylinderfläche betrachten. Gewöhnlich versteht man jedoch unter einer Cylinderfläche eine krumme Fläche, welche man von Parallelstrahlen erfüllt sich denken kann.
+
+----
+
+§. 4. Von den nEcken, nKanten und Polyedern.
+--------------------------------------------
+
+**43.** Eine ebene Figur, welche von geraden Linien (Seiten) eingeschlossen ist, wird geradlinig und entweder nach der Anzahl n der Ecken ein nEck oder nach der Anzahl der Seiten, deren eben so viele sind, ein nSeit genannt.
+
+Ein Viereck, welches zwei zu einander parallele Seiten hat, heisst ein Trapez. Ein Parallelogramm ist ein Viereck, in welchem je zwei Gegenseiten zu einander parallel sind oder in welchem zwei Parallelstreifen sich durchschneiden.
+
+**44.** Statt Kegel sagt man lieber Pyramide, statt Cylinder aber Prisma, wenn der Mantel des Gebildes eine gebrochene Fläche ist. Der Mantel einer nseitigen Halbstrahlenpyramide ist aus n einfachen, der Mantel einer nseitigen Strahlenpyramide aus n vollkommnen ebenen Winkeln, der Mantel eines nseitigen Strahlenprismas aus n Parallelstreifen (Seiten) zusammengesetzt. Gewöhnlich wird aber ein solches Gebilde nach der Anzahl n

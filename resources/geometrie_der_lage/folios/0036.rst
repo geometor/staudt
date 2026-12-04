@@ -1,0 +1,24 @@
+:folio: 0036
+:page: 21
+:section: sec_04
+:language: de
+
+um von jedem Eckpunkte auf jeden andern übergehen zu können. Da nun in einem solchen Systeme von Kanten keine geschlossene Linie enthalten ist, jede der übrigen (noch freien) Kanten aber mit zwei oder mehrern Kanten des Systems eine geschlossene Linie bildet, so sind die übrigen Kanten hinreichend aber auch alle erforderlich, um durch sie von jeder der :math:`F` Flächen des Körpers auf jede andere übergehen zu können, woraus man schliessen kann, dass die Anzahl der übrigen Kanten :math:`F - 1`, mithin die Anzahl aller Kanten :math:`E + F - 2` und demnach :math:`E + F = K + 2` sey.
+
+**50.** An den vorigen Satz lassen sich noch folgende Bemerkungen knüpfen.
+
+**I.** Weil in jedem Eckpunkte wenigstens drei Kanten zusammenstossen, aber jede Kante nur zwei Eckpunkte verbindet, so ist :math:`3E` nicht grösser als :math:`2K`. Weil ferner jede Fläche wenigstens von drei Kanten begrenzt ist, aber in jeder Kante nur zwei Flächen zusammenstossen, so ist auch :math:`3F` nicht grösser als :math:`2K`. Da hiernach keine von den beiden Zahlen :math:`3E`, :math:`3F`, deren Summe :math:`= 3K + 6` ist, grösser als :math:`2K` ist, so ist auch keine kleiner als :math:`K + 6`, folglich jede grösser als :math:`K`, woraus man schliessen kann, dass weder in jedem Eckpunkte mehr als fünf Kanten zusammenstossen können, noch jede Fläche von mehr als fünf Kanten begrenzt seyn kann.
+
+**II.** Wenn in jedem Eckpunkte :math:`m` Kanten zusammenstossen, so ist :math:`mE = 2K` und mithin
+
+.. math::
+
+   E : F - 2 : K = 2 : m - 2 : m.
+
+Ist jede Fläche von :math:`n` Kanten begrenzt, so ist :math:`nF = 2K` und mithin
+
+.. math::
+
+   F : E - 2 : K = 2 : n - 2 : n.
+
+**III.** Wenn in jedem Eckpunkte :math:`m` Kanten zusammenstossen und jede Fläche von :math:`n` Kanten begrenzt, folglich :math:`EF : (E - 2)(F - 2) = 4 : (m - 2)(n - 2)` und mithin :math:`(m - 2)(n - 2) < 4` ist, so muss entweder :math:`m = 3` und :math:`n = 3` oder :math:`m = 3` und :math:`n = 4` oder :math:`m = 4` und :math:`n = 3` oder :math:`m = 3` und :math:`n = 5` oder :math:`m = 5` und :math:`n = 3` seyn. Im ersten von diesen Fällen ist, wie aus II. leicht hervorgeht, der Körper ein Tetraeder, im zweiten ein 8eckiges

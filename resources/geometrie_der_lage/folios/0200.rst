@@ -1,0 +1,21 @@
+:folio: 0200
+:page: 183
+:section: sec_23
+:language: de
+
+rührt, so haben die involutorischen Büschel einen Ordnungsstrahl :math:`MP` mit einander gemein. Wenn endlich die Gerade :math:`HJ` mit der Curve gar keinen Punkt gemein hat, so giebt es auch kein Element, welches in beiden involutorischen Gebilden sich selbst oder einem und demselben andern Elemente zugeordnet ist. Dieser Fall findet offenbar nur dann Statt, wenn jedes von den beiden involutorischen Gebilden zwei Ordnungselemente hat, und überdiess die Ordnungselemente des einen durch die Ordnungselemente des andern getrennt sind.
+
+**310.** Es sind in einer Ebene ein involutorischer Strahlenbüschel und ein involutorisches gerades Gebilde :math:`u` gegeben, welches aber weder durch den Mittelpunkt des Büschels geht, noch ein Schnitt desselben ist; man soll in dem geraden Gebilde zwei einander zugeordnete Punkte finden, welche in zwei einander zugeordneten Strahlen des Büschels liegen.
+
+Um diese Aufgabe auf die vorige zurückzuführen, darf man nur entweder das gerade Gebilde aus dem Mittelpunkte des Büschels projiciren oder den Schnitt des Büschels mit der Geraden :math:`u` in Betrachtung ziehen. Wenn das eine von den beiden involutorischen Gebilden zwei Ordnungselemente hat und diese gegeben sind, so kann die obige Aufgabe, in welcher statt des Strahlenbüschels auch ein Ebenenbüschel gegeben seyn kann, dessen Axe das gerade Gebilde nicht schneidet, anders ausgesprochen werden. Z. B.
+
+In einem gegebenen involutorischen Ebenenbüschel zwei einander zugeordnete Ebenen zu finden, welche durch zwei gegebene Punkte, die mit der Axe des Büschels nicht in einerlei Ebene liegen, harmonisch getrennt sind.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **311.** Um ein gegebenes Viereck, welches lauter ausspringende Winkel hat, eine Curve II. Ordnung zu beschreiben, welche eine gegebene Gerade, die mit dem Umfange des Vierecks keinen Punkt gemein hat, berühre. 299.
+     - In ein gegebenes Viereck, welches lauter ausspringende Winkel hat, eine Curve II. Ordnung zu beschreiben, welche durch einen innerhalb des Vierecks gegebenen Punkt gehe.
+   * - **312.** Durch ein Dreieck :math:`ABC`
+     - Durch ein Dreieck und zwei

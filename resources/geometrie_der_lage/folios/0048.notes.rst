@@ -1,0 +1,10 @@
+- **IA Scan**: ``0048``
+- **Printed Page**: ``33``
+- **Section**: ``sec_06`` (§. 6. Gesetz der Reciprocität.)
+- **Articles**: Art. 72 (end), Art. 73, Art. 74 (start, continuing onto p. 34)
+- **Quire Signature**: ``3`` at bottom footline.
+- **Layout**: Alternating 2-column duality blocks separated by vertical rules (end of Art. 72; Art. 73 para. 2 + Art. 74) and full-width prose (Art. 72 para. 2; Art. 73 para. 1). Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - In Art. 73 para. 2 left column line 1, the comma after ``Systemen,`` has a faint/worn descender.
+  - Preserved 1847 orthography verbatim: ``andern``, ``Reciproke``, ``auf einander``, ``sey``, ``projiciren``.
+  - Cross-folio continuity: continues Art. 72 from p. 32 (folio ``0047``) and breaks both columns of Art. 74 onto p. 34 (folio ``0049``).

@@ -1,0 +1,14 @@
+:folio: 0090
+:page: 75
+:section: sec_11
+:language: de
+
+ebenen Curve kann man sagen, dass ihr in allen Punkten die Ebene sich anschmiege, in der sie liegt.
+
+**142.** Schmiegt der Curve :math:`AB` im Punkt :math:`B` die Gerade :math:`b` sich an, so schmiegt der Fläche :math:`S(AB)`, welche aus dem Punkte :math:`S` die Curve :math:`AB` projicirt, in dem Strahle :math:`SB`, der auch mit :math:`b` zusammenfallen kann, die Ebene :math:`Sb` sich an, welche aus der Axe :math:`SB` den mit dem Punkte :math:`B` zusammenfallenden Punkt der Curve :math:`AB` projicirt. Wenn daher der Curve :math:`ABC` im Punkte :math:`B` zwei Gerade :math:`b, \beta` sich anschmiegen, so bildet jede Kegelfläche, welche die Curve :math:`ABC` aus einem ausserhalb der Ebene :math:`b\beta` befindlichen Punkte projicirt, eine durch den Punkt :math:`B` gehende Kante. Dasselbe ist der Fall, wenn der Curve :math:`ABC` im Punkte :math:`B` nur eine Gerade aber zwei Ebenen sich anschmiegen und aus einem in jener Geraden befindlichen Punkte projicirt wird.
+
+In der Folge wird, wenn von einer Curve die Rede ist, und nicht ausdrücklich das Gegentheil bemerkt wird, immer vorausgesetzt, dass der Curve in jedem Punkte, durch welchen sie nämlich nur einmal geht, nur eine Gerade und eine Ebene sich anschmiegen.
+
+**143.** Die stetige Aufeinanderfolge von Geraden, welche einer und derselben Curve sich anschmiegen, soll die der Curve sich anschmiegende Regelfläche oder auch, wenn die Curve eben ist, der ihr sich anschmiegende Strahlenbüschel, die stetige Aufeinanderfolge von Ebenen aber, welche einer und derselben gewundenen Curve oder auch einer und derselben Kegelfläche sich anschmiegen, der ihr sich anschmiegende Ebenenbüschel genannt werden.
+
+Wird eine gewundene Curve durch :math:`s` bezeichnet, so ist unter der Regelfläche :math:`s` die der Curve :math:`s` sich anschmiegende Regelfläche und unter dem Ebenenbüschel :math:`s` der der Regelfläche :math:`s` (oder der Curve :math:`s`) sich anschmiegende Ebenenbüschel zu verstehen. Drei zusammengehörige Elemente :math:`B` der drei Gebilde :math:`s` sind ein Punkt :math:`B` der Curve :math:`s`, die in diesem Punkte der Curve sich anschmiegende Gerade :math:`B` und die in dieser Geraden der Regelfläche :math:`s` (also im Punkte :math:`B` der Curve :math:`s`) sich anschmiegende Ebene :math:`B`. Der Punkt :math:`B` ist als der Mittelpunkt der Geraden :math:`B`, diese Gerade aber als die Axe der Ebene :math:`B` zu betrachten. Bewegen sich drei zusammengehörige Elemente :math:`P`, so dass der Punkt :math:`P` die Curve :math:`s`,

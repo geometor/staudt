@@ -1,0 +1,22 @@
+:folio: 0220
+:page: 203
+:section: anhang
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Curve berühre und den vier Flächen des gegebenen Tetraeders sich anschmiege.
+     - Eckpunkte des gegebenen Tetraeders gehe.
+
+Man suche in der Geraden :math:`AB` die Punkte :math:`P, P_1`, in der Geraden :math:`AC` die Punkte :math:`Q, Q_1` und in der Geraden :math:`AD` die Punkte :math:`R, R_1`, so dass von diesen sechs Punkten je zwei, welche in einer und derselben Kante des Tetraeders :math:`ABCD` liegen, durch zwei Eckpunkte desselben harmonisch getrennt und in Hinsicht auf die Fläche :math:`G` einander conjugirt sind. Wenn die Fläche :math:`G` von einer Kegelfläche berührt wird, so kann man (332) eine Fläche II. Ordnung :math:`F` finden, welche diese Kegelfläche und also auch die Fläche :math:`G` in jener Curve berührt und durch den Punkt :math:`A` geht. Da aber die Polare eines jeden in der Fbene :math:`PQR` befindlichen Punktes in Hinsicht auf die beiden Flächen :math:`G, F` dieselbe ist, und also den Punkten :math:`P, Q, R` die Punkte :math:`P_1, Q_1, R_1` auch in Hinsicht auf die Fläche :math:`F` conjugirt sind, so geht diese auch durch die Punkte :math:`B, C, D`. — Was von der Ebene :math:`PQR` gesagt wurde, gilt von jeder Ebene, welche durch einen von den beiden Punkten :math:`P, P_1`, einen von den beiden Punkten :math:`Q, Q_1` und einen von den beiden Punkten :math:`R, R_1` geht.
+
+----
+
+Anhang.
+=======
+
+**336.** Gleichwie Affinität ein besonderer Fall von collineärer Verwandschaft ist, so ist Aehnlichkeit ein besonderer Fall von Affinität und Congruenz ein besonderer Fall von Aehnlichkeit. In ähnlichen Systemen sind je zwei homologe Winkel, in congruenten Systemen auch je zwei homologe Strecken einander gleich. Zwei zu einander projektivische Gerade sind ähnlich, wenn dem unendlich fernen Punkte der einen Geraden der unendlich ferne Punkt der andern entspricht. Ist überdiess irgend eine endliche Strecke in der einen Geraden der ihr entsprechenden Strecke in der andern gleich, so sind die Gebilde congruent.
+
+Will man zwei ebene Systeme so auf einander beziehen, dass sie ähnlich sind, so kann man zu zwei eigentlichen Punkten :math:`A, B` der einen Ebene zwei solche Punkte :math:`A_1, B_1` der andern Ebene,

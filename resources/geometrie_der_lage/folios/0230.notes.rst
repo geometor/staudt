@@ -1,0 +1,8 @@
+- **IA Scan**: ``0230``
+- **Printed Page**: none (defective motion-blurred capture of turning leaf obscuring p. 213)
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: none (duplicate / defective scan; skipped)
+- **Layout**: Left third covered by a motion-blurred turning leaf; right two-thirds show a blurred partial capture of printed p. 213 (Arts. 354–356). No figures or graphics.
+- **Archival Notes**:
+  - Marked ``"skip": true`` and ``"role": "duplicate"`` in ``0230.json``.
+  - Clean full transcription of printed p. 213 is recorded on folio ``0232``.

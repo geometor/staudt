@@ -1,0 +1,16 @@
+:folio: 0150
+:page: 133
+:section: sec_18
+:language: de
+
+geordnet, so heissen die Dreiecke Polardreiecke zu einander (relative Polardreiecke).
+
+**237.** Wenn in einer Ebene ein Dreieck :math:`ABC` als Polardreieck angenommen und alsdann noch einem Punkte :math:`P`, welcher in keiner Seite des Dreiecks liegt, eine Gerade :math:`P_1`, welche durch keinen Eckpunkt desselben geht, zugeordnet wird, so ist dadurch ein Polarsystem bestimmt. Folgt aus 130 und 234.
+
+Versteht man unter einem Dreiecke eine von drei Strecken begrenzte Figur, so sind die Punkte :math:`A, B, C` die Eckpunkte von vier Dreiecken, von welchen das eine :math:`ABC` den Punkt :math:`P` in sich enthält. Wenn nun der Umfang dieses Dreiecks von der Geraden :math:`P_1` nicht geschnitten wird, so ist offenbar jedem der vier Dreiecke das von seinem Umfange ausgeschlossene System von Geraden zugeordnet, daher alsdann kein Punkt der Ebene in seiner Polare liegt. Wenn aber die Gerade :math:`P_1` die Seiten :math:`AB, AC` des Dreiecks :math:`ABC` schneidet, so ist jedes von den beiden Dreiecken :math:`ABC, BC \cdot A` und eben so jedes von den beiden Dreiecken :math:`AB \cdot C, AC \cdot B` dem vom Umfange des andern ausgeschlossenen Systeme von Geraden zugeordnet. In diesem Falle enthält jede Strecke :math:`AH`, welche den Punkt :math:`A` mit einem Punkte der Geraden :math:`BC` verbindet, einen Punkt, welcher in seiner Polare liegt, und jeder Winkel, welchen die Gerade :math:`BC` mit einer durch den Punkt :math:`A` gehenden Geraden bildet, welcher also einer in ihm liegenden Strecke :math:`AH` zugeordnet ist, eine Gerade, welche durch ihren Pol geht.
+
+**238.** Durch jedes ebene Fünfeck :math:`ABCDE` ist ein Polarsystem bestimmt, in welchem nämlich jeder Eckpunkt des Fünfecks der Pol der ihm gegenüberliegenden Seite ist.
+
+Es sey :math:`F` der Schnittpunkt von :math:`AB` und :math:`CD`. Wenn man nun das Dreieck :math:`ADF` als Polardreieck und den Punkt :math:`E` als Pol der Geraden :math:`BC` annimmt, so sind den Punkten :math:`B, C`, in welchen diese Gerade von den Geraden :math:`AF, DF` geschnitten wird, die Geraden :math:`ED, EA` zugeordnet, welche den Punkt :math:`E` mit den Punkten :math:`D, A` verbinden.
+
+**239.** Wenn der eine von zwei Punkten eines ebenen Polarsystems in der Polare des andern und also auch der andere in Polare des erstern liegt, so heissen sowohl die beiden Punkte als

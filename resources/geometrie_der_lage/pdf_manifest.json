@@ -1,0 +1,1425 @@
+{
+  "edition": "geometrie_der_lage",
+  "source": "Internet Archive: geometriederlage00stauuoft",
+  "title": "Geometrie der Lage (Nürnberg, 1847)",
+  "total_scans": 236,
+  "total_mb": 120.61,
+  "scans": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$0/full/1600,/0/default.jpg",
+      "bytes": 827030
+    },
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$1/full/1600,/0/default.jpg",
+      "bytes": 2333728
+    },
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$2/full/1600,/0/default.jpg",
+      "bytes": 327139
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$3/full/1600,/0/default.jpg",
+      "bytes": 339399
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$4/full/1600,/0/default.jpg",
+      "bytes": 497846
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$5/full/1600,/0/default.jpg",
+      "bytes": 1101965
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$6/full/1600,/0/default.jpg",
+      "bytes": 493583
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$7/full/1600,/0/default.jpg",
+      "bytes": 1491878
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$8/full/1600,/0/default.jpg",
+      "bytes": 814829
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$9/full/1600,/0/default.jpg",
+      "bytes": 638354
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$10/full/1600,/0/default.jpg",
+      "bytes": 1085129
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$11/full/1600,/0/default.jpg",
+      "bytes": 505361
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$12/full/1600,/0/default.jpg",
+      "bytes": 355822
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$13/full/1600,/0/default.jpg",
+      "bytes": 394523
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$14/full/1600,/0/default.jpg",
+      "bytes": 315200
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$15/full/1600,/0/default.jpg",
+      "bytes": 404358
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$16/full/1600,/0/default.jpg",
+      "bytes": 407920
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$17/full/1600,/0/default.jpg",
+      "bytes": 510209
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$18/full/1600,/0/default.jpg",
+      "bytes": 414830
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$19/full/1600,/0/default.jpg",
+      "bytes": 510105
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$20/full/1600,/0/default.jpg",
+      "bytes": 436884
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$21/full/1600,/0/default.jpg",
+      "bytes": 494910
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$22/full/1600,/0/default.jpg",
+      "bytes": 466197
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$23/full/1600,/0/default.jpg",
+      "bytes": 513789
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$24/full/1600,/0/default.jpg",
+      "bytes": 455556
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$25/full/1600,/0/default.jpg",
+      "bytes": 542029
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$26/full/1600,/0/default.jpg",
+      "bytes": 469251
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$27/full/1600,/0/default.jpg",
+      "bytes": 473796
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$28/full/1600,/0/default.jpg",
+      "bytes": 462795
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$29/full/1600,/0/default.jpg",
+      "bytes": 493932
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$30/full/1600,/0/default.jpg",
+      "bytes": 468999
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$31/full/1600,/0/default.jpg",
+      "bytes": 530647
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$32/full/1600,/0/default.jpg",
+      "bytes": 464313
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$33/full/1600,/0/default.jpg",
+      "bytes": 512420
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$34/full/1600,/0/default.jpg",
+      "bytes": 451177
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$35/full/1600,/0/default.jpg",
+      "bytes": 472910
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$36/full/1600,/0/default.jpg",
+      "bytes": 419185
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$37/full/1600,/0/default.jpg",
+      "bytes": 488564
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$38/full/1600,/0/default.jpg",
+      "bytes": 461525
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$39/full/1600,/0/default.jpg",
+      "bytes": 490630
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$40/full/1600,/0/default.jpg",
+      "bytes": 477081
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$41/full/1600,/0/default.jpg",
+      "bytes": 513373
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$42/full/1600,/0/default.jpg",
+      "bytes": 469362
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$43/full/1600,/0/default.jpg",
+      "bytes": 518196
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$44/full/1600,/0/default.jpg",
+      "bytes": 434149
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$45/full/1600,/0/default.jpg",
+      "bytes": 479368
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$46/full/1600,/0/default.jpg",
+      "bytes": 449426
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$47/full/1600,/0/default.jpg",
+      "bytes": 485707
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$48/full/1600,/0/default.jpg",
+      "bytes": 424538
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$49/full/1600,/0/default.jpg",
+      "bytes": 518958
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$50/full/1600,/0/default.jpg",
+      "bytes": 402688
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$51/full/1600,/0/default.jpg",
+      "bytes": 477832
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$52/full/1600,/0/default.jpg",
+      "bytes": 425987
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$53/full/1600,/0/default.jpg",
+      "bytes": 478584
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$54/full/1600,/0/default.jpg",
+      "bytes": 431851
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$55/full/1600,/0/default.jpg",
+      "bytes": 508229
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$56/full/1600,/0/default.jpg",
+      "bytes": 450093
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$57/full/1600,/0/default.jpg",
+      "bytes": 463350
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$58/full/1600,/0/default.jpg",
+      "bytes": 441366
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$59/full/1600,/0/default.jpg",
+      "bytes": 501535
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$60/full/1600,/0/default.jpg",
+      "bytes": 448465
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$61/full/1600,/0/default.jpg",
+      "bytes": 516165
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$62/full/1600,/0/default.jpg",
+      "bytes": 441135
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$63/full/1600,/0/default.jpg",
+      "bytes": 505692
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$64/full/1600,/0/default.jpg",
+      "bytes": 448802
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$65/full/1600,/0/default.jpg",
+      "bytes": 532765
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$66/full/1600,/0/default.jpg",
+      "bytes": 454046
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$67/full/1600,/0/default.jpg",
+      "bytes": 513235
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$68/full/1600,/0/default.jpg",
+      "bytes": 466102
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$69/full/1600,/0/default.jpg",
+      "bytes": 522026
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$70/full/1600,/0/default.jpg",
+      "bytes": 440273
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$71/full/1600,/0/default.jpg",
+      "bytes": 517003
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$72/full/1600,/0/default.jpg",
+      "bytes": 402370
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$73/full/1600,/0/default.jpg",
+      "bytes": 528095
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$74/full/1600,/0/default.jpg",
+      "bytes": 430189
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$75/full/1600,/0/default.jpg",
+      "bytes": 520809
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$76/full/1600,/0/default.jpg",
+      "bytes": 458793
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$77/full/1600,/0/default.jpg",
+      "bytes": 529528
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$78/full/1600,/0/default.jpg",
+      "bytes": 448779
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$79/full/1600,/0/default.jpg",
+      "bytes": 515370
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$80/full/1600,/0/default.jpg",
+      "bytes": 468558
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$81/full/1600,/0/default.jpg",
+      "bytes": 507697
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$82/full/1600,/0/default.jpg",
+      "bytes": 465785
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$83/full/1600,/0/default.jpg",
+      "bytes": 501931
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$84/full/1600,/0/default.jpg",
+      "bytes": 449387
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$85/full/1600,/0/default.jpg",
+      "bytes": 482516
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$86/full/1600,/0/default.jpg",
+      "bytes": 439650
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$87/full/1600,/0/default.jpg",
+      "bytes": 510408
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$88/full/1600,/0/default.jpg",
+      "bytes": 458566
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$89/full/1600,/0/default.jpg",
+      "bytes": 541707
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$90/full/1600,/0/default.jpg",
+      "bytes": 495674
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$91/full/1600,/0/default.jpg",
+      "bytes": 527914
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$92/full/1600,/0/default.jpg",
+      "bytes": 449458
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$93/full/1600,/0/default.jpg",
+      "bytes": 520579
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$94/full/1600,/0/default.jpg",
+      "bytes": 437034
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$95/full/1600,/0/default.jpg",
+      "bytes": 479987
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$96/full/1600,/0/default.jpg",
+      "bytes": 414294
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$97/full/1600,/0/default.jpg",
+      "bytes": 501364
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$98/full/1600,/0/default.jpg",
+      "bytes": 450096
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$99/full/1600,/0/default.jpg",
+      "bytes": 501513
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$100/full/1600,/0/default.jpg",
+      "bytes": 412388
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$101/full/1600,/0/default.jpg",
+      "bytes": 484111
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$102/full/1600,/0/default.jpg",
+      "bytes": 407504
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$103/full/1600,/0/default.jpg",
+      "bytes": 469348
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$104/full/1600,/0/default.jpg",
+      "bytes": 458935
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$105/full/1600,/0/default.jpg",
+      "bytes": 493017
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$106/full/1600,/0/default.jpg",
+      "bytes": 435221
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$107/full/1600,/0/default.jpg",
+      "bytes": 508405
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$108/full/1600,/0/default.jpg",
+      "bytes": 470148
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$109/full/1600,/0/default.jpg",
+      "bytes": 521048
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$110/full/1600,/0/default.jpg",
+      "bytes": 481971
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$111/full/1600,/0/default.jpg",
+      "bytes": 493315
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$112/full/1600,/0/default.jpg",
+      "bytes": 441714
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$113/full/1600,/0/default.jpg",
+      "bytes": 448529
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$114/full/1600,/0/default.jpg",
+      "bytes": 379081
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$115/full/1600,/0/default.jpg",
+      "bytes": 489623
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$116/full/1600,/0/default.jpg",
+      "bytes": 442983
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$117/full/1600,/0/default.jpg",
+      "bytes": 475556
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$118/full/1600,/0/default.jpg",
+      "bytes": 455308
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$119/full/1600,/0/default.jpg",
+      "bytes": 519181
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$120/full/1600,/0/default.jpg",
+      "bytes": 428716
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$121/full/1600,/0/default.jpg",
+      "bytes": 522944
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$122/full/1600,/0/default.jpg",
+      "bytes": 404485
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$123/full/1600,/0/default.jpg",
+      "bytes": 447456
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$124/full/1600,/0/default.jpg",
+      "bytes": 434965
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$125/full/1600,/0/default.jpg",
+      "bytes": 460895
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$126/full/1600,/0/default.jpg",
+      "bytes": 384745
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$127/full/1600,/0/default.jpg",
+      "bytes": 494382
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$128/full/1600,/0/default.jpg",
+      "bytes": 469376
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$129/full/1600,/0/default.jpg",
+      "bytes": 547761
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$130/full/1600,/0/default.jpg",
+      "bytes": 455261
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$131/full/1600,/0/default.jpg",
+      "bytes": 480990
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$132/full/1600,/0/default.jpg",
+      "bytes": 435098
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$133/full/1600,/0/default.jpg",
+      "bytes": 533675
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$134/full/1600,/0/default.jpg",
+      "bytes": 465211
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$135/full/1600,/0/default.jpg",
+      "bytes": 505921
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$136/full/1600,/0/default.jpg",
+      "bytes": 425342
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$137/full/1600,/0/default.jpg",
+      "bytes": 502377
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$138/full/1600,/0/default.jpg",
+      "bytes": 314989
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$139/full/1600,/0/default.jpg",
+      "bytes": 279901
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$140/full/1600,/0/default.jpg",
+      "bytes": 461342
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$141/full/1600,/0/default.jpg",
+      "bytes": 465780
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$142/full/1600,/0/default.jpg",
+      "bytes": 456763
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$143/full/1600,/0/default.jpg",
+      "bytes": 548469
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$144/full/1600,/0/default.jpg",
+      "bytes": 461795
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$145/full/1600,/0/default.jpg",
+      "bytes": 525628
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$146/full/1600,/0/default.jpg",
+      "bytes": 456905
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$147/full/1600,/0/default.jpg",
+      "bytes": 460001
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$148/full/1600,/0/default.jpg",
+      "bytes": 449599
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$149/full/1600,/0/default.jpg",
+      "bytes": 492028
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$150/full/1600,/0/default.jpg",
+      "bytes": 463401
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$151/full/1600,/0/default.jpg",
+      "bytes": 501274
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$152/full/1600,/0/default.jpg",
+      "bytes": 445218
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$153/full/1600,/0/default.jpg",
+      "bytes": 488569
+    },
+    {
+      "folio": "0155",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$154/full/1600,/0/default.jpg",
+      "bytes": 446086
+    },
+    {
+      "folio": "0156",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$155/full/1600,/0/default.jpg",
+      "bytes": 509743
+    },
+    {
+      "folio": "0157",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$156/full/1600,/0/default.jpg",
+      "bytes": 439727
+    },
+    {
+      "folio": "0158",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$157/full/1600,/0/default.jpg",
+      "bytes": 508653
+    },
+    {
+      "folio": "0159",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$158/full/1600,/0/default.jpg",
+      "bytes": 426579
+    },
+    {
+      "folio": "0160",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$159/full/1600,/0/default.jpg",
+      "bytes": 562705
+    },
+    {
+      "folio": "0161",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$160/full/1600,/0/default.jpg",
+      "bytes": 453344
+    },
+    {
+      "folio": "0162",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$161/full/1600,/0/default.jpg",
+      "bytes": 517130
+    },
+    {
+      "folio": "0163",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$162/full/1600,/0/default.jpg",
+      "bytes": 439494
+    },
+    {
+      "folio": "0164",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$163/full/1600,/0/default.jpg",
+      "bytes": 493614
+    },
+    {
+      "folio": "0165",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$164/full/1600,/0/default.jpg",
+      "bytes": 410440
+    },
+    {
+      "folio": "0166",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$165/full/1600,/0/default.jpg",
+      "bytes": 466532
+    },
+    {
+      "folio": "0167",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$166/full/1600,/0/default.jpg",
+      "bytes": 421678
+    },
+    {
+      "folio": "0168",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$167/full/1600,/0/default.jpg",
+      "bytes": 494968
+    },
+    {
+      "folio": "0169",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$168/full/1600,/0/default.jpg",
+      "bytes": 439427
+    },
+    {
+      "folio": "0170",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$169/full/1600,/0/default.jpg",
+      "bytes": 496979
+    },
+    {
+      "folio": "0171",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$170/full/1600,/0/default.jpg",
+      "bytes": 450577
+    },
+    {
+      "folio": "0172",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$171/full/1600,/0/default.jpg",
+      "bytes": 512439
+    },
+    {
+      "folio": "0173",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$172/full/1600,/0/default.jpg",
+      "bytes": 483969
+    },
+    {
+      "folio": "0174",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$173/full/1600,/0/default.jpg",
+      "bytes": 540654
+    },
+    {
+      "folio": "0175",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$174/full/1600,/0/default.jpg",
+      "bytes": 443324
+    },
+    {
+      "folio": "0176",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$175/full/1600,/0/default.jpg",
+      "bytes": 512967
+    },
+    {
+      "folio": "0177",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$176/full/1600,/0/default.jpg",
+      "bytes": 452332
+    },
+    {
+      "folio": "0178",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$177/full/1600,/0/default.jpg",
+      "bytes": 528458
+    },
+    {
+      "folio": "0179",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$178/full/1600,/0/default.jpg",
+      "bytes": 467271
+    },
+    {
+      "folio": "0180",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$179/full/1600,/0/default.jpg",
+      "bytes": 512322
+    },
+    {
+      "folio": "0181",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$180/full/1600,/0/default.jpg",
+      "bytes": 443887
+    },
+    {
+      "folio": "0182",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$181/full/1600,/0/default.jpg",
+      "bytes": 499787
+    },
+    {
+      "folio": "0183",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$182/full/1600,/0/default.jpg",
+      "bytes": 479887
+    },
+    {
+      "folio": "0184",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$183/full/1600,/0/default.jpg",
+      "bytes": 530245
+    },
+    {
+      "folio": "0185",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$184/full/1600,/0/default.jpg",
+      "bytes": 466404
+    },
+    {
+      "folio": "0186",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$185/full/1600,/0/default.jpg",
+      "bytes": 525842
+    },
+    {
+      "folio": "0187",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$186/full/1600,/0/default.jpg",
+      "bytes": 457770
+    },
+    {
+      "folio": "0188",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$187/full/1600,/0/default.jpg",
+      "bytes": 521329
+    },
+    {
+      "folio": "0189",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$188/full/1600,/0/default.jpg",
+      "bytes": 435000
+    },
+    {
+      "folio": "0190",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$189/full/1600,/0/default.jpg",
+      "bytes": 519301
+    },
+    {
+      "folio": "0191",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$190/full/1600,/0/default.jpg",
+      "bytes": 468898
+    },
+    {
+      "folio": "0192",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$191/full/1600,/0/default.jpg",
+      "bytes": 510805
+    },
+    {
+      "folio": "0193",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$192/full/1600,/0/default.jpg",
+      "bytes": 440482
+    },
+    {
+      "folio": "0194",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$193/full/1600,/0/default.jpg",
+      "bytes": 536340
+    },
+    {
+      "folio": "0195",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$194/full/1600,/0/default.jpg",
+      "bytes": 411346
+    },
+    {
+      "folio": "0196",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$195/full/1600,/0/default.jpg",
+      "bytes": 496604
+    },
+    {
+      "folio": "0197",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$196/full/1600,/0/default.jpg",
+      "bytes": 470183
+    },
+    {
+      "folio": "0198",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$197/full/1600,/0/default.jpg",
+      "bytes": 492422
+    },
+    {
+      "folio": "0199",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$198/full/1600,/0/default.jpg",
+      "bytes": 464968
+    },
+    {
+      "folio": "0200",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$199/full/1600,/0/default.jpg",
+      "bytes": 491041
+    },
+    {
+      "folio": "0201",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$200/full/1600,/0/default.jpg",
+      "bytes": 479402
+    },
+    {
+      "folio": "0202",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$201/full/1600,/0/default.jpg",
+      "bytes": 499629
+    },
+    {
+      "folio": "0203",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$202/full/1600,/0/default.jpg",
+      "bytes": 457762
+    },
+    {
+      "folio": "0204",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$203/full/1600,/0/default.jpg",
+      "bytes": 568553
+    },
+    {
+      "folio": "0205",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$204/full/1600,/0/default.jpg",
+      "bytes": 469755
+    },
+    {
+      "folio": "0206",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$205/full/1600,/0/default.jpg",
+      "bytes": 525354
+    },
+    {
+      "folio": "0207",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$206/full/1600,/0/default.jpg",
+      "bytes": 438295
+    },
+    {
+      "folio": "0208",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$207/full/1600,/0/default.jpg",
+      "bytes": 550671
+    },
+    {
+      "folio": "0209",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$208/full/1600,/0/default.jpg",
+      "bytes": 481379
+    },
+    {
+      "folio": "0210",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$209/full/1600,/0/default.jpg",
+      "bytes": 590828
+    },
+    {
+      "folio": "0211",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$210/full/1600,/0/default.jpg",
+      "bytes": 521501
+    },
+    {
+      "folio": "0212",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$211/full/1600,/0/default.jpg",
+      "bytes": 586602
+    },
+    {
+      "folio": "0213",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$212/full/1600,/0/default.jpg",
+      "bytes": 492351
+    },
+    {
+      "folio": "0214",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$213/full/1600,/0/default.jpg",
+      "bytes": 597692
+    },
+    {
+      "folio": "0215",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$214/full/1600,/0/default.jpg",
+      "bytes": 530157
+    },
+    {
+      "folio": "0216",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$215/full/1600,/0/default.jpg",
+      "bytes": 529779
+    },
+    {
+      "folio": "0217",
+      "leaf": 216,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$216/full/1600,/0/default.jpg",
+      "bytes": 488967
+    },
+    {
+      "folio": "0218",
+      "leaf": 217,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$217/full/1600,/0/default.jpg",
+      "bytes": 573942
+    },
+    {
+      "folio": "0219",
+      "leaf": 218,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$218/full/1600,/0/default.jpg",
+      "bytes": 501629
+    },
+    {
+      "folio": "0220",
+      "leaf": 219,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$219/full/1600,/0/default.jpg",
+      "bytes": 546672
+    },
+    {
+      "folio": "0221",
+      "leaf": 220,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$220/full/1600,/0/default.jpg",
+      "bytes": 507470
+    },
+    {
+      "folio": "0222",
+      "leaf": 221,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$221/full/1600,/0/default.jpg",
+      "bytes": 597848
+    },
+    {
+      "folio": "0223",
+      "leaf": 222,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$222/full/1600,/0/default.jpg",
+      "bytes": 519016
+    },
+    {
+      "folio": "0224",
+      "leaf": 223,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$223/full/1600,/0/default.jpg",
+      "bytes": 548898
+    },
+    {
+      "folio": "0225",
+      "leaf": 224,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$224/full/1600,/0/default.jpg",
+      "bytes": 516723
+    },
+    {
+      "folio": "0226",
+      "leaf": 225,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$225/full/1600,/0/default.jpg",
+      "bytes": 497728
+    },
+    {
+      "folio": "0227",
+      "leaf": 226,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$226/full/1600,/0/default.jpg",
+      "bytes": 492101
+    },
+    {
+      "folio": "0228",
+      "leaf": 227,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$227/full/1600,/0/default.jpg",
+      "bytes": 533145
+    },
+    {
+      "folio": "0229",
+      "leaf": 228,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$228/full/1600,/0/default.jpg",
+      "bytes": 226174
+    },
+    {
+      "folio": "0230",
+      "leaf": 229,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$229/full/1600,/0/default.jpg",
+      "bytes": 241436
+    },
+    {
+      "folio": "0231",
+      "leaf": 230,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$230/full/1600,/0/default.jpg",
+      "bytes": 419390
+    },
+    {
+      "folio": "0232",
+      "leaf": 231,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$231/full/1600,/0/default.jpg",
+      "bytes": 550387
+    },
+    {
+      "folio": "0233",
+      "leaf": 232,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$232/full/1600,/0/default.jpg",
+      "bytes": 1693289
+    },
+    {
+      "folio": "0234",
+      "leaf": 233,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$233/full/1600,/0/default.jpg",
+      "bytes": 1778187
+    },
+    {
+      "folio": "0235",
+      "leaf": 234,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$234/full/1600,/0/default.jpg",
+      "bytes": 1595341
+    },
+    {
+      "folio": "0236",
+      "leaf": 235,
+      "url": "https://iiif.archive.org/iiif/geometriederlage00stauuoft$235/full/1600,/0/default.jpg",
+      "bytes": 474381
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Folio 0130 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0130.png``
+- **Printed page**: 115
+- **Quire signature**: ``8*`` (bottom margin)
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 207, Art. 208 (intro + two-row dual-column theorem continuing onto p. 116).
+- **Dual-column layouts**: Two-row dual-column theorem in Art. 208 separated by a centered vertical rule; the right column breaks mid-word ``letz-`` onto p. 116 (``0131.png``, ``tern``).
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 114 (``0129.png``).
+  - Bottom right column breaks mid-word ``letz-`` onto p. 116 (``0131.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``Combination``, ``z. B.``, ``andern``, ``Statt findet``, ``Axe``, ``projicirt``, ``statt``, ``ausserhalb``, ``letztern``.
+  - Art. 208 intro line 4 prints ``Ebenbüschels`` (dropped ``en``, sic for ``Ebenenbüschels``); preserved verbatim.
+  - Art. 208 left column row 1 line 3 prints ``mit einer festen Gerade`` (sic for dative ``Geraden``); preserved verbatim.
+  - Overbar parity notations ``\overline{xy_1}``, ``\overline{y_1z_1}`` (Art. 207) and ``\overline{xy}``, ``\overline{yz}``, ``\overline{xyz}`` (both columns of Art. 208) verified visually and algebraically.
+  - No diagrams or woodcuts (``graphics: []``).

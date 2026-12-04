@@ -1,0 +1,18 @@
+:folio: 0074
+:page: 59
+:section: sec_09
+:language: de
+
+:math:`CBAD`, :math:`ACBD \barwedge CABD`, :math:`BDAC \barwedge BDCA` u. s. w. alle mit einander übereinstimmen.
+
+**119.** Jedes einförmige Gebilde :math:`ABCD`, welches aus vier Elementen besteht, ist, wenn zwei derselben, so wie auch die beiden übrigen mit einander vertauscht werden, dieser seiner Permutation projektivisch.
+
+Es sey :math:`ABCD` ein gerades Gebilde, :math:`EFGD` seine Projektion auf eine andere durch den Punkt :math:`D` gehende Gerade aus einem Punkte :math:`M` und :math:`N` der Schnittpunkt der Geraden :math:`MC, AF`, so ist von den vier Gebilden :math:`ABCD, EFGD, MNGC, BADC` das zweite eine Projektion des ersten aus dem Punkte :math:`M`, das dritte eine Projektion des zweiten aus dem Punkte :math:`A` und das vierte eine Projektion des dritten aus dem Punkte :math:`F`, daher auch :math:`ABCD \barwedge BADC` ist. Eben so wird bewiesen, dass :math:`ABCD \barwedge CDAB \barwedge DCBA` (oder :math:`ACBD \barwedge CADB` und :math:`ADBC \barwedge DACB`) ist.
+
+Ist also :math:`abcd \barwedge ABCD`, so ist auch :math:`abcd \barwedge BADC \barwedge CDAB \barwedge DCBA`.
+
+**120.** Wenn zwei projektivische einförmige Gebilde :math:`MNAB`, :math:`MNA_1B_1`, deren jedes aus vier Elementen besteht, zwei Elemente entsprechend gemein haben, und von den vier übrigen Elementen zwei, welche weder einander entsprechen noch einem und demselben von den beiden Gebilden angehören, mit einander vertauscht werden, so entstehen wieder zwei projektivische Gebilde :math:`MNAA_1, MNBB_1`.
+
+Es seyen :math:`MNAB, MNA_1B_1` zwei projektivische gerade Gebilde, so sind die beiden Strahlenbüschel, von welchen der eine das gerade Gebilde :math:`MNAB` aus einem Punkte :math:`S` und der andere das gerade Gebild :math:`MNA_1B_1` aus einem andern Punkte :math:`S_1` der Geraden :math:`MS` projicirt, Scheine eines und desselben dritten geraden Gebildes :math:`M_2NA_2B_2`. Bemerkt man nun, dass die Gebilde :math:`MNAA_1, MNBB_1` Projektionen des Gebildes :math:`MM_2SS_1` aus den Punkten :math:`A_2, B_2` sind, so folgt der Satz.
+
+Liegen die Punkte :math:`A, A_1` in der Strecke :math:`MN`, die Punkte :math:`B, B_1` aber in der Strecke :math:`M\cdot N`, so muss, wenn in der erstern Strecke auf den Punkt :math:`A` der Punkt :math:`A_1` folgt, in der letztern auf den Punkt :math:`B` der Punkt :math:`B_1` oder, was dasselbe ist, in der

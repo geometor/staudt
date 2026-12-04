@@ -1,0 +1,16 @@
+:folio: 0104
+:page: 89
+:section: sec_12
+:language: de
+
+Schneidet nämlich eine durch :math:`a` gehende Ebene :math:`E` die Linie :math:`s` in :math:`n` Punkten, so muss auch, wenn ein Punkt :math:`P` von einem ausserhalb der Ebene :math:`E` befindlichen Punkte ausgehend die Linie :math:`s` beschreibt, die Ebene :math:`aP` :math:`n` mal über die Ebene :math:`E` sich hinwegbewegen. Aus dem Satze rechter Hand folgt noch:
+
+Wenn eine Ebene einen geschlossenen Ebenenbüschel beschreibt, welchem die unendlich ferne Ebene nicht angehört, so wendet sie am Ende jedem eigentlichen Punkte, der nun nicht in ihr liegt, dieselbe Seite zu, welche sie ihm Anfangs zugewendet hat, oder die entgegengesetzte Seite, je nachdem der Büschel von parer oder unparer Ordnung ist.
+
+**167.** Eine Regelfläche :math:`R` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird aus jedem nicht in ihr liegenden Punkte :math:`S` durch einen Ebenenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung projicirt, welcher nämlich, wenn eine Gerade :math:`p` die Regelfläche beschreibt, von der Ebene :math:`Sp` beschrieben wird.
+
+Es entspreche dem Ebenenbündel :math:`R` in dem einen von den zwei reciproken Systemen die Regelfläche :math:`R_1` im andern und dem Punkte :math:`S` im erstern die Ebene :math:`S_1` im letztern. Da nun die Regelflächen :math:`R, R_1` nach 160 und 163 entweder beide von parer oder beide von unparer Ordnung sind, und dasselbe von dem im Satze erwähnten Ebenenbüschel und der ihm entsprechenden Linie gilt, in welcher die Fläche :math:`R_1` von der Ebene :math:`S_1` geschnitten wird, so folgt der Satz aus 156.
+
+**168.** Wird eine Regelfläche :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, der keine unendlich ferne Gerade angehört, von einer Geraden beschrieben, so nimmt diese zuletzt :math:`\left\{\begin{smallmatrix}\text{ohne}\\\text{mit}\end{smallmatrix}\right\}` Verwechslung der beiden in ihr enthaltenen Richtungen die anfängliche Stelle wieder ein.
+
+Da nämlich hier nur die Linie :math:`c` in Betrachtung kommt, in welcher die endlich ferne Ebene von der Regelfläche geschnitten wird, so kann man für diese Fläche, wenn sie keine Winkelfläche ist, eine Winkelfläche substituiren, welche jene Linie :math:`c` aus irgend einem eigentlichen Punkte projicirt. 15.

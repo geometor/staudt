@@ -1,0 +1,19 @@
+:folio: 0127
+:page: 112
+:section: sec_15
+:language: de
+
+der Rückkehrpunkt dieser Linie liegt in einem Rückkehrstrahle jenes Büschels. Es wird hiebei vorausgesetzt, dass der Punkt :math:`P` entweder fest sey oder nur in der um ihn sich drehenden Geraden :math:`P` sich bewege, und dass die Gerade :math:`Q` entweder gar nicht oder nur um den in ihr sich bewegenden Punkt :math:`Q` sich drehe.
+
+**201.** Es bezeichne wieder :math:`xy` den Fall, welcher in Hinsicht auf einen Punkt :math:`B` einer ebenen Curve :math:`s` und den dazu gehörigen Strahl :math:`B` des ihr sich anschmiegenden Strahlenbüschels :math:`s` Statt findet.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Beschreibt ein Punkt die Curve :math:`s`, so beschreibt die Gerade, welche ihn mit einem festen Punkte :math:`S` verbindet, einen Strahlenbüschel, der von der Curve ein Schein ist. In Hinsicht auf denjenigen Strahl dieses Büschels, welcher den Punkt :math:`B` projicirt, findet der Fall :math:`x` oder :math:`\overline{xy}` oder :math:`y` Statt, je nachdem der Punkt :math:`S` ausserhalb der Geraden :math:`B` liegt, oder ein vom Punkte :math:`B` verschiedener Punkt dieser Geraden oder der Punkt :math:`B` selbst ist.
+     - Beschreibt ein Strahl den Büschel :math:`s`, so beschreibt seine Spur in jeder festen Geraden :math:`S_1` eine Linie, welche ein Schnitt des Strahlenbüschels ist. In Hinsicht auf denjenigen Punkt dieser Linie, welcher von dem Strahle :math:`B` die Spur ist, findet der Fall :math:`y` oder :math:`\overline{xy}` oder :math:`x` Statt, je nachdem die Gerade :math:`S_1` die Gerade :math:`B` in einem vom Punkte :math:`B` verschiedenen Punkte oder im Punkte :math:`B` schneidet, oder die Gerade :math:`B` selbst ist.
+
+**202.** Jedes geschlossene Gebilde, welche in einem einförmigen Grundgebilde enthalten ist, hat eine pare Anzahl von Rückkehrelementen. Hat z. B. in einer festen Geraden ein Punkt von :math:`A` aus sich bewegt und den Sinn der Bewegung :math:`n` mal geändert, so hat er zuletzt, wenn :math:`n` eine pare Zahl ist, in dem anfänglichen, im entgegengesetzten Falle aber in dem entgegengesetzten Sinne sich bewegt. Ist nun die vom Punkte beschriebene Linie geschlossen, so ist der Punkt :math:`A` als ein in ihr liegender Punkt im erstern der erwähnten Fälle kein Rückkehrpunkt, im letztern aber ein Rückkehrpunkt, und mithin in jedem Falle die Anzahl aller Rückkehrpunkte eine pare Zahl.
+
+**203.** Eine geschlossene ebene Curve :math:`s`, der also ein geschlos-

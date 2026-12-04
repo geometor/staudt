@@ -1,0 +1,6 @@
+- **IA Scan**: ``0028`` (leaf 27)
+- **Printed Page**: 13 (centered ``13`` at top)
+- **Section**: ``sec_03`` (§. 3. Von den Parallelen.)
+- **Role**: ``content``
+- **Articles**: ``31.``, ``32.``, ``33.``, ``34.`` (begins; continues on folio ``0029``)
+- **Notes**: Opens §. 3. Preserves 1847 orthography and punctuation (``heissen``, ``zu einander``, ``Theil``, ``seyn``, ``andern``, ``ausserhalb``, ``giebt``, ``erstern``, ``muss``, ``statt finden``, verbatim comma in 32 d) ``alle drei, zu einander parallel.``, ``mit einander``). Typographical note: turned ``n`` sort in ``Ebeuen`` (Article 34 final line, normalized to ``Ebenen``). Word ``bei-`` breaks across page bottom onto folio ``0029`` (``den``). No diagrams (``graphics: []``).

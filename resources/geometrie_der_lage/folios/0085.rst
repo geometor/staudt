@@ -1,0 +1,19 @@
+:folio: 0085
+:page: 70
+:section: sec_10
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - chend gemein haben, haben auch einen Strahlenbündel entsprechend gemein.
+     - chend gemein haben, haben auch ein ebenes System entsprechend gemein.
+   * - Die Ebene :math:`U` wird von je zwei homologen Ebenen in einer und derselben Geraden und von je zwei homologen Geraden in einem und demselben Punkte geschnitten, daher (126) je zwei homologe ebene Systeme :math:`V, V_1` Schnitte eines und desselben Strahlenbündels :math:`S` sind. Da nun jede Gerade, welche ein Paar homologe Punkt :math:`A, A_1` verbindet, weil sie auch durch einen Punkt :math:`R` der Ebene :math:`U` geht, sich selbst (die Gerade :math:`AR` der Geraden :math:`A_1 R`) entspricht, so folgt der Satz.
+     - Der Punkt :math:`S` liegt mit je zwei homologen Punkten :math:`A, A_1` in einer und derselben Geraden und mit je zwei homologen Geraden in einerlei Ebene, daher (126) je zwei homologe Strahlenbündel :math:`A, A_1` Scheine eines und desselben ebenen Systems :math:`U` sind. Da nun jede Gerade, in welcher ein Paar homologe Ebenen :math:`V, V_1` sich schneiden, weil sie auch in einer Ebene :math:`N` des Strahlenbündels :math:`S` liegt, sich selbst (die Gerade :math:`VN` der Geraden :math:`V_1 N`) entspricht, so folgt der Satz.
+
+Auf analoge Weise hätten auch die in 128 enthaltenen Sätze bewiesen werden können.
+
+**135.** Sollen zwei räumliche Systeme perspektivisch so aufeinander bezogen werden, dass sie einen gegebenen Strahlenbündel :math:`S` und ein gegebenes ebenes System :math:`U` entsprechend gemein haben, so kann man noch in einem Strahle des Bündels :math:`S` zu einem Punkte :math:`A` des einen Systems den homologen Punkt :math:`A_1` des andern nach Belieben annehmen. Wenn man nämlich jeden Strahl des Bündels :math:`S` sich selbst entsprechend nennt, die Strahlenbündel :math:`A, A_1` aber als Scheine des ebenen Systems :math:`U` betrachtet, so hat man auf zwei Strahlenbündel :math:`S, A` des einen räumlichen Systems zwei Strahlenbündel :math:`S, A_1` des andern projektivisch so bezogen, dass jede gemeinschaftliche Ebene der beiden letztern Gebilde, man mag sie als ein Element des einen oder als ein Element des andern betrachten, einer und derselben gemeinschaftlichen Ebene der beiden erstern (und zwar sich selbst) entspricht.
+
+Der Punkt :math:`S` mag das (perspektivische) Projektionscentrum,

@@ -1,0 +1,19 @@
+:folio: 0205
+:page: 188
+:section: sec_23
+:language: de
+
+jeder andere Eckpunkt des vollständigen Vierecks :math:`MNST` auf eine Auflösung der Aufgabe. Geht aber die Gerade :math:`u` durch einen Eckpunkt des Dreiecks :math:`ABC`, so lässt die Aufgabe nur zwei Auflösungen zu.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **317.** Durch eine Curve II. Ordnung :math:`s` und ein in derselben Ebene befindliches Dreieck :math:`ABC`, von dessen drei Seiten keine die Curve berührt, auch keine zwei durch zwei Tangenten der Curve getrennt sind, ist ein vollständiges Viereck bestimmt, von dessen sechs Seiten je zwei einander gegenüberliegende durch zwei Seiten des Dreiecks harmonisch getrennt und in Hinsicht auf die Curve einander conjugirt sind. Jeder Eckpunkt dieses Vierecks, in welchem zwei Tangenten der Curve, deren keine durch einen Eckpunkt des Dreiecks geht, sich schneiden, führt auf eine Auflösung der Aufgabe;
+
+       Eine Curve II. Ordnung zu finden, welche die gegebene Curve in zwei Punkten und überdiess die drei Seiten des gegebenen Dreiecks berühre.
+     - Durch eine Curve II. Ordnung und ein in derselben Ebene befindliches Dreieck, von dessen drei Eckpunkten keiner in der Curve liegt, auch keine zwei durch die Curve getrennt sind, ist ein vollständiges Vierseit bestimmt, von dessen sechs Eckpunkten je zwei einander gegenüberliegende durch zwei Eckpunkte des Dreiecks harmonisch getrennt und in Hinsicht auf die Curve einander conjugirt sind. Jede Seite dieses Vierseits, welche die Curve in zwei Punkten schneidet, deren keiner in einer Seite des Dreiecks liegt, führt auf eine Auflösung der Aufgabe;
+
+       Eine Curve II. Ordnung zu finden, welche die gegebene Curve in zwei Punkten berühre und durch die drei Eckpunkte des gegebenen Dreiecks gehe.
+
+Der Strahlenbüschel :math:`A` enthält zwei Strahlen :math:`p, p_1`, welche durch die Geraden :math:`AB, AC` harmonisch getrennt und in Hinsicht auf die Curve :math:`s` einander conjugirt sind. Eben so kann man in dem Büschel :math:`B` zwei Strahlen :math:`q, q_1` finden, welche durch die Geraden :math:`BA, BC` harmonisch getrennt und in Hinsicht auf die Curve :math:`s` einander conjugirt sind. Bezeichnet man also die Punkte :math:`pp_1, p_1q_1, pq_1, p_1q` durch :math:`M, N, S, T`, so sind (312) die Geraden :math:`MN, ST` durch die Geraden :math:`CA, CB` harmonisch getrennt

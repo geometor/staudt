@@ -1,0 +1,10 @@
+- **IA Scan**: ``0204``
+- **Printed Page**: ``187``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 315 (end), Art. 316 (start: dual-column statement + solution, continuing onto p. 188)
+- **Layout**: Mixed — single column (Art. 315 end), 2-column duality layout separated by a vertical rule (Art. 316 statement), single column (Art. 316 solution). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: German low-high quotation marks ``„imaginär“``, ``conjugirt``, ``überdiess``, ``seyen``, ``sey``, ``conjugirten``, ``Construktion``, ``eben so``, ``Eben so``.
+  - Preserved original 1847 lowercase noun in line 28: ``die geraden MP_1, MP, MQ_1, AB``.
+  - One turned letterpress sort silently emended: line 33 ``uud`` (turned ``n``) → ``und``.
+  - Cross-folio continuity: continues Art. 315 from p. 186 (folio ``0203``) and breaks mid-sentence in Art. 316 (``— Eben so führt``) onto p. 188 (folio ``0205``).

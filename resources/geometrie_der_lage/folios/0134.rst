@@ -1,0 +1,16 @@
+:folio: 0134
+:page: 119
+:section: sec_16
+:language: de
+
+büschel :math:`s`, welche zu einander projektivisch sind, involutorisch, so muss, wenn dem Punkte :math:`P` des geraden Gebildes die Ebene :math:`sP_1` des Büschels entspricht, welche die Gerade :math:`u` in dem Punkte :math:`P_1` schneidet, diesem Punkte des erstern Gebildes die Ebene :math:`sP` des letztern entsprechen.
+
+**215.** Wenn in zwei zu einander projektivischen einförmigen Gebilden irgend zwei Elemente :math:`A, A_1` einander doppelt entsprechen, so liegen die Gebilde involutorisch.
+
+Wenn nämlich :math:`B` ein drittes Element des einen Gebildes und :math:`B_1` das ihm entsprechende Element des andern ist, so muss, weil (119) :math:`AA_1BB_1 \barwedge A_1AB_1B` ist, auch dem Elemente :math:`B_1` des erstern Gebildes das Element :math:`B` des letztern entsprechen. Da alsdann ferner dem Stücke :math:`ABA_1` das Stück :math:`A_1B_1A` entspricht, so folgt noch, dass die beiden Gebilde entweder gar kein Element oder zwei Elemente entsprechend gemein haben, je nachdem nämlich die Elemente :math:`A, A_1` durch die Elemente :math:`B, B_1` getrennt oder nicht getrennt sind. 112.
+
+Sind ein gerades Gebilde und ein Ebenenbüschel, desses Axe das gerade Gebilde nicht schneidet, projektivisch so aufeinander bezogen, dass von irgend zwei Punkten :math:`A, A_1` des geraden Gebildes jeder in der dem andern entsprechenden Ebene des Büschels liegt, so liegen die Gebilde involutorisch. Das gerade Gebilde enthält alsdann entweder gar keinen Punkt, welcher in der ihm entsprechenden Ebene des Büschels liegt, oder zwei solche Punkte, je nachdem nämlich der Winkel, welcher aus der Axe des Büschels die Strecke :math:`AA_1` projicirt, der Strecke :math:`A_1 \cdot A` oder der Strecke :math:`A_1A` entspricht.
+
+**216.** Ein involutorisches einförmiges Gebilde enthält entweder (215) gar kein Element, welches mit dem ihm zugeordneten Elemente zusammenfällt, oder zwei Elemente (Ordnungselemente), deren jedes sich selbst zugeordnet ist, je nachdem nämlich zwei einander zugeordnete Elemente durch zwei andere solche Elemente getrennt oder nicht getrennt sind. Im letztern Falle sind (118) die Ordnungselemente :math:`M, N` durch je zwei einander zugeordnete Elemente :math:`P, P_1`, da :math:`MNPP_1 \barwedge MNP_1P` ist, harmonisch getrennt.
+
+**217.** Will man die Elemente eines einförmigen Grundgebildes

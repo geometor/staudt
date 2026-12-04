@@ -1,0 +1,12 @@
+:folio: 0144
+:page: 127
+:section: sec_17
+:language: de
+
+eine geschlossene Linie parer Ordnung, welche, wenn sie durch keinen Punkt öfter als einmal geht (also auch mit der Ordnungslinie keinen Punkt gemein hat), der Umfang einer involutorischen Figur ist, die den Ordnungspunkt :math:`S` in sich enthält. Eine solche involutorische Figur wird durch jede in ihr liegende, zwei Punkte ihres Umfangs verbindende Linie :math:`ASA_1`, welche nicht öfter als einmal durch einen und denselben Punkt geht und aus zwei einander zugeordneten Linien :math:`SA, SA_1` zusammengesetzt ist, in zwei einander zugeordnete Theile getheilt. In zwei collineären Systemen entsprechen einander nämlich zwei Figuren, wenn der Umfang der einen dem Umfange der andern entspricht.
+
+**229.** Wenn in zwei collineären Systemen, welche einen Strahlenbündel :math:`S` und also auch ein ebenes System :math:`U` entsprechend gemein haben, irgend zwei Punkte :math:`A, A_1` einander doppelt entsprechen, und also durch den Punkt :math:`S` und einen Punkt :math:`R` der Ebene :math:`U` harmonisch getrennt sind, so gilt diess (136) von je zwei homologen Punkten, daher die Systeme involutorisch liegen. In jeder Ebene, welche durch den Ordnungspunkt :math:`S` eines solchen involutorischen Systems geht, erscheint die Spur der Ordnungsebene als Ordnungslinie, in jedem Strahlenbündel aber, welchem die Ordnungsebene angehört, der Strahl, welcher den Ordnungspunkt projicirt, als Ordnungsstrahl. Die Ordnungsebene bildet mit jeder durch den Ordnungspunkt gehenden Ebene zwei einander zugeordnete Winkel.
+
+Jede gewundene Curve, welche den Punkt :math:`S` mit einem Punkte :math:`T` der Ebene :math:`U` verbindet, bildet mit der ihr zugeordneten Curve eine involutorische Curve unparer Ordnung, welche im erstern Punkte von jeder durch ihn gehenden Ebene geschnitten, im letztern aber von der Ebene :math:`U` geschnitten und von jeder durch die Gerade :math:`ST` gehenden Ebene berührt wird. Jede Linie, welche von zwei Punkten der Ebene :math:`U` oder von zwei einander zugeordneten Punkten begrenzt ist, bildet mit der ihr zugeordneten Linie eine involutorische Linie parer Ordnung.
+
+Wenn ein involutorischer Körper, welcher einem involutorischen Systeme der obigen Art angehört, durch ein Stück der Ordnungsfläche in zwei einander zugeordnete Theile getheilt wird, so liegt (184) der Ordnungspunkt ausserhalb desselben. Wenn

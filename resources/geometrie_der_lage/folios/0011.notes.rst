@@ -1,0 +1,4 @@
+- **IA Scan**: ``0011`` (leaf 10)
+- **Printed Page**: none
+- **Role**: ``blank`` (skipped)
+- **Notes**: Blank verso of the Bell & Howell Duopage reproduction notice leaf with mirrored show-through. No printed book text or graphics.

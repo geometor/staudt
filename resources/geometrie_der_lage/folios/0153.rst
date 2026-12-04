@@ -1,0 +1,21 @@
+:folio: 0153
+:page: 136
+:section: sec_18
+:language: de
+
+Würde nämlich die Gerade :math:`HG`, welche den Schnittpunkt :math:`H` von :math:`Ee` und :math:`Ff` mit dem Punkte :math:`G` verbindet, die Gerade :math:`fg` in einem von :math:`g` verschiedenen Punkte :math:`g_1` schneiden, so gäbe es (241) ein vom erstern Polarsysteme verschiedenes Polarsystem, in welchem den Geraden :math:`ef, fg, EG, FG, Ee` dieselben Punkte zugeordnet wären, welche ihnen im erstern zugeordnet sind, was (130) nicht möglich ist.
+
+**243.** Wenn ein Dreieck :math:`EFG` und ein Polarsystem in einerlei Ebene liegen, aber kein Eckpunkt des Dreiecks der Pol der ihm gegenüberliegenden Seite ist, so schneiden sich die drei Geraden :math:`Ee, Ff, Gg`, welche die Eckpunkte des Dreiecks mit den Polen der ihnen gegenüberliegenden Seiten verbinden, in einem und demselben Punkte :math:`H`, während die Punkte, in welchen die Seiten des Dreiecks von den Polaren der ihnen gegenüberliegenden Eckpunkte geschnitten werden, in einer und derselben Geraden :math:`h` (der Polare jenes Schnittpunktes) liegen.
+
+Sind die Seiten :math:`EF, EG` des Dreiecks :math:`EFG` einander conjugirt, so dass also der Punkt :math:`f` in der Geraden :math:`EF` und der Punkt :math:`g` in der Geraden :math:`EG` liegt, so fällt der Punkt :math:`H` mit dem Punkte :math:`E` und die Gerade :math:`h` mit der Geraden :math:`fg` zusammen. Sind die Eckpunkte :math:`F, G` des Dreiecks :math:`EFG` einander conjugirt, so fällt der Punkt :math:`H` mit dem Punkte :math:`e` und die Gerade :math:`h` mit der Geraden :math:`FG` zusammen. Ist keines von den sechs Elementen des Dreiecks :math:`EFG` einem andern conjugirt, so liegen die Dreiecke :math:`EFG, efg` perspektivisch. 242.
+
+**244.** Sind in einem Vierecke :math:`EFGH`, welches in der Ebene eines Polarsystems liegt,
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - je zwei Gegenseiten einander conjugirt, so sind es auch (243) die beiden Diagonalen.
+     - je zwei Gegenpunkte einander conjugirt, so sind es auch die beiden Punkte, in deren jedem ein Paar Gegenseiten sich schneiden.
+
+**245.** Jedes ebene Polarsystem wird aus jedem ausserhalb der Ebene befindlichen Punkte durch ein Polarsystem im Strahlenbündel projicirt, so dass je zwei einander zugeordnete Elemente :math:`A, A_1` des ebenen Systems von zwei einander zugeordneten Elementen :math:`a, a_1` des Strahlenbündels die Spuren sind. Werden je zwei ein-

@@ -1,0 +1,14 @@
+:folio: 0147
+:page: 130
+:section: sec_17
+:language: de
+
+dels :math:`A` und ein Strahl :math:`A_1P` des Bündels :math:`A_1` sich schneiden, ist ein Punkt :math:`P_1` zugeordnet, in welchem die den beiden erstern Strahlen entsprechenden Strahlen :math:`A_1P_1, AP_1` der Bündel :math:`A_1, A` sich schneiden.
+
+Enthält der involutorische Ebenenbüschel, dessen Axe die Gerade :math:`AA_1` ist, zwei Ebenen, deren jede sich selbst zugeordnet ist, so enthält (227) jede dieser Ebenen eine Ordnungslinie und also das involutorische System zwei Ordnungslinien. Enthält aber der erwähnte Ebenenbüschel keine Ebene, welche sich selbst zugeordnet ist, so enthält das involutorische System weder eine sich selbst zugeordnete Ebene noch einen sich selbst zugeordneten Punkt. Wäre nämlich eine Ebene, welche die Gerade :math:`AA_1` schneidet, sich selbst zugeordnet, so würde diess auch von jeder Ebene gelten, welche aus der Axe :math:`AA_1` einen sich selbst zugeordneten Punkt der erstern Ebene projicirt. Wäre ein Punkt :math:`M` sich selbst zugeordnet, so würde diess auch von jeder Ebene gelten, welche durch zwei einander zugeordnete Strahlen des Strahlenbündels :math:`M` bestimmt ist.
+
+**233.** In einem involutorischen Systeme, in welchem kein Punkt und also auch keine Ebene sich selbst zugeordnet ist, ist jede Strecke ihrer Ergänzung und jeder Flächenwinkel seinem Nebenwinkel zugeordnet. Jede Linie :math:`ABA_1`, welche zwei einander zugeordnete Punkte verbindet, bildet mit der ihr zugeordneten Linie :math:`A_1B_1A` eine involutorische Linie unparer Ordnung.
+
+Wird nämlich die Linie :math:`ABA_1` von einer Ebene :math:`V`, welche weder durch den Punkt :math:`A` noch durch den Punkt :math:`A_1` geht, in :math:`m` Punkten und von der der erstern zugeordneten Ebene :math:`V_1` in :math:`n` Punkten geschnitten, so muss, weil der eine von den beiden Punkten :math:`A, A_1` in dem Winkel :math:`VV_1` und der andere in dem Winkel :math:`V \cdot V_1` liegt, :math:`m + n` eine unpare Zahl seyn. Bemerkt man nun, dass jedem Punkte, in welchem die Linie :math:`ABA_1` von der Ebene :math:`V_1` geschnitten wird, ein Punkt zugeordnet ist, in welchem die Linie :math:`A_1B_1A` von der Ebene :math:`V` geschnitten wird, so folgt, dass auch die Anzahl der Punkte, in welchen die erwähnte involutorische Linie und die Ebene :math:`V` sich schneiden, eine unpare Zahl nämlich :math:`= m + n` sey.
+
+Verbindet man in einem involutorischen Körper zwei einander

@@ -1,0 +1,15 @@
+Folio 0144 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0144.png``
+- **Printed page**: 127
+- **Section**: ``sec_17`` (§. 17. Involutorische Systeme.)
+- **Articles**: Conclusion of Art. 228, start of Art. 229.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes the final paragraph of Art. 228 from p. 126 (``0143.png``).
+  - Bottom line ends with ``Wenn`` and continues onto p. 128 (``0145.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``parer``, ``unparer``, ``Theile``, ``getheilt``, ``collineären``, ``andern``, ``diess``, ``projicirt``, ``Curve``, ``erstern``, ``letztern``, ``ausserhalb``.
+  - Internal cross-references ``(136)`` and ``(184)`` preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

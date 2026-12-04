@@ -1,0 +1,21 @@
+:folio: 0234
+:page: 215
+:section: anhang
+:language: de
+
+**359.** Wird eine Curve II. Ordnung um ihre Hauptaxe gedreht, so erzeugt sie eine Fläche II. Ordnung :math:`S`, welche zwei Brennpunkte :math:`F, G` hat. Aus jedem dieser Punkte wird jede Curve :math:`s`, in welcher die Fläche :math:`S` von einer nicht durch ihn gehenden Ebene :math:`E` geschnitten wird, durch eine Drehungsfläche :math:`K` projicirt, deren Axe durch den Pol :math:`P` jener Ebene geht.
+
+In Hinsicht auf die Fläche :math:`S` ist nämlich jeder durch den Punkt :math:`F` gehenden Ebene :math:`Q` ein Punkt :math:`Q_1` zugeordnet, welcher mit dem Punkte :math:`F` in einer zur Ebene :math:`Q` senkrechten Geraden :math:`FQ_1` liegt. Wenn nun die Ebene :math:`Q` auch durch den Punkt :math:`P` geht, folglich der Punkt :math:`Q_1` in der Ebene :math:`E` liegt, so ist in Hinsicht auf die Curve :math:`s` der Geraden :math:`EQ` der Punkt :math:`Q_1`, mithin in Hinsicht auf die Kegelfläche :math:`K` jeder durch die Geraden :math:`FP` gehenden Ebene :math:`Q` eine zu dieser Ebene senkrechte Gerade :math:`FQ_1` zugeordnet.
+
+**360.** Je zwei unendlich ferne :math:`\left\{\begin{smallmatrix}\text{Punkte}\\\text{Gerade}\end{smallmatrix}\right\}`, welche in zwei zu einander senkrechten :math:`\left\{\begin{smallmatrix}\text{Richtungen}\\\text{Stellungen}\end{smallmatrix}\right\}` liegen, sind in Hinsicht auf die imaginäre Curve einander conjugirt, in welcher die unendlich ferne Ebene von allen Kugeln und den imaginären Ordnungsflächen aller rechtwinkligen Strahlenbündel geschnitten wird. Es heisst dies aber nichts anderes, als dass dasjenige unendlich ferne ebene Polarsystem, welches aus jedem eigentlichen Punkte durch einen rechtwinkligen Strahlenbündel projicirt wird, in jedem räumlichen Polarsysteme enthalten sei, dessen Ordnungsfläche eine Kugelfläche ist.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Durch vier gegebene eigentliche Punkte, welche nicht in einerlei Ebene liegen, eine Kugelfläche zu legen (eine Fläche II. Ordnung, welche durch die oben erwähnte imaginäre Curve gehe). 333.
+
+       Eine Kugel zu beschreiben, welche (334) die vier Flächen eines gegebenen Tetraeders :math:`ABCD`
+     - Eine Fläche II. Ordnung zu finden, welche die vier Flächen eines gegebenen Tetraeders berühre und einen ausserhalb dieser vier Ebenen gegebenen Brennpunkt habe.
+
+       Eine Fläche II. Ordnung zu finden, welche durch die vier Eckpunkte eines gegebenen Te-

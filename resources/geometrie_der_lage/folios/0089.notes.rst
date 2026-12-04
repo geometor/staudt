@@ -1,0 +1,10 @@
+- **IA Scan**: ``0089``
+- **Printed Page**: ``74``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 140 (end), Art. 141 (start, continuing onto p. 75)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``Curve``, ``Stücks`` / ``Stückes``, ``Projicirt``, ``projicire``, ``projicirt``, ``giebt``, ``Eben so``, ``Axe``.
+  - Uninked/dropped period after ``projicirt`` before ``Fällt`` in Art. 141 para. 4 line 4 restored as ``projicirt. Fällt``.
+  - Comma after ``Ebene,`` in Art. 141 para. 4 line 2 preserved verbatim.
+  - Cross-folio continuity: continues mid-phrase from p. 73 (folio ``0088``) and breaks mid-phrase at ``Von einer`` onto p. 75 (folio ``0090``).

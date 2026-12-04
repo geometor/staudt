@@ -1,0 +1,16 @@
+:folio: 0095
+:page: 80
+:section: sec_11
+:language: de
+
+ein Ebenenbüschel, einer andern krummen Fläche aber ein Ebenenbündel sich anschmiegt.
+
+**150.** In zwei reciproken räumlichen Systemen entspricht jeder krummen Fläche :math:`F`, von welcher kein Stück abwickelbar ist, ein Ebenenbündel :math:`F_1`, welcher der Fläche :math:`F_1` sich anschmiegt, die dem der erstern Fläche sich anschmiegenden Ebenenbündel :math:`F` entspricht.
+
+Jede in der Fläche :math:`F_1` enthaltene Curve :math:`A_1 B_1` entspricht einem in dem Ebenenbündel :math:`F` enthaltenen Ebenenbüschel :math:`AB`. Gleichwie nun der Endschenkel der Regelfläche :math:`AB` durch den Punkt geht, in welchen die Ebene :math:`B` der Fläche :math:`F` sich anschmiegt, so liegt auch der Endschenkel der Regelfläche :math:`A_1 B_1` in der jenem Punkte entsprechenden Ebene des Ebenenbündels :math:`F_1`.
+
+**151.** Wenn der Ebene :math:`U` in dem einen von zwei collineären räumlichen Systemen :math:`\Sigma, \Sigma_1` die unendlich ferne Ebene des andern entspricht, so entspricht jeder Curve :math:`ABC`, welche die Ebene :math:`U` in einem Punkte :math:`B` schneidet, eine Curve :math:`A_1 B_1 C_1`, welche die unendlich ferne Ebene in einem Punkte :math:`B_1` schneidet, und jeder Kegelfläche, welche die erstere Curve aus einem ausserhalb der Ebene :math:`U` befindlichen Punkte :math:`S` projicirt, eine Kegelfläche, welche die letztere aus einem eigentlichen Punkte :math:`S_1` projicirt. Die beiden einfachen Kegelflächen, welche die Stüke :math:`A_1 B_1, B_1 C_1` der Curve :math:`A_1 B_1 C_1` aus der Spitze :math:`S` projiciren, hängen aus dem Grunde nicht zusammen, weil der Anfangsschenkel der letztern vom Endschenkel der erstern die Ergänzung ist. Wenn aber die Curve :math:`ABC` die Ebene :math:`U` im Punkte :math:`B` und also die Curve :math:`A_1 B_1 C_1` die unendlich ferne Ebene im Punkte :math:`B_1` berührt, so findet auch zwischen den erwähnten einfachen Kegelflächen, da der Endschenkel der erstern zugleich der Anfangsschenkel der letztern ist, Zusammenhang statt.
+
+Jeder geschlossenen Curve, welche mit der Ebene :math:`U` :math:`n` Punkte gemein hat, entspricht eine geschlossene Curve, welche aus :math:`n` Aesten besteht, deren jeder in einem unendlich fernen Punkte anfängt und in einem unendlichen fernen Punkte (dem Anfangspunkte des folgenden) sich endigt.
+
+Jeder Fläche :math:`F`, welche die Ebene :math:`U` in einer Linie :math:`s`

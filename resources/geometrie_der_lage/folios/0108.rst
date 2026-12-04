@@ -1,0 +1,14 @@
+:folio: 0108
+:page: 93
+:section: sec_13
+:language: de
+
+Schneiden sich die drei Geraden in drei eigentlichen Punkten, so ist das eine von den vier Dreiecken ein endliches Dreieck, während die drei übrigen von der fünften Art sind. Sind zwei von den drei Geraden zu einander parallel, so sind zwei von den vier Dreiecken von der zweiten, die beiden übrigen aber von der vierten Art. Schneiden sich nur zwei von den drei Geraden in einem eigentlichen Punkte, so dass also die dritte Gerade die unendlich ferne Gerade der Ebene ist, so sind alle vier Dreiecke von der dritten Art. Ist die Ebene selbst die unendlich ferne Ebene, so sind alle vier Dreiecke von der sechsten Art.
+
+**174.** Wenn die drei Eckpunkte eines Dreiecks und ein Punkt :math:`P`, welcher in ihm liegt, oder eine Gerade :math:`p`, welche mit seinem Umfange keinen Punkt gemein hat, aber mit ihm in einerlei Ebene liegt, gegeben sind, so ist das Dreieck bestimmt. Jede Strecke, welche zwei von den drei gegebenen Eckpunkten verbindet, und von der Geraden, die aus dem dritten Eckpunkte den Punkt :math:`P` projicirt, geschnitten, oder von der Geraden :math:`p` nicht geschnitten wird, ist eine Seite des Dreiecks.
+
+Hat man irgend eines von den vier Dreiecken, welche die drei Punkte :math:`A, B, C` zu Eckpunkten haben, durch :math:`ABC` bezeichnet, so kann man die drei übrigen, von welchen das eine die Seite :math:`AB`, das andere die Seite :math:`AC` und das dritte die Seite :math:`BC` mit dem erstern gemein hat, durch :math:`AB \cdot C, AC \cdot B, BC \cdot A` bezeichnen, so dass also von diesen drei letztern Dreiecken das erste und zweite die Seite :math:`B \cdot C` (oder :math:`C \cdot B`), das erste und dritte die Seite :math:`A \cdot C` und das zweite und dritte die Seite :math:`A \cdot B` gemein haben.
+
+**175.** Zwei nicht concentrische Winkel :math:`ab, ac`, welche in einerlei Ebene liegen und einen Schenkel gemein haben, durchschneiden sich in einem Dreiecke, dem jeder Punkt angehört, in welchem ein Strahl des einen Winkels von einem Strahle des andern geschnitten wird. Werden jene Winkel durch :math:`p, q` und ihre Nebenwinkel durch :math:`p_1, q_1` bezeichnet, so kann man die vier Dreiecke, welche die Geraden :math:`a, b, c` mit einander bilden, durch :math:`pq, pq_1, p_1q, p_1q_1` bezeichnen.
+
+**176.** Wird in einem gewöhnlichen Strahlenbündel, von welchem ein ebenes System ein Schnitt ist, ein Vierkant angenom-

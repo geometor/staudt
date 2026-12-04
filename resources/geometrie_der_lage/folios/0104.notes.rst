@@ -1,0 +1,11 @@
+- **IA Scan**: ``0104``
+- **Printed Page**: ``89``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 166 (end: proof + corollary), Art. 167 (complete), Art. 168 (complete, closing §. 12)
+- **Layout**: Single column with four braced dual-term pairs (two in Art. 167, two in Art. 168) and a centered horizontal dividing rule at bottom concluding §. 12. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``ausserhalb``, ``n mal``, ``Anfangs``, ``parer``, ``unparer``, ``projicirt``, ``reciproken``, ``andern``, ``erstern``, ``letztern``, ``Verwechslung``, ``substituiren``.
+  - Notable printed slip in Art. 168 para. 2 line 2 preserved diplomatically: ``die endlich ferne Ebene`` [sic: for ``die unendlich ferne Ebene``].
+  - Final citation ``15.`` at the end of Art. 168 preserved verbatim.
+  - Several full stops on this page (after ``ist``, ``167``, ``wird``, ``156``) print with a faint comma-like lower tail; read as periods.
+  - Cross-folio continuity: continues Art. 166 from p. 88 (folio ``0103``); closes §. 12 cleanly at the bottom horizontal rule before §. 13 begins at top of p. 90 (folio ``0105``).

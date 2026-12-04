@@ -1,0 +1,9 @@
+- **IA Scan**: ``0050``
+- **Printed Page**: ``35``
+- **Section**: ``sec_06`` (§. 6. Gesetz der Reciprocität.)
+- **Articles**: Art. 77 (α₁–α₄ and remark), Art. 78 (start: α₁/α₂ continuing onto p. 36)
+- **Quire Signature**: ``3*`` at bottom footline.
+- **Layout**: Two 2-column duality blocks separated by vertical rules (Art. 77 α₁/α₂ and α₃/α₄; Art. 78 α₁/α₂) separated by full-width prose. Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``projiciren``, ``erstern``, ``letztern``, ``Axen``, ``u. s. w.``, ``substituirt``, ``Reciproke``, ``andern``, ``ausserhalb``.
+  - Cross-folio continuity: starts cleanly at Art. 77 and breaks both columns of Art. 78 ``α₁``/``α₂`` onto p. 36 (folio ``0051``).

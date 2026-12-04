@@ -1,0 +1,15 @@
+Folio 0115 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0115.png``
+- **Printed page**: 100
+- **Section**: ``sec_13`` (end, Art. 183 Remarks III–IV) / ``sec_14`` (start, ``§. 14. Von den Körpern und den ihnen verwandten Gebilden.``, Art. 184)
+- **Articles**: Conclusion of Art. 183 (Remarks III and IV); opening of ``§. 14.`` and Art. 184.
+- **Dual-column layouts**: One dual-column passage under Remark III separated by a centered vertical rule.
+- **Layout**: Centered short horizontal dividing rule above the two-line centered section heading ``§. 14.`` / ``Von den Körpern und den ihnen verwandten Gebilden.``.
+- **Cross-folio continuity**:
+  - Bottom line of Art. 184 breaks mid-word ``Ebenen-`` onto p. 101 (``0116.png``, ``büschel``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Aussenwinkel``, ``getheilt``, ``erstern``, ``unparer``, ``Theile``, ``heissen``, ``mehrern``, ``ausserhalb``, ``Reciproke``.
+  - Remark IV concludes with ``aus II und III.`` (without periods after ``II`` and ``III``).
+  - No diagrams or woodcuts (``graphics: []``).

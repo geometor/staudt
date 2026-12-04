@@ -1,0 +1,16 @@
+Folio 0167 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0167.png``
+- **Printed page**: 150
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Conclusion of Art. 265, Art. 266 (dual-column), Art. 267 (dual-column).
+- **Dual-column layouts**: Two consecutive side-by-side duality rows separated by a centered vertical rule (Art. 266 following a full-width lead-in clause, and Art. 267).
+- **Cross-folio continuity**:
+  - Top line completes the sentence begun at the bottom of p. 149 (``0166.png``).
+  - Art. 267 continues with a full-width remark at the top of p. 151 (``0168.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``projektivisch``, ``Curven``, ``Curve``, ``aufeinander``, ``andern``, ``projicirt``, ``zu einander``, ``perspektivisch``.
+  - Original singular form in Art. 265 continuation preserved verbatim: ``die Tangenten a, a_1 an diesem Punkte`` (for ``an diesen Punkten``).
+  - Missing comma after ``schneiden`` in Art. 267 right column (``schneiden einander entsprechend nennt``) preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

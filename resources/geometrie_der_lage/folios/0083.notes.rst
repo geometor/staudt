@@ -1,0 +1,10 @@
+- **IA Scan**: ``0083``
+- **Printed Page**: ``68``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 132 (continued: III. and start of closing paragraph, continuing onto p. 69)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``andern``, ``letztern``, ``projicirt``, ``collineär``, ``aufeinander``, ``mit einander``, ``schliessen``, ``reciprok``.
+  - Grammatical slip preserved verbatim in para. 2: ``in jedem der drei obigen Verfahrungsarten`` [sic: ``jedem`` for ``jeder``].
+  - Punctuation preserved verbatim in para. 1: comma after ``V_1,`` before ``mit der Geraden``.
+  - Cross-folio continuity: continues Art. 132 with III. from p. 67 (folio ``0082``) and breaks mid-word at ``räum-`` onto p. 69 (folio ``0084``).

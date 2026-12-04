@@ -1,0 +1,9 @@
+- **IA Scan**: ``0072``
+- **Printed Page**: ``57``
+- **Section**: ``sec_09`` (§. 9. Von zwei projektivischen einförmigen Gebilden)
+- **Articles**: Art. 115 (continued and completed), Art. 116 (start, continuing onto p. 58)
+- **Layout**: Short 4-line dual-column duality block at top (separated by vertical rule), followed by single-column prose. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Schaar``, ``andern``, ``seyen``, ``Projicirt``, ``Axe``, ``Axen``, ``so eben``, ``das erstere``, ``das letztere``, ``heisst``, ``diess``, ``aufeinander``.
+  - Preserved original grammatical readings verbatim: ``die drei geraden Gebilden u, u_1, u_2`` [sic: ``Gebilden``] in para. 3; ``nicht anderes`` [sic: for ``nichts anderes``] in Art. 116.
+  - Cross-folio continuity: continues Art. 115 from p. 56 (folio ``0071``); breaks mid-sentence in Art. 116 after ``Ist also ABCD`` onto p. 58 (folio ``0073``).

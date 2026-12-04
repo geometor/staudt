@@ -1,0 +1,19 @@
+:folio: 0072
+:page: 57
+:section: sec_09
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Jeder Punkt, welcher in einer Geraden der einen Schaar liegt, liegt auch in einer Geraden der andern Schaar.
+     - Jede Ebene, welche durch eine Gerade der einen Schaar geht, geht auch durch eine Gerade der andern Schaar.
+
+Es seyen :math:`v, v_1, v_2` drei Gerade der Schaar :math:`V`. Projicirt man nun die geraden Gebilde :math:`u, u_1` aus einer Axe :math:`u_2`, welche die drei Geraden :math:`v, v_1, v_2` schneidet, so erhält man zwei zu einander projektivische Ebenenbüschel, welche die drei Ebenen :math:`u_2 v, u_2 v_1, u_2 v_2` und folglich (106) alle ihre Elemente entsprechend gemein haben, daher jede Gerade der Schaar :math:`V`, weil die homologen Punkte, die sie verbindet, mit der Geraden :math:`u_2` in einerlei Ebene liegen, diese Gerade schneidet, und umgekehrt jede Gerade, welche die drei Geraden :math:`u, u_1, u_2` schneidet, der Schaar :math:`V` angehört, mithin jeder Punkt der Geraden :math:`u_2` in einer Geraden dieser Schaar liegt. Was aber so eben von der Geraden :math:`u_2` gesagt wurde, gilt von jeder Geraden, welche irgend drei Gerade der Schaar :math:`V` schneidet (der Schaar :math:`U` angehört).
+
+Zwei projektivische Ebenenbüschel :math:`u, u_1`, deren Axen :math:`u, u_1` nicht in einerlei Ebene liegen, erzeugen ebenfalls eine Regelfläche der obigen Art. Jede Gerade nämlich, in welcher ein Paar homologe Ebenen der Büschel sich schneiden, verbindet auch ein Paar homologe Punkte der geraden Gebilde :math:`u, u_1`, von welchen das erstere ein Schnitt des Büschels :math:`u_1` mit der Geraden :math:`u` und das letztere ein Schnitt des Büschels :math:`u` mit der Geraden :math:`u_1` ist.
+
+Anstatt von zwei zu einander projektivischen Gebilden auszugehen, kann man auch drei Gerade :math:`u, u_1, u_2` annehmen, von welchen keine zwei in einerlei Ebene liegen. Durch jede Gerade :math:`v`, welche die drei angenommenen Geraden schneidet, sind drei Ebenen :math:`vu, vu_1, vu_2` und drei Punkte :math:`vu, vu_1, vu_2` bestimmt. Nennt man nun je sechs solche Elemente einander entsprechend, so hat man die drei Ebenenbüschel :math:`u, u_1, u_2` und die drei geraden Gebilden :math:`u, u_1, u_2` projektivisch aufeinander bezogen.
+
+**116.** Werden zwei Gebilde :math:`G, G_1`, von welchen etwa jedes nur aus einzelnen Elementen besteht, projektivisch genannt, so heisst diess nicht anderes, als dass zwei Grundgebilde projektivisch so aufeinander bezogen werden können, dass dem Gebilde :math:`G` in dem einen das Gebilde :math:`G_1` im andern entspricht. Ist also :math:`ABCD`

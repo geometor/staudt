@@ -1,0 +1,10 @@
+- **IA Scan**: ``0103``
+- **Printed Page**: ``88``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 164 (end + *Anm.*), Art. 165 (complete, dual-column + single-column proof & plane dual), Art. 166 (start, dual-column theorem, continuing onto p. 89)
+- **Layout**: Single column at top (end of Art. 164 + indented ``*Anm.*``), dual-column block for Art. 165 (4 braced pairs), single-column prose (3 braced pairs), and dual-column block at bottom for Art. 166 (4 braced pairs). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Substituirt``, ``parer``, ``unparer``, ``parmal``, ``unparmal``, ``sey``, ``ausserhalb``, ``projicirt``, ``n mal``, ``Axe``.
+  - Complementary segment notation ``A·B`` rendered as ``:math:`A\cdot B```.
+  - Spaced-out ``A n m.`` rendered as ``*Anm.*``.
+  - Cross-folio continuity: continues mid-phrase from p. 87 (folio ``0102``); proof of Art. 166 follows on p. 89 (folio ``0104``).

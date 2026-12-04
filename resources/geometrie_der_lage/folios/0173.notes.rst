@@ -1,0 +1,9 @@
+- **IA Scan**: ``0173``
+- **Printed Page**: ``156``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 273 (end), Art. 274 (start, continuing onto p. 157)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``seyen``, ``letztern``, ``ausserhalb``, ``Uebergang``, ``andern``, ``erstern``, ``an einander``, ``einstimmig-projektivisch``, colon before ``Nimmt`` (``bestimmt: Nimmt``).
+  - Two turned letterpress sorts silently emended: line 9 ``Ueber-gaug`` (turned ``n``) → ``Uebergang``; line 29 ``Cnrve`` (turned ``u``) → ``Curve``.
+  - Cross-folio continuity: continues Art. 273 from p. 155 (folio ``0172``) and continues Art. 274 onto p. 157 (folio ``0174``).

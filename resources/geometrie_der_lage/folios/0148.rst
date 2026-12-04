@@ -1,0 +1,17 @@
+:folio: 0148
+:page: 131
+:section: sec_18
+:language: de
+
+zugeordnete Punkte durch eine Linie, so bildet diese mit der ihr zugeordneten Linie eine geschlossene Linie, welche ganz in dem Körper liegt und also von parer Ordnung ist. Da nun ein involutorisches System der obigen Art keine solche Linie enthält, so enthält es auch keinen involutorischen Körper.
+
+----
+
+§. 18. Polarsystem in der Ebene und im Strahlenbündel.
+======================================================
+
+**234.** Wenn zwei reciproke Systeme in einerlei Ebene liegen, und den Eckpunkten irgend eines Dreiecks :math:`ABC` die ihnen gegenüberliegenden Seiten entsprechen, so liegen die Systeme involutorisch.
+
+Entsprechen nämlich den Punkten :math:`A, B, C` des einen Systems die Geraden :math:`BC, AC, AB` des andern, so entsprechen auch den Geraden :math:`BC, AC, AB` des erstern Systems die Punkte :math:`A, B, C` des letztern. Wenn ferner der Geraden :math:`AP` des einen Systems, welche den Eckpunkt :math:`A` mit dem Punkte :math:`P` der Seite :math:`BC` verbindet, der Punkt :math:`P_1` des andern entspricht, so entspricht auch (215) der Geraden :math:`AP_1` des erstern Systems der Punkt :math:`P` des letztern und folglich auch dem Punkte :math:`P_1` des erstern die Gerade :math:`AP` des letztern. Da hiernach je zwei homologe Elemente, von welchen das eine durch einen Eckpunkt des Dreiecks :math:`ABC` geht, und also das andere in der diesem Eckpunkte gegenüberliegenden Seite liegt, einander doppelt entsprechen, so gilt diess auch von jedem Punkte, in welchem ein Strahl des Büschel :math:`A` von einem Strahle des Büschels :math:`B` geschnitten wird, und der Geraden, welche die jenen Strahlen entsprechenden Punkte verbindet.
+
+**235.** In einem ebenen Polarsysteme heisst jeder Punkt der Pol der ihm zugeordneten Geraden und jede Gerade die Polare des ihr zugeordneten Punktes, so dass also die Pole von allen Geraden, welche in einem und demselben Punkte sich schneiden, in der Polare dieses Punktes liegen und die Polaren von allen Punkten, welche einer und derselben Geraden angehören, in dem Pole dieser Geraden sich schneiden. Liegt ein Punkt in seiner

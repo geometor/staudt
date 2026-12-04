@@ -1,0 +1,9 @@
+- **IA Scan**: ``0052``
+- **Printed Page**: ``37``
+- **Section**: ``sec_07`` (§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.)
+- **Articles**: Art. 79 (end), Art. 80 (complete quadrangle / complete quadrilateral definitions), Art. 81, Art. 82 (start, continuing onto p. 38)
+- **Layout**: Alternating single-column prose and two 2-column duality blocks separated by vertical rules (Art. 80; Art. 81 para. 2), rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - In Art. 80 left column, ``In jedem Eckpunkte schneiden n - 1 Seiten`` omits reflexive ``sich`` (or uses ``schneiden`` intransitively); preserved verbatim.
+  - Preserved 1847 orthography and compound forms verbatim: ``nEcks``, ``nEck``, ``nSeit``, ``nEcke``, ``heisst``, ``heissen``, ``mit einander``, ``reciproken``, ``sey``.
+  - Cross-folio continuity: completes Art. 79 from p. 36 (folio ``0051``) and breaks mid-sentence in Art. 82 onto p. 38 (folio ``0053``).

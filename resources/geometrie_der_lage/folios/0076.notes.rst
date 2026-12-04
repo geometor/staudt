@@ -1,0 +1,9 @@
+- **IA Scan**: ``0076``
+- **Printed Page**: ``61``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 121 (end), Art. 122 (complete), Art. 123 (start, continuing onto p. 62)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``reciproker``, ``collineär``, ``reciprok``, ``heissen``, ``zu einander``, ``andern``, ``projicirt``, ``nEcke``, ``nSeit``, ``nSeite``, ``nKant``, ``u. s. w.``.
+  - Printer's turned-letter error in Art. 122 para. 2 line 3: printed ``ein Pnnkt`` (inverted ``u``), silently emended to ``ein Punkt``.
+  - Cross-folio continuity: continues mid-word ``je-dem`` from p. 60 (folio ``0075``) and breaks mid-clause after ``welche`` onto p. 62 (folio ``0077``).

@@ -1,0 +1,15 @@
+:folio: 0161
+:page: 144
+:section: sec_19
+:language: de
+
+Es werde die Seite :math:`AB` von den Seiten :math:`CD, DE` in den Punkten :math:`K, M` und die Seite :math:`BC` von den Seiten :math:`AF, EF` in den Punkten :math:`L, N` geschnitten. Da nun (255) die Strahlenbüschel :math:`D(BCEA), F(BCEA)` und mithin auch ihre Schnitte :math:`BKMA, BCNL` zu einander projektivisch sind, so liegen (108) die Punkte :math:`M, N` mit dem Schnittpunkte von :math:`KC` und :math:`AL` (oder :math:`CD` und :math:`AF`) in einer und derselben Geraden.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Was oben von den sechs Seiten eines in eine Curve II. Ordnung beschriebenen Sechsecks gesagt wurde, gilt auch von den fünf Seiten eines einbeschriebenen Fünfecks und der Geraden, welche die Curve in einem Eckpunkte desselben berührt, dann auch von den vier Seiten eines einbeschriebenen Vierecks und den Tangenten an zwei Eckpunkten und endlich auch von den drei Seiten eines einbeschriebenen Dreiecks und den Tangenten an seinen drei Eckpunkten, vorausgesetzt dass man jede Tangente, welche in Betrachtung kommt, zwischen den beiden Seiten einschaltet, welche im Berührungspunkte derselben sich schneiden.
+     - Was oben von den sechs Eckpunkten eines um eine Curve II. Ordnung beschriebenen Sechsecks gesagt wurde, gilt auch von den fünf Eckpunkten eines umbeschriebenen Fünfecks und dem Berührungspunkte einer Seite, dann auch von den vier Eckpunkten eines umbeschriebenen Vierecks und den Berührungspunkten zweier Seiten und endlich auch von den drei Eckpunkten eines unbeschriebenen Dreiecks und den Berührungspunkten seiner drei Seiten, vorausgesetzt dass man jeden Berührungspunkt, welcher in Betrachtung kommt, zwischen den beiden Eckpunkten einschalte, die mit ihm in einer und derselben Seite liegen.
+
+**258.** Durch jedes ebene Fünfeck :math:`ABCDE` sind zwei Curven II. Ordnung bestimmt, von welchen nämlich die eine :math:`k` durch die fünf Eckpunkte des Fünfecks geht, die andere :math:`s` aber die fünf Seiten desselben berührt. Betrachtet man (238) die Eckpunkte :math:`A, B, C, D, E` des Fünfecks als die Pole der ihnen gegenüberliegenden Seiten, so erhält man ein Polarsystem, in welchem jeder von den beiden Curven der der andern sich anschmiegende Strahlenbüschel zugeordnet ist.

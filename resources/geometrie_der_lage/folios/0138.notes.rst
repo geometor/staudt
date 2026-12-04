@@ -1,0 +1,16 @@
+Folio 0138 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0138.png``
+- **Printed page**: 123
+- **Section**: ``sec_16`` (§. 16. Involutionen.)
+- **Articles**: Conclusion of Art. 223 (two-row dual-column), start of Art. 224 (dual-column theorem + start of proof).
+- **Dual-column layouts**: Two dual-column blocks separated by centered vertical rules (Art. 223 continuation/corollary; Art. 224 statement).
+- **Cross-folio continuity**:
+  - Top dual columns complete the mid-sentence breaks of Art. 223 from p. 122 (``0137.png``).
+  - Bottom sentence of Art. 224 proof breaks mid-sentence (``von welchen der eine das``) onto p. 124 (``0139.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``andern``, ``erstern``, ``letztern``, ``projicirt``, ``zu einander``, ``concentrisch``, ``seyen``, ``eben so``.
+  - Turned-letter printer sorts silently rectified in text and logged here: Art. 224 left column line 11 prints ``Pnnkte`` (turned ``u``) for ``Punkte``; bottom proof line 7 prints ``ans`` (turned ``u``) for ``aus``; line 8 prints ``nnd`` (turned ``u``) for ``und``.
+  - Bottom proof line 1 preserves the printed comma after ``P_1`` (``Schnittpunkt P_1, der Geraden``).
+  - No diagrams or woodcuts (``graphics: []``).

@@ -1,0 +1,14 @@
+Folio 0168 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0168.png``
+- **Printed page**: 151
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Conclusion of Art. 267 (spatial remark), Art. 268 (dual-column), start of Art. 269 (dual-column + start of proof).
+- **Dual-column layouts**: Two consecutive side-by-side duality rows separated by a centered vertical rule (Art. 268 and Art. 269).
+- **Cross-folio continuity**:
+  - Top paragraph adds a spatial remark concluding Art. 267 from p. 150 (``0167.png``).
+  - Bottom sentence of Art. 269 proof breaks after ``Werden`` and continues onto p. 152 (``0169.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curven``, ``Curve``, ``collineären``, ``concentrische``, ``mit einander``, ``perspektivisch``, ``aufeinander``, ``projicirt``, ``erstern``, ``conjugirt``, ``seyen``, ``sey``.
+  - No diagrams or woodcuts (``graphics: []``).

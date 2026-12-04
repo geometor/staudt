@@ -1,0 +1,1845 @@
+{
+  "edition": "geometrie_der_lage",
+  "title": "Geometry of Position (Geometrie der Lage, 1847)",
+  "author": "Karl Georg Christian von Staudt",
+  "year": 1847,
+  "language": "de",
+  "witness": "Internet Archive geometriederlage00stauuoft (Nürnberg: Fr. Korn, 1847)",
+  "total_scans": 236,
+  "ignored_folios": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006",
+    "0007",
+    "0009",
+    "0010",
+    "0011",
+    "0139",
+    "0140",
+    "0229",
+    "0230",
+    "0236"
+  ],
+  "units": [
+    {
+      "slug": "vorwort",
+      "order": 1,
+      "canonical_id": "Vorwort",
+      "title_en": "Preface (Vorwort)",
+      "title_de": "Vorwort",
+      "pages": "III–IV",
+      "folios": [
+        "0008",
+        "0012",
+        "0013"
+      ],
+      "start_marker": null,
+      "end_marker": null,
+      "excerpt": "Karl Georg Christian von Staudt's August 1847 Erlangen preface proclaiming the emancipation of the Geometry of Position from metrical measurement."
+    },
+    {
+      "slug": "inhalt",
+      "order": 2,
+      "canonical_id": "Inhalt",
+      "title_en": "Table of Contents (Inhalt)",
+      "title_de": "Inhalt",
+      "pages": "V–VI",
+      "folios": [
+        "0014",
+        "0015"
+      ],
+      "start_marker": null,
+      "end_marker": null,
+      "excerpt": "Original 1847 table of contents indexing all twenty-five paragraphs (§§ 1–25) and the metric Appendix across pages 1–216."
+    },
+    {
+      "slug": "sec_01",
+      "order": 3,
+      "canonical_id": "§ 1",
+      "title_en": "§ 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces",
+      "title_de": "§. 1. Einleitung. Der Strahlenbündel. Winkelräume und Winkelflächen.",
+      "pages": "1–7",
+      "folios": [
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022"
+      ],
+      "start_marker": "§. 1.",
+      "end_marker": "§. 2.",
+      "excerpt": "Foundational notions of unbounded space, solids, surfaces, lines, points, closed curves, bundles of rays, and angular regions (Articles 1–17)."
+    },
+    {
+      "slug": "sec_02",
+      "order": 4,
+      "canonical_id": "§ 2",
+      "title_en": "§ 2. The Plane, Pencils of Rays & Pencils of Planes",
+      "title_de": "§. 2. Die Ebene. Der Strahlenbüschel und der Ebenenbüschel.",
+      "pages": "7–12",
+      "folios": [
+        "0022",
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027"
+      ],
+      "start_marker": "§. 2.",
+      "end_marker": null,
+      "excerpt": "Incidence of straight lines and planes, flat pencils of rays, axial pencils of planes, and complementary angle notation (Articles 18–30)."
+    },
+    {
+      "slug": "sec_03",
+      "order": 5,
+      "canonical_id": "§ 3",
+      "title_en": "§ 3. On Parallels",
+      "title_de": "§. 3. Von den Parallelen.",
+      "pages": "13–18",
+      "folios": [
+        "0028",
+        "0029",
+        "0030",
+        "0031",
+        "0032",
+        "0033"
+      ],
+      "start_marker": "§. 3.",
+      "end_marker": "§. 4.",
+      "excerpt": "Parallel straight lines, parallel planes, common direction and common aspect (Stellung), and parallel pencils (Articles 31–42)."
+    },
+    {
+      "slug": "sec_04",
+      "order": 6,
+      "canonical_id": "§ 4",
+      "title_en": "§ 4. On n-Gons, n-Edges & Polyhedra",
+      "title_de": "§. 4. Von den nEcken, nKanten und Polyedern.",
+      "pages": "18–23",
+      "folios": [
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038"
+      ],
+      "start_marker": "§. 4.",
+      "end_marker": "§. 5.",
+      "excerpt": "Simple polygons, polyhedral corners, von Staudt's spanning-tree proof of Euler's polyhedron formula E + F = K + 2, and Platonic classification (Articles 43–53)."
+    },
+    {
+      "slug": "sec_05",
+      "order": 7,
+      "canonical_id": "§ 5",
+      "title_en": "§ 5. Infinitely Distant Elements",
+      "title_de": "§. 5. Unendlich ferne Elemente.",
+      "pages": "23–30",
+      "folios": [
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045"
+      ],
+      "start_marker": "§. 5.",
+      "end_marker": "§. 6.",
+      "excerpt": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65)."
+    },
+    {
+      "slug": "sec_06",
+      "order": 8,
+      "canonical_id": "§ 6",
+      "title_en": "§ 6. The Law of Reciprocity (Duality)",
+      "title_de": "§. 6. Gesetz der Reciprocität.",
+      "pages": "30–36",
+      "folios": [
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051"
+      ],
+      "start_marker": "§. 6.",
+      "end_marker": "§. 7.",
+      "excerpt": "Three-dimensional point-plane reciprocity and planar/bundle duality presented in von Staudt's parallel two-column incidence proofs (Articles 66–78)."
+    },
+    {
+      "slug": "sec_07",
+      "order": 9,
+      "canonical_id": "§ 7",
+      "title_en": "§ 7. On Complete n-Gons, n-Laterals & Desargues's Theorem",
+      "title_de": "§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.",
+      "pages": "36–43",
+      "folios": [
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058"
+      ],
+      "start_marker": "§. 7.",
+      "end_marker": "§. 8.",
+      "excerpt": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues's theorem on perspective triangles, and perspective tetrahedra (Articles 79–92)."
+    },
+    {
+      "slug": "sec_08",
+      "order": 10,
+      "canonical_id": "§ 8",
+      "title_en": "§ 8. Harmonic Forms",
+      "title_de": "§. 8. Harmonische Gebilde.",
+      "pages": "43–49",
+      "folios": [
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064"
+      ],
+      "start_marker": "§. 8.",
+      "end_marker": "§. 9.",
+      "excerpt": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102)."
+    },
+    {
+      "slug": "sec_09",
+      "order": 11,
+      "canonical_id": "§ 9",
+      "title_en": "§ 9. Projective Relationship Between One-Dimensional Forms",
+      "title_de": "§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.",
+      "pages": "49–60",
+      "folios": [
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075"
+      ],
+      "start_marker": "§. 9.",
+      "end_marker": "§. 10.",
+      "excerpt": "Projective correspondence defined by preservation of harmonic nets, perspectivity, the Fundamental Theorem of Projective Geometry, and sense preservation (Articles 103–120)."
+    },
+    {
+      "slug": "sec_10",
+      "order": 12,
+      "canonical_id": "§ 10",
+      "title_en": "§ 10. Projective Relationship Between Two-Dimensional & Spatial Systems",
+      "title_de": "§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.",
+      "pages": "60–72",
+      "folios": [
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087"
+      ],
+      "start_marker": "§. 10.",
+      "end_marker": "§. 11.",
+      "excerpt": "Collineations and correlations between planes, bundles, and three-dimensional projective spaces determined by four or five elements (Articles 121–138)."
+    },
+    {
+      "slug": "sec_11",
+      "order": 13,
+      "canonical_id": "§ 11",
+      "title_en": "§ 11. On Curves, Surfaces & Related Forms",
+      "title_de": "§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.",
+      "pages": "72–81",
+      "folios": [
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096"
+      ],
+      "start_marker": "§. 11.",
+      "end_marker": "§. 12.",
+      "excerpt": "Topological and projective treatment of curves, tangents, osculating planes, ruled and curved surfaces, and dual developables (Articles 139–152)."
+    },
+    {
+      "slug": "sec_12",
+      "order": 14,
+      "canonical_id": "§ 12",
+      "title_en": "§ 12. Classification of Closed Curves & Surfaces by Even & Odd Order",
+      "title_de": "§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.",
+      "pages": "81–89",
+      "folios": [
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103",
+        "0104"
+      ],
+      "start_marker": "§. 12.",
+      "end_marker": null,
+      "excerpt": "Parity classification of closed projective curves and surfaces into even-order (parer) and odd-order (unparer) topological types (Articles 153–168)."
+    },
+    {
+      "slug": "sec_13",
+      "order": 15,
+      "canonical_id": "§ 13",
+      "title_en": "§ 13. On Plane Figures & Related Forms",
+      "title_de": "§. 13. Von den ebenen Figuren und den ihnen verwandten Gebilden.",
+      "pages": "90–100",
+      "folios": [
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115"
+      ],
+      "start_marker": "§. 13.",
+      "end_marker": "§. 14.",
+      "excerpt": "Projective boundaries of plane figures, convex polygons, interior and exterior regions, and dual partitions by points and lines (Articles 169–183)."
+    },
+    {
+      "slug": "sec_14",
+      "order": 16,
+      "canonical_id": "§ 14",
+      "title_en": "§ 14. On Solids & Related Forms",
+      "title_de": "§. 14. Von den Körpern und den ihnen verwandten Gebilden.",
+      "pages": "100–109",
+      "folios": [
+        "0115",
+        "0116",
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121",
+        "0122",
+        "0123",
+        "0124"
+      ],
+      "start_marker": "§. 14.",
+      "end_marker": null,
+      "excerpt": "Projective classification of spatial regions, eight species of projective tetrahedra, convex bodies, and reciprocal envelopes (Articles 184–196)."
+    },
+    {
+      "slug": "sec_15",
+      "order": 17,
+      "canonical_id": "§ 15",
+      "title_en": "§ 15. Elements of Return (Cusps & Inflections)",
+      "title_de": "§. 15. Rückkehrelemente.",
+      "pages": "110–118",
+      "folios": [
+        "0125",
+        "0126",
+        "0127",
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133"
+      ],
+      "start_marker": "§. 15.",
+      "end_marker": "§. 16.",
+      "excerpt": "Singular points, cusps, stationary tangents, inflection points, and von Staudt's combinatorial sign-triple calculus for space curves (Articles 197–212)."
+    },
+    {
+      "slug": "sec_16",
+      "order": 18,
+      "canonical_id": "§ 16",
+      "title_en": "§ 16. Involutions",
+      "title_de": "§. 16. Involutionen.",
+      "pages": "118–125",
+      "folios": [
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0141",
+        "0142"
+      ],
+      "start_marker": "§. 16.",
+      "end_marker": "§. 17.",
+      "excerpt": "Reciprocal involutory projectivities, Desargues's quadrangle involution theorem, projective axis and center, and Pappus's hexagon theorem (Articles 213–225)."
+    },
+    {
+      "slug": "sec_17",
+      "order": 19,
+      "canonical_id": "§ 17",
+      "title_en": "§ 17. Involutory Systems",
+      "title_de": "§. 17. Involutorische Systeme.",
+      "pages": "125–131",
+      "folios": [
+        "0142",
+        "0143",
+        "0144",
+        "0145",
+        "0146",
+        "0147",
+        "0148"
+      ],
+      "start_marker": "§. 17.",
+      "end_marker": "§. 18.",
+      "excerpt": "Planar and spatial involutory collineations (harmonic homologies) and involutory correlations founding the theory of polar systems (Articles 226–233)."
+    },
+    {
+      "slug": "sec_18",
+      "order": 20,
+      "canonical_id": "§ 18",
+      "title_en": "§ 18. Polar Systems in the Plane & in the Bundle of Rays",
+      "title_de": "§. 18. Polarsystem in der Ebene und im Strahlenbündel.",
+      "pages": "131–137",
+      "folios": [
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154"
+      ],
+      "start_marker": "§. 18.",
+      "end_marker": "§. 19.",
+      "excerpt": "Poles and polars, self-polar triangles, conjugate elements, and the distinction between uniform and incidence-bearing polar systems (Articles 234–245)."
+    },
+    {
+      "slug": "sec_19",
+      "order": 21,
+      "canonical_id": "§ 19",
+      "title_en": "§ 19. Curves & Cones of the Second Order",
+      "title_de": "§. 19. Curven und Kegelflächen II. Ordnung.",
+      "pages": "137–148",
+      "folios": [
+        "0154",
+        "0155",
+        "0156",
+        "0157",
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165"
+      ],
+      "start_marker": "§. 19.",
+      "end_marker": null,
+      "excerpt": "Von Staudt's celebrated polar definition of conic sections and quadric cones as loci of self-conjugate points and tangents, Steiner's generation, and Pascal's and Brianchon's theorems (Articles 246–263)."
+    },
+    {
+      "slug": "sec_20",
+      "order": 22,
+      "canonical_id": "§ 20",
+      "title_en": "§ 20. Projective Relations Between Curves of the Second Order",
+      "title_de": "§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.",
+      "pages": "149–164",
+      "folios": [
+        "0166",
+        "0167",
+        "0168",
+        "0169",
+        "0170",
+        "0171",
+        "0172",
+        "0173",
+        "0174",
+        "0175",
+        "0176",
+        "0177",
+        "0178",
+        "0179",
+        "0180",
+        "0181"
+      ],
+      "start_marker": "§. 20.",
+      "end_marker": null,
+      "excerpt": "Projective pencils and ranges on conics, involution centers and axes on a conic, and inscribed and circumscribed polygons (Articles 264–283)."
+    },
+    {
+      "slug": "sec_21",
+      "order": 23,
+      "canonical_id": "§ 21",
+      "title_en": "§ 21. Common Points & Tangents of Two Curves of the Second Order",
+      "title_de": "§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.",
+      "pages": "165–172",
+      "folios": [
+        "0182",
+        "0183",
+        "0184",
+        "0185",
+        "0186",
+        "0187",
+        "0188",
+        "0189"
+      ],
+      "start_marker": "§. 21.",
+      "end_marker": "§. 22.",
+      "excerpt": "Synthetic intersection analysis of two conics, common self-polar triangles, contact orders, and real vs. imaginary intersection counts (Articles 284–295)."
+    },
+    {
+      "slug": "sec_22",
+      "order": 24,
+      "canonical_id": "§ 22",
+      "title_en": "§ 22. On Lines of the Second Order in General",
+      "title_de": "§. 22. Von den Linien II. Ordnung überhaupt.",
+      "pages": "172–178",
+      "folios": [
+        "0189",
+        "0190",
+        "0191",
+        "0192",
+        "0193",
+        "0194",
+        "0195"
+      ],
+      "start_marker": "§. 22.",
+      "end_marker": "§. 23.",
+      "excerpt": "Lines and pencils of the second order, perspective triangles, Desargues's involution theorem, self-polar triangle triads, quadrangle conjugacy, and the projective nine-point conic (Articles 296–303)."
+    },
+    {
+      "slug": "sec_23",
+      "order": 25,
+      "canonical_id": "§ 23",
+      "title_en": "§ 23. Problems of the Second Degree",
+      "title_de": "§. 23. Aufgaben vom zweiten Grade.",
+      "pages": "178–189",
+      "folios": [
+        "0195",
+        "0196",
+        "0197",
+        "0198",
+        "0199",
+        "0200",
+        "0201",
+        "0202",
+        "0203",
+        "0204",
+        "0205",
+        "0206"
+      ],
+      "start_marker": "§. 23.",
+      "end_marker": null,
+      "excerpt": "Purely linear constructions of double elements of projectivities on a conic and all quadratic geometric problems given a single fixed conic (Articles 304–317)."
+    },
+    {
+      "slug": "sec_24",
+      "order": 26,
+      "canonical_id": "§ 24",
+      "title_en": "§ 24. Polar Systems in Space",
+      "title_de": "§. 24. Polarsysteme im Raume.",
+      "pages": "190–196",
+      "folios": [
+        "0207",
+        "0208",
+        "0209",
+        "0210",
+        "0211",
+        "0212",
+        "0213"
+      ],
+      "start_marker": "§. 24.",
+      "end_marker": "§ 25.",
+      "excerpt": "Three-dimensional polarities, conjugate lines, self-polar tetrahedra, null systems (skew involutory correlations), and focal planes (Articles 318–327)."
+    },
+    {
+      "slug": "sec_25",
+      "order": 27,
+      "canonical_id": "§ 25",
+      "title_en": "§ 25. Surfaces of the Second Order",
+      "title_de": "§ 25. Flächen II. Ordnung.",
+      "pages": "196–203",
+      "folios": [
+        "0213",
+        "0214",
+        "0215",
+        "0216",
+        "0217",
+        "0218",
+        "0219",
+        "0220"
+      ],
+      "start_marker": "§ 25.",
+      "end_marker": "Anhang.",
+      "excerpt": "Quadric surfaces as incidence loci of spatial polar systems, doubly ruled hyperboloids, reguli, and classification of non-ruled vs. ruled quadrics (Articles 328–335)."
+    },
+    {
+      "slug": "anhang",
+      "order": 28,
+      "canonical_id": "Anhang",
+      "title_en": "Appendix: Metric Properties of Conics & Quadrics (Anhang)",
+      "title_de": "Anhang.",
+      "pages": "203–216",
+      "folios": [
+        "0220",
+        "0221",
+        "0222",
+        "0223",
+        "0224",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0231",
+        "0232",
+        "0233",
+        "0234",
+        "0235"
+      ],
+      "start_marker": "Anhang.",
+      "end_marker": null,
+      "excerpt": "Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author's Erratum."
+    }
+  ],
+  "collections": [
+    {
+      "path": "index.rst",
+      "meta": {
+        "navigation": "header",
+        "order": "1",
+        "type": "book",
+        "nav_title": "Geometry of Position",
+        "breadcrumb_title": "Geometry of Position",
+        "layout": "book",
+        "title": "Geometry of Position",
+        "book_title": "Geometry of Position",
+        "book_subtitle": "Geometrie der Lage (1847) — Karl Georg Christian von Staudt",
+        "author": "Karl Georg Christian von Staudt",
+        "year": "1847",
+        "tracks": "English: index | German: title-de | Summary: summary",
+        "excerpt": "Karl Georg Christian von Staudt's foundational 1847 treatise Geometrie der Lage, liberating harmonic division, complete quadrangles, projectivities, conics, and quadrics from metrical measurement through pure straightedge incidence.",
+        "kicker": "Nuremberg · 1847 · 28 Units (§§ 1–25 + Appendix) · 236 Archival Folios · 4 Tracks",
+        "description": "Complete 1847 Nuremberg witness of von Staudt's Geometrie der Lage assembled verbatim from 236 archival folios.",
+        "card_image": "_static/figures/unit2_complete_quadrangle_harmonic.svg"
+      },
+      "anchors": [
+        "geometrie-index",
+        "geometrie-der-lage-index"
+      ],
+      "title": "Geometry of Position",
+      "rubric": "*Geometrie der Lage* (Nuremberg, 1847) — Karl Georg Christian von Staudt",
+      "title_page_lines": [
+        "**Author:** :person:`Karl Georg Christian von Staudt <staudt>`",
+        "**First German Edition (1847):** *Geometrie der Lage*, Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847 (Internet Archive ``geometriederlage00stauuoft``, 236 scans).",
+        "**English Translation:** Complete original scholarly translation directly from the 1847 Nuremberg witness for the GEOMETOR Digital Scriptorium.",
+        "**Digital Critical Codex:** Synchronized 4-track edition (*English · German · Summary · Notes*) with exact straightedge SVG plates."
+      ],
+      "epigraph": {
+        "quote": "“I have therefore attempted in the present treatise to make the Geometry of Position an autonomous science that stands in no need of measurement.”",
+        "attribution": ":person:`Karl Georg Christian von Staudt <staudt>`, :cite:`*Geometrie der Lage* (1847), *Vorwort* <staudt:1847>`"
+      },
+      "collection_heading": "Sections",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-de\n   summary"
+      ]
+    }
+  ],
+  "folios": {
+    "0001": {
+      "status": "ignored",
+      "kind": "cover"
+    },
+    "0002": {
+      "status": "ignored",
+      "kind": "cover"
+    },
+    "0003": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0004": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0005": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0006": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0007": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0008": {
+      "status": "mapped",
+      "unit": "vorwort",
+      "kind": "body"
+    },
+    "0009": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0010": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0011": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0012": {
+      "status": "mapped",
+      "unit": "vorwort",
+      "kind": "body"
+    },
+    "0013": {
+      "status": "mapped",
+      "unit": "vorwort",
+      "kind": "body"
+    },
+    "0014": {
+      "status": "mapped",
+      "unit": "inhalt",
+      "kind": "body"
+    },
+    "0015": {
+      "status": "mapped",
+      "unit": "inhalt",
+      "kind": "body"
+    },
+    "0016": {
+      "status": "mapped",
+      "unit": "sec_01",
+      "kind": "body"
+    },
+    "0017": {
+      "status": "mapped",
+      "unit": "sec_01",
+      "kind": "body"
+    },
+    "0018": {
+      "status": "mapped",
+      "unit": "sec_01",
+      "kind": "body"
+    },
+    "0019": {
+      "status": "mapped",
+      "unit": "sec_01",
+      "kind": "body"
+    },
+    "0020": {
+      "status": "mapped",
+      "unit": "sec_01",
+      "kind": "body"
+    },
+    "0021": {
+      "status": "mapped",
+      "unit": "sec_01",
+      "kind": "body"
+    },
+    "0022": {
+      "status": "mapped",
+      "unit": "sec_02",
+      "kind": "body"
+    },
+    "0023": {
+      "status": "mapped",
+      "unit": "sec_02",
+      "kind": "body"
+    },
+    "0024": {
+      "status": "mapped",
+      "unit": "sec_02",
+      "kind": "body"
+    },
+    "0025": {
+      "status": "mapped",
+      "unit": "sec_02",
+      "kind": "body"
+    },
+    "0026": {
+      "status": "mapped",
+      "unit": "sec_02",
+      "kind": "body"
+    },
+    "0027": {
+      "status": "mapped",
+      "unit": "sec_02",
+      "kind": "body"
+    },
+    "0028": {
+      "status": "mapped",
+      "unit": "sec_03",
+      "kind": "body"
+    },
+    "0029": {
+      "status": "mapped",
+      "unit": "sec_03",
+      "kind": "body"
+    },
+    "0030": {
+      "status": "mapped",
+      "unit": "sec_03",
+      "kind": "body"
+    },
+    "0031": {
+      "status": "mapped",
+      "unit": "sec_03",
+      "kind": "body"
+    },
+    "0032": {
+      "status": "mapped",
+      "unit": "sec_03",
+      "kind": "body"
+    },
+    "0033": {
+      "status": "mapped",
+      "unit": "sec_04",
+      "kind": "body"
+    },
+    "0034": {
+      "status": "mapped",
+      "unit": "sec_04",
+      "kind": "body"
+    },
+    "0035": {
+      "status": "mapped",
+      "unit": "sec_04",
+      "kind": "body"
+    },
+    "0036": {
+      "status": "mapped",
+      "unit": "sec_04",
+      "kind": "body"
+    },
+    "0037": {
+      "status": "mapped",
+      "unit": "sec_04",
+      "kind": "body"
+    },
+    "0038": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0039": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0040": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0041": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0042": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0043": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0044": {
+      "status": "mapped",
+      "unit": "sec_05",
+      "kind": "body"
+    },
+    "0045": {
+      "status": "mapped",
+      "unit": "sec_06",
+      "kind": "body"
+    },
+    "0046": {
+      "status": "mapped",
+      "unit": "sec_06",
+      "kind": "body"
+    },
+    "0047": {
+      "status": "mapped",
+      "unit": "sec_06",
+      "kind": "body"
+    },
+    "0048": {
+      "status": "mapped",
+      "unit": "sec_06",
+      "kind": "body"
+    },
+    "0049": {
+      "status": "mapped",
+      "unit": "sec_06",
+      "kind": "body"
+    },
+    "0050": {
+      "status": "mapped",
+      "unit": "sec_06",
+      "kind": "body"
+    },
+    "0051": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0052": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0053": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0054": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0055": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0056": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0057": {
+      "status": "mapped",
+      "unit": "sec_07",
+      "kind": "body"
+    },
+    "0058": {
+      "status": "mapped",
+      "unit": "sec_08",
+      "kind": "body"
+    },
+    "0059": {
+      "status": "mapped",
+      "unit": "sec_08",
+      "kind": "body"
+    },
+    "0060": {
+      "status": "mapped",
+      "unit": "sec_08",
+      "kind": "body"
+    },
+    "0061": {
+      "status": "mapped",
+      "unit": "sec_08",
+      "kind": "body"
+    },
+    "0062": {
+      "status": "mapped",
+      "unit": "sec_08",
+      "kind": "body"
+    },
+    "0063": {
+      "status": "mapped",
+      "unit": "sec_08",
+      "kind": "body"
+    },
+    "0064": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0065": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0066": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0067": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0068": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0069": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0070": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0071": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0072": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0073": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0074": {
+      "status": "mapped",
+      "unit": "sec_09",
+      "kind": "body"
+    },
+    "0075": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0076": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0077": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0078": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0079": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0080": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0081": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0082": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0083": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0084": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0085": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0086": {
+      "status": "mapped",
+      "unit": "sec_10",
+      "kind": "body"
+    },
+    "0087": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0088": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0089": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0090": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0091": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0092": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0093": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0094": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0095": {
+      "status": "mapped",
+      "unit": "sec_11",
+      "kind": "body"
+    },
+    "0096": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0097": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0098": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0099": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0100": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0101": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0102": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0103": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0104": {
+      "status": "mapped",
+      "unit": "sec_12",
+      "kind": "body"
+    },
+    "0105": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0106": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0107": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0108": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0109": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0110": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0111": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0112": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0113": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0114": {
+      "status": "mapped",
+      "unit": "sec_13",
+      "kind": "body"
+    },
+    "0115": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0116": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0117": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0118": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0119": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0120": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0121": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0122": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0123": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0124": {
+      "status": "mapped",
+      "unit": "sec_14",
+      "kind": "body"
+    },
+    "0125": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0126": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0127": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0128": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0129": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0130": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0131": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0132": {
+      "status": "mapped",
+      "unit": "sec_15",
+      "kind": "body"
+    },
+    "0133": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0134": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0135": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0136": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0137": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0138": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0139": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0140": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0141": {
+      "status": "mapped",
+      "unit": "sec_16",
+      "kind": "body"
+    },
+    "0142": {
+      "status": "mapped",
+      "unit": "sec_17",
+      "kind": "body"
+    },
+    "0143": {
+      "status": "mapped",
+      "unit": "sec_17",
+      "kind": "body"
+    },
+    "0144": {
+      "status": "mapped",
+      "unit": "sec_17",
+      "kind": "body"
+    },
+    "0145": {
+      "status": "mapped",
+      "unit": "sec_17",
+      "kind": "body"
+    },
+    "0146": {
+      "status": "mapped",
+      "unit": "sec_17",
+      "kind": "body"
+    },
+    "0147": {
+      "status": "mapped",
+      "unit": "sec_17",
+      "kind": "body"
+    },
+    "0148": {
+      "status": "mapped",
+      "unit": "sec_18",
+      "kind": "body"
+    },
+    "0149": {
+      "status": "mapped",
+      "unit": "sec_18",
+      "kind": "body"
+    },
+    "0150": {
+      "status": "mapped",
+      "unit": "sec_18",
+      "kind": "body"
+    },
+    "0151": {
+      "status": "mapped",
+      "unit": "sec_18",
+      "kind": "body"
+    },
+    "0152": {
+      "status": "mapped",
+      "unit": "sec_18",
+      "kind": "body"
+    },
+    "0153": {
+      "status": "mapped",
+      "unit": "sec_18",
+      "kind": "body"
+    },
+    "0154": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0155": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0156": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0157": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0158": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0159": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0160": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0161": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0162": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0163": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0164": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0165": {
+      "status": "mapped",
+      "unit": "sec_19",
+      "kind": "body"
+    },
+    "0166": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0167": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0168": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0169": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0170": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0171": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0172": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0173": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0174": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0175": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0176": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0177": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0178": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0179": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0180": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0181": {
+      "status": "mapped",
+      "unit": "sec_20",
+      "kind": "body"
+    },
+    "0182": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0183": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0184": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0185": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0186": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0187": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0188": {
+      "status": "mapped",
+      "unit": "sec_21",
+      "kind": "body"
+    },
+    "0189": {
+      "status": "mapped",
+      "unit": "sec_22",
+      "kind": "body"
+    },
+    "0190": {
+      "status": "mapped",
+      "unit": "sec_22",
+      "kind": "body"
+    },
+    "0191": {
+      "status": "mapped",
+      "unit": "sec_22",
+      "kind": "body"
+    },
+    "0192": {
+      "status": "mapped",
+      "unit": "sec_22",
+      "kind": "body"
+    },
+    "0193": {
+      "status": "mapped",
+      "unit": "sec_22",
+      "kind": "body"
+    },
+    "0194": {
+      "status": "mapped",
+      "unit": "sec_22",
+      "kind": "body"
+    },
+    "0195": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0196": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0197": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0198": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0199": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0200": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0201": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0202": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0203": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0204": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0205": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0206": {
+      "status": "mapped",
+      "unit": "sec_23",
+      "kind": "body"
+    },
+    "0207": {
+      "status": "mapped",
+      "unit": "sec_24",
+      "kind": "body"
+    },
+    "0208": {
+      "status": "mapped",
+      "unit": "sec_24",
+      "kind": "body"
+    },
+    "0209": {
+      "status": "mapped",
+      "unit": "sec_24",
+      "kind": "body"
+    },
+    "0210": {
+      "status": "mapped",
+      "unit": "sec_24",
+      "kind": "body"
+    },
+    "0211": {
+      "status": "mapped",
+      "unit": "sec_24",
+      "kind": "body"
+    },
+    "0212": {
+      "status": "mapped",
+      "unit": "sec_24",
+      "kind": "body"
+    },
+    "0213": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0214": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0215": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0216": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0217": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0218": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0219": {
+      "status": "mapped",
+      "unit": "sec_25",
+      "kind": "body"
+    },
+    "0220": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0221": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0222": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0223": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0224": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0225": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0226": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0227": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0228": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0229": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0230": {
+      "status": "ignored",
+      "kind": "blank"
+    },
+    "0231": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0232": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0233": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0234": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0235": {
+      "status": "mapped",
+      "unit": "anhang",
+      "kind": "body"
+    },
+    "0236": {
+      "status": "ignored",
+      "kind": "blank"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+:folio: 0216
+:page: 199
+:section: sec_25
+:language: de
+
+keiner von den beiden Geraden einen Punkt gemein oder sie wird von jeder derselben in zwei Punkten geschnitten. Der Geraden, welche den Punkt :math:`ap` mit dem Punkte :math:`bq` verbindet, ist die Schnittlinie der Ebenen :math:`ap, bq` zugeordnet, welche durch die Punkte :math:`bp, aq` geht.
+
+**330.** Eine gewöhnliche Fläche II. Ordnung :math:`F` oder auch der von ihr eingeschlossene Körper :math:`K` heisst ein Ellipsoid oder ein elliptisches Paraboloid oder ein zweischaliges Hyperboloid, je nachdem die Fläche :math:`F` mit der unendlich fernen Ebene gar keinen Punkt gemein hat oder diese Ebene in einem Punkte berührt oder in einer Curve :math:`s` schneidet, oder, was dasselbe ist, je nachdem der Pol :math:`M` der unendlich fernen Ebene in dem Körper :math:`K` oder in seiner Oberfläche oder ausserhalb desselben liegt. Im letzten Fall ist der Punkt :math:`M` der Mittelpunkt des Assymptotenkegels, dessen Mantel nämlich die Fläche :math:`F` in der unendlich fernen Curve :math:`s` berührt.
+
+Eine Regelfläche II. Ordnung :math:`F` heisst ein hyperbolisches Paraboloid oder ein einschaliges Hyperboloid, je nachdem sie die unendlich ferne Ebene in zwei Geraden oder in einer Curve II. Ordnung schneidet. Im erstern Falle sind die Richtungen von allen Geraden einer und derselben Schaar in der Stellung enthalten, in welcher die unendlich ferne Gerade der andern Schaar liegt. Im letztern Falle ist der Pol der unendlich fernen Ebene der Mittelpunkt des Assymptotenkegels, dessen Mantel nämlich (auf seiner äussern Seite) von der Fläche :math:`F` in jener unendlich fernen Curve berührt wird.
+
+   **Anm.** Wird eine Fläche II. Ordnung nicht ausdrücklich eine Kegelfläche genannt, so ist gewöhnlich eine andere Fläche II. Ordnung (die Ordnungsfläche eines räumlichen Polarsystems) gemeint.
+
+**331.** Da in jeder Geraden, welche eine Fläche II. Ordnung in zwei Punkten schneidet, diese Punkte durch je zwei einander conjugirte Punkte harmonisch getrennt sind, so kann man die Punkte der Fläche auf unendlich viele Arten involutorisch paaren. Man darf nur entweder irgend eine Ebene :math:`U`, welche nicht durch ihren Pol geht, als Ordnungsebene und ihren Pol :math:`S` als Ordnungspunkt, oder irgend zwei einander zugeordnete Gerade :math:`s, u`, wel-

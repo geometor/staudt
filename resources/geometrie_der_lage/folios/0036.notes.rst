@@ -1,0 +1,10 @@
+- **IA Scan**: ``0036``
+- **Printed Page**: ``21``
+- **Section**: ``sec_04`` (§. 4. Von den nEcken, nKanten und Polyedern)
+- **Articles**: Art. 49 (end, Euler's polyhedron formula :math:`E + F = K + 2`), Art. 50 (I., II., III., continuing onto p. 22)
+- **Layout**: Single column with two centered display proportion formulas in Art. 50 II. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``andern``, ``mehrern``, ``schliessen``, ``sey``, ``seyn``, ``zusammenstossen``, ``grösser``, ``8eckiges``.
+  - ``nKanten`` is typeset without an inter-word space in II. para. 2 (unlike ``m Kanten`` and ``n Kanten`` in II. para. 1 and III.); rendered cleanly with math spacing as ``:math:`n` Kanten``.
+  - A handwritten ink/pencil number ``2189`` appears in the blank space below ``E+F—2 und demnach`` (above Art. 50); omitted from diplomatic transcription as non-printed reader/library marginalia.
+  - Cross-folio continuity: continues mid-sentence from p. 20 (folio ``0035``) and breaks mid-phrase at ``ein 8eckiges`` onto p. 22 (folio ``0037``).

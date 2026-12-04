@@ -1,0 +1,19 @@
+:folio: 0189
+:page: 172
+:section: sec_22
+:language: de
+
+Im vierten Falle berühren sich die Curven :math:`s, k` im Punkte :math:`Q`, so dass es aber nur noch einen Punkt :math:`P` giebt, dessen Polare :math:`p` in Hinsicht auf beide Polarsysteme dieselbe ist, daher die Curven entweder nur den Punkt :math:`Q` oder noch zwei Punkte mit einander gemein haben, in welchen sie sich schneiden.
+
+Im fünften Falle schneiden sich (274) die Curven :math:`s, k` in dem Punkte :math:`P`, in welchem beide von der Geraden :math:`p` berührt werden, und also noch in einem andern Punkte.
+
+Im sechsten Falle, in welchem es auch nur einen Punkt :math:`P` giebt, dessen Polare :math:`p` in Hinsicht auf beide Polarsysteme dieselbe ist, diese Gerade aber nicht durch jenen Punkt geht, haben die Curven :math:`s, k` zwei Punkte mit einander gemein, so dass aber in keinem dieser Punkte beide von einer und derselben Geraden berührt werden. Da es nämlich in der Geraden :math:`p` keine zwei Punkte giebt, welche in Hinsicht auf jedes der beiden Polarsysteme einander conjugirt sind, so schneiden sich (309) die Curve :math:`s` und die Gerade :math:`p` in zwei Punkten, die durch die Punkte, in welchen dieselbe Gerade von der Curve :math:`k` geschnitten wird, getrennt sind, daher auch die beiden Curven sich schneiden müssen. Würden sie sich in vier Punkten schneiden, so hätten (251) die Polarsysteme ein Polardreieck mit einander gemein.
+
+Wenn ein ebenes Polarsystem keine Ordnungscurve hat, so sagt man, dass seine Ordnungscurve imaginär sey. Ist also irgend eine von den beiden Curven :math:`s, k` imaginär, so muss entweder der zweite oder dritte von den obigen Fällen Statt finden.
+
+----
+
+§. 22. Von den Linien II. Ordnung überhaupt.
+============================================
+
+**296.** Unter einer Linie II. Ordnung versteht man entweder eine Curve II. Ordnung oder den Inbegriff von zwei in einerlei Ebene liegenden Geraden. Das Reciproke hievon ist in der Ebene ein Strahlenbüschel II. Ordnung, welcher nämlich entweder einer Curve II. Ordnung sich anschmiegt, oder der Inbegriff von zwei Strahlenbüscheln I. Ordnung ist.

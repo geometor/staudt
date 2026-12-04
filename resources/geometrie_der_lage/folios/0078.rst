@@ -1,0 +1,26 @@
+:folio: 0078
+:page: 63
+:section: sec_10
+:language: de
+
+f) Zwei collineäre räumliche Systeme, wenn sie ein ebenes System und einen Strahlenbündel entsprechend gemein haben.
+
+Aus diesen Erklärungen folgt, dass in zwei perspektivischen Systemen je zwei homologe einförmige Gebilde und in zwei perspektivischen räumlichen Systemen auch je zwei homologe Grundgebilde der zweiten Stufe zu einander perspektivisch sind.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **126.** Wenn zwei collineäre ebene Systeme, welche nicht in einerlei Ebene liegen, drei Punkte und folglich (122) alle Punkte ihrer Schnittlinie entsprechend gemein haben, so sind sie Schnitte eines und desselben Strahlenbündels. Da nämlich (68) von den Geraden, deren jede ein Paar homologe Punkte verbindet, je zwei sich schneiden, so gehen (69) alle durch einen und denselben Punkt.
+     - Wenn zwei collineäre nicht concentrische Strahlenbündel drei Ebenen und folglich alle Ebenen, welche beiden angehören, entsprechend gemein haben, so sind sie Scheine eines und desselben ebenen Systems. Da nämlich von den Geraden, in deren jeder ein Paar homologe Ebenen sich schneiden, je zwei in einerlei Ebene liegen, so liegen alle in einer und derselben Ebene.
+   * - **127.** Projicirt man ein ebenes System aus zwei Punkten auf eine und dieselbe andere Ebene, so erhält man zwei perspektivische ebene Systeme, welche in einerlei Ebene liegen. Die drei Systeme haben ein gerades Gebilde, die beiden letztern auch noch den Strahlenbüschel entsprechend gemein, dessen Mittelpunkt mit den beiden Projektionspunkten in einer und derselben Geraden liegt.
+     - Projicirt man zwei ebene Systeme, welche Schnitte eines und desselben Strahlenbündels sind, aus einem und demselben andern Punkte, so erhält man zwei perspektivische Strahlenbündel, welche concentrisch sind. Die drei Bündel haben einen Ebenenbüschel, die beiden letztern auch noch den Strahlenbüschel entsprechend gemein, welcher die Schnittlinie der beiden ebenen Systeme projicirt.
+
+**128.** Zwei in einerlei Ebene liegende collineäre Systeme, welche
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - ein gerades Gebilde entsprechend gemein haben, haben auch einen Strahlenbüschel ent-
+     - einen Strahlenbüschel :math:`S` entsprechend gemein haben, haben auch ein gerades Gebilde ent-

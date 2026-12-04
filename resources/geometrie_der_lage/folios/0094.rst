@@ -1,0 +1,21 @@
+:folio: 0094
+:page: 79
+:section: sec_11
+:language: de
+
+Das Reciproke von einem Ebenenbüschel, von welchem kein Stück einem und demselben Strahlenbündel angehört, ist eine Curve, von welcher kein Stück eben ist. Findet in den beiden der Curve sich anschmiegenden Gebilden keine Unterbrechung der Stetigkeit statt, so gilt diess auch von den beiden Gebilden, welchen der Ebenenbüschel sich anschmiegt.
+
+**148.** Wenn :math:`AB` eine gewundene Curve ist, der also eine Regelfläche :math:`AB` und ein Ebenenbüschel :math:`AB` sich anschmiegen, so ist
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - die Gerade :math:`B` der Endschenkel der Kegelfläche, welche die Curve :math:`AB` aus dem Punkte :math:`B` projicirt, die Ebene :math:`B` aber der Endschenkel des Flächenwinkels, welcher die Curve :math:`AB` aus der Axe :math:`B` projicirt, und zugleich der Endschenkel des Ebenenbüschels, welcher die Regelfläche :math:`AB` aus dem Punkte :math:`B` projicirt.
+     - die Gerade :math:`B` der Endschenkel des Strahlenbüschels, in welchem der Ebenenbüschel :math:`AB` von der Ebene :math:`B` geschnitten wird, der Punkt :math:`B` aber der Endpunkt der Strecke, in welcher der Ebenenbüschel :math:`AB` die Gerade :math:`B` schneidet, und zugleich der Endpunkt der Curve, in welcher die Regelfläche :math:`AB` und die Ebene :math:`B` sich schneiden.
+
+**149.** Von einer Geraden soll gesagt werden, dass sie einer Fläche in einem Punkte sich anschmiege, wenn sie in diesem Punkte irgend einer in der Fläche liegenden Linie sich anschmiegt. Liegt also eine Gerade in einer Fläche, so schmiegt sich die Gerade in allen ihren Punkten der Fläche an.
+
+Von einer Ebene soll gesagt werden, dass sie einer Fläche :math:`F` in einem Punkte sich anschmiege, wenn die Ebene entweder eine stetige Aufeinanderfolge von Geraden, die der Fläche in jenem Punkte sich anschmiegen, in sich enthält, oder einer von solchen Geraden erfüllten Kegelfläche sich anschmiegt. Wenn übrigens ein Ebenenbüschel so beschaffen ist, dass nach der so eben gegebenen Erklärung alle seine Ebenen mit Ausnahme seines Endschenkels der Fläche :math:`F` sich anschmiegen, so ist auch diese Ebene als eine der Fläche :math:`F` sich anschmiegende Ebene zu betrachten.
+
+Schmiegt eine Ebene einer abwickelbaren Regelfläche sich an, so geschieht solches (146) in einer Geraden (in allen Punkten einer Geraden), daher einer abwickelbaren Regelfläche nur

@@ -1,0 +1,9 @@
+- **IA Scan**: ``0043``
+- **Printed Page**: ``28``
+- **Section**: ``sec_05`` (§. 5. Unendlich ferne Elemente.)
+- **Articles**: Art. 62 (end), Art. 63, Art. 64 (start, continuing onto p. 29)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``mit einander``, ``Parallelebenenbüschel``, ``getheilt``, ``Axe``, ``Projektionslinie``, ``projicirt``, ``Projektionsaxe``, ``erstern``, ``auf einander``, ``ausserhalb``, ``Projektionscentrum``.
+  - Two turned letterpress sorts silently emended: line 3 ``Ebeuen`` (turned ``n``) → ``Ebenen``; line 25 ``Stellnng`` (turned ``u``) → ``Stellung``.
+  - Cross-folio continuity: continues Art. 62 from p. 27 (folio ``0042``) and breaks mid-word ``Pro-`` in Art. 64 onto p. 29 (folio ``0044``).

@@ -1,0 +1,28 @@
+:folio: 0054
+:page: 39
+:section: sec_07
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - chen, daher die Anzahl aller Kanten :math:`\frac{n(n - 1)}{2}` und die Anzahl aller Flächen :math:`\frac{n(n - 1)(n - 2)}{2 \cdot 3}` ist.
+     - te :math:`n - 2` Eckpunkte, daher die Anzahl aller Kanten :math:`\frac{n(n - 1)}{2}` und die Anzahl aller Eckpunkte :math:`\frac{n(n - 1)(n - 2)}{2 \cdot 3}` ist.
+
+Ist :math:`n = 4`, so wird das Gebilde gewöhnlich nach der Anzahl seiner Flächen ein Tetraeder genannt. — In der Bedeutung von §. 4 sind die Ausdrücke nEck, nKant, nFlach in der Folge nur dann zu nehmen, wenn solches ausdrücklich bemerkt wird, oder von einem Umfange oder Mantel u. s. w. die Rede ist.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **85.** Die vier Eckpunkte und sechs Kanten eines Tetraeders werden aus jedem Mittelpunkte, welcher in keiner seiner Flächen liegt, durch die vier Kanten und sechs Seiten eines vollständigen Vierkants projicirt.
+     - Die vier Flächen und sechs Kanten eines Tetraeders werden von jeder Ebene, welche durch keinen seiner Eckpunkte geht, in den vier Seiten und sechs Eckpunkten eines vollständigen Vierseits geschnitten.
+
+*Anm.* Wo Punkt und Ebene einander gegenüberstehen, steht das vollständige ebene nEck dem vollständigen nSeite im Strahlenbündel und das vollständige ebeno nSeit dem vollständigen nKante gegenüber.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **86.** Die zehn Kanten und zehn Flächen eines vollständigen Fünfecks im Raume sind die Kanten und Flächen von fünf Tetraedern und zugleich (85) die Kanten und Seiten von fünf vollständigen Vierkanten, und werden daher von jeder Ebene, welche durch keinen der fünf Eckpunkte geht, in den zehn Eckpunkten und den zehn Seiten von fünf vollständigen Vierseiten und fünf vollständigen Vierecken geschnitten.
+     - Die zehn Kanten und zehn Eckpunkte eines vollständigen Fünfflachs sind die Kanten und Eckpunkte von fünf Tetraedern und zugleich die Seiten und Eckpunkte von fünf vollständigen Vierseiten, und werden daher aus jedem Mittelpunkte, welcher in keiner der fünf Flächen liegt, durch die zehn Seiten und zehn Kanten von fünf vollständigen Vierkanten und fünf vollständigen Vierseiten projicirt.
+
+**87.** Zwei ebene nEcke heissen auf einander bezogen, wenn

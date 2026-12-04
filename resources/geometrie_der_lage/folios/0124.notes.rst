@@ -1,0 +1,17 @@
+Folio 0124 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0124.png``
+- **Printed page**: 109
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden. — final page)
+- **Articles**: Conclusion of Art. 196 (dual-column end of statement + proof + finite/infinite partition formulas) and end of ``§. 14.``.
+- **Dual-column layouts**: Top dual-column continuation of Art. 196 from p. 108 (``0123.png``), separated by a centered vertical rule.
+- **Layout**: Ends with a short centered horizontal dividing rule closing ``§. 14.``.
+- **Cross-folio continuity**:
+  - Both columns at top complete the mid-sentence breaks from p. 108 (``0123.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Theile``, ``Raumtheile``, ``getheilt``, ``theilt``, ``andern``, ``Werth``, ``sey``, ``diess``, ``erstern``, ``so dass``.
+  - Right column lines 6–7 omit the syllable ``che`` across the line break: prints ``wel-`` / ``nicht Eckpunkte`` (compositor's omission for ``welche``); preserved verbatim as ``wel- nicht``.
+  - In paragraph 2, first occurrence of ``m(m - 1)/2``, the closing parenthesis ``)`` is slipped slightly downward toward the fraction bar.
+  - Paragraph 3 preserves 1847 algebraic notation ``r(rr + 5)/6`` (``rr`` for ``r^2``) and baseline multiplication dot ``2.3``.
+  - No diagrams or woodcuts (``graphics: []``).

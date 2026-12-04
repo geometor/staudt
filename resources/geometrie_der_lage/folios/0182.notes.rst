@@ -1,0 +1,9 @@
+- **IA Scan**: ``0182``
+- **Printed Page**: ``165``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: §. 21 heading, Art. 284 (complete), Art. 285 (start, continuing onto p. 166)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``mit einander``, ``aufeinander``, ``andern``, ``Projektionscentrum``, ``zu einander``, ``seyn``, ``aussen``, ``pare``, ``unpare``, ``sey``.
+  - Two mechanical letterpress defects silently emended: lines 32–33 ``ei-enm`` (transposed sorts) → ``einem``; line 33 ``nuu`` (turned ``n``) → ``nun``.
+  - Cross-folio continuity: opens §. 21 at top of page and breaks mid-sentence in Art. 285 (``... dass das System``) onto p. 166 (folio ``0183``).

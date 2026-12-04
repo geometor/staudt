@@ -1,0 +1,15 @@
+Folio 0149 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0149.png``
+- **Printed page**: 132
+- **Section**: ``sec_18`` (§. 18. Polarsystem in der Ebene und im Strahlenbündel.)
+- **Articles**: Conclusion of Art. 235, start of Art. 236.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes the sentence begun at the bottom of p. 131 (``0148.png``).
+  - Bottom line breaks mid-word ``zu-`` (continued as ``geordnet, ...`` at the top of p. 133 / ``0150.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``ausserhalb``, ``projicirt``, ``giebt``, ``andern``, ``eben so``, ``heisst``, ``erstern``, ``letztern``.
+  - Complementary-segment dot notation ``A_1 \cdot A`` contrasted with ``A_1A`` in Art. 235.
+  - No diagrams or woodcuts (``graphics: []``).

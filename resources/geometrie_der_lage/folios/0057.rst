@@ -1,0 +1,20 @@
+:folio: 0057
+:page: 42
+:section: sec_07
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - **91.** Wenn zwei auf einander bezogene vollständige Vierecke in einerlei Ebene liegen, und eine Gerade :math:`u`, welche durch keinen ihrer Eckpunkte geht, von fünf Seiten des einen Vierecks in denselben Punkten geschnitten wird, in welchen die homologen Seiten des andern sie schneiden, so liegen die Vierecke perspektivisch, daher auch ihre beiden übrigen Seiten jene Gerade in einem und demselben Punkte schneiden u. s. w.
+     - Wenn zwei auf einander bezogene vollständige Vierseite in einerlei Ebene liegen, und aus einem Punkte :math:`S`, welcher in keiner ihrer Seiten liegt, fünf Eckpunkte des einen Vierseits durch dieselben Strahlen projicirt werden, welche aus ihm die homologen Eckpunkte des andern projiciren, so liegen die Vierseite perspektivisch, daher auch ihre beiden übrigen Eckpunkte aus jenem Punkte durch einen und denselben Strahl projicirt werden u. s. w.
+
+Diese Sätze lassen sich eben so auf 88 zurückführen, wie die vorigen auf 87 zurückgeführt wurden.
+
+**92.** Wenn zwei Tetraeder, welche kein Element mit einander gemein haben, auf einander bezogen sind, und die vier Geraden :math:`(p)`, deren jede ein Paar homologe Eckpunkte verbindet, durch einen und denselben Punkt gehen, welcher von keinem der beiden Tetraeder ein Eckpunkt ist, so liegen die vier Geraden :math:`(q)`, in deren jeder ein Paar homologe Flächen sich schneiden, in einer und derselben Ebene, welche von keinem der beiden Tetraeder eine Fläche ist; und umgekehrt. Zwei solche Tetraeder heissen zu einander perspektivisch.
+
+.. list-table::
+   :class: duality-columns
+
+   * - Gehen die Geraden :math:`(p)` durch einen und denselben Punkt, welcher von keinem der beiden Tetraeder ein Eckpunkt ist, so schneiden sich auch (68) je zwei homologe Kanten in einem Punkte, welcher von keinem der Tetraeder ein Eckpunkt ist. Da ferner von den sechs Punkten, in deren jedem ein Paar homologe Kanten sich schneiden, je
+     - Liegen die Geraden :math:`(q)` in einer und derselben Ebene, welche von keinem der beiden Tetraeder eine Fläche ist, so liegen auch (68) je zwei homologe Kanten in einerlei Ebene, welche von keinem der beiden Tetraeder eine Fläche ist. Da ferner von den sechs Ebenen, deren jede ein Paar homologe Kanten verbindet, je drei, welche

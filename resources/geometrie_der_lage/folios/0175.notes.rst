@@ -1,0 +1,10 @@
+- **IA Scan**: ``0175``
+- **Printed Page**: ``158``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 275 (end), Art. 276 (start: intro, I, II, continuing onto p. 159)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``aufeinander``, ``aus dem Punkt`` (without dative ``-e``), ``projicirt``, ``Eben so``, ``reciproken``, ``andern``, ``zu einander``, ``erstern``, ``letztern``.
+  - Notation shift from p. 157 preserved verbatim: p. 157 bottom introduces ``S, A``, while p. 158 lines 3–5 refer to ``A_1`` and ``SA_1``.
+  - Preserved original 1847 misprints/peculiarities verbatim: line 8 ``so einander bezogen werden`` (omitted ``auf``); line 28 ``sich nicht selbst entsprechende Punkte A`` (for ``entsprechenden``); line 29 ``(noch 108 und 265)`` (misprint for ``nach``).
+  - Cross-folio continuity: continues Art. 275 from p. 157 (folio ``0174``) and breaks mid-sentence in Art. 276 II (``Wenn aber die``) onto p. 159 (folio ``0176``).

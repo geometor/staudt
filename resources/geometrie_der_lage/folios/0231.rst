@@ -1,0 +1,17 @@
+:folio: 0231
+:page: 212
+:section: anhang
+:language: de
+
+zwei Strahlen :math:`F, G`, der Winkel :math:`W` aber zwei Ebenen :math:`H, J`, von welchen Folgendes gilt:
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Je zwei Ebenen, welche in Hinsicht auf die Kegelfläche einander conjugirt sind und in einer von den beiden Geraden :math:`F, G` sich schneiden, sind zu einander senkrecht. Die ebenen Winkel :math:`FG, F \cdot G` werden aus jeder Geraden :math:`S`, welche durch den Mittelpunkt der Kegelfläche geht, aber ausserhalb der Ebene :math:`FG` liegt, durch zwei Flächenwinkel projicirt, deren Halbirungsebenen zu einander senkrecht und einander conjugirt sind, folglich, wenn in der Geraden :math:`S` zwei Berührungsebenen der Kegelfläche sich schneiden, auch die von diesen Ebenen gebildeten Winkel halbiren. Liegt aber die Gerade :math:`S` in der Kegelfläche, so wird diese von der einen der erwähnten Halbirungsebenen berührt. Ferner ist alsdann die Summe der innerhalb des Strahlenkegels befindlichen ebenen Winkel :math:`FS, GS` dem Winkel :math:`AB` gleich.
+     - Je zwei Gerade, welche in Hinsicht auf die Kegelfläche einander conjugirt sind und in einer von den beiden Ebenen :math:`H, J` liegen, sind zu einander senkrecht. Die Flächenwinkel :math:`H, J` :math:`H \cdot J` werden von jeder Ebene :math:`U`, welche durch den Mittelpunkt der Kegelfläche aber nicht durch die Axe :math:`b` geht, in zwei ebenen Winkeln geschnitten, deren Halbirungslinien zu einander senkrecht und einander conjugirt sind, folglich, wenn die Ebene :math:`U` die Kegelfläche in zwei Strahlen schneidet, auch die von diesen Geraden gebildeten Winkel halbiren. Wird aber die Kegelfläche von der Ebene :math:`U` berührt, so ist der Berührungsstrahl die eine von den erwähnten Halbirungslinien. Ferner ist alsdann die Summe der von der Kegelfläche ausgeschlossenen Flächenwinkel :math:`HU, JU` dem Winkel :math:`W` gleich.
+
+Die Beweise dieser Sätze sind denen von 345 und 346 ganz analog, daher nur noch bemerkt wird, dass die Kegelfläche von jeder zu :math:`H` oder :math:`J` parallelen Ebene in einem Kreise geschnitten wird.
+
+**354.** In einem räumlichen Polarsysteme wird jede Ebene, welche einem nicht in ihr liegenden unendlich fernen Punkte zugeordnet ist, eine Diametralebene, jede Gerade aber, welche einer mit ihr nicht in einerlei Ebene liegenden unendlich fernen Geraden

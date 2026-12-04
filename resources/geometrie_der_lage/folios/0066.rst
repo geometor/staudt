@@ -1,0 +1,16 @@
+:folio: 0066
+:page: 51
+:section: sec_09
+:language: de
+
+:math:`AB, B \cdot A` gar kein, die andere aber wenigstens ein sich selbst entsprechendes Element :math:`P` enthalten, was auf einen Widerspruch führt, da es in der Strecke :math:`AB` einen Punkt :math:`Q` giebt, welcher vom Punkte :math:`P` durch die Punkte :math:`A, B` harmonisch getrennt ist. Zwei projektivische einförmige Gebilde können also, wenn nicht jedes Element des einen mit dem homologen Elemente des andern zusammenfallen soll, höchstens zwei Elemente entsprechend gemein haben.
+
+**107.** Wenn ein gerades Gebilde und ein Büschel oder ein Strahlenbüschel und ein Ebenenbüschel zu einander projektivisch sind, und drei Elemente des einen Gebildes in den ihnen entsprechenden Elementen des andern liegen (also das eine Gebilde mit einem Schnitte des andern drei Elemente entsprechend gemein hat), so ist (106) das eine Gebilde ein Schnitt des andern.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **108.** Wenn zwei projektivische gerade Gebilde :math:`u, u_1`, welche in einerlei Ebene, aber nicht in einer und derselben Geraden liegen, ihren Schnittpunkt :math:`A` entsprechend gemein haben, so sind sie Schnitte eines und desselben Strahlenbüschels. — Es sey :math:`S` der Schnittpunkt von zwei Geraden :math:`BB_1, CC_1`, deren jede einen Punkt des Gebildes :math:`u` mit dem homologen Punkte des Gebildes :math:`u_1` verbindet. Da nun (103) der Strahlenbüschel, welcher aus dem Punkte :math:`S` das gerade Gebilde :math:`u_1` projicirt, auch dem geraden Gebilde :math:`u` projektivisch ist, und drei Punkte :math:`A, B, C` dieses Gebildes in den homologen Strahlen des Büschels liegen, so folgt der Satz aus 107.
+     - Wenn zwei projektivische Strahlenbüschel :math:`S, S_1`, welche in einerlei Ebene liegen, aber nicht concentrisch sind, den Strahl :math:`a`, welcher ihre Mittelpunkte verbindet, entsprechend gemein haben, so sind sie Scheine eines und desselben geraden Gebildes. — Man verbinde den Schnittpunkt :math:`bb_1` von zwei homologen Strahlen mit dem Schnittpunkte :math:`cc_1` von zwei andern homologen Strahlen durch eine Gerade. Da nun (103) der Schnitt :math:`u` des Büschels :math:`S_1` mit jener Geraden auch dem Büschel :math:`S` projektivisch ist, und drei Strahlen :math:`a, b, c` dieses Büschels durch die ihnen entsprechenden Punkte des geraden Gebildes :math:`u` gehen, so folgt der Satz aus 107.
+   * - Haben zwei projektivische Strahlenbüschel, welche concentrisch
+     - Haben zwei projektivische Ebenenbüschel, deren Axen sich

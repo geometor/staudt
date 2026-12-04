@@ -1,0 +1,15 @@
+:folio: 0169
+:page: 152
+:section: sec_20
+:language: de
+
+nun zwei ebene Systeme collineär so aufeinander bezogen, dass den Punkten :math:`G, H, A, B` des einen die Punkte :math:`G, H, A_1, B_1` des andern entsprechen, so haben sie auch den Punkt :math:`E` und folglich alle Punkte der Geraden :math:`u` entsprechend gemein, woraus man schliessen kann, dass die beiden Systeme perspektivisch liegen, und dass der Curve :math:`s`, welche die Geraden :math:`FA, FB` in den Punkten :math:`A, B` berührt und (254) durch den Schnittpunkt von :math:`GA` und :math:`HB` geht, die Curve :math:`s_1` entspricht, welche die Gerade :math:`FA_1, FB_1` in den Punkten :math:`A_1, B_1` berührt und durch den Schnittpunkt von :math:`GA_1` und :math:`HB_1` geht. Eben so entspricht der Curve :math:`s` die Curve :math:`s_1`, wenn zwei ebene Systeme perspektivisch so aufeinander bezogen werden, dass den Punkten :math:`G, H, A, B` des einen die Punkte :math:`G, H, B_1, A_1` des andern entsprechen. Geht die Gerade :math:`AB` nicht durch den Punkt :math:`P_1`, so ist das perspektivische Projektionscentrum der beiden Systeme im erstern Falle der Schnittpunkt von :math:`AA_1`, und :math:`BB_1`, im letztern aber der Schnittpunkt von :math:`AB_1`, und :math:`A_1B`, welcher vom erstern Punkte durch die beiden Punkte :math:`P, P_1`, die in jedem Falle einander entsprechen, harmonisch getrennt ist.
+
+Aus diesem Beweise geht hervor, dass der obige Satz rechter Hand auch gilt, wenn die Curven nicht in einerlei Ebene liegen. Nur ist alsdann derselbe einem andern Satze gegenüberzustellen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **270.** Wenn zwei Curven II. Ordnung in zwei Ebenen liegen und von der Schnittlinie dieser Ebenen ein und dasselbe Stück einschliessen, so giebt es (269) zwei Kegelflächen, deren jede durch beide Curven geht. Dasselbe gilt auch, wenn die Curven mit der Schnittlinie der Ebenen gar keinen Punkt gemein haben, aber wie im erstern Falle je zwei Punkte dieser Geraden, welche in Hinsicht auf die eine
+     - Zwei nicht concentrische Kegelflächen II. Ordnung, welche in einen und denselben Winkel beschrieben sind, schneiden sich in zwei Curven II. Ordnung. Dasselbe gilt auch, wenn die Kegelflächen gar keine gemeinschaftliche Berührungsebene haben, aber wie im erstern Falle je zwei Ebenen, welche in Hinsicht auf die eine Fläche einander conjugirt sind und durch den Mittelpunkt der andern gehen, auch in Hinsicht auf

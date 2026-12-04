@@ -1,0 +1,19 @@
+:folio: 0071
+:page: 56
+:section: sec_09
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **114.** Wenn die :math:`n` Eckpunkte eines ebenen :math:`n` Ecks in festen Geraden sich bewegen, welche alle durch einen und denselben Punkt :math:`S` gehen, während :math:`n - 1` Seiten desselben um feste Punkte sich drehen, so dreht sich auch (108) die noch übrige Seite um einen festen Punkt. Die :math:`n` Eckpunkte des :math:`n` Ecks sind nämlich homologe Punkte von :math:`n` zu einander projektivischen geraden Gebilden, welche alle den Punkt :math:`S` entsprechend gemein haben. — Zwei nicht aufeinanderfolgende Eckpunkte können auch in einer Geraden sich bewegen. Bewegen sie sich aber in zwei Geraden, so dreht sich auch die sie verbindende Diagonale um einen festen Punkt.
+     - Wenn in einer Ebene die :math:`n` Seiten eines :math:`n` Ecks um feste Punkte sich drehen, welche alle in einer und derselben Geraden :math:`u` liegen, während :math:`n - 1` Eckpunkte in festen Geraden sich bewegen, so bewegt sich auch der noch übrige Eckpunkt in einer festen Geraden. Die Seiten des :math:`n` Ecks sind nämlich homologe Strahlen von :math:`n` zu einander projektivischen Strahlenbüscheln, welche alle den Strahl :math:`u` entsprechend gemein haben. — Zwei nicht aufeinanderfolgende Seiten können auch um einen Punkt sich drehen. Drehen sie sich aber um zwei Punkte, so bewegt sich auch ihr Schnittpunkt in einer festen Geraden.
+
+Ein besonderer Fall vom Satze rechter Hand ist:
+
+Wenn die Richtungen der vier Seiten eines ebenen Vierecks gegeben sind, und drei Eckpunkte in gegebenen eigentlichen Geraden liegen, von welchen keine mit einer von den beiden Seiten, deren Schnittpunkt sie enthält, einerlei Richtung hat, so liegt auch der vierte Eckpunkt des Vierecks in einer gegebenen Geraden.
+
+**115.** Wenn zwei projektivisch gerade Gebilde :math:`u, u_1` nicht in einerlei Ebene liegen, so erfüllen die Geraden (:math:`V`), deren jede ein Paar homologe Punkte verbindet, eine geschlossene Regelfläche :math:`R`, welche auch noch von einer andern Schaar :math:`U` von Geraden erfüllt wird.
+
+Jede Gerade der einen Schaar schneidet jede Gerade der andern Schaar, während von den Geraden, welche einer und derselben Schaar angehören, keine zwei sich schneiden.

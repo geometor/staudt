@@ -1,0 +1,12 @@
+:folio: 0145
+:page: 128
+:section: sec_17
+:language: de
+
+hingegen der Körper den Ordnungspunkt in sich enthält, so hat seine Oberfläche mit der Ordnungsfläche keinen Punkt gemein. Im letztern Falle giebt es unendlich viele durch jenen Punkt gehende Flächen, deren jede den Körper in zwei einander zugeordnete Theile theilt.
+
+**230.** Sollen zwei räumliche Systeme collineär so aufeinander bezogen werden, dass sie zwei nicht in einerlei Ebene liegende gerade Gebilde :math:`s, u` und also auch die Ebenenbüschel :math:`s, u` entsprechend gemein haben, so kann man noch in einer Geraden :math:`MN`, welche einen Punkt :math:`M` der Geraden :math:`s` mit einem Punkte :math:`N` der Geraden :math:`u` verbindet, zu einem dritten Punkte :math:`A` des einen Systems den homologen Punkt :math:`A_1` des andern nach Belieben annehmen. Wenn nämlich :math:`G, J` noch zwei Punkte der Geraden :math:`s` und :math:`H, K` noch zwei Punkte der Geraden :math:`u` sind und die Systeme projektivisch so auf einander bezogen werden, dass den Punkten :math:`G, H, J, K, A` des einen die Punkte :math:`G, H, J, K, A_1` des andern entsprechen, so haben sie auch den Punkt :math:`M`, in welchem die Gerade :math:`GJ` von der Ebene :math:`HKA` (oder :math:`HKA_1`) geschnitten wird, mithin (122) das gerade Gebilde :math:`s` und eben so das gerade Gebilde :math:`u` entsprechend gemein, daher auch je zwei homologe ebene Systeme, welche in einer durch die Gerade :math:`s` oder durch die Gerade :math:`u` gehenden Ebene liegen, zu einander perspektivisch sind.
+
+Da es durch jeden Punkt und in jeder Ebene eine Gerade giebt, welche die Geraden :math:`s, u` schneidet, und also sich selbst entspricht, so muss auch jede Gerade, welche zwei homologe Punkte verbindet oder die Schnittlinie von zwei homologen Ebenen ist, die Geraden :math:`s, u` schneiden. Jedes gerade Gebilde :math:`MNAA_1`, welches aus einem Punkte der Geraden :math:`s`, einem Punkte der Geraden :math:`u` und zwei homologen Punkten besteht, ist jedem andern solchen geraden Gebilde :math:`GHCC_1` projektivisch. Sind nämlich :math:`B, B_1` zwei homologe Punkte der Geraden :math:`MH`, so ist (136) :math:`MNAA_1 \barwedge MHBB_1 \barwedge GHCC_1`.
+
+Die Systeme können einstimmig- oder entgegengesetzt-projektivisch genannt werden, je nachdem die Punkte :math:`M, N` durch die Punkte :math:`A, A_1` nicht getrennt oder getrennt sind. Im letztern Falle entspricht jede Strecke, welche einen Punkt der Geraden :math:`s` mit einem

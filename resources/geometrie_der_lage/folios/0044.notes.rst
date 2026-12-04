@@ -1,0 +1,8 @@
+- **IA Scan**: ``0044``
+- **Printed Page**: ``29``
+- **Section**: ``sec_05`` (§. 5. Unendlich ferne Elemente.)
+- **Articles**: Art. 64 (continuation/end), Art. 65 (start, continuing onto p. 30)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Projektionscentrum``, ``projicirt``, ``ausserhalb``, ``zu einander``, ``andern``, ``u. s. w.``, ``giebt``, ``nothwendig``, ``zunächstliegenden``, ``Theile``, ``zusammenstossen``.
+  - Cross-folio continuity: continues ``Pro-`` / ``jektionsebene`` from p. 28 (folio ``0043``) and breaks mid-sentence in Art. 65 onto p. 30 (folio ``0045``).

@@ -1,0 +1,10 @@
+- **IA Scan**: ``0209``
+- **Printed Page**: ``192``
+- **Section**: ``sec_24`` (§. 24. Polarsysteme im Raume.)
+- **Articles**: Art. 322 (end), Art. 323 (start, continuing onto p. 193)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``projicirt``, ``polären``, ``erstern``, ``letztern``, ``conjugirt``, ``Ordnungscurve``, ``eben so``, ``sei`` (printed with ``i`` rather than ``sey`` in the penultimate line).
+  - Article number 323 is printed with a colon (``323:``) instead of a period in the 1847 letterpress; normalized to ``**323.**`` in the RST header.
+  - Original 1847 misprint in the penultimate line preserved diplomatically: ``V`` (``Es sei nun V ein Punkt``) is printed where ``P`` is mathematically intended (continuing on p. 193 with ``Punkten P, Q``).
+  - Cross-folio continuity: concludes Art. 322 from p. 191 (folio ``0208``) and continues Art. 323 mid-sentence onto p. 193 (folio ``0210``).

@@ -1,0 +1,6 @@
+- **IA Scan**: ``0024`` (leaf 23)
+- **Printed Page**: 9 (centered ``9`` at top)
+- **Section**: ``sec_02``
+- **Role**: ``content``
+- **Articles**: ``21.`` (cont.), ``22.``, ``23.`` (continues on folio ``0025``)
+- **Notes**: Contains two inline braced dual-term pairs in Article 22 (``{ einfache / vollkommne }`` and ``{ einfachen / vollkommnen }``). Preserves 1847 orthography (``Curve``, ``heisst``, ``erstern``, ``vollkommne``, ``letztern``, ``andern``, ``getheilt``, ``Axe``, ``Theil``, ``dass``, ``vollkommner``, ``heissen``). Note tight spacing between ``n`` and following capital nouns (``nHalbstrahlen``, ``nStrahlen``, ``nHalbebenen``, ``nEbenen``) in the 1847 type, transcribed with standard word space (``n Halbstrahlen``, etc.). Typographical note: turned ``u`` sort in ``Winkelraum`` (Article 23 paragraph 2 penultimate line: ``Winkelranm``), normalized here to ``Winkelraum``. No diagrams (``graphics: []``).

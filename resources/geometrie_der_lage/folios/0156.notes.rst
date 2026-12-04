@@ -1,0 +1,14 @@
+Folio 0156 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0156.png``
+- **Printed page**: 139
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 248, start of Art. 249.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line continues mid-word ``streifen, ...`` from ``Parallel-`` at the bottom of p. 138 (``0155.png``).
+  - Bottom line breaks after ``durch jede durch diesen`` and continues onto p. 140 (``0157.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``Cylinderfläche``, ``erstern``, ``Assymptoten``, ``Assymptotenwinkel`` (consistently spelled with double ``s``), ``mit einander``, ``heisst``, ``eben so``.
+  - No diagrams or woodcuts (``graphics: []``).

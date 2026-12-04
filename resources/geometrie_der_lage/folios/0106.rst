@@ -1,0 +1,24 @@
+:folio: 0106
+:page: 91
+:section: sec_13
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Ordnung in sich enthält), während im andern unendlich viele Linien unparer Ordnung enthalten sind. Jede Linie, welche in der Ebene liegt und einen Punkt des einen Systems mit einem Punkte des andern verbindet, hat mit der gemeinschaftlichen Grenze :math:`f` der beiden Systeme, durch welche die Punkte von einander getrennt sind, wenigstens einen Punkt gemein.
+     - nen Strahlenbüschel unparer Ordnung in sich enthält, während im andern unendlich viele solche Büschel enthalten sind. Jeder Strahlenbüschel, welcher eine Gerade des einen Systems mit einer Geraden des andern verbindet, hat mit der gemeinschaftlichen Grenze :math:`f_1` der beiden Systeme, durch welche die Geraden von einander getrennt sind, wenigstens einen Strahl gemein.
+
+Von je zwei begrenzten Systemen, welche einerlei Grenze haben, soll jedes die Ergänzung des andern genannt werden. Sind ein ebenes System und ein Strahlenbündel zu einander reciprok, so entspricht in ihnen jeder Figur (jedem von einer Linie eingeschlossenen Systeme von Punkten) ein von einem Ebenenbüschel ausgeschlossenes System von Ebenen und jedem von einem Strahlenbüschel ausgeschlossenen Systeme von Geraden ein von einer Winkelfläche eingeschlossenes System von Strahlen. Die Ergänzungen von entsprechenden Systemen entsprechen einander ebenfalls.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **171.** Jede Linie :math:`f`, durch welche eine Ebene als System von Punkten in zwei Systeme :math:`F, F^1` getheilt wird, die in jedem Stücke der Linie aneinander stossen, ist von parer Ordnung.
+     - Jeder Strahlenbüschel, durch welchen das System von allen in einerlei Ebene liegenden Geraden, in zwei Systeme getheilt wird, die den Büschel zur gemeinschaftlichen Grenze haben, ist von parer Ordnung.
+
+Die Linie :math:`f` wird nämlich von jeder in der nämlichen Ebene befindlichen Geraden, da diese eben so oft von :math:`F` in :math:`F^1` als von :math:`F^1` in :math:`F` übergeht, parmal geschnitten.
+
+**172.** Versteht man unter einem ebenen :math:`n` Ecke eine ebene Figur, welche von :math:`n` Strecken eingeschlossen ist, so giebt es sechs Arten von Dreiecken. Die drei Seiten eines Dreiecks können nämlich seyn:

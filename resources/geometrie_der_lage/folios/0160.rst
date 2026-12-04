@@ -1,0 +1,22 @@
+:folio: 0160
+:page: 143
+:section: sec_19
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **256.** Zwei projektivische nicht concentrische Strahlenbüschel :math:`A, B`, welche in einerlei Ebene, aber nicht perspektivisch liegen, erzeugen eine Curve II. Ordnung, der nämlich jeder Punkt angehört, in welchem ein Strahl des einen Büschels von dem homologen Strahle des andern geschnitten wird. Die Strahlen :math:`a, b`, welche dem gemeinschaftlichen Strahle der beiden Büschel entsprechen, berühren die Curve in den Punkten :math:`A, B`.
+     - Zwei projektivische gerade Gebilde :math:`a, b`, welche sich schneiden, aber nicht perspektivisch liegen, erzeugen einen Strahlenbüschel II. Ordnung, dem nämlich jede Gerade angehört, welche einen Punkt des einen geraden Gebildes mit dem homologen Punkte des andern verbindet. Die Punkte :math:`A, B`, welche dem Schnittpunkte der beiden geraden Gebilde entsprechen, sind die Pole der Geraden :math:`a, b`.
+
+Es seyen :math:`G, H` irgend zwei Punkte, welche durch die Punkte :math:`A, B` harmonisch getrennt sind. Da nun (224) die Gerade :math:`h`, welche den Punkt :math:`ab` mit dem Punkte :math:`G` verbindet, die Büschel :math:`A, B` in zwei involutorisch liegenden geraden Gebilden schneidet, so kann man (240) das eine dieser Gebilde und den Strahlenbüschel, welcher das andere aus dem Punkte :math:`H` projicirt, als zwei einander zugeordnete Gebilde eines Polarsystems betrachten, dessen Ordnungscurve die Gerade :math:`a` im Punkte :math:`A` berührt, folglich, weil die einander conjugirten Punkte :math:`G, H` durch die Punkte :math:`A, B` harmonisch getrennt sind, auch durch den Punkt :math:`B` geht, und mithin (254) von je zwei homologen Strahlen :math:`AC, BC` der Büschel :math:`A, B` in einem und demselben Punkte geschnitten wird.
+
+Eben so erzeugen zwei projektivische aber nicht perspektivische Ebenenbüschel, deren Axen sich schneiden, eine Kegelfläche II. Ordnung, und zwei projektivische Strahlenbüschel, welche concentrisch sind, aber weder in einerlei Ebene noch perspektivisch liegen, einen Ebenenbüschel II. Ordnung.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **257.** Die drei Punkte, in deren jedem ein Paar Gegenseiten eines in eine Curve II. Ordnung beschriebenen Sechsecks :math:`ABCDEF` sich schneiden, liegen in einer und derselben Geraden.
+     - Die drei Diagonalen, deren jede ein Paar Gegenpunkte eines um eine Curve II. Ordnung beschriebenen Sechsecks verbindet, schneiden sich in einem und demselben Punkte.

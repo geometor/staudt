@@ -1,0 +1,24 @@
+:folio: 0142
+:page: 125
+:section: sec_17
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - liegt, werden die drei Paar Gegenpunkte des Sechsecks durch eine Involution von drei Paar Strahlen projicirt.
+     - schneidet die drei Paar Gegenseiten des Sechsecks in einer Involution von drei Paar Punkten.
+
+Es folgen diese Sätze aus den vorigen, wenn man bemerkt, dass zwei einförmige Gebilde projektivisch so aufeinander bezogen werden können, dass drei gegebenen Elementen :math:`A, B, C` des einen drei gegebene Elemente :math:`A_1, B_1, C_1` des andern entsprechen. Die erstern Theile der obigen Sätze können auch in folgenden zusammengefasst werden:
+
+Wenn die Dreiecke :math:`FF_1F_2, GG_1G_2` perspektivisch liegen, und dasselbe von den Dreiecken :math:`FF_1F_2, G_1G_2G` gilt, so gilt es auch von den Dreiecken :math:`FF_1F_2, G_2GG_1`.
+
+----
+
+§. 17. Involutorische Systeme.
+==============================
+
+**226.** Wird von zwei ebenen Systemen oder von zwei Strahlenbündeln oder von zwei räumlichen Systemen, welche projektivisch sind und überdiess involutorisch liegen, nur wie von einem Systeme gesprochen, so soll dieses, wenn die Systeme collineär sind, ein involutorisches System, im entgegengesetzten Falle aber ein Polarsystem genannt werden. Der Inbegriff von zwei einander zugeordneten Gebilden :math:`G, G_1` eines involutorischen Systems ist ein involutorisches Gebilde :math:`GG_1`.
+
+**227.** In zwei collineären ebenen Systemen, welche involutorisch liegen, ist durch je zwei einander entsprechende Elemente :math:`A, A_1` ein Element :math:`AA_1` bestimmt, welches sich selbst (dem Elemente :math:`A_1A`) entspricht, daher die beiden Systeme unendlich viele Elemente entsprechend gemein haben und mithin auch perspektivisch liegen. Und wenn zwei collineäre ebene Systeme einen Strahlenbüschel :math:`S` und also auch ein gerades Gebilde :math:`u` entsprechend gemein haben, und irgend zwei Punkte :math:`A, A_1` einander doppelt entsprechen, nämlich durch den Punkt :math:`S` und einen Punkt :math:`R` der Geraden :math:`u` harmonisch getrennt sind, so gilt diess (136)

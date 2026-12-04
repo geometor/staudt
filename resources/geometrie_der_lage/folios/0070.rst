@@ -1,0 +1,12 @@
+:folio: 0070
+:page: 55
+:section: sec_09
+:language: de
+
+geraden Gebilden betrachtet werden können, von welchen jedes folgende eine Projektion des vorhergehenden aus einem Punkte ist. Es ist hierdurch nicht nur der Ausdruck „projektivisch“ erklärt, sondern zugleich bewiesen, dass jeder stetigen Aufeinanderfolge von Elementen in dem einen von zwei zu einander projektivischen einförmigen Gebilden eine stetige Aufeinanderfolge von Elementen im andern entspricht.
+
+Wenn in zwei zu einander projektivischen einförmigen Gebilden :math:`u, u_1` zwei homologe Elemente sich bewegen, so dass sie nämlich immer homologe Elemente bleiben, so muss, wenn das eine Element das Gebilde :math:`u` beschreibt, das andere das Gebilde :math:`u_1` beschreiben. Sind :math:`u, u_1` zwei in einer und derselben Geraden liegende gerade Gebilde oder zwei concentrische Strahlenbüschel, welche überdiess in einerlei Ebene liegen, oder zwei Ebenenbüschel, welche eine gemeinschaftliche Axe haben, so sollen sie einstimmig- oder entgegengesetzt-projektivisch heissen, je nachdem zwei sich bewegende homologe Elemente in einem und demselben Sinne oder im entgegengesetzten Sinne sich bewegen. Im letztern Falle haben die Gebilde offenbar zwei Elemente entsprechend gemein, durch welche je zwei homologe Elemente getrennt sind. Liegt ein Stück :math:`AB` (eine Strecke :math:`AB` oder ein Winkel :math:`AB`) des Gebildes :math:`u` in dem ihm entsprechenden Stücke :math:`A_1 B_1` des Gebildes :math:`u_1`, ohne dass eines von den beiden Elementen :math:`A, B` mit dem ihm entsprechenden Elemente zusammenfällt, so kann man ebenfalls schliessen, dass die Gebilde zwei Elemente entsprechend gemein haben, von welchen das eine in dem Stücke :math:`AB` und das andere in dem Stücke :math:`A_1 \cdot B_1` liegt, welches dem Stücke :math:`A \cdot B` entspricht.
+
+**113.** Wenn einem Dreiecke ein anderes einbeschrieben ist, so giebt es unendlich viele Dreiecke, deren jedes in das letztere und zugleich um das erstere beschrieben ist.
+
+Bezieht man nämlich (110) die drei geraden Gebilde, welche die Seiten des letztern Dreiecks zu Trägern haben, projektivisch so aufeinander, dass sie von jeder Seite des erstern Dreiecks in homologen Punkten geschnitten werden, so sind je drei andere homologe Punkte die Eckpunkte eines Dreiecks, welches in das letztere und zugleich (108) um das erstere beschrieben ist.

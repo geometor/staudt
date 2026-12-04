@@ -1,0 +1,17 @@
+:folio: 0195
+:page: 178
+:section: sec_23
+:language: de
+
+:math:`Q_1` in Hinsicht auf das vollständige Viereck und also auch in Hinsicht auf die Curve :math:`k` conjugirt ist, in der Geraden :math:`v` und mithin der Punkt :math:`Q_1` in der Curve :math:`v_1` liegen.
+
+Da die Punkte :math:`B, D` vom Punkte :math:`A` durch die Geraden :math:`v, EG` harmonisch getrennt sind, so geht (98) die Gerade :math:`EG` und eben so auch die Gerade :math:`FH` durch den Schnittpunkt von :math:`v` und :math:`BD`. Eben so ist der Schnittpunkt von :math:`EH` und :math:`FG` zugleich der Schnittpunkt von :math:`v` und :math:`AC`. Man kann hieraus ferner schliessen, dass die Gerade :math:`v` von je zwei Gegenseiten des vollständigen Vierecks in zwei Punkten geschnitten wird, welche in Hinsicht auf die Curve :math:`v_1` einander conjugirt sind, und dass die drei Geraden :math:`EF, GH, IK` in einem und demselben Punkte sich schneiden, welcher nämlich der Pol der Geraden :math:`v` in Hinsicht auf die Curve :math:`v_1` ist.
+
+----
+
+§. 23. Aufgaben vom zweiten Grade.
+==================================
+
+**304.** Wenn irgend eine Curve II. Ordnung gegeben ist, so kann man mit Hilfe derselben leicht finden, ob und welche Elemente zwei projektivische einförmige Grundgebilde, welche in einer und derselben Geraden liegen, oder eine gemeinschaftliche Axe haben, oder concentrisch sind und in einerlei Ebene liegen, entsprechend gemein haben, vorausgesetzt, dass zu drei Elementen des einen Gebildes die homologen Elemente des andern gegeben sind.
+
+Haben z. B. zwei projektivische Strahlenbüschel, welche mit der gegebenen Curve in einerlei Ebene liegen, einen Punkt :math:`M` der Curve zum gemeinschaftlichen Mittelpunkt, aus welchem drei Strahlen des einen Büschels die Punkte :math:`A, B, C` und die ihnen entsprechenden Strahlen des andern Büschels die Punkte :math:`A_1, B_1, C_1` der Curve projiciren, so darf man nur (276) suchen, ob und welche Punkte die gegebene Curve mit der Geraden :math:`h` gemein hat, die den Schnittpunkt von :math:`AB_1` und :math:`A_1B` mit dem Schnittpunkte von :math:`AC_1` und :math:`A_1C` verbindet. Liegen zwei projektivische gerade Gebilde in einer und derselben Geraden und mit der gegebenen

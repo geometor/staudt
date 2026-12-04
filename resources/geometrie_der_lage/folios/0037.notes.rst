@@ -1,0 +1,10 @@
+- **IA Scan**: ``0037``
+- **Printed Page**: ``22``
+- **Section**: ``sec_04`` (§. 4. Von den nEcken, nKanten und Polyedern)
+- **Articles**: Art. 50 (end), Art. 51, Art. 52, Art. 53 (opening line)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved von Staudt's unhyphenated 1847 compound forms verbatim: ``6Flach``, ``6eckiges``, ``8Flach``, ``20eckiges``, ``12Flach``, ``12eckiges``, ``20Flach``, ``nEcks``, ``nKants``, ``nKante``, ``nKant``.
+  - Preserved 1847 orthography verbatim: ``eben so``, ``mit einander``, ``innern``, ``äussern``, ``erstern``, ``letztern``, ``Aussenwinkel``, ``heissen``, ``Gegentheil``, ``vollkommner``, ``statt findet``, ``aneinanderstossende``.
+  - Printer's likely misprint ``jedem`` (for ``jenem``) in Art. 52 para. 2 (``welche den Umfang derselben in jedem Eckpunkte schneiden.``) is clearly printed with an ascender ``d`` and preserved verbatim.
+  - Cross-folio continuity: continues from p. 21 (folio ``0036``) and breaks mid-sentence in Art. 53 onto p. 23 (folio ``0038``).

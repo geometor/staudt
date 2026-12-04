@@ -1,0 +1,12 @@
+- **IA Scan**: ``0096``
+- **Printed Page**: ``81``
+- **Section**: ``sec_11`` (end, Arts. 151–152) / ``sec_12`` (start, §. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung., Art. 153)
+- **Articles**: Art. 151 (end), Art. 152 (complete), Art. 153 (start, continuing onto p. 82)
+- **Layout**: Single column with two braced dual-term pairs in Art. 151, centered horizontal dividing rule above the two-line centered heading ``§. 12.``, and quire signature ``6`` below bottom line right of center. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``heisst``, ``Assymptote`` (double ``s`` throughout Art. 152), ``Projicirt``, ``Cylinderfläche``, ``sämmtlich``, ``Eintheilung``, ``u. s. w.``, ``parer``, ``unparer``.
+  - Superscript numeral notation ``A^1 B`` and ``a^1 b`` preserved verbatim in Art. 152.
+  - Missing/uninked final period after ``eigentliche Punkte`` at the end of Art. 151 restored as ``eigentliche Punkte.``.
+  - Three printer's turned-letter errors silently emended: Art. 152 line 10 ``Spnr`` → ``Spur``; §. 12 heading ``geschlosseneu`` → ``geschlossenen``; Art. 153 line 1 ``nnpa-rer`` → ``unparer``.
+  - Quire signature: ``6`` at bottom of p. 81.
+  - Cross-folio continuity: continues mid-sentence from p. 80 (folio ``0095``) and breaks mid-phrase in Art. 153 after ``welche kein`` onto p. 82 (folio ``0097``).

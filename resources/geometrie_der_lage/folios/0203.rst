@@ -1,0 +1,19 @@
+:folio: 0203
+:page: 186
+:section: sec_23
+:language: de
+
+Wenn nun den Punkten :math:`P, Q, R, A` die Geraden :math:`MP_1, MQ_1, MR_1, AA_2` zugeordnet werden, so erhält man (240) ein Polarsystem, dessen Ordnungscurve die Gerade :math:`AA_2` im Punkte :math:`A` berührt, aber auch, weil dieser Punkt vom Punkte :math:`B` durch die einander conjugirten Punkte :math:`P, P_2` harmonisch getrennt ist, durch den Punkt :math:`B` und eben so durch den Punkt :math:`C` geht.
+
+Man betrachtet eine Curve II. Ordnung als gefunden, wenn man das Polarsystem gefunden hat, von welchem sie die Ordnungscurve ist. Die obige Aufgabe ist hiernach eine Aufgabe vom ersten Grade, die aber desshalb hier aufgenommen worden ist, um einige Bemerkungen über imaginäre Elemente daranknüpfen zu können.
+
+**315.** Wenn in einem Satze zwei Elemente als Ordnungselemente eines involutorischen Gebildes erscheinen, so kann derselbe in der Regel dadurch allgemeiner aufgefasst werden, dass man von der Voraussetzung, das involutorische Gebilde habe zwei Ordnungselemente, abstrahirt. Um hieran zu erinnern, sagt man von einem involutorischen einförmigen Gebilde, in welchem kein (reelles) Element sich selbst zugeordnet ist, dass seine Ordnungselemente imaginär seyen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Eine Gerade und eine Curve II. Ordnung, welche in einerlei Ebene liegen, aber keinen (reellen) Punkt mit einander gemein haben, schneiden sich in zwei imaginären Punkten, die gegeben heissen, wenn in der Geraden zu irgend zwei in Hinsicht auf die Curve einander nicht conjugirten Punkten die ihnen conjugirten Punkte gegeben sind.
+     - Ein Strahlenbüschel, dessen Mittelpunkt von einer in derselben Ebene befindlichen Curve II. Ordnung eingeschlossen ist, hat mit dem dieser Curve sich anschmiegenden Strahlenbüschel zwei imaginäre Strahlen gemein, welche gegeben heissen, wenn in dem erstern Büschel zu zwei in Hinsicht auf die Curve einander nicht conjugirten Strahlen die ihnen conjugirten Strahlen gegeben sind.
+
+In der vorigen Aufgabe sind, wenn das involutorische gerade Gebilde keine (reellen) Ordnungselemente hat, von der gesuchten Curve drei reelle und zwei imaginäre Punkte gegeben. Die reciproke Aufgabe, in welcher von einer Curve II. Ordnung drei

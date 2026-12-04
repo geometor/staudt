@@ -1,0 +1,10 @@
+- **IA Scan**: ``0039``
+- **Printed Page**: ``24``
+- **Section**: ``sec_05`` (§. 5. Unendlich ferne Elemente.)
+- **Articles**: Art. 55 (continuation/end), Art. 56, Art. 57 (continuing onto p. 25)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``andern``, ``heisst``, ``mit einander``, ``Parallelebenenbüschel``, ``Axen``, ``Axe``.
+  - Auxiliary ellipsis in Art. 55 (``in welchem sie von allen zu ihr parallelen Geraden und Ebenen geschnitten, als eine geschlossene Linie``) preserved verbatim.
+  - Slight ink bleed/show-through from verso on lines 31–32 (``in welcher``), text fully legible.
+  - Cross-folio continuity: continues ``Schnitt-`` / ``punkt`` from p. 23 (folio ``0038``) and breaks mid-sentence in Art. 57 onto p. 25 (folio ``0040``).

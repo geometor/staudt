@@ -1,0 +1,9 @@
+- **IA Scan**: ``0180``
+- **Printed Page**: ``163``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 280 (end), Art. 281 (start, continuing onto p. 164)
+- **Layout**: Mixed — 2-column duality layout separated by a vertical rule (top 5 lines), then single column. Printer's signature ``11*`` at bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``projicirt``, ``ausserhalb``, ``mit einander``, ``einschliessen``, ``so wie``, ``andern``, ``aussen``, ``collineäre``, ``u. s. w.``, ``erstern``, ``sey``, involution notation ``f.aa_1.gg_1``.
+  - Preserved omitted comma in Art. 281 (line 19): ``Ordnung s aber nicht alle``.
+  - Cross-folio continuity: continues Art. 280 dual columns from p. 162 (folio ``0179``) and breaks mid-sentence in Art. 281 (``... welche den``) onto p. 164 (folio ``0181``).

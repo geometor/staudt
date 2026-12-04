@@ -1,0 +1,14 @@
+:folio: 0039
+:page: 24
+:section: sec_05
+:language: de
+
+punkt in der andern (festen) Geraden immer weiter fort, bis er bei der parallelen Lage der beiden Geraden sich ganz verliert. Von parallelen Geraden sagt man daher, dass sie in einem unendlich fernen (uneigentlichen) Punkte sich schneiden. Wird die Drehung im vorigen Sinne fortgesetzt, so kommt der Schnittpunkt der beiden Geraden auf der entgegengesetzten Seite zum Vorschein und gelangt am Ende, wenn die sich drehende Gerade einen Strahlenbüschel beschrieben hat, wieder an seine anfängliche Stelle. Eine Gerade erscheint hiernach, wenn man ihr einen unendlich fernen Punkt zuschreibt, in welchem sie von allen zu ihr parallelen Geraden und Ebenen geschnitten, als eine geschlossene Linie, daher alsdann unter vier Punkten in ihr nur zwei Paar getrennte sind.
+
+**56.** Von allen unendlich fernen Punkten einer Ebene wird gesagt, dass sie in einer unendlich fernen (uneigentlichen) Linie liegen, welche, weil sie von einer jeden (andern) mit ihr in einerlei Ebene liegenden Geraden in einem Punkte geschnitten wird, selbst eine Gerade heisst. Gleichwie in jeder Richtung ein unendlich ferner Punkt liegt, so liegt in jeder Stellung eine unendlich ferne Gerade, in welcher alle Ebenen, die diese Stellung haben, sich schneiden.
+
+Parallelstrahlenbüschel, welche in einerlei Ebene liegen, haben einen Strahl, nämlich die unendlich ferne Gerade, welche von jedem der Büschel den uneigentlichen Mittelpunkt enthält, mit einander gemein.
+
+**57.** Von allen unendlich fernen Punkten und Linien wird gesagt, dass sie in einer unendlich fernen (uneigentlichen) Fläche liegen, welche, weil sie von einer jeden nicht in ihr liegenden Geraden in einem Punkte und von jeder (andern) Ebene in einer Geraden geschnitten wird, selbst eine Ebene heisst. Alle Parallelebenenbüschel haben hiernach ein Element, nämlich die unendlich ferne Ebene, in welcher alle ihre uneigentlichen Axen liegen, mit einander gemein. Eine Gerade, welche sich bewegt, ohne ihre Richtung zu ändern, dreht sich um einen unendlich fernen Punkt, eine Ebene aber, welche sich bewegt, ohne ihre Stellung zu ändern, um eine unendlich ferne Axe.
+
+Ein unendlich ferner Punkt liegt in einer unendlich fernen

@@ -1,0 +1,17 @@
+:folio: 0166
+:page: 149
+:section: sec_20
+:language: de
+
+§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.
+==============================================================
+
+**264.** Will man zwei gegebene Curven II. Ordnung :math:`s, s_1` projektivisch aufeinander beziehen, so kann man zu drei Punkten :math:`A, B, C` der einen die homologen Punkte :math:`A_1, B_1, C_1` in der andern nach Belieben annehmen, wodurch aber alsdann jedem Punkte der einen ein Punkt der andern zugewiesen ist.
+
+Sollen nämlich zwei ebene Systeme collineär so aufeinander bezogen werden, dass der Curve :math:`s` und den Punkten :math:`A, B, C` des einen die Curve :math:`s_1` und die Punkte :math:`A_1, B_1, C_1` des andern entsprechen, so muss auch dem Pole :math:`P` der Geraden :math:`AB` der Pol :math:`P_1` der Geraden :math:`A_1B_1` entsprechen. Und wenn man die ebenen Systeme projektivisch so aufeinander bezieht, dass den Punkten :math:`A, B, C, P` des einen die Punkte :math:`A_1, B_1, C_1, D_1` des andern entsprechen, so entspricht der Curve :math:`s`, welche die Geraden :math:`PA, PB` in den Punkten :math:`A, B` berührt und durch den Punkt :math:`C` geht, die Curve :math:`s_1`, welche die Geraden :math:`P_1A_1, P_1B_1` in den Punkten :math:`A_1, B_1` berührt und durch den Punkt :math:`C_1` geht.
+
+Vertauscht man in dem einen von den beiden Systemen jeden Punkt mit seiner Polare, so sind alsdann die Systeme projektivisch so aufeinander bezogen, dass der Curve :math:`s` der der Curve :math:`s_1` sich anschmiegende Strahlenbüschel und den Punkten :math:`A, B, C` die Strahlen entsprechen, welche die Curve :math:`s_1` in den Punkten :math:`A_1, B_1, C_1` berühren.
+
+**265.** Jeder Strahlenbüschel :math:`P`, welcher die eine :math:`s` von zwei zu einander projektivischen Curven II. Ordnung aus einem in ihr befindlichen Punkte projicirt, ist jedem Strahlenbüschel :math:`Q_1` projektieisch, welcher die andere :math:`s_1` aus einem in ihr befindlichen Punkte projicirt, so dass nämlich je zwei Strahlen :math:`PA, Q_1A_1`, welche homologe Punkte :math:`A, A_1` der Curven projiciren, einander entsprechen. Der Büschel :math:`P` ist nämlich dem ihm entsprechenden Büschel :math:`P_1`, dieser aber nach 255 dem Büschel :math:`Q_1` projektivisch.
+
+Eben so sind je zwei gerade Gebilde :math:`u, v_1`, von welchen das eine ein Schnitt des Strahlenbüschels :math:`s` mit einer Tangente der Curve :math:`s` und das andere ein Schnitt des Strahlenbüschels :math:`s_1` mit einer Tangente der Curve :math:`s_1` ist, sowohl unter sich als auch

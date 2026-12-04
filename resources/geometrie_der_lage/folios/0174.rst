@@ -1,0 +1,12 @@
+:folio: 0174
+:page: 157
+:section: sec_20
+:language: de
+
+Im ersten Falle enthält nämlich der Strahlenbüschel :math:`P` zwei Strahlen :math:`p, q` deren Pole :math:`P, Q` in Hinsicht auf beide Curven dieselben sind. Im zweiten Falle gilt diess nur von dem Strahle :math:`p`, im dritten aber von allen Strahlen des Büschels :math:`P`. Bezieht man daher die Curven perspektivisch so aufeinander, dass je zwei homologe Punkte mit dem Punkte :math:`P` in einer und derselben Geraden liegen, so muss die Gerade :math:`u`, welche von je zwei homologen Tangenten in einem und demselben Punkte geschnitten wird, im ersten Falle die Gerade :math:`p` im Punkte :math:`Q`, im zweiten Falle im Punkte :math:`P` schneiden, im dritten Falle aber mit der Geraden :math:`p` zusammenfallen. Bezieht man die Curven perspektivisch so aufeinander, dass je zwei homologe Tangenten die Gerade :math:`p` in einem und demselben Punkte schneiden, so ist ihr gemeinschaftliches Projektionscentrum im ersten Falle ein ausserhalb der Geraden :math:`p` befindlicher Punkt, im zweiten ein von :math:`P` verschiedener Punkt der Geraden :math:`p` und im dritten der Punkt :math:`P` selbst.
+
+**275.** Durch die drei Eckpunkte eines gegebenen Dreiecks :math:`SA_1B_1` eine Curve II. Ordnung zu legen, welche einer gegebenen Curve II. Ordnung, welche nicht durch alle drei Eckpunkte des Dreiecks geht, aber zwei Seiten desselben in einem Eckpunkte :math:`S` schneidet, in diesem Punkte so innig als möglich sich anschmiege.
+
+Es seyen :math:`A, B` diejenigen Punkte der gegebenen Curve, welche aus dem Punkte :math:`S` durch die Geraden :math:`SA_1, SB_1` projicirt werden. Bezieht man nun zwei ebene Systeme perspektivisch so aufeinander, dass sie den Strahlenbüschel :math:`S` und das gerade Gebilde, welches den Punkt :math:`S` mit dem Schnittpunkte von :math:`AB` und :math:`A_1B_1` verbindet, entsprechend gemein haben und dass dem Punkte :math:`A` des einen der Punkt :math:`A_1` des andern und also dem Punkte :math:`B` des erstern der Punkt :math:`B_1` des letztern entspricht, so ist die Curve, welche der gegebenen entspricht, die gesuchte.
+
+Sind eine Curve II. Ordnung und zwei Punkte :math:`S, A` gegeben, von welchen der eine :math:`S` in der Curve, der andere aber weder in der Curve noch in der Geraden :math:`u` liegt, welche im erstern die Curve berührt, so findet man diejenige Curve II. Ordnung, welche durch die beiden gegebenen Punkte geht und im erstern der gegebenen Curve so innig als möglich sich anschmiegt, wenn

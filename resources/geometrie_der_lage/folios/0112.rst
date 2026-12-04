@@ -1,0 +1,19 @@
+:folio: 0112
+:page: 97
+:section: sec_13
+:language: de
+
+Figur :math:`F` beschrieben ist, und also der andere dem Systeme :math:`G` von Geraden angehört, entsprechen zwei Nebenwinkel, von welchen der eine ein Schnitt des Systems :math:`F_1`, der andere aber in den Strahlenkegel :math:`G_1` beschrieben ist, u. s. w.
+
+**181.** Es sey wieder :math:`F` eine ebene Figur, deren Umfang :math:`f` von keiner Geraden in mehr als zwei Punkten geschnitten wird, und :math:`G` das von der Linie :math:`f` und den sie umhüllenden Strahlenbüschel :math:`g` ausgeschlossene System von Geraden.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Dreht sich eine Gerade, welche die Linie :math:`f` in zwei Punkten schneidet, um einen Punkt, der entweder in der Figur :math:`F` oder in ihrer Ergänzung liegt, so bewegen sich die Schnittpunkte in der Linie :math:`f` im letztern Falle im entgegengesetzten Sinne, im erstern Falle aber in einem und demselben Sinne, so dass, wenn die Gerade einen Strahlenbüschel erster Ordnung beschreibt, zuletzt jeder von den beiden Schnittpunkten die anfängliche Stelle des andern einnimmt.
+     - Bewegt sich der Mittelpunkt eines um die Figur :math:`F` beschriebenen Winkels in einer Geraden, welche entweder im Systeme :math:`G` oder in der Ergänzung desselben enthalten ist, so bewegen sich seine Schenkel in dem Büschel :math:`g` im letztern Falle im entgegengesetzten Sinne, im erstern Falle aber in einem und demselben Sinne, so dass, wenn der Mittelpunkt des Winkels jene Gerade beschreibt, zuletzt jeder seiner Schenkel die anfängliche Stelle des andern einnimmt.
+   * - In der Linie :math:`f` sind zwei Punkte, in welchen sie von einer Geraden geschnitten wird, durch zwei andere solche Punkte getrennt oder nicht getrennt, je nachdem der Schnittpunkt der beiden Geraden in der Figur :math:`F` oder ausserhalb derselben liegt.
+     - In dem Büschel :math:`g` sind die Schenkel eines um die Figur :math:`F` beschriebenen Winkels durch zwei andere solche Strahlen getrennt oder nicht getrennt, je nachdem die Gerade, welche die Mittelpunkte der beiden Winkel verbindet, dem Systeme :math:`G` oder seiner Ergänzung angehört.
+   * - Die Figur :math:`F` wird durch jede Gerade, welche die Linie :math:`f` schneidet, (durch jede in sie
+     - Das System :math:`G` wird durch jeden ausserhalb der Figur :math:`F` befindlichen Punkt (durch den

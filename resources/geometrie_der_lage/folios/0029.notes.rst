@@ -1,0 +1,6 @@
+- **IA Scan**: ``0029`` (leaf 28)
+- **Printed Page**: 14 (centered ``14`` at top)
+- **Section**: ``sec_03``
+- **Role**: ``content``
+- **Articles**: ``34.`` (cont.), ``35.``, ``36.`` (begins; continues on folio ``0030``)
+- **Notes**: Preserves 1847 orthography (``erstern``, ``ausserhalb``, ``andern``, ``zu einander``, ``heissen``, ``einstimmig- oder entgegengesetzt-parallel``, ``hiebei``, ``dass``). Continues broken word ``den`` from folio ``0028`` (``bei-``). Typographical note: turned ``n`` sort in ``liegendeu`` (Article 36 paragraph 1 line 8, normalized to ``liegenden``). No diagrams (``graphics: []``).

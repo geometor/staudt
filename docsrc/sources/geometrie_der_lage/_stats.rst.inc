@@ -12,11 +12,13 @@
      - Plates
      - Bindings
    * - 1847
-     - —
-     - 12
+     - 236
+     - 28
      - EN · DE · Summary · Notes
      - —
      - —
      - —
 
-**Canonical IDs:** ``Preface`` … ``§ 19`` (12 units)
+**Folio Breakdown:** 221 body · 13 blank/archive · 2 cover (236 transcribed)
+
+**Canonical IDs:** ``Vorwort`` … ``Anhang`` (28 units)

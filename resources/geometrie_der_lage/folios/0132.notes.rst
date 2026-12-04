@@ -1,0 +1,16 @@
+Folio 0132 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0132.png``
+- **Printed page**: 117
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 210 (dual-column with four braced pairs + proof), Art. 211, start of Art. 212.
+- **Dual-column layouts**: Top dual-column continuation of Art. 210 from p. 116 (``0131.png``), separated by a centered vertical rule, containing four inline braced dual-term pairs (two per column).
+- **Cross-folio continuity**:
+  - Top dual columns complete the mid-sentence breaks of Art. 210 from p. 116 (``0131.png``).
+  - Bottom line of Art. 212 breaks mid-word ``ge-`` onto p. 118 (``0133.png``, ``schnitten``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``parer``, ``unparer``, ``pare``, ``unpare``, ``projicirt``, ``Curve``, ``hiedurch``, ``reciproke``.
+  - Art. 211 concludes with standalone reference ``167.`` after ``bewiesen.``.
+  - Faint diagonal paper/print crease across middle of scan does not obscure text.
+  - No diagrams or woodcuts (``graphics: []``).

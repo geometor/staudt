@@ -1,0 +1,10 @@
+- **IA Scan**: ``0065``
+- **Printed Page**: ``50``
+- **Section**: ``sec_09`` (§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.)
+- **Articles**: Art. 104 (end: δ), Art. 105, Art. 106 (start: Fundamental Theorem of Projective Geometry, continuing onto p. 51)
+- **Layout**: Opening item ``δ)`` of Art. 104, shared lead-in and 2-column duality block for Art. 105 (rendered via ``.. list-table::`` with ``:class: duality-columns``), followed by full-width prose for Art. 105 para. 2 and Art. 106. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Turned ``n`` letterpress sort in Art. 106 para. 2 line 7 (``eutsprechend`` for ``entsprechend``) silently emended to ``entsprechend``.
+  - Complementary segment notation ``B·A`` rendered as ``:math:`B \cdot A```.
+  - Preserved 1847 orthography verbatim: ``Projicirt``, ``zu einander``, ``andern``, ``concentrisch``.
+  - Cross-folio continuity: continues Art. 104 from p. 49 (folio ``0064``) and breaks mid-sentence in Art. 106 onto p. 51 (folio ``0066``).

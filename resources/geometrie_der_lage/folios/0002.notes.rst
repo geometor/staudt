@@ -1,0 +1,4 @@
+- **IA Scan**: ``0002``
+- **Printed Page**: none
+- **Role**: ``cover`` (skipped)
+- **Notes**: Cloth library front cover with University of Toronto barcode label (``3 1761 01080891 3``) at top left and handwritten call number sticker (``QA 471 S 8 1847a``) at bottom left. No book content or graphics.

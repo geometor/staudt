@@ -1,0 +1,6 @@
+- **IA Scan**: ``0012`` (leaf 11)
+- **Printed Page**: III (unnumbered printed opening page; penciled ``III`` at top right)
+- **Section**: ``vorwort``
+- **Role**: ``content``
+- **Articles**: none (preface prose)
+- **Notes**: Opening page of the *Vorwort* with wavy ornamental rule beneath the heading and a slightly raised initial ``M`` in ``Man``. Preserves 1847 Antiqua orthography (``neuern``, ``Masses``, ``Grösse``, ``selbstständigen``, ``Curven``, ``Axen``, ``hievon``, ``muss``, ``Besondern``, ``Congruenz``, ``Aehnlichkeit``, ``centrischen``). Sentence breaks across the page bottom onto folio ``0013`` (p. IV). Pencil note ``2189`` in bottom margin. No diagrams (``graphics: []``).

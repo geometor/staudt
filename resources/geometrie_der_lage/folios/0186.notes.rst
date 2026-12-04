@@ -1,0 +1,10 @@
+- **IA Scan**: ``0186``
+- **Printed Page**: ``169``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: Art. 293 (end, including dual-column corollaries), Art. 294 (start, continuing onto p. 170)
+- **Layout**: Mixed — single column (top), 2-column duality layout separated by a vertical rule (middle corollaries), single column (Art. 294). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``letztern``, ``conjugirt``, ``eben so``, ``andern``, ``collineäre``, ``erstern``, ``in einander``, ``collineären``.
+  - Two turned letterpress sorts silently emended: line 1 ``pnnkt`` (turned ``u``) → ``punkt``; line 2 ``Puukt`` (turned ``n``) → ``Punkt``.
+  - Preserved original 1847 inflectional slip in Art. 294 (lines 27–28): ``die an-dern aber durch einen derselben geht`` (for ``die andere``).
+  - Cross-folio continuity: continues Art. 293 from p. 168 (folio ``0185``) and breaks mid-sentence in Art. 294 (``... eine Curve k_1 des``) onto p. 170 (folio ``0187``).

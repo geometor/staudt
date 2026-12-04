@@ -1,0 +1,10 @@
+- **IA Scan**: ``0187``
+- **Printed Page**: ``170``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: Art. 294 (continued: cases I–IV, continuing onto p. 171)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``andern``, ``projicirt``, ``collineären``, ``desshalb``, ``giebt``.
+  - Preserved original 1847 omission in case II (line 11): ``zwei Gerade PQ, von welchen nämlich die letztere ...`` (missing ``, p``; cf. p. 171 line 15 ``zwei Gerade PQ, p``).
+  - One turned letterpress sort silently emended: line 16 ``Puukt`` (turned ``n``) → ``Punkt``.
+  - Cross-folio continuity: continues Art. 294 from p. 169 (folio ``0186``) and breaks mid-sentence in case IV (``... so entspricht die``) onto p. 171 (folio ``0188``).

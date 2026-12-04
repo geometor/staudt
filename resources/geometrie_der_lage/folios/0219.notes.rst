@@ -1,0 +1,10 @@
+- **IA Scan**: ``0219``
+- **Printed Page**: ``202``
+- **Section**: ``sec_25`` (§ 25. Flächen II. Ordnung.)
+- **Articles**: Art. 334 (end), Art. 335 (start, continuing onto p. 203)
+- **Layout**: Two-column duality block (vertical rule) concluding Art. 334 statement, full-width proof of Art. 334, and two-column duality block (vertical rule) opening Art. 335 at the bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``conjugirten``, ``ausserhalb``, ``projicirt``, ``conjugirt``, ``eben so``, ``zulässt``.
+  - Original 1847 misprint ``dte Kegelfläche`` (for ``die Kegelfläche``) in proof para 1 line 14 and superfluous comma in ``den beiden Ebenen, q, q_1`` (proof para 2 line 3) preserved diplomatically.
+  - Turned ``e`` letterpress sort in the last line of the left column of Art. 335 (``Flächə`` for ``Fläche``) silently normalized to ``Fläche``.
+  - Cross-folio continuity: completes Art. 334 from p. 201 (folio ``0218``) and breaks both duality columns of Art. 335 mid-sentence onto p. 203 (folio ``0220``).

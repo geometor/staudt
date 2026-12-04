@@ -1,0 +1,16 @@
+:folio: 0042
+:page: 27
+:section: sec_05
+:language: de
+
+ist. Merkt man bei der Bewegung einer eigentlichen Geraden nur auf die Aenderung ihrer Richtung, so betrachtet man die (uneigentliche) Linie, welche ihr unendlich ferner Punkt beschreibt.
+
+**61.** Jede Gerade wird durch je zwei in ihr befindliche Punkte :math:`A, B` in zwei Strecken :math:`AB, A \cdot B` (oder :math:`AB, B \cdot A`) getheilt, von welchen jede die Ergänzung der andern heissen soll. Eine Strecke ist also entweder eine endliche oder ins Unendliche oder durch das Unendliche gehende oder im Unendlichen liegende Strecke. Eine eigentliche Gerade wird durch zwei eigentliche Punkte in eine Strecke der ersten und eine Strecke der dritten Art, durch einen eigentlichen und ihren unendlich fernen Punkt aber in zwei Strecken der zweiten Art (in zwei Halbstrahlen) getheilt. Jedes Stück einer unendlich fernen Geraden ist eine Strecke der vierten Art.
+
+Nach der perspektivischen Ansicht sind Halbstrahlen und Halbebenen nicht Elemente sondern Stücke von Gebilden, daher auch in der Folge unter einem Büschel ein Strahlen- oder Ebenenbüschel und unter einer Kegelfläche, wenn sie nicht ausdrücklich eine einfache genannt wird, eine Fläche im Strahlenbündel zu verstehen ist. Eine Cylinderfläche ist eine (uneigentliche) Kegelfläche, deren Mittelpunkt im Unendlichen liegt.
+
+**62.** Nach der perspektivischen Ansicht wird jeder Büschel durch je zwei seiner Elemente in ein Paar Nebenwinkel getheilt, so dass es fünf Arten von ebenen Winkeln und vier Arten von Flächenwinkeln giebt.
+
+Zwei Gerade, welche in einem eigentlichen Punkte sich schneiden, bilden mit einander zwei ebene Winkel der ersten Art (eigentliche ebene Winkel). Ein Parallelstrahlenbüschel wird durch zwei eigentliche Strahlen in einen ebenen Winkel der zweiten Art (Parallelstreifen) und einen ebenen Winkel der vierten Art, welcher den unendlich fernen Strahl in sich enthält, durch einen eigentlichen Strahl und den unendlich fernen Strahl aber in zwei ebene Winkel der dritten Art (Halbebenen) getheilt. Je zwei unendlich ferne Gerade sind die Schenkel von zwei ebenen Winkeln der fünften Art.
+
+Zwei Ebenen, welche in einer eigentlichen Geraden sich

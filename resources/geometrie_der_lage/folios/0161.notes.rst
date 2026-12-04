@@ -1,0 +1,15 @@
+Folio 0161 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0161.png``
+- **Printed page**: 144
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Proof and dual-column degenerate corollaries of Art. 257, start of Art. 258.
+- **Dual-column layouts**: One long two-column duality block (degenerate 5-gon, 4-gon, and 3-gon cases of Pascal/Brianchon) separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top paragraph supplies the proof of Art. 257 whose dual-column statements ended p. 143 (``0160.png``).
+  - Art. 258 continues with a dual-column block at the top of p. 145 (``0162.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``projektivisch``, ``Curve``, ``Curven``, ``andern``.
+  - Original misprint in right column preserved verbatim: ``eines unbeschriebenen Dreiecks`` (``n`` for ``m``, contrasting with ``umbeschriebenen`` earlier in the same column); also subjunctive ``einschalte`` (right) vs indicative ``einschaltet`` (left) preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

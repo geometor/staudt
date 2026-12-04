@@ -1,0 +1,6 @@
+- **IA Scan**: ``0033`` (leaf 32)
+- **Printed Page**: 18 (centered ``18`` at top)
+- **Section**: ``sec_03`` (ends) / ``sec_04`` (begins: ``§. 4. Von den nEcken, nKanten und Polyedern.``)
+- **Role**: ``content``
+- **Articles**: ``42.`` (cont.; §. 3); ``43.``, ``44.`` (begins; §. 4)
+- **Notes**: Continues broken word ``ebenenbüschel`` from folio ``0032`` (``Parallel-``). Short horizontal rule separates §. 3 from §. 4 mid-page. Preserves 1847 orthography and compound notation (``projicirt``, ``erstern``, ``letztern``, ``Cylinderfläche``, ``Strahlencylinder``, ``nEcken``, ``nKanten``, ``nEck``, ``eben so``, ``nSeit``, ``zu einander``, ``heisst``, ``Cylinder``, ``nseitigen``, ``vollkommnen``). Typographical note: turned ``n`` sort in ``Parallelstreifeu`` (Article 44 penultimate line, normalized to ``Parallelstreifen``). No diagrams (``graphics: []``).

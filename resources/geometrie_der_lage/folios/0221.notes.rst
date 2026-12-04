@@ -1,0 +1,9 @@
+- **IA Scan**: ``0221``
+- **Printed Page**: ``204``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 336 (end), Art. 337, Art. 338, Art. 339 (start, continuing onto p. 205)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``congruent``, ``congruente``, ``perspektivisch``, ``concentrisch``, ``Assymptoten`` (double ``s``, both in Art. 337 and Art. 338), ``zu einander``, ``Grösse``, ``andern``, ``projektivischen``, ``gleichweit``, ``centrisch``, ``Axen``.
+  - Original 1847 wording/misprint ``unendlichen Strecken`` (for ``endlichen Strecken``) in Art. 336 line 4 preserved diplomatically.
+  - Cross-folio continuity: concludes Art. 336 from p. 203 (folio ``0220``) and continues Art. 339 mid-sentence onto p. 205 (folio ``0222``).

@@ -1,0 +1,14 @@
+:folio: 0082
+:page: 67
+:section: sec_10
+:language: de
+
+Büschels :math:`S` zu einem Punkte :math:`A` des einen Systems den homologen Punkt :math:`A_1` des andern nach Belieben annehmen. Wenn man nämlich jeden Strahl des Büschels :math:`S` sich selbst entsprechend nennt, die Strahlenbüschel :math:`A, A_1` aber als Scheine des geraden Gebildes :math:`u` betrachtet, so hat man auf zwei Strahlenbüschel :math:`S, A` des einen Systems zwei Strahlenbüschel :math:`S, A_1` des andern projektivisch so bezogen, dass der gemeinschaftliche Strahl der beiden letztern als Strahl eines jeden dem gemeinschaftlichen Strahle der beiden erstern entspricht.
+
+Der Punkt :math:`S`, welcher mit je zwei homologen Punkten in einer und derselben Geraden liegt, kann das (perspektivische) Projectionscentrum, die Gerade :math:`u` aber, welche von je zwei homologen Geraden in einem und demselben Punkte geschnitten wird, die (perspektivische) Spurlinie der beiden Systeme genannt werden.
+
+**132.** Um zwei räumliche Systeme :math:`\Sigma, \Sigma_1` reciprok aufeinander zu beziehen, darf man nur irgend eine von folgenden drei Verfahrungsarten anwenden, die sich jedoch nicht wesentlich von einander unterscheiden:
+
+**I.** Man beziehe auf drei Ebenenbüschel :math:`a, b, c`, deren Axen die Seiten eines Dreiecks sind, drei gerade Gebilde :math:`a_1, b_1, c_1`, deren Träger die Kanten eines Dreikants sind, projektivisch so, dass der Schnittpunkt der drei letztern Gebilde als Punkt eines jeden der gemeinschaftlichen Ebene der drei erstern und also jedem Punkte, in welchem eine Ebene des Büschels :math:`a`, eine Ebene des Büschels :math:`b` und eine Ebene des Büschels :math:`c` sich schneiden, eine Ebene entspricht, deren Spuren in den Geraden :math:`a_1, b_1, c_1` jenen Ebenen entsprechen.
+
+**II.** Man beziehe auf einen Strahlenbündel :math:`A` und einen ausserhalb desselben befindlichen Ebenenbüschel :math:`a` ein ebenes System :math:`A_1` und ein ausserhalb desselben befindliches gerades Gebildes :math:`a_1` projektivisch so, dass der Schnittpunkt der beiden letzten Gebilde als Punkt eines jeden der gemeinschaftlichen Ebene der beiden erstern und also jedem Punkte, in welchem ein Strahl des Bündels :math:`A` von einer Ebene des Büschels :math:`a` geschnitten wird, eine Ebene entspricht, deren Spuren in der Ebene :math:`A_1` und in der Geraden :math:`a_1` jenen Elementen entsprechen.

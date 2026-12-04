@@ -1,0 +1,11 @@
+- **IA Scan**: ``0188``
+- **Printed Page**: ``171``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: Art. 294 (end), Art. 295 (start: intro + cases 1–3, continuing onto p. 172)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Eben so``, ``aufeinander``, ``letztern``, ``erstern``, ``reciprok``, ``collineär``, ``mit einander``, ``Statt finden``, ``ausserhalb``.
+  - Greek capital Sigma notation ``\Sigma, \Sigma_1, \Sigma_2`` preserved in Art. 295 (line 8).
+  - One turned letterpress sort silently emended: line 11 ``Gebilde n`` (turned ``u``) → ``Gebilde u`` (cf. line 13 ``gerades Gebilde u``).
+  - Preserved singular dative before two points in line 33: ``zu dem Punkte P, A``.
+  - Cross-folio continuity: continues Art. 294 IV from p. 170 (folio ``0187``) and continues Art. 295 (cases 4–6) onto p. 172 (folio ``0189``).

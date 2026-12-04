@@ -1,0 +1,1 @@
+.. note:: Defective Internet Archive scan artifact (motion-blurred turning leaf partially obscuring the left edge of p. 213). Superseded by the clean rescan of printed page 213 on folio ``0232``.

@@ -1,0 +1,26 @@
+:folio: 0103
+:page: 88
+:section: sec_12
+:language: de
+
+:math:`CBA` beschreibt, so hat er eine Linie parer Ordnung beschrieben. Substituirt man für ein Stück :math:`AB` dieser Linie dessen Ergänzung :math:`A\cdot B`, so erhält man eine Linie unparer Ordnung.
+
+*Anm.* Wenn nicht ausdrücklich bemerkt wird oder aus dem Zusammenhange hervorgeht, dass ein Gebilde eine stetige Aufeinanderfolge von Elementen enthalte oder enthalten könne, deren jedes öfter als einmal zu zählen ist, so wird, wie bisher, so auch in der Folge angenommen, dass dem nicht so sey.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **165.** Eine Linie :math:`s` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird aus jedem ausserhalb derselben befindlichen Punkte :math:`S` durch eine Winkelfläche :math:`S` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung projicirt.
+     - Ein Ebenenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird von jeder ihm nicht zugehörigen Ebene in einem Strahlenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung geschnitten.
+
+Schneidet nämlich die Linie :math:`s` eine durch den Punkt :math:`S` gehende Ebene :math:`n` mal, so wird diese Ebene auch von der Winkelfläche :math:`S` :math:`n` mal geschnitten. In der Geometrie der Ebene steht dem Satze linker Hand folgender gegenüber:
+
+Die Spur eines Strahlenbüschels :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung in einer Geraden :math:`u`, welche ihm nicht angehört, ist eine Linie :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, so dass also, wenn ein Strahl den Büschel beschreibt, seine Spur in der Geraden :math:`u` über jeden festen Punkt derselben :math:`\left\{\begin{smallmatrix}\text{parmal}\\\text{unparmal}\end{smallmatrix}\right\}` hinweggeht.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **166.** Eine Linie :math:`s` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird aus jeder Axe :math:`a`, welche weder mit der Linie einen Punkt gemein hat, noch mit ihr in einerlei Ebene liegt, durch einen Ebenenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung projicirt.
+     - Ein Ebenenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird von jeder Geraden, welche weder in einer seiner Ebenen liegt, noch von allen in einem und demselben Punkte geschnitten wird, in einer Linie :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung geschnitten.

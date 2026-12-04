@@ -1,0 +1,17 @@
+:folio: 0177
+:page: 160
+:section: sec_20
+:language: de
+
+nen Punkt entsprechend gemein haben, daraus hervor, weil die drei Punkte, in deren jedem ein Paar Gegenseiten des Sechsecks :math:`AP_1QA_1PQ_1` sich schneiden, in einer und derselben Geraden liegen. Da ferner (251) der Schnittpunkt von :math:`PQ_1` und :math:`P_1Q` mit dem Pole :math:`pq` von :math:`PQ` und dem Pole :math:`p_1q_1` von :math:`P_1Q_1` in einer und derselben Geraden liegt, und mithin die Gerade :math:`h`, im Falle sie von zwei homologen Punkten :math:`pq, p_1q_1` der collineären Systeme den einen enthält, auch den andern enthalten muss, so folgt, dass die beiden Systeme die Gerade :math:`h` und also auch ihren Pol :math:`H` entsprechend gemein haben.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **277.** Wenn von den :math:`n + 1` Punkten, in deren jedem ein Paar Gegenseiten eines in eine Curve II. Ordnung beschriebenen :math:`(4n + 2)` Ecks sich schneiden, :math:`n` in einer und derselben Geraden :math:`h` liegen, so liegt auch der letzte in dieser Geraden.
+     - Wenn von den :math:`n + 1` Diagonalen, deren jede ein Paar Gegenpunkte eines um eine Curve II. Ordnung beschriebenen :math:`(4n + 2)` Seits verbindet, :math:`n` in einem und demselben Punkte sich schneiden, so geht auch die letzte durch diesen Punkt.
+
+Man nehme an, dass die Punkte, in welchen die vier Seiten :math:`AB_1, B_1C, CD_1, D_1E` eines in eine Curve II. Ordnung beschriebenen Zehnecks :math:`AB_1CD_1EA_1BC_1DE_1` von den ihnen gegenüberliegenden Seiten geschnitten werden, in einer und derselben Geraden :math:`h` liegen. Bezieht man nun zwei Systeme collineär so aufeinander, dass sie die Curve entsprechend gemein haben, und dass den Punkten :math:`A, B, C` des einen Systems die Punkte :math:`A_1, B_1, C_1` des andern entsprechen, so entsprechen auch (276) den Punkten :math:`D, E` des erstern die Punkte :math:`D_1, E_1` des letztern, daher auch der Schnittpunkt der Seiten :math:`EA_1, E_1A` in der Geraden :math:`h` liegt.
+
+**278.** Werden die Elemente einer Curve II. Ordnung :math:`s` involutorisch gepaart, so dass nämlich die Geraden :math:`AA_1, BB_1, CC_1` u. s. w., deren jede zwei einander zugeordnete Punkte der Curve verbindet, alle in einem und demselben Punkte :math:`H` sich schneiden und also die Punkte :math:`aa_1, bb_1, cc_1` u. s. w., in deren jedem zwei einander zugeordnete Tangenten der Curve sich schneiden, alle in einer und derselben Geraden :math:`h` liegen, so wird (276) jede Involution :math:`AA_1.BB_1.CC_1` von drei Paar Punkten der Curve aus

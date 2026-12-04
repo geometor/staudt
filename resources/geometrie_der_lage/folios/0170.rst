@@ -1,0 +1,20 @@
+:folio: 0170
+:page: 153
+:section: sec_20
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Curve einander conjugirt sind, es auch in Hinsicht auf die andere sind.
+     - die andere einander conjugirt sind.
+
+   * - Durch je zwei Curven, welche Schnitte einer und derselben Kegelfläche II. Ordnung sind, aber keine gemeinschaftliche Tangente haben, lässt sich noch eine Kegelfläche II. Ordnung legen.
+     - Je zwei Kegelflächen, welche eine und dieselbe Curve II. Ordnung projiciren, aber keinen Strahl mit einander gemein haben, schneiden sich in noch einer Curve II. Ordnung.
+
+Die Pole der Geraden, in welcher die Ebenen der Curven sich schneiden, sind durch die Mittelpunkte der Kegelflächen, die Polaren der Geraden, welche diese Punkte verbindet, durch jene Ebenen harmonisch getrennt.
+
+**271.** Wenn zwei collineäre ebene Systeme einen Strahlenbüschel :math:`S` und also auch ein gerades Gebilde :math:`u` entsprechend gemein haben, so entspricht jeder Curve :math:`s` des einen Systems, welche die Gerade :math:`u` in einem Punkte :math:`T` berührt, eine Curve :math:`s_1` des andern, welche die Gerade :math:`u` ebenfalls im Punkte :math:`T` berührt. Wenn ferner der Geraden :math:`a` des erstern Systems, welche durch keinen von den Punkten :math:`S, T` geht, die Gerade :math:`a_1` des letztern entspricht, so entspricht auch dem Winkel :math:`au`, welcher die dem Punkte :math:`T` zunächstliegenden Theile der Curve :math:`s` enthält, der Winkel :math:`a_1u`, welche die dem Punkte :math:`T` zunächstliegenden Theile der Curve :math:`s_1` enthält, woraus hervorgeht, dass die Curven im Punkte :math:`T` die Gerade :math:`u` auf einerlei oder entgegengesetzten Seiten berühren, je nachdem die Systeme einstimmig- oder entgegengesetzt-perspektivisch sind. Man nehme nun an, dass die Systeme einstimmig-perspektivisch seyen und dass der Punkt :math:`T` ein gewöhnlicher Punkt der Curven sey, so hat man folgende Fälle zu unterscheiden:
+
+**I.** Wenn der Punkt :math:`S` ausserhalb der Geraden :math:`u` liegt, so wird die Curve :math:`s` im Punkte :math:`T` von der Curve :math:`s_1` auf ihrer hohlen oder erhabenen Seite berührt, je nachdem die Gerade :math:`h`, welche den Punkt :math:`S` mit dem Punkte :math:`aa_1` verbindet, von der Geraden :math:`a` durch die Geraden :math:`a_1, u` oder von der Geraden :math:`a_1` durch die Geraden :math:`a, u` getrennt ist. — Jedes gerade Gebilde :math:`SPP_1R`;

@@ -1,0 +1,17 @@
+:folio: 0204
+:page: 187
+:section: sec_23
+:language: de
+
+reelle und zwei imaginäre Tangenten gegeben sind, kann man, wenn der Ausdruck „imaginär“ vermieden werden soll, so aussprechen:
+
+Es sind in einer Ebene ein involutorischer Strahlenbüschel, in welchem kein Strahl sich selbst conjugirt ist, und ein Dreieck gegeben, von dessen drei Seiten keine durch den Mittelpunkt des Büschels geht; man soll eine Curve II. Ordnung finden, welche die drei Seiten des Dreiecks berühre, so dass überdiess je zwei einander zugeordnete Strahlen des gegebenen involutorischen Strahlenbüschels in Hinsicht auf die Curve einander conjugirt seyen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **316.** Eine Curve II. Ordnung zu finden, welche die drei Seiten eines gegebenen Dreiecks :math:`ABC` berühre und durch zwei gegebene imaginäre Punkte gehe, die in keiner Seite des Dreiecks, aber mit ihm in einerlei Ebene liegen.
+     - Eine Curve II. Ordnung zu finden, welche durch die drei Eckpunkte eines gegebenen Dreiecks gehe und zwei gegebene imaginäre Gerade berühre, die in keinem Eckpunkte des Dreiecks sich schneiden, aber mit ihm in einerlei Ebene liegen.
+
+Es seyen in dem involutorischen geraden Gebilde :math:`u`, dessen Ordnungspunkte die gegebenen imaginären Punkte sind, den Spuren :math:`P, Q` der Geraden :math:`AB, AC` die Punkte :math:`P_1, Q_1` zugeordnet. Es sey ferner (312), wenn die Gerade :math:`u` durch keinen Eckpunkt des gegebenen Dreiecks geht, :math:`MNST` das vollständige Viereck, von dessen sechs Seiten je zwei einander gegenüberliegende durch zwei Seiten des Dreiecks harmonisch getrennt sind und die Gerade :math:`u` in zwei einander zugeordneten Punkten schneiden. Wenn nun :math:`P_2` der Schnittpunkt von :math:`AB` und :math:`MP_1` ist und den Punkten :math:`P, P_1, Q, P_2` die geraden :math:`MP_1, MP, MQ_1, AB` zugeordnet werden, so ist dadurch (240) ein Polarsystem bestimmt, dessen Ordnungscurve die Gerade :math:`u` in den gegebenen imaginären Punkten schneidet und die Gerade :math:`AB` im Punkte :math:`P_2` berührt. Da aber die Geraden :math:`BM, BN` die Gerade :math:`u` in conjugirten Punkten schneiden, mithin der Schnittpunkt von :math:`BN` und :math:`u` der Pol der Geraden :math:`BM` ist, folglich die Geraden :math:`BM, BN` einander conjugirt und überdiess nach der Construktion durch die Geraden :math:`BA, BC` harmonisch getrennt sind, so berührt die Curve auch die Gerade :math:`BC` und eben so auch die Gerade :math:`AC`. — Eben so führt

@@ -1,0 +1,17 @@
+.. note:: Printed page ``16`` (§. 3., Articles 38 cont.–40).
+
+rallel. Der zwischen zwei solchen Ebenen (Schenkeln) befindliche Raum soll ein Parallelraum heissen.
+
+Wenn zwei Ebenen zwei Richtungen gemeinschaftlich enthalten, so sind sie (36) zu einander parallel. Da aber jede Gerade, welche in der einen von zwei parallelen Ebenen liegt, zur andern parallel ist, so folgt, dass parallele Ebenen alle Richtungen, welche in ihnen sich vorfinden, gemeinschaftlich enthalten. Es ergeben sich hieraus noch nachstehende Sätze:
+
+Ist eine Gerade zu der einen von zwei parallelen Ebenen parallel, so ist sie entweder auch zur andern parallel oder sie liegt in der andern. Wenn aber eine Gerade und eine Ebene sich schneiden, so schneidet die Gerade auch jede zur erstern Ebene parallele Ebene. — Zwei Ebenen, welche zu einer und derselben dritten Ebene parallel sind, sind auch unter sich parallel. Wenn aber eine Ebene die eine von zwei parallelen Ebenen schneidet, so muss sie auch die andere schneiden; die Schnittlinien selbst sind zu einander parallel. — Durch jede zu einer gegebenen Ebene parallele Gerade, so wie auch durch jeden ausserhalb der Ebene befindlichen Punkt giebt es *eine* zur erstern parallele Ebene (eine Ebene, welche von der erstern zwei und folglich alle Richtungen enthält).
+
+**39.** Werden drei Ebenen angenommen, so muss nach dem Bisherigen einer von folgenden fünf Fällen statt finden:
+
+a) Die Ebenen schneiden sich in drei Geraden und in einem Punkte.
+b) Die Ebenen schneiden sich in drei zu einander parallelen Geraden.
+c) Die Ebenen schneiden sich alle drei in einer Geraden.
+d) Zwei von den drei Ebenen sind zu einander parallel, werden aber beide von der dritten geschnitten.
+e) Die Ebenen sind alle drei zu einander parallel.
+
+**40.** Parallele Ebene haben etwas Gemeinschaftliches, was an jeder derselben aufgefasst werden kann und ihre Stellung heissen soll, so dass also die Stellung einer Ebene durch jede zu ihr parallele Ebene bestimmt ist, und zwei Ebenen einerlei oder verschiedene Stellungen haben, je nachdem sie parallel sind oder sich schneiden. Ob in einer Ebene eine gegebene Richtung enthalten

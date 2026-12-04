@@ -1,0 +1,15 @@
+:folio: 0213
+:page: 196
+:section: sec_25
+:language: de
+
+II. Wenn die Ebene :math:`E` vier Kanten :math:`AB, BC, CD, DA` des Tetraeders :math:`ABCD` schneidet, also von der Oberfläche des Tetraeders :math:`AC \cdot BD` ausgeschlossen ist, so ist jedem der acht Tetraeder ein System von Ebenen zugeordnet, welches von einem der übrigen Tetraeder ausgeschlossen ist, so dass je zwei solche zusammengehörige Tetraeder zwei in den Geraden :math:`AC, BD` liegende Kanten mit einander gemein haben, während die übrigen Kanten des einen von den übrigen Kanten des andern die Ergänzungen sind. Da hiernach jede Strecke, welche einen Punkt der Geraden :math:`AC` mit einem Punkte der Geraden :math:`BD` verbindet, in dem ihr zugeordneten Winkel liegt, so gibt es in jeder Geraden, welche die beiden Geraden :math:`AC, BD` schneidet, zwei sich selbst conjugirte Punkte. Da ferner (318) jede Gerade, welche einen sich selbst conjugirten Punkt der Geraden :math:`AB` mit einem sich selbst conjugirten Punkt der Geraden :math:`CD` verbindet, sich selbst zugeordnet ist, folglich jede Ebene mehr als einen sich selbst conjugirten Punkt enthält, so schneiden sich (324) in jedem Punkte, welcher in seiner Polare liegt, zwei sich selbst zugeordnete Gerade.
+
+----
+
+§ 25. Flächen II. Ordnung.
+==========================
+
+**328.** Wenn irgend ein Punkt :math:`P` eines gewöhnlichen Polarsystems in seiner Polare :math:`P_1` liegt, so hat das System eine Ordnungsfläche :math:`F`, welche nämlich dem ihr sich anschmiegenden Ebenenbündel zugeordnet ist, so dass jeder Punkt der Fläche in seiner Polare liegt, die in ihm der Fläche sich anschmiegt, jeder Punkt aber, welcher der Fläche nicht angehört, auch ausserhalb seiner Polare liegt. Ist keine Gerade des Polarsystems sich selbst zugeordnet, so soll die Fläche :math:`F` eine gewöhnliche Fläche II. Ordnung heissen. Wenn aber in jedem Punkte :math:`P`, welcher in seiner Polare :math:`P_1` liegt, zwei sich selbst zugeordnete Gerade :math:`p, a` sich schneiden, so ist die Fläche :math:`F` eine Regelfläche II. Ordnung.
+
+Eine gewöhnliche Fläche II. Ordnung :math:`F` wird (328) in jedem in ihr befindlichen Punkte von der Polare dieses Punktes berührt, von jeder andern Ebene aber (322), welche durch denselben Punkt

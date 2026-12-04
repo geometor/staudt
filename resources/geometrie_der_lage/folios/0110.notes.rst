@@ -1,0 +1,16 @@
+Folio 0110 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0110.png``
+- **Printed page**: 95
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation of Art. 178, start of Art. 179 (full-width paragraph + dual-column passage continuing onto p. 96).
+- **Dual-column layouts**: Bottom dual-column duality comparison separated by a centered vertical rule (continues at the top of p. 96 / ``0111.png``).
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``wähnten`` completing ``er-`` from p. 94 (``0109.png``).
+  - Both columns at bottom break mid-sentence onto p. 96 (``0111.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``letztern``, ``erstern``, ``müsste``, ``Projektion``, ``getheilt``, ``so wie``, ``Aussenwinkeln``.
+  - Em-dash ``—`` preserved in Art. 178 line 1 (``Flächenwinkels. — Würden``).
+  - Superscript complement notation ``G^1`` and ``F^1`` preserved distinctly from subscript reciprocal notation.
+  - No diagrams or woodcuts (``graphics: []``).

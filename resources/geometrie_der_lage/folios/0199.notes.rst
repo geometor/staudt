@@ -1,0 +1,10 @@
+- **IA Scan**: ``0199``
+- **Printed Page**: ``182``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 308 (end), Art. 309 (start, continuing onto p. 183)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``concentrisch``, ``Axe``, ``andern``, ``seyen``, ``projiciren``, ``projicirt``, ``Eben so``.
+  - Letter ``J`` in ``Punkt J`` / ``Gerade HJ`` visually confirmed as capital ``J`` (hooked descender, distinct from ``I``).
+  - One turned letterpress sort silently emended: line 35 ``schueidet`` (turned ``n``) → ``schneidet``.
+  - Cross-folio continuity: continues Art. 308 from p. 181 (folio ``0198``) and breaks mid-word ``be-`` in Art. 309 onto p. 183 (folio ``0200``).

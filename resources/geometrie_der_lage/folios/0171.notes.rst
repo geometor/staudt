@@ -1,0 +1,16 @@
+Folio 0171 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0171.png``
+- **Printed page**: 154
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Conclusion of Art. 271 (end of Case I, Cases II and III), start of Art. 272 (enunciation + start of Case I).
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes Case I of Art. 271 begun at the bottom of p. 153 (``0170.png``).
+  - Bottom sentence of Art. 272 Case I breaks after ``Schnittpunkt R von AA_1 und`` and continues onto p. 155 (``0172.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``Curven``, ``projektivisch``, ``andern``, ``erstern``, ``collineäre``, ``letztern``, ``einstimmig- oder entgegengesetzt-perspektivisch``.
+  - Damaged/blotted final sort in ``Gerade`` on the third-to-last line (resembling ``Geradg``) normalized to ``Gerade``.
+  - Trailing period after ``zu unterscheiden.`` in Art. 272 preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

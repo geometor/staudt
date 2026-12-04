@@ -1,0 +1,18 @@
+:folio: 0141
+:page: 124
+:section: sec_16
+:language: de
+
+gerade Gebilde :math:`s` aus dem Punkte :math:`B_1` und der andere das gerade Gebilde :math:`s_1` aus dem Punkte :math:`B` projicirt, Scheine eines und desselben geraden Gebildes :math:`w`. Dass aber, was nur noch zu beweisen ist, die Geraden :math:`v, w` in einanderfallen, geht daraus hervor, weil beide sowohl durch den Schnittpunkt :math:`N` von :math:`AB_1` und :math:`A_1B` als auch durch die Punkte :math:`P, P_2` gehen, welche übrigens, wenn die Gebilde :math:`s, s_1` Schnitte eines und desselben Strahlenbüschels :math:`M` sind, mit dem Punkte :math:`P_1` zusammenfallen. In diesem Falle ist die Gerade :math:`v` von der Geraden :math:`PM` durch die Geraden :math:`s, s_1` harmonisch getrennt. — Liegen die Büschel :math:`S, S_1` nicht perspektivisch, so ist der Punkt :math:`V` der Schnittpunkt der beiden Strahlen, welche dem gemeinschaftlichen Strahle :math:`p_1` derselben entsprechen. Sind aber die Büschel :math:`S, S_1` Scheine eines und desselben geraden Gebildes :math:`u`, so ist der Punkt :math:`V` zu den Punkten :math:`S, up_1, S_1` der vierte harmonische Punkt.
+
+Da aus dem Punkte :math:`N` die Punkte :math:`A, B` durch die Strahlen :math:`NA, NB`, die Punkte :math:`A_1, B_1` aber durch die Strahlen :math:`NB, NA` projicirt werden, so folgt noch:
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Die geraden Gebilden :math:`s, s_1` werden aus jedem Punkte, welcher in der Geraden :math:`v` aber in keiner von den beiden erstern Geraden liegt, durch zwei involutorisch liegende Strahlenbüschel projicirt.
+     - Die Strahlenbüschel :math:`S, S_1` werden von jeder Geraden, welche durch den Punkt :math:`V`, aber durch keinen von den Punkten :math:`S, S_1` geht, in zwei involutorisch liegenden geraden Gebilden geschnitten.
+
+   * - **225.** Wenn von einem Sechsecke :math:`AB_1CA_1BC_1` je drei Eckpunkte, unter welchen keine zwei aufeinanderfolgende sind, in einer und derselben Geraden liegen, so liegen auch die drei Punkte, in deren jedem ein Paar Gegenseiten sich schneiden, in einer und derselben Geraden. Aus jedem vierten Punkte, welcher in dieser Geraden, aber in keiner von den beiden erstern
+     - Wenn von einem Sechsecke je drei Seiten, unter welche keine zwei aufeinanderfolgende sind, in einem und demselben Punkte sich schneiden, so schneiden sich auch die drei Diagonalen, deren jede ein Paar Gegenpunkte verbindet, in einem und demselben Punkte. Jede vierte Gerade, welche durch diesen Punkt, aber durch keinen von den beiden erstern Schnittpunkten geht,

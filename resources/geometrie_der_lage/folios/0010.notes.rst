@@ -1,0 +1,4 @@
+- **IA Scan**: ``0010`` (leaf 9)
+- **Printed Page**: none
+- **Role**: ``reprint_notice`` (skipped)
+- **Notes**: 20th-century facsimile reproduction notice leaf: "Reproduced by / DUOPAGE PROCESS / in the / U.S. of America / Micro Photo Division / Bell & Howell Company / Cleveland 12, Ohio". Pencil Roman numeral ``I`` at top right. Faint bleed-through from the Vorwort on following leaves. No graphics.

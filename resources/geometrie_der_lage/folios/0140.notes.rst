@@ -1,0 +1,17 @@
+Folio 0140 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0140.png``
+- **Printed page**: 125
+- **Section**: ``sec_16`` (end, Art. 225) / ``sec_17`` (start, ``§. 17. Involutorische Systeme.``, Arts. 226–227)
+- **Articles**: Conclusion of Art. 225 and ``§. 16.`` (including the doubly/triply perspective triangles theorem); opening of ``§. 17.``, Art. 226 (definition of involutory systems and polar systems), start of Art. 227.
+- **Dual-column layouts**: Top 4-line dual-column continuation of Art. 225 from p. 124 (``0139.png``), separated by a centered vertical rule.
+- **Layout**: Centered short horizontal dividing rule above the two-line centered section heading ``§. 17.`` / ``Involutorische Systeme.``.
+- **Cross-folio continuity**:
+  - Top dual columns complete the mid-sentence breaks of Art. 225 from p. 124 (``0139.png``).
+  - Bottom sentence of Art. 227 breaks mid-sentence (``so gilt diess (136)``) onto p. 126 (``0141.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``projicirt``, ``andern``, ``erstern``, ``Theile``, ``überdiess``, ``collineär``, ``collineären``, ``diess``.
+  - Turned-letter printer sort silently rectified in text and logged here: Art. 227 line 2 prints ``entsprecheude`` (turned ``n``) for ``entsprechende``.
+  - Scan condition: narrow vertical spine-gutter crease along the left edge of the text block slightly compresses/softens 1–2 characters per line (including the leading ``2`` in ``226.`` and ``227.`` and ``Po`` in ``Polarsystem``); all readings are certain from ink traces, sequence, and syntax.
+  - No diagrams or woodcuts (``graphics: []``).

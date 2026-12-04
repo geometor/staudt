@@ -1,0 +1,21 @@
+:folio: 0084
+:page: 69
+:section: sec_10
+:language: de
+
+liche Systeme collineär aufeinander beziehen kann, die beiden übrigen enthalten.
+
+**133.** Will man zwei räumliche Systeme reciprok aufeinander beziehen, so kann man zu fünf Punkten :math:`A, B, C, D, E` des einen, von welchen keine vier in einerlei Ebene liegen, fünf Ebenen :math:`A_1, B_1, C_1, D_1, E_1` des andern, von welchen keine vier durch einen und denselben Punkt gehen, nach Belieben annehmen, wodurch aber alsdann jedem Elemente des einen Systems ein Element des andern zugewiesen ist. Man kann und muss nämlich auf den Strahlenbündel :math:`A` das ebene System :math:`A_1` projektivisch so beziehen, dass den Strahlen :math:`AB, AC, AD, AE` die Geraden :math:`A_1 B_1, A_1 C_1, A_1 D_1, A_1 E_1` entsprechen. Ferner können und müssen der Ebenenbüschel :math:`BC` (dessen Axe die Gerade :math:`BC` ist) und das gerade Gebilde :math:`B_1 C_1` projektivisch so aufeinander bezogen werden, dass den Ebenen :math:`BCA, BCD, BCE` die Punkte :math:`B_1 C_1 A_1, B_1 C_1 D_1, B_1 C_1 E_1` entsprechen, woraus (132) der Satz folgt.
+
+Sollen zwei räumliche Systeme collineär aufeinander bezogen werden, so kann man entweder zu fünf Punkten des einen, von welchen keine vier in einerlei Ebene liegen, fünf solche Punkte des andern, oder zu fünf Ebenen des einen, von welchen keine vier durch einen und denselben Punkt gehen, fünf solche Ebenen des andern nach Belieben annehmen, wodurch aber alsdann jedem Elemente des einen Systems ein Element des andern zugewiesen ist.
+
+Ein vollständiges räumliches Fünfeck und ein vollständiges Fünfflach sind nach dem Obigen immer reciprok. In der Aussage, dass ein vollständiges räumliches nEck und ein vollständiges nFlach, welche aufeinander bezogen sind, reciprok seyen, sind :math:`3(n - 5)` von einander unabhängige einfache Aussagen enthalten. Es ist nämlich erforderlich, aber auch hinreichend, dass drei Ebenenbüschel, welche eine Ebene mit einander gemein haben, und von welchen jeder aus :math:`n - 2` Flächen des vollständigen nEcks besteht, den ihnen entsprechenden geraden Gebilden, von welchen jedes aus :math:`n - 2` Eckpunkten des vollständigen nflachs besteht, projektivisch sind.
+
+**134.** Zwei collineäre räumliche Systeme, welche
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - ein ebenes System :math:`U` entspre-
+     - einen Strahlenbündel :math:`S` entspre-

@@ -1,0 +1,9 @@
+- **IA Scan**: ``0087``
+- **Printed Page**: ``72``
+- **Section**: ``sec_10`` (end, Art. 138) / ``sec_11`` (start, §. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden., Art. 139)
+- **Articles**: Art. 138 (end), Art. 139 (start, continuing onto p. 73)
+- **Layout**: Single column with centered horizontal dividing rule above the two-line centered heading ``§. 11.`` / ``Von den Linien, Flächen und den ihnen verwandten Gebilden.``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``collineäre``, ``andern``, ``Parallelogramme``, ``Parallelepipedon``, ``Projektionscentrum``, ``seyn``, ``collineär``, ``weitern``, ``reciproken``, ``u. s. w.``.
+  - Five printer's typographical errors silently emended: Art. 138 para. 2 ``eigeutliche`` → ``eigentliche``, ``aufein-der`` → ``aufeinander`` (dropped syllable across line break), ``ensprechen`` → ``entsprechen``, ``anderu`` → ``andern``; Art. 139 line 2 ``iu`` → ``in``.
+  - Cross-folio continuity: continues mid-phrase from p. 71 (folio ``0086``) and breaks mid-word in Art. 139 at ``Ebenen-`` onto p. 73 (folio ``0088``).

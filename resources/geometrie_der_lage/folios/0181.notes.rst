@@ -1,0 +1,10 @@
+- **IA Scan**: ``0181``
+- **Printed Page**: ``164``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung. — conclusion)
+- **Articles**: Art. 281 (end), Art. 282 (complete dual-column), Art. 283 (complete dual-column + full-width proof)
+- **Layout**: Mixed — single column (top 4 lines), continuous 2-column duality layout separated by a vertical rule for Arts. 282–283, single column (proof of Art. 283), followed by centered section-closing horizontal rule. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirten``, ``conjugirt``, ``erstern``, ``collineären``, ``aufeinander folgende``, ``diess``.
+  - One turned letterpress sort silently emended: line 1 ``Schnittpuukt`` (turned ``n``) → ``Schnittpunkt``.
+  - Preserved exact ellipsis punctuation difference between Art. 283 left column (``A_1A_2A_3...A_n`` without commas) and full-width proof (``A_1, A_2, A_3,... A_n`` with commas).
+  - Cross-folio continuity: continues Art. 281 from p. 163 (folio ``0180``); concludes §. 20.

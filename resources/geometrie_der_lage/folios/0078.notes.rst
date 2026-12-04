@@ -1,0 +1,9 @@
+- **IA Scan**: ``0078``
+- **Printed Page**: ``63``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 125 (end, item f + concluding paragraph), Art. 126 (complete, dual-column), Art. 127 (complete, dual-column), Art. 128 (start, full-width lead-in + dual-column, continuing onto p. 64)
+- **Layout**: Single column at top (end of Art. 125), followed by continuous dual-column duality block (Arts. 126–127), full-width lead-in of Art. 128, and a second dual-column duality block at bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``collineäre``, ``zu einander``, ``concentrische``, ``concentrisch``, ``Projicirt``, ``projicirt``, ``letztern``, ``andern``, ``Projektionspunkten``.
+  - Three printer's turned-letter errors silently emended: Art. 127 left col. ``einer nnd`` → ``einer und``; Art. 127 right col. ``eiuen Ebenenbüschel`` → ``einen Ebenenbüschel``; Art. 128 right col. ``auch eiu gerades`` → ``auch ein gerades``.
+  - Cross-folio continuity: continues Art. 125 from p. 62 (folio ``0077``) and breaks mid-word in both columns of Art. 128 (``ent-`` / ``ent-``) onto p. 64 (folio ``0079``).

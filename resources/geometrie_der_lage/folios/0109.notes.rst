@@ -1,0 +1,18 @@
+Folio 0109 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0109.png``
+- **Printed page**: 94
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation of Art. 176, Art. 177, start of Art. 178.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``men,`` completing ``angenom-`` from p. 93 (``0108.png``).
+  - Bottom line breaks mid-word ``er-`` onto p. 95 (``0110.png``, ``wähnten``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``theilen``, ``seyn``, ``giebt``, ``unpare``, ``pare``, ``Eben so``, ``Axe``, ``in einander``, ``diess``, ``im andern``.
+  - Turned-letter printer sorts silently rectified in text and logged here: line 8 prints ``schneideude`` (turned ``n``) for ``schneidende``; Art. 177 line 7 prints ``dnrch`` (turned ``u``) for ``durch``.
+  - Line 6 has a stray ink speck after ``zwei`` (``zwei Dreikante``), not punctuation.
+  - Art. 177 lines 5–6 split ``an`` / ``einanderstossen`` across the line break without a hyphen.
+  - Inline fractions ``(3n+3)/2`` and ``(3n+4)/2`` rendered in math mode.
+  - No diagrams or woodcuts (``graphics: []``).

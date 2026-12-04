@@ -1,0 +1,5 @@
+- **IA Scan**: ``0008`` (leaf 7)
+- **Printed Page**: unnumbered title page (equivalent to p. [i])
+- **Section**: ``frontmatter`` (title page)
+- **Role**: ``title``
+- **Notes**: Canonical title page of the Korn'sche Buchhandlung issue (Nürnberg; undated on the title page itself, retaining the original 1847 sheets of Bauer und Raspe after Friedrich Korn acquired the remaining stock). Ornamental horizontal rule separates author/affiliation from publisher imprint. Library manuscript annotations present in pencil/ink: ``A`` (top right), ``3918`` (upper left), cataloger brackets around ``von``, ``Dr.``, ``ord. Professor an der Universität in Erlangen.``, ``+`` after ``Lage``, ``K C`` above ``Nürnberg``, and call number ``513.5 / S79`` at lower left. No geometric diagrams (``graphics: []``).

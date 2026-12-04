@@ -1,0 +1,10 @@
+- **IA Scan**: ``0212``
+- **Printed Page**: ``195``
+- **Section**: ``sec_24`` (§. 24. Polarsysteme im Raume.)
+- **Articles**: Art. 326 (end), Art. 327 (opening and Case I., continuing onto p. 196)
+- **Layout**: Single column with gathering signature mark ``13*`` in the bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``letztern``, ``projicirt``, ``getheilt``, ``mit einander``, ``andern``, ``conjugirten``, ``conjugirte``; notably both ``gibt`` (Case I. line 10) and ``giebt`` (Case I. line 14) occur on the same page and are preserved verbatim.
+  - Original 1847 transposition misprint ``Tedraeter`` (for ``Tetraeder``) in Art. 327 line 1 preserved diplomatically.
+  - Preserved von Staudt's centered-dot complementary tetrahedron notation :math:`BCD \cdot A` in Case I. line 3.
+  - Cross-folio continuity: concludes Art. 326 from p. 194 (folio ``0211``) and continues Art. 327 (Case II.) onto p. 196 (folio ``0213``).

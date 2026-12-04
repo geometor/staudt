@@ -1,0 +1,18 @@
+:folio: 0100
+:page: 85
+:section: sec_12
+:language: de
+
+enthält (etwa eine Projektion der Linie :math:`s` auf die Ebene :math:`G` sey), so folgt der Satz aus 156 und 157.
+
+Durch die Betrachtung einer stetigen Aufeinanderfolge von Linien kann man auch, wenn ein Stück der Linie :math:`s` in der Fläche :math:`F` liegt, leicht entscheiden, ob dasselbe die Stelle eines Schnitt- oder eines Berührungspunktes vertritt.
+
+**159.** Zwei geschlossene Flächen :math:`F, G`, welche kein Stück mit einander gemein haben, schneiden sich, wenn beide von unparer Ordnung sind, in einer Linie unparer Ordnung, in jedem andern Falle aber in einer Linie parer Ordnung. Die Anzahl aller Punkte, in welcher drei geschlossene Flächen :math:`F, G, H`, von welchen keine zwei ein Stück mit einander gemein haben, und welche auch nicht alle drei durch eine und dieselbe Linie gehen, sich schneiden, ist, wenn alle drei Flächen von unparer Ordnung sind, eine unpare, in jedem andern Falle aber eine pare Zahl.
+
+Da in jedem der im letztern Satze erwähnten Punkte jede der drei Flächen von der Schnittlinie der beiden übrigen geschnitten wird, so folgt der letztere Satz aus dem erstern und aus 158. Um aber den erstern zu beweisen, darf man nur annehmen, dass :math:`H` eine Ebene sey, und bemerken, dass nach 158 die Anzahl der Punkte, in welchen die Fläche :math:`F` von der Linie :math:`GH` und also auch die Ebene :math:`H` von der Linie :math:`FG` geschnitten wird, nur dann eine unpare Zahl ist, wenn jedes von den beiden Gebilden :math:`F, GH` und also auch die Fläche :math:`G` von unparer Ordnung ist.
+
+**160.** Wenn zwei geschlossene Gebilde :math:`G, G_1` zu einander projektivisch sind, so sind entweder beide von parer oder beide von unparer Ordnung.
+
+Sind nämlich :math:`G, G_1` zwei Linien oder eine Linie und eine Winkelfläche oder zwei Flächen, so folgt der Satz aus 153 und 156. Ist das eine von den beiden Gebilden :math:`G, G_1` eine Linie und das andere ein Büschel oder das eine eine Fläche und das andere ein Ebenenbündel, so ist der Satz als eine Erklärung zu betrachten. In den übrigen Fällen folgt alsdann der Satz aus 103.
+
+Wird eine Gerade um einen festen Punkt in einer festen Ebene oder eine Ebene um eine feste Axe in unverändertem Sinne gedreht, bis sie wieder ihre anfängliche Stelle einnimmt, so be-

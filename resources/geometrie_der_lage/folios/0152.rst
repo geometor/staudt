@@ -1,0 +1,16 @@
+:folio: 0152
+:page: 135
+:section: sec_18
+:language: de
+
+volutorisch liegen und den Punkten :math:`H, cv` die Strahlen :math:`h, CV` entsprechen, so ist durch sie und die einander zugeordneten Elemente :math:`B, HV` nach dem erstern Falle ein Polarsystem bestimmt, in welchem die Punkte :math:`H, B, C, V` die Pole der Geraden :math:`h, HV, c, v` sind.
+
+Soll der Punkt :math:`V` in seiner Polare :math:`v` liegen, so ist durch das eine von diesen beiden Elementen auch das andere bestimmt. Nur darf alsdann, wenn etwa zwei Punkte :math:`M, N` des geraden Gebildes :math:`h` von den ihnen entsprechenden Strahlen :math:`HM, HN` des Büschels :math:`H` die Spuren sind, der Punkt :math:`V` in keinem dieser Strahlen liegen.
+
+**241.** Durch zwei Dreiecke :math:`EFG, efg`, welche weder einen Eckpunkt noch eine Seite mit einander gemein haben, aber in einerlei Ebene und überdiess perspektivisch liegen, ist ein Polarsystem bestimmt, in welchem nämlich die beiden Dreiecke Polardreiecke zu einander (den Eckpunkten eines jeden die ihnen gegenüberliegenden Seiten des andern zugeordnet) sind.
+
+Nach der Annahme schneiden sich die drei Geraden :math:`Ee, Ff, Gg` in einem Punkte :math:`H`, während die drei Punkte :math:`B, C, A`, in welchen die Seiten :math:`FG, GE, EF` des einen Dreiecks von den homologen Seiten :math:`fg, ge, ef` des andern geschnitten werden, in einer Geraden :math:`h` liegen. Wenn nun das gerade Gebilde :math:`h` und der Strahlenbüschel :math:`H` projektivisch so aufeinander bezogen werden, dass den Punkten :math:`B, C, A` die Strahlen :math:`HE, HF, HG` entsprechen und dem Punkte :math:`E` die Gerade :math:`fg` zugeordnet wird, so hat man nach 221 und 240 ein Polarsystem, in welchem der Geraden :math:`EA` der Schnittpunkt :math:`g` von :math:`fg` und :math:`HG`, folglich dem Schnittpunkte :math:`F` von :math:`EA` und :math:`HF` die Gerade :math:`gC` oder :math:`ge` und eben so dem Punkte :math:`G` die Gerade :math:`ef` zugeordnet ist.
+
+Die zehn Punkte und die zehn Geraden, welche hier in Betrachtung kommen, sind die Eckpunkte und Seiten von zehn Paar relativen Polardreiecken und zugleich die Eckpunkte und Seiten von fünf vollständigen Vierecken und den ihnen zugeordneten vollständigen Vierseiten.
+
+**242.** In jedem ebenen Polarsysteme liegt jedes Dreieck :math:`EFG`, von dessen sechs Elementen keine zwei einander conjugirt sind, sind, mit seinem Polardreiecke :math:`efg` perspektivisch.

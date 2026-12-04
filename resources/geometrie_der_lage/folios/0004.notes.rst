@@ -1,0 +1,4 @@
+- **IA Scan**: ``0004`` (leaf 3)
+- **Printed Page**: none
+- **Role**: ``blank`` (skipped)
+- **Notes**: Blank front flyleaf (recto). Very faint mirrored/ghosted offset of title typography visible through paper. No printed text or graphics.

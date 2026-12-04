@@ -1,0 +1,16 @@
+Folio 0113 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0113.png``
+- **Printed page**: 98
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Conclusion of Art. 181 (dual-column), Art. 182, start of Art. 183 (dual-column continuing onto p. 99).
+- **Dual-column layouts**: Two side-by-side duality blocks separated by a centered vertical rule (top continuation of Art. 181; bottom opening of Art. 183).
+- **Cross-folio continuity**:
+  - Top dual columns continue from p. 97 (``0112.png``).
+  - Bottom left column of Art. 183 breaks mid-word ``Je-`` onto p. 99 (``0114.png``, ``der Winkel``); right column breaks after ``hat,`` onto p. 99.
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``getheilt``, ``andern``.
+  - Turned-letter printer sorts silently rectified in text and logged here: top left column line 4 prints ``Fignren`` (turned ``u``) for ``Figuren``; Art. 182 line 3 prints ``liegeu`` (turned ``n``) for ``liegen``.
+  - Von Staudt's dot notation ``AB·C, AC·B, BC·A`` rendered with ``\cdot``.
+  - No diagrams or woodcuts (``graphics: []``).
