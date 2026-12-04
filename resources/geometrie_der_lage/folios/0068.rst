@@ -1,0 +1,16 @@
+:folio: 0068
+:page: 53
+:section: sec_09
+:language: de
+
+**II.** Sollen zwei gerade Gebilde :math:`u, u_2`, welche nicht in einer und derselben Geraden liegen, projektivisch so auf einander bezogen werden, dass den Punkten :math:`A, B, C` des erstern die Punkte :math:`A_2, B_2, C_2` des letztern entsprechen, so projicire man aus einem Punkte :math:`S`, welcher ausserhalb der beiden Gebilde, aber mit zwei Punkten :math:`A, A_2`, die einander entsprechen sollen, in einer und derselben Geraden liegt, das Gebilde :math:`u_2` auf eine Gerade :math:`u_1`, welche die Gerade :math:`u` im Punkte :math:`A` und die Gerade :math:`u_2` in irgend einem von :math:`A_2` verschiedenen Punkte schneidet. Da nun die geraden Gebilde :math:`u_1, u_2` projektivisch auf einander bezogen sind, so ist dieser Fall auf den vorigen, nämlich darauf zurückgeführt, die Gebilde :math:`u, u_1` projektivisch so auf einander zu beziehen, dass den Punkten :math:`A, B, C` des erstern die Punkte :math:`A, B_1, C_1` des letztern entsprechen, welche von den Punkten :math:`A_2, B_2, C_2` die Projektionen sind. Gehen die drei Geraden :math:`AA_2, BB_2, CC_2` durch einen und denselben Punht :math:`M`, so muss (109) :math:`u` eine Projektion von :math:`u_2` aus dem Punkte :math:`M` seyn.
+
+**III.** Sollen zwei gerade Gebilde :math:`u, u_3`, welche in einer und derselben Geraden liegen, projektivisch so auf einander bezogen werden, dass den Punkten :math:`A, B, C` des erstern die Punkte :math:`A_3, B_3, C_3` des letztern entsprechen, so darf man nur, um diesen Fall auf II zurückzuführen, das Gebilde :math:`u_3` auf irgend eine andere Gerade :math:`u_2` projiciren. Ist etwa :math:`A` mit :math:`A_3` identisch, so kann man diesen Fall, indem man die Projektionslinie durch den Punkt :math:`A` legt, sogleich auf I zurückführen.
+
+**IV.** Die Fälle, in welchen ein gerades Gebilde und ein Büschel oder zwei Büschel projektivisch so auf einander bezogen werden sollen, dass drei bestimmten Elementen des einen Gebildes drei bestimmte Elemente des andern entsprechen, lassen sich, da für jeden Büschel sein Schnitt mit einer Geraden substituirt werden hann, auf die bereits betrachteten zurückführen.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **111.** Zwei projektivische gerade Gebilde :math:`u, u_1`, welche in einer und derselben Geraden liegen und einen Punkt :math:`A` entsprechend gemein haben, können als Projektionen eines und
+     - Zwei projektivische concentrische Strahlenbüschel :math:`S, S_1`, welche in einerlei Ebene liegen und einen Strahl :math:`a` entsprechend gemein haben, können als Scheine von zwei geraden Gebilden be-

@@ -1,0 +1,14 @@
+:folio: 0210
+:page: 193
+:section: sec_24
+:language: de
+
+in seiner Polare :math:`a_1 Q` liegt, so liegt in dieser Ebene (322) das gerade Gebilde :math:`a_1` mit dem ihm zugeordneten Strahlenbüschel :math:`Q` und also in dem räumlichen Polarsysteme das gerade Gebilde :math:`a_1` mit dem ihm zugeordneten Ebenenbüschel :math:`a` involutorisch. Dass aber auch das gerade Gebilde :math:`a` und der ihm zugeordnete Ebenenbüschel :math:`a_1` involutorisch liegen, geht daraus hervor, weil den Punkten :math:`P, Q` die Ebenen :math:`a_1 Q, a_1 P` zugeordnet sind.
+
+Ist dem Flächenwinkel, welcher aus der Axe :math:`a_1` die Strecke :math:`PQ` projicirt, die Strecke :math:`Q \cdot P` zugeordnet, so liegt kein Punkt der Geraden :math:`a` in seiner Polare. Ist aber dem erwähnten Winkel die Strecke :math:`QP` zugeordnet, so enthält die Gerade :math:`a` zwei sich selbst conjugirte Punkte, durch welche je zwei einander conjugirte Punkte derselben harmonisch getrennt sind.
+
+**324.** In einem räumlichen Polarsysteme sind je zwei einander conjugirte Punkte :math:`P, Q` die Mittelpunkte und je zwei einander conjugirte Ebenen die Träger von zwei einander zugeordneten Strahlenbüscheln :math:`P, Q`. Jeder Geraden, welche durch den Punkt :math:`P` geht und in der Polare des Punktes :math:`Q` liegt, ist eine Gerade zugeordnet, welche in der Polare des Punktes :math:`P` liegt und durch den Punkt :math:`Q` geht.
+
+Wenn ein Punkt :math:`A` in seiner Polare :math:`A_1` liegt, und in dem Strahlenbüschel, welcher den Punkt :math:`A` zum Mittelpunkt hat und in der Ebene :math:`A_1` liegt, jeder Strahl sich selbst zugeordnet ist so liegt jeder Punkt der Ebene :math:`A_1` in seiner Polare, daher jedes gerade Gebilde, welches in der Ebene :math:`A_1` liegt, aber nicht durch den Punkt :math:`A` geht, ein Schnitt des ihm zugeordneten Ebenenbüschels und also (323) das Polarsystem ein Nullsystem ist. Wenn aber irgend ein Strahl des erwähnten Büschels sich nicht selbst zugeordnet und also (321) das Polarsystem ein gewöhnliches ist, so enthält der Büschel entweder gar keinen Strahl, welcher sich selbst zugeordnet ist, oder zwei solche Strahlen, durch welche alsdann je zwei einander zugeordnete Strahlen desselben harmonisch getrennt sind. Im erstern von diesen beiden Fällen ist der Punkt :math:`A` der einzige sich selbst conjugirte Punkt der Ebene :math:`A_1`. Wäre nämlich noch ein anderer Punkt :math:`B` dieser Ebene sich selbst conjugirt, so wäre (318) die Gerade :math:`AB` sich selbst zugeordnet.
+
+**325.** Durch jedes Fünfeck :math:`ABCDE`, von dessen fünf Eck-

@@ -1,0 +1,6 @@
+- **IA Scan**: ``0017`` (leaf 16)
+- **Printed Page**: 2 (centered ``2`` at top)
+- **Section**: ``sec_01``
+- **Role**: ``content``
+- **Articles**: ``3.`` (cont.), ``4.``, ``5.``, ``6.`` (begins; continues on folio ``0018``)
+- **Notes**: Contains five inline braced dual-term pairs (``{ berühren / schneiden }`` × 3, ``{ einerlei / entgegengesetzten }`` × 2) rendered with ``:math:``. Preserves 1847 orthography (``erstern``, ``schliesst``, ``äussern``, ``mittlern``, ``dass``, ``zunächstliegenden``, ``Theile``, ``Seite (n)``, ``getheilt``, ``ausserhalb``, ``parmal``, ``unparmal``, ``u. s. w.``, ``andern``, ``seyn``). Typographical note: in Article 5 line 2, the word ``und`` is printed with a turned ``u`` sort (``nnd``), normalized here to ``und``. No diagrams (``graphics: []``).

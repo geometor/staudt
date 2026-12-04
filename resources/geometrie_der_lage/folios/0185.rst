@@ -1,0 +1,19 @@
+:folio: 0185
+:page: 168
+:section: sec_21
+:language: de
+
+schaftlichen Tangenten gleich, oder es ist die Summe dieser beiden Zahlen :math:`= 4` oder es findet beides zugleich statt. Ist :math:`m = n = 3` oder :math:`m = n = 1`, so berührt die eine von den beiden Curven die andere in einem Punkte von innen. Ist aber :math:`m = 3` und :math:`n = 1` oder :math:`m = 1` und :math:`n = 3`, so berühren sich die Curven in einem Punkte von aussen.
+
+**292.** Wenn von einer Curve II. Ordnung :math:`s` fünf Punkte :math:`A, B, C, D, E` und von einer andern Curve II. Ordnung :math:`k`, welche durch die drei ersten Punkte, aber durch keinen der beiden übrigen geht, ebenfalls noch zwei Punkte :math:`D_1, E_1` gegeben sind, so kann man leicht finden, ob die Curven in einem ihrer gemeinschaftlichen Punkte sich berühren, oder in welchem vierten Punkte sie sich schneiden.
+
+Man suche in der Curve :math:`s` zuerst den Punkt :math:`D_2`, so dass :math:`E(ABCD_2) \barwedge E_1(ABCD_1)` ist, und alsdann den Punkt :math:`F`, welcher aus dem Punkte :math:`D_2` durch die Gerade :math:`D_2D_1` projicirt ist. Da nun (255) :math:`F(ABCD_2) \barwedge E(ABCD_2)` und mithin auch :math:`F(ABCD_1) \barwedge E_1(ABCD_1)` ist, so folgt (256), dass der Punkt :math:`F` auch in der Curve :math:`k` liegt, und dass also dieser Punkt, wenn er mit keinem der drei Punkte :math:`A, B, C` zusammenfällt, der vierte Schnittpunkt der beiden Curven ist. Fällt aber der Punkt :math:`F` etwa mit dem Punkte :math:`A` zusammen, so folgt auf dieselbe Weise, dass alsdann die Gerade, welche die Curve :math:`s` im Punkte :math:`A` berührt, in demselben Punkte auch die Curve :math:`k` berühre.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **293.** Werden zwei vollständige Vierecke :math:`ABCD, A_1B_1C_1D_1` angenommen, so dass jeder Punkt, in welchem ein Paar Gegenseiten des einen Vierecks sich schneiden, auch der Schnittpunkt von zwei solchen Seiten des andern ist, so haben die beiden Vierecke entweder zwei Seiten mit einander gemein, oder es liegen ihre acht Eckpunkte in einer Curve II. Ordnung.
+     - Werden zwei vollständige Vierseite angenommen, so dass jede Gerade, welche ein Paar Gegenpunkte des einen Vierseits verbindet, auch durch zwei solche Punkte des andern geht, so haben die beiden Vierseite entweder ein Paar Gegenpunkte mit einander gemein, oder es berühren ihre acht Seiten eine Curve II. Ordnung.
+
+Es sey :math:`M` der Schnittpunkt von :math:`AB` und :math:`CD`, :math:`N` der Schnitt-

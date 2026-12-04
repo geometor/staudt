@@ -1,0 +1,11 @@
+- **IA Scan**: ``0210``
+- **Printed Page**: ``193``
+- **Section**: ``sec_24`` (§. 24. Polarsysteme im Raume.)
+- **Articles**: Art. 323 (end), Art. 324, Art. 325 (opening line, continuing onto p. 194)
+- **Layout**: Single column with gathering signature mark ``13`` in the bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Axe``, ``projicirt``, ``conjugirte``, ``erstern``, ``conjugirt``.
+  - Preserved von Staudt's centered-dot complementary segment notation :math:`Q \cdot P` in Art. 323 para 2.
+  - Stray tilted ink mark after ``P, Q.`` before ``Jeder Geraden`` in Art. 324 line 4.
+  - Missing comma after ``zugeordnet ist`` before ``so liegt`` in Art. 324 para 2 line 3 preserved verbatim.
+  - Cross-folio continuity: concludes Art. 323 from p. 192 (folio ``0209``, where ``V`` was misprinted for ``P``) and breaks mid-word ``Eck-`` in Art. 325 onto p. 194 (folio ``0211``).

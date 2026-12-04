@@ -1,0 +1,17 @@
+Folio 0118 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0118.png``
+- **Printed page**: 103
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Continuation and conclusion of Art. 188 (list items ``6)``–``8)`` and closing paragraph), start of Art. 189.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top list continues items ``1)``–``5)`` from p. 102 (``0117.png``).
+  - Bottom line of Art. 189 breaks mid-word ``Ebe-`` onto p. 104 (``0119.png``, ``nen``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``sey``, ``diess``, ``mit einander``, ``getheilt``, ``so dass``, ``an einanderstossen``, ``ausserhalb``, ``zu einander``.
+  - Item ``6)`` prints ``Din Dreieck`` (printer's wrong-letter sort ``D`` for ``E``, sic for ``Ein Dreieck``); preserved verbatim.
+  - Turned-letter printer sort silently rectified in text and logged here: bottom paragraph line 4 prints ``siebeuten`` (turned ``n``) for ``siebenten``.
+  - Bottom paragraph line 7 prints ``drei Tetraeder der sechsten Art`` (uninflected dative plural, sic for ``Tetraedern``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

@@ -1,0 +1,4 @@
+- **IA Scan**: ``0007`` (leaf 6)
+- **Printed Page**: none
+- **Role**: ``blank`` (skipped)
+- **Notes**: Blank leaf with cloth hinge visible along right gutter. No printed text or graphics.

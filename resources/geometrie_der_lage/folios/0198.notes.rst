@@ -1,0 +1,8 @@
+- **IA Scan**: ``0198``
+- **Printed Page**: ``181``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 307 (end), Art. 308 (start: dual-column Castillon's problem + start of solution, continuing onto p. 182)
+- **Layout**: Mixed — single column (Art. 307), 2-column duality layout separated by a vertical rule (Art. 308 problem statement), single column (Art. 308 solution). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``hiebei``, ``eben so``, ``u. s. w.``, ``projiciren``, ``zu einander``, ``seyn``, ``diess``, ``aufeinander``.
+  - Cross-folio continuity: continues Art. 307 from p. 180 (folio ``0197``) and breaks mid-sentence in Art. 308 solution (``... in der Curve s befindlichen``) onto p. 182 (folio ``0199``).

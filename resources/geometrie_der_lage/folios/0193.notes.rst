@@ -1,0 +1,10 @@
+- **IA Scan**: ``0193``
+- **Printed Page**: ``176``
+- **Section**: ``sec_22`` (§. 22. Von den Linien II. Ordnung überhaupt.)
+- **Articles**: Art. 300 (end: I–III), Art. 301 (complete), Art. 302 (start: dual-column statement + start of proof, continuing onto p. 177)
+- **Layout**: Mixed — single column (Arts. 300–301), 2-column duality layout separated by a vertical rule (Art. 302 statement), single column (bottom 2 lines). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``letztern``, ``überdiess``, ``conjugirt``, ``heissen``, ``sey``, involution notation ``PP_1.QQ_1.RR_1``.
+  - Projectivity relation symbol rendered with ``\barwedge``.
+  - Two turned letterpress sorts silently emended: line 5 ``absolnte`` (turned ``u``) → ``absolute``; line 22 ``Berührungspuukte`` (turned ``n``) → ``Berührungspunkte``.
+  - Cross-folio continuity: continues Art. 300 from p. 175 (folio ``0192``) and breaks mid-sentence in Art. 302 proof (``... so sind die Geraden``) onto p. 177 (folio ``0194``).

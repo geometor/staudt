@@ -1,0 +1,9 @@
+- **IA Scan**: ``0077``
+- **Printed Page**: ``62``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 123 (end), Art. 124 (complete), Art. 125 (start, items a–e, continuing onto p. 63)
+- **Layout**: Single column with lettered list a)–e) in Art. 125. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``hieher``, ``collineär``, ``erstern``, ``letztern``, ``überdiess``, ``heissen``, ``zu einander``, ``concentrische``; lowercase ``ein`` in item ``a)`` vs. capitalized ``Zwei`` in items ``b)``–``e)`` preserved verbatim.
+  - Printer's turned-letter errors in Art. 124: printed ``zn betrachten`` (inverted ``u``) and ``Pnnkte verbindet`` (inverted ``u``), silently emended to ``zu betrachten`` and ``Punkte verbindet``.
+  - Cross-folio continuity: continues mid-clause from p. 61 (folio ``0076``) and continues Art. 125 with item ``f)`` on p. 63 (folio ``0078``).

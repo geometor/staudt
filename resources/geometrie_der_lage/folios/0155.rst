@@ -1,0 +1,14 @@
+:folio: 0155
+:page: 138
+:section: sec_19
+:language: de
+
+:math:`\left\{\begin{smallmatrix}\text{curve}\\\text{fläche}\end{smallmatrix}\right\}` eines Polarsystems oder, was dasselbe ist, dem ihr sich anschmiegenden Büschel projektivisch ist, so dass jedem :math:`\left\{\begin{smallmatrix}\text{Punkte der Curve}\\\text{Strahle der Fläche}\end{smallmatrix}\right\}` das ihr in demselben sich anschmiegende Element des Büschels entspricht, heisst eine :math:`\left\{\begin{smallmatrix}\text{Kegelfläche}\\\text{Curve}\end{smallmatrix}\right\}` zweiter Ordnung.
+
+Entspricht der geschlossenen Curve :math:`s` in dem einen von zwei reciproken ebenen Systemen der Strahlenbüschel :math:`s` des andern, so dass den Punkten :math:`A, B, C, D` u. s. w. der Curve die ihr in denselben sich anschmiegenden Strahlen :math:`A, B, C, D` u. s. w. entsprechen, so entsprechen auch (145) diesen Geraden des erstern Systems jene Punkte des letztern, woraus man (130) schliessen kann, dass je zwei homologe Elemente der Systeme einander doppelt entsprechen und also :math:`s` die Ordnungscurve eines Polarsystems sey.
+
+Jede Curve II. Ordnung wird aus jedem ausserhalb ihrer Ebene befindlichen Punkte durch eine Kegelfläche II. Ordnung projicirt, jede Kegelfläche II. Ordnung von jeder nicht durch ihren Mittelpunkt gehenden Ebene in einer Curve II. Ordnung geschnitten.
+
+Wenn überhaupt ein ebenes System und ein Strahlenbündel zu einander collineär sind, so entspricht jeder Curve II. Ordnung :math:`s` eine Kegelfläche II. Ordnung :math:`s_1`. Werden in dem ebenen Systeme je zwei in Hinsicht auf die Curve :math:`s` einander zugeordnete Elemente mit einander vertauscht, so entspricht der Curve :math:`s` der Ebenenbüschel :math:`s_1` und dem Strahlenbüschel :math:`s` die Kegelfläche :math:`s_1`. In zwei reciproken ebenen Systemen entspricht jeder Curve II. Ordnung ein Strahlenbüschel II. Ordnung, welcher der Curve II. Ordnung sich anschmiegt, die dem der erstern sich anschmiegenden Strahlenbüschel entspricht.
+
+**248.** Eine Curve II. Ordnung oder auch die von ihr eingeschlossene Figur heisst eine Ellipse, Parabel oder Hyperbel, je nachdem die Curve mit der unendlich fernen Geraden der Ebene gar keinen Punkt gemein hat, oder diese Gerade in einem Punkte berührt oder in zwei Punkten schneidet. Jeder um die Figur beschriebene uneigentliche Winkel ist im ersten Falle ein Parallel-

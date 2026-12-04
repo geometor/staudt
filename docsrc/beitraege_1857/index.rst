@@ -9,7 +9,7 @@
 :book_subtitle: Beiträge zur Geometrie der Lage (Zweites Heft, 1857) — Karl Georg Christian von Staudt
 :author: Karl Georg Christian von Staudt
 :year: 1857
-:tracks: English: index | German: title-de
+:tracks: English: index | German: title-de | Summary: summary
 :excerpt: Karl Georg Christian von Staudt's foundational 1857 treatise Beiträge zur Geometrie der Lage (Zweites Heft), establishing the metric-free Algebra of Throws (Rechnung mit Würfen), pure straightedge addition and multiplication, and intrinsic projective coordinates.
 :kicker: Nuremberg · 1857 · Zweites Heft · 4 Synchronized Tracks
 :description: Staudt's 1857 sequel introducing throws (Würfe) and constructing straightedge addition and multiplication directly on a projective carrier, establishing intrinsic projective coordinates prior to…
@@ -45,6 +45,7 @@ Contributions to the Geometry of Position
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Title Pages
+   :caption: Title & Summary
 
    title-de
+   summary

@@ -1,0 +1,17 @@
+Folio 0164 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0164.png``
+- **Printed page**: 147
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 261 (dual-column ending + proof), start of Art. 262 (dual-column + start of proof).
+- **Dual-column layouts**: Two dual-column blocks separated by centered vertical rules — top 4-line continuation of Art. 261 from p. 146 (``0163.png``), and Art. 262 statements in the middle of the page.
+- **Cross-folio continuity**:
+  - Top left column continues mid-word ``ner festen Geraden ...`` from ``ei-`` at the bottom of p. 146 (``0163.png``); top right column continues ``um welchen sie sich dreht, ...``.
+  - Bottom line of Art. 262 breaks mid-word ``Punk-`` (continued as ``tes M ...`` on p. 148 / ``0165.png``).
+- **Typographical & orthographic observations**:
+  - Quire signature mark ``10*`` printed in the bottom margin.
+  - 1847 orthography preserved verbatim: ``Curve``, ``projektivisch``, ``n Eck``, ``u. s. w.``, ``zu einander``, ``andern``, ``erstern``, ``giebt``.
+  - Printed internal reference ``(311)`` in Art. 261 proof preserved verbatim.
+  - Trailing comma in ``die Punkte A, B, C, in einer`` preserved verbatim; von Staudt's tangent notation ``DD`` and projective symbol ``\barwedge`` preserved.
+  - No diagrams or woodcuts (``graphics: []``).

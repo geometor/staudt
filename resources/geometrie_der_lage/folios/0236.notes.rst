@@ -1,0 +1,7 @@
+- **IA Scan**: ``0236``
+- **Printed Page**: none (blank back flyleaf / inside cover leaf)
+- **Section**: ``backmatter``
+- **Articles**: none (blank archival leaf; skipped)
+- **Layout**: Blank endpaper / back flyleaf showing binding hinge along the left edge and faint paper grain. No printed text, figures, or graphics.
+- **Archival Notes**:
+  - Marked ``"skip": true`` and ``"role": "blank"`` in ``0236.json``.

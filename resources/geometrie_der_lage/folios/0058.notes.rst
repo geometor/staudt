@@ -1,0 +1,10 @@
+- **IA Scan**: ``0058``
+- **Printed Page**: ``43``
+- **Section**: ``sec_07`` (end, Art. 92) / ``sec_08`` (start, §. 8. Harmonische Gebilde., Art. 93)
+- **Articles**: Art. 92 (end), Art. 93 (start: complete-quadrangle definition & uniqueness of fourth harmonic point, continuing onto p. 44)
+- **Layout**: Upper 2-column duality block (end of Art. 92 proof, rendered via ``.. list-table::`` with ``:class: duality-columns``), full-width closing remark, short centered horizontal dividing rule above two-line centered heading ``§. 8.`` / ``Harmonische Gebilde.``, and single-column prose for Art. 93. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Printer's misprint ``vollständen`` (for ``vollständigen``) in Art. 92 closing paragraph line 6 preserved verbatim.
+  - Turned ``n`` letterpress sort in Art. 93 para. 1 line 13 (``vou`` for ``von``) silently emended to ``von``.
+  - Preserved 1847 orthography verbatim: ``andern``, ``perspektivischen``, ``construirt``, ``heisst``, ``erstern``.
+  - Cross-folio continuity: completes Art. 92 from p. 42 (folio ``0057``) and breaks mid-sentence in Art. 93 para. 2 onto p. 44 (folio ``0059``).

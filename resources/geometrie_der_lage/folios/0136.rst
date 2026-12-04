@@ -1,0 +1,12 @@
+:folio: 0136
+:page: 121
+:section: sec_16
+:language: de
+
+folgende mit zwei vorhergehenden eine Involution bildet, so bilden (218) alle und also auch je drei eine Involution. — Jeder Involution in dem einen von zwei zu einander projektivischen Gebilden entspricht (103) eine Involution im andern, daher namentlich jede Involution von Punkten aus jedem ausserhalb der Geraden befindlichen Mittelpunkte durch eine Involution von Strahlen projicirt wird.
+
+**220.** Sucht man zu den drei Elementen :math:`A, B, C` eines einförmigen Grundgebildes in jeder Anordnung das vierte harmonische Element, so erhält man drei andere Elemente, zu welchen in jeder Anordnung eines der drei erstern das vierte harmonische Element ist. Auch können die sechs Elemente auf viererlei Art zu einer Involution gepaart werden.
+
+Wenn nämlich :math:`ABCB_1, BCAC_1, CABA_1` harmonische Gebilde sind, so ist (117) :math:`ABCB_1 \barwedge ACBC_1` und folglich (219) :math:`A.BC.B_1C_1` eine Involution, daher die Elemente :math:`A, A_1`, welche durch die Elemente :math:`B, C` harmonisch getrennt sind, auch durch die Elemente :math:`B_1, C_1` harmonisch getrennt seyn müssen. Eben so wird bewiesen, dass :math:`A_1B_1C_1B, B_1C_1A_1C` harmonische Gebilde sind. Da hiernach :math:`AA_1BC \barwedge A_1AB_1C_1 \barwedge A_1AC_1B_1`, so sind :math:`AA_1.BB_1.CC_1, AA_1.BC_1.B_1C` und eben so :math:`BB_1.AC_1.A_1C, CC_1.AB_1.A_1B` Involutionen.
+
+**221.** Werden in einer Ebene ein gerades Gebilde :math:`u`, ein Strahlenbüschel :math:`H` und ein Dreieck :math:`EFG` angenommen, von welchem kein Eckpunkt in der Geraden :math:`u` liegt und keine Seite durch den Punkt :math:`H` geht, und alsdann das gerade Gebilde :math:`u` und der Strahlenbüschel :math:`H` projektivisch so aufeinander bezogen, dass den drei Punkten :math:`A, B, C` des erstern Gebildes, welche von den Seiten :math:`EF, FG, GE` des Dreiecks die Spuren sind, die drei Strahlen :math:`HG, HE, HF` des letztern entsprechen, welche die jenen Seiten gegenüberliegenden Eckpunkte projiciren, so liegen die beiden Gebilde, wenn die Gerade :math:`u` nicht durch den Punkt :math:`H` geht, involutorisch. Geht aber die Gerade :math:`u` durch den Punkt :math:`H`, so entspricht diesem Punkte des geraden Gebildes der Strahl :math:`u` des Strahlenbüschels. — Es schneide der Strahl :math:`HG` die Gerade :math:`u` im Punkte :math:`A_1` und die Gerade :math:`EF` im Punkte :math:`K`. Da nun der Strahlenbüschel :math:`H(GEFA)` dem geraden Gebilde :math:`KEFA`, also

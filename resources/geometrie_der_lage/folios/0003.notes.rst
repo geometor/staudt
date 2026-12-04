@@ -1,0 +1,4 @@
+- **IA Scan**: ``0003``
+- **Printed Page**: none
+- **Role**: ``blank`` (skipped)
+- **Notes**: Blank inside front cover / endpaper pastedown with gutter crease on right. No printed text or graphics.

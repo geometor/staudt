@@ -1,0 +1,6 @@
+- **IA Scan**: ``0031`` (leaf 30)
+- **Printed Page**: 16 (centered ``16`` at top)
+- **Section**: ``sec_03``
+- **Role**: ``content``
+- **Articles**: ``38.`` (cont.), ``39.``, ``40.`` (begins; continues on folio ``0032``)
+- **Notes**: Continues broken word ``rallel.`` from folio ``0030`` (``pa-``). Preserves 1847 orthography and literal text (``heissen``, ``zu einander``, ``andern``, ``dass``, ``erstern``, ``muss``, ``so wie``, ``ausserhalb``, ``giebt``, ``statt finden``, ``aufgefasst``), including *Sperrdruck* emphasis on ``*eine*`` in Article 38 paragraph 3, and the 1847 printing ``Parallele Ebene haben`` (missing plural ``-n`` on ``Ebenen``) at the start of Article 40. No diagrams (``graphics: []``).

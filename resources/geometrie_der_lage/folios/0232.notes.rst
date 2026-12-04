@@ -1,0 +1,8 @@
+- **IA Scan**: ``0232``
+- **Printed Page**: ``213``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 354 (end), Art. 355, Art. 356 (opening line, continuing onto p. 214)
+- **Layout**: Single column. Clean rescan of p. 213 following the motion-blurred turning-page scan ``0230``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``halbirt``, ``Curve``, ``conjugirten``, ``zu einander``, ``Axe``, ``Symmetralebene``, ``conjugirt``, ``Axen``, ``Symmetralebenen``, ``Uebrigens``, ``Cylinderfläche``, ``gleichweit``, ``conjugirte``, ``Drehungsaxe``.
+  - Cross-folio continuity: concludes Art. 354 from p. 212 (clean scan on folio ``0231``) and continues Art. 356 mid-sentence onto p. 214 (folio ``0233``).

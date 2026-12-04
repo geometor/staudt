@@ -1,0 +1,15 @@
+:folio: 0228
+:page: 211
+:section: anhang
+:language: de
+
+**351.** In einem gewöhnlichen polären Strahlenbündel, welcher eine Ordnungsfläche hat, ist jedem Strahle :math:`a`, welcher nicht in dieser Fläche liegt, eine Ebene :math:`A` zugeordnet, so dass die Mittelpunkte von allen endlichen Strecken, deren jede zu der Geraden :math:`a` parallel und von zwei Punkten der Kegelfläche begrenzt ist, in der Ebene :math:`A`, die Mittelpunkte von allen Curven aber, in welchen die Kegelfläche von den zur Ebene :math:`A` parallelen Ebenen geschnitten wird, in der Geraden :math:`a` liegen. Sind die Elemente :math:`a, A` zu einander senkrecht, so ist die Gerade :math:`a` eine Axe vnd die Ebene :math:`A` eine Symmetralebene der Kegelfläche. Hat der poläre Strahlenbündel mit dem rechtwinkligen Strahlenbündel, der mit ihm concentrisch ist, nur (295) ein Polardreikant gemein, so hat die Kegelfläche nur drei Axen, von welchen die eine :math:`a` (die Hauptaxe) von der Fläche eingeschlossen ist. Wenn aber jeder Ebene des Ebenenbüschels :math:`a` in Hinsicht auf beide Polarsysteme ein und derselbe Strahl zugeordnet ist (die Kegelfläche die imaginäre Ordnungsfläche des rechtwinkligen Polarsystems in zwei imaginären Strahlen berührt), so ist die Kegelfläche eine Drehungsfläche, welche nämlich von jeder zu ihrer Hauptaxe senkrechten Ebene in einem Kreise geschnitten wird.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **352.** Die drei Seiten eines gewöhnlichen Dreikants bilden mit einander sechs Flächenwinkel, deren Halbirungsebenen die Seiten eines vollständigen Vierkants sind. Jede Kante dieses Vierkants ist die Axe eines Drehungskegels, dessen Mantel die drei Seiten des Dreikants berührt. 317.
+     - Die drei Kanten eines gewöhnlichen Dreikants bilden mit einander sechs ebene Winkel, deren Halbirungslinien die Kanten eines vollständigen Vierseits sind. Jede Seite dieses Vierseits ist zur Axe eines Drehungskegels senkrecht, dessen Mantel durch die drei Kanten des Dreikants geht.
+
+**353.** Wenn eine Kegelfläche II. Ordnung nur drei Axen :math:`a, b, c` hat und also auch in der Hauptaxe :math:`a` nur zwei Symmetralebenen sich schneiden, so schliesst die Fläche von der einen :math:`ab` dieser Ebenen einen grössern Winkel :math:`AB` ein als von der andern, dagegen dem Schnitte des Strahlenkegels mit der Ebene :math:`ac` ein grösserer Flächenwinkel :math:`W` zugeordnet ist. Der Winkel :math:`AB` enthält

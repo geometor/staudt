@@ -1,0 +1,15 @@
+:folio: 0194
+:page: 177
+:section: sec_22
+:language: de
+
+:math:`NA, NB` sowohl durch die Geraden :math:`NM, NS` als auch durch die Geraden :math:`NP, NP_1` harmonisch getrennt, daher :math:`N(ABMP) \barwedge N(ABSP_1)` ist. Wenn also die Gerade :math:`MP` von den Geraden :math:`NA, NB` in den Punkten :math:`a, b` und die Gerade :math:`MP_1` von den Geraden :math:`NA, NB, NS` in den Punkten :math:`d, c, e` geschnitten wird, so ist auch :math:`abMP \barwedge dceP_1`. Da nun die Geraden :math:`MP, MP_1` durch die Geraden :math:`MA, MD`, demnach auch die Punkte :math:`a, d` durch die Punkte :math:`A, D` harmonisch getrennt sind, folglich der Punkt :math:`a` dem Punkte :math:`d` und eben so der Punkt :math:`b` dem Punkte :math:`c` und überdiess der Punkt :math:`M` dem Punkte :math:`e` conjugirt ist, so sind auch (252) die Punkte :math:`P, P_1` einander conjugirt.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **303.** In Hinsicht auf ein vollständiges Viereck :math:`ABCD` ist jeder Geraden :math:`v`, welche je zwei Gegenseiten in zwei Punkten schneidet, eine Curve II. Ordnung :math:`v_1` conjugirt, welche den Pol jener Geraden in Hinsicht auf jede durch die vier Eckpunkte des Vierecks gehende Curve II. Ordnung :math:`k` enthält.
+     - In Hinsicht auf ein vollständiges Vierseit ist jedem Strahlenbüschel erster Ordnung, dessen Mittelpunkt nicht mit zwei Gegenpunkten in einer Geraden liegt, ein Strahlenbüschel II. Ordnung conjugirt, welcher die Polare jenes Punktes in Hinsicht auf jede die vier Seiten des Vierseits berührende Curve II. Ordnung enthält.
+
+Wenn nämlich :math:`M, N, S` das Vorige bedeuten und dem Punkte :math:`P` der Geraden :math:`v` der Punkt :math:`P_1` conjugirt ist, so sind :math:`MP, NP, MP_1, NP_1` homologe Strahlen von vier zu einander projektivischen Strahlenbüscheln, von welchen der erste und zweite ein und dasselbe gerade Gebilde :math:`v` projiciren, der erste und dritte aber und eben so der zweite und vierte involutorisch liegen. Fällt der Punkt :math:`P` mit dem Schnittpunkte von :math:`MN` und :math:`v` zusammen, so fällt der Punkt :math:`P_1` mit dem Punkte :math:`S` zusammen. Die beiden letztern von den erwähnten vier Strahlenbüscheln erzeugen also eine Curve II. Ordnung :math:`v_1`, welche die sechs Seiten des vollständigen Vierecks in den drei Punkten :math:`M, N, S` und in den Punkten :math:`E, F, G, H, I, K` schneidet, welche in Hinsicht auf dasselbe den Spuren seiner Seiten :math:`AB, CD, AD, BC, AC, BD` in der Geraden :math:`v` conjugirt sind. Ist :math:`Q_1` der Pol der Geraden :math:`v` in Hinsicht auf die Curve :math:`k`, so muss der Punkt :math:`Q`, welchem der Punkt

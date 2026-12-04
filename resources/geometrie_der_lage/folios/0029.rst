@@ -1,0 +1,13 @@
+.. note:: Printed page ``14`` (§. 3., Articles 34 cont.–36).
+
+den erstern Geraden mit einem ausserhalb ihrer Ebene befindlichen Punkte der dritten verbinden, entweder in der dritten oder in einer vierten Geraden sich schneiden. Im erstern von diesen beiden Fällen ist (33) die dritte, im andern aber die vierte Gerade zu den beiden erstern parallel, daher alsdann (32) die dritte zu keiner derselben parallel ist.
+
+Wenn also von beliebig vielen Geraden die zweite zur ersten und so jede folgende zu einer der vorhergehenden parallel ist, so sind alle zu einander parallel.
+
+**35.** Zwei gerade Linien, welche Stücke von parallelen Geraden sind, heissen einstimmig- oder entgegengesetzt-parallel, je nachdem sie auf einerlei oder entgegengesetzten Seiten der durch ihre Anfangspunkte gehenden Geraden liegen. Da nun ein Halbstrahl durch seine Spitze und seine Richtung, diese aber durch irgend eine zu ihm einstimmig-parallele gerade Linie bestimmt ist, und hiebei jede von zwei einstimmig-parallelen geraden Linien die Stelle der andern vertreten kann, so kann von solchen Linien auch gesagt werden, dass sie einerlei Richtung haben oder darstellen.
+
+Eine Richtung (die Richtung einer geraden Linie) soll in einer Winkelfläche oder einem Winkelraume enthalten heissen, wenn irgend ein Element dieses Gebildes jene Richtung hat. Alle nur denkbaren Richtungen werden durch einen Halbstrahlenbündel, alle Richtungen aber, welche in einer und derselben Ebene sich vorfinden, durch irgend einen in ihr liegenden Halbstrahlenbüschel dargestellt.
+
+**36.** Von den beiden einander entgegengesetzten Richtungen, welche in einer Geraden enthalten sind, wird häufig nur wie von einer Richtung (mit einem Doppelsinne) gesprochen, so dass alsdann zwei Gerade einerlei oder verschiedene Richtungen haben, je nachdem sie parallel oder nicht parallel sind, und alle nur denkbaren Richtungen durch einen Strahlenbündel, alle Richtungen aber, welche in einer und derselben Ebene sich vorfinden, durch irgend einen in ihr liegenden Strahlenbüschel dargestellt werden. Es ergeben sich hieraus leicht folgende Sätze:
+
+Wenn eine Gerade und eine Ebene sich schneiden, so ist in dieser die Richtung der Geraden nicht enthalten. — Enthält

@@ -1,0 +1,24 @@
+:folio: 0190
+:page: 173
+:section: sec_22
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Durch zwei zu einander projektivische Strahlenbüschel, welche in einerlei Ebene liegen, aber nicht concentrisch sind, ist eine Linie II. Ordnung bestimmt, der nämlich jeder Punkt angehört, welchen ein Strahl des einen Büschels mit dem homologen Strahle des andern gemein hat. Liegen die Strahlenbüschel perspektivisch, so besteht die Linie II. Ordnung aus zwei Geraden, von welchen die eine die Mittelpunkte der beiden Büschel verbindet.
+     - Durch zwei zu einander projektivische gerade Gebilde, welche sich schneiden, ist ein Strahlenbüschel II. Ordnung bestimmt, dem jeder Strahl angehört, welcher durch einen Punkt des einen Gebildes und zugleich durch den homologen Punkt des andern geht. Liegen die geraden Gebilde perspektivisch, so ist der Strahlenbüschel II. Ordnung der Inbegriff von zwei Strahlenbüscheln I. Ordnung, von welchen der eine den Schnittpunkt der geraden Gebilde zum Mittelpunkt hat.
+
+**297.** Wenn in einer Ebene zwei Dreiecke perspektivisch liegen, aber weder einen Eckpunkt noch eine Seite mit einander gemein haben, so liegen (259) die Punkte, in deren jedem zwei nicht homologe Seiten der beiden Dreiecke sich schneiden, in einer Linie II. Ordnung :math:`s` und die Geraden, deren jede zwei nicht homologe Eckpunkte der beiden Dreiecke verbindet, in einem Strahlenbüschel II. Ordnung :math:`s_1`, welcher in dem (241) durch die beiden Dreiecke bestimmten Polarsysteme jener Linie zugeordnet ist.
+
+Liegt ein Eckpunkt des einen Dreiecks in einer Seite des andern, so wird diese Gerade in jenem Punkte sowohl von den Curven :math:`s, s_1` als auch von der Ordnungscurve des erwähnten Polarsystems berührt. Ist das eine von den beiden Dreiecken in das andere beschrieben, so fallen die drei Curven in einander.
+
+**298.** Jedem einer Curve II. Ordnung einbeschriebenen vollständigen Vierecke :math:`ABCD` ist ein um dieselbe beschriebenes vollständiges Vierseit zugeordnet.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Je zwei Gegenpunkte des vollständigen Vierseits liegen mit den vier Eckpunkten des Vierecks in einer Linie II. Ordnung.
+     - Je zwei Gegenseiten des vollständigen Vierecks liegen mit den vier Seiten des Vierseits in einem Strahlenbüschel II. Ordnung.

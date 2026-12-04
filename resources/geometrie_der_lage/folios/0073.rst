@@ -1,0 +1,29 @@
+:folio: 0073
+:page: 58
+:section: sec_09
+:language: de
+
+:math:`\barwedge abcd`, so ist auch :math:`BCDA \barwedge BCDA`, :math:`ACDB \barwedge acdb` u. s. w.
+
+Zwei einförmige Gebilde, deren jedes aus drei Elementen besteht, sind (110) immer zu einander projektivisch. Die Aussage aber, dass zwei einförmige Gebilde :math:`ABCDE\ldots`, :math:`abcde\ldots`, deren jedes aus :math:`n` Elementen besteht, zu einander projektivisch sind, vertritt, da durch das eine Gebilde und drei Elemente des andern auch die übrigen Elemente des andern bestimmt sind, die Stelle von :math:`n - 3` von einander unabhängigen Aussagen, in deren jeder nämlich nur vier Elemente des einen Gebildes und vier Elemente des andern in Betrachtung kommen. Ist z. B.
+
+.. math::
+
+   \begin{aligned}
+   \text{1) } & ABCD \barwedge abcd \\
+   \text{und 2) } & ACDE \barwedge acde \\
+   \text{so ist auch } & ABCDE \barwedge abcde \\
+   \text{mithin auch } & ABDE \barwedge abde \\
+   & BCDE \barwedge bcde \\
+   & \text{u. s. w.} \\
+   \text{Ist ferner 3) } & CDEF \barwedge cdef \\
+   \text{so ist auch } & ABCDEF \barwedge abcdef \\
+   & ADEF \barwedge adef \\
+   & \text{u. s. w.}
+   \end{aligned}
+
+**117.** Alle harmonischen Gebilde sind (nach 110 und 103) zu einander projektivisch. Und wenn das eine von zwei zu einander projektivischen einförmigen Gebilden, deren jedes aus vier Elementen besteht, harmonisch ist, so ist auch das andere harmonisch.
+
+**118.** Wenn das eine von zwei zu einander projektivischen einförmigen Gebilden :math:`ABCD, CBAD`, deren jedes aus vier Elementen besteht, aus dem andern durch Vertauschung zweier Elemente hervorgeht, so sind diese durch die beiden übrigen harmonisch getrennt.
+
+Es sey :math:`ABCD` ein gerades Gebilde und :math:`HKFD` seine Projektion auf eine andere durch den Punkt :math:`D` gehende Gerade aus einem Punkte :math:`G`. Wenn nun :math:`CBAD \barwedge ABCD` und mithin auch :math:`CBAD \barwedge HKFD` ist, so schneiden sich (108) die Geraden :math:`CH, BK, AF` in einem und demselben Punkte, woraus (93) der Satz folgt. Bemerkt wird noch, dass (116) die Aussagen: :math:`ABCD \barwedge`

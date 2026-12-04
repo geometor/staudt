@@ -1,0 +1,10 @@
+- **IA Scan**: ``0098``
+- **Printed Page**: ``83``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 154 (end of *Anm.*), Art. 155 (complete), Art. 156 (start, continuing onto p. 84)
+- **Layout**: Single column with two braced dual-term pairs in Art. 155 para. 2 and quire signature ``6*`` below bottom line right of center. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Reciproke``, ``schliessende``, ``parer``, ``unparer``, ``pare``, ``unpare``, ``parmal``, ``unparmal``, ``heisst``, ``diess``, ``sey``, ``mit einander``, ``Eben so``.
+  - Printer's wrong-sort/defective glyph in Art. 155 para. 2 line 6: printed ``uit einander`` (for ``mit einander``), silently emended to ``mit einander``.
+  - Quire signature: ``6*`` at bottom of p. 83.
+  - Cross-folio continuity: continues mid-clause in ``*Anm.*`` from p. 82 (folio ``0097``) and breaks mid-phrase in Art. 156 after ``je nachdem sie von`` onto p. 84 (folio ``0099``).

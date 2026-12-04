@@ -1,0 +1,8 @@
+- **IA Scan**: ``0079``
+- **Printed Page**: ``64``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 128 (end, dual-column continuation + two single-column remarks), Art. 129 (start, main statement + I., continuing onto p. 65)
+- **Layout**: Dual-column duality block at top (continuing Art. 128 from p. 63), followed by single-column prose. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Projicirt``, ``Projektion``, ``andern``, ``collineäre``, ``concentrische``, ``aufeinander``, ``letztern``, ``erstern``, ``reciprok``.
+  - Cross-folio continuity: continues mid-word in both columns of Art. 128 (``ent-sprechend``) from p. 63 (folio ``0078``) and breaks mid-phrase in Art. 129 I. after ``Gebilde A_1 aus`` onto p. 65 (folio ``0080``).

@@ -1,0 +1,6 @@
+- **IA Scan**: ``0013`` (leaf 12)
+- **Printed Page**: IV (centered Roman numeral ``IV`` at top)
+- **Section**: ``vorwort``
+- **Role**: ``content``
+- **Articles**: none (preface conclusion)
+- **Notes**: Concludes the *Vorwort*, continuing the sentence begun at the bottom of folio ``0012`` (p. III). Dated ``Erlangen, im August 1847.`` (with ``Erlangen`` letterspaced) and signed bold right-aligned ``Der Verfasser.``. Preserves 1847 orthography (``Uebrigens``, ``Geübtern``, ``Uebung``, ``reciproken``, ``andern``, ``zweckmässige``, ``veranlasst``, ``Thätigkeit``, ``Dass``, ``Reciprocität``, ``Unterrichte``, ``Masses``, ``Anfangs``, ``Ueberblick``, ``Verständniss``). No diagrams (``graphics: []``).

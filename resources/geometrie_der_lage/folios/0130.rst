@@ -1,0 +1,19 @@
+:folio: 0130
+:page: 115
+:section: sec_15
+:language: de
+
+die Curve von jeder durch den Punkt :math:`B` gehenden Ebene in diesem Punkte geschnitten.
+
+Will man aus der Combination :math:`xy_1z_1` die Combination :math:`xyz` ableiten, so darf man nur bemerken, dass :math:`y = \overline{xy_1}` und :math:`z = \overline{y_1z_1}` ist. Wenn z. B. die Curve im Punkte :math:`B` von der Ebene :math:`B` berührt, von jeder andern durch ihn gehenden Ebene aber geschnitten wird, und also :math:`xy_1z_1 = -\;-\;+` ist, so ist :math:`xyz = -\;+\;-`.
+
+**208.** Es bezeichne wieder :math:`xyz` den Fall, welcher in Hinsicht auf einen Punkt :math:`B` einer gewundenen Curve :math:`s`, den Strahl :math:`B` der ihr sich anschmiegenden Regelfläche und die Ebene :math:`B` des beiden Gebilden sich anschmiegenden Ebenbüschels Statt findet.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Beschreibt ein Punkt :math:`P` die Curve :math:`s`, so beschreibt die Ebene :math:`hP`, welche den Punkt mit einer festen Gerade verbindet, den Ebenenbüschel, welcher die Curve aus der Axe :math:`h` projicirt.
+     - Beschreibt eine Ebene :math:`P` den Ebenenbüschel :math:`s`, so beschreibt ihre Spur :math:`hP` in einer festen Geraden :math:`h` die Linie, in welcher der Ebenenbüschel von der Geraden :math:`h` geschnitten wird.
+   * - In Hinsicht auf die Ebene :math:`hB` dieses Büschels, welche nämlich den Punkt :math:`B` der Curve projicirt, findet der Fall :math:`x` oder :math:`\overline{xy}` oder :math:`y` oder :math:`z` oder :math:`\overline{yz}` oder :math:`\overline{xyz}` statt, je nachdem die Gerade :math:`h` die Ebene :math:`B` in einem ausserhalb der Geraden :math:`B` befindlichen Punkte, oder in einem vom Punkte :math:`B` verschiedenen Punkte der Geraden :math:`B` oder im Punkte :math:`B` schneidet, oder die Gerade :math:`B` oder eine andere durch den Punkt :math:`B` gehende Gerade der Ebene :math:`B` oder eine nicht durch den Punkt :math:`B` gehende Gerade der Ebene :math:`B` ist. In den drei letztern Fällen fällt die Ebene :math:`hB` mit der Ebene :math:`B` zusammen.
+     - In Hinsicht auf den Punkt :math:`hB` dieser Linie, welcher nämlich der Schnittpunkt der Geraden :math:`h` mit der Ebene :math:`B` ist, findet der Fall :math:`z` oder :math:`\overline{yz}` oder :math:`y` oder :math:`x` oder :math:`\overline{xy}` oder :math:`\overline{xyz}` statt, je nachdem die Gerade :math:`h` die Ebene :math:`B` in einem ausserhalb der Geraden :math:`B` befindlichen Punkte oder in einem vom Punkte :math:`B` verschiedenen Punkte der Geraden :math:`B` schneidet, oder, ohne durch den Punkt :math:`B` zu gehen, in der Ebene :math:`B` liegt, oder die Gerade :math:`B` oder eine andere durch den Punkt :math:`B` gehende Gerade der Ebene :math:`B` oder eine durch den Punkt :math:`B` gehende, aber ausserhalb der Ebene :math:`B` befindliche Gerade ist. In den drei letz-

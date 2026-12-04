@@ -1,0 +1,10 @@
+- **IA Scan**: ``0217``
+- **Printed Page**: ``200``
+- **Section**: ``sec_25`` (§ 25. Flächen II. Ordnung.)
+- **Articles**: Art. 331 (end), Art. 332 (start, continuing onto p. 201)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography and print peculiarities verbatim: ``erstern``, ``in letztern Falle`` (printed ``in`` rather than ``im`` in Art. 331 line 3–4), ``Curve``, ``überdiess``, ``sei``, ``conjugirten``, ``projicirt``, ``sein``, ``(reele)`` (printed with single ``l`` in Art. 332 para 4 line 3).
+  - Article number 332 shows a colon-like ink speck above the period; normalized to ``**332.**``.
+  - Missing comma after ``verbindet`` in Art. 332 para 2 line 3 preserved verbatim.
+  - Cross-folio continuity: completes Art. 331 from p. 199 (folio ``0216``) and breaks mid-word ``letz-`` in Art. 332 onto p. 201 (folio ``0218``).

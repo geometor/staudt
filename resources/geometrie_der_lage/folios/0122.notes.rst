@@ -1,0 +1,17 @@
+Folio 0122 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0122.png``
+- **Printed page**: 107
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Continuation of Art. 194.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top word ``zwei`` repeats the final word ``zwei`` of p. 106 (``0121.png``) (printer's cross-page dittography); preserved verbatim.
+  - Bottom line breaks mid-sentence (``zwei Winkel``) onto p. 108 (``0123.png``, ``bildet,``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``so dass``, ``ausserhalb``, ``Gleichwie``, ``Theile``, ``Theils``, ``getheilt``, ``andern``.
+  - Turned-letter printer sorts silently rectified in text and logged here: line 4 prints ``Ebe-uen`` (turned ``n``) for ``Ebenen``; line 18 prints ``Ebənenbündel`` (turned ``e``) for ``Ebenenbündel``; line 34 prints ``Ebe-nənbündel`` (turned ``e``) for ``Ebenenbündel``.
+  - Line 32 prints ``durch den Punks M`` (printer's typo ``s`` for ``t``, sic for ``Punkt M``); preserved verbatim.
+  - Faint diagonal paper/print crease across middle of scan does not obscure text.
+  - No diagrams or woodcuts (``graphics: []``).

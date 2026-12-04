@@ -1,0 +1,15 @@
+Folio 0131 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0131.png``
+- **Printed page**: 116
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 208, Art. 209 (intro + dual-column theorem), start of Art. 210 (dual-column with braced dual-term pairs, continuing onto p. 117).
+- **Dual-column layouts**: Three dual-column blocks separated by centered vertical rules: (1) top 2-line right-column completion of Art. 208 (left column blank); (2) Art. 209 theorem; (3) bottom opening of Art. 210 with braced ``{parer / unparer}`` pairs in both columns.
+- **Cross-folio continuity**:
+  - Top right column begins mid-word ``tern`` completing ``letz-`` from p. 115 (``0130.png``).
+  - Bottom dual columns of Art. 210 break mid-sentence onto p. 117 (``0132.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``z. B.``, ``seyn``, ``Curve``, ``projicirt``, ``statt``, ``ausserhalb``, ``andern``, ``parer``, ``unparer``.
+  - Partial overbars in Art. 209 (``\overline{xy}z`` vs. ``x\overline{yz}``) carefully verified visually in both columns: each overbar spans strictly two letters (indicating the two-sign case of a plane curve or cone).
+  - No diagrams or woodcuts (``graphics: []``).

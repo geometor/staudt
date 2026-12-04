@@ -1,0 +1,10 @@
+- **IA Scan**: ``0228``
+- **Printed Page**: ``211``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 351, Art. 352, Art. 353 (start, continuing onto p. 212)
+- **Layout**: Single column for Art. 351, two-column duality block (vertical rule) for Art. 352, single column opening Art. 353 at the bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``polären``, ``Curven``, ``zu einander``, ``Axe``, ``Symmetralebene``, ``poläre``, ``concentrisch``, ``Axen``, ``Hauptaxe``, ``mit einander``, ``Halbirungsebenen``, ``Halbirungslinien``, ``schliesst``, ``grössern``, ``andern``, ``grösserer``.
+  - Foul-case ``v`` sort in ``eine Axe vnd die Ebene`` (Art. 351 line 9, for ``und``) preserved diplomatically.
+  - Unparenthesized trailing cross-reference ``317.`` at the end of the left column of Art. 352 preserved verbatim.
+  - Cross-folio continuity: starts Art. 351 cleanly at top of p. 211 and continues Art. 353 mid-sentence onto p. 212 (clean scan on folio ``0231``, after motion-blurred turning-page scans ``0229``–``0230``).

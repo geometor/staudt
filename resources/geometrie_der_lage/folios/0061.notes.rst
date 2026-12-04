@@ -1,0 +1,9 @@
+- **IA Scan**: ``0061``
+- **Printed Page**: ``46``
+- **Section**: ``sec_08`` (§. 8. Harmonische Gebilde.)
+- **Articles**: Art. 98 (end), Art. 99, Art. 100 (start, continuing onto p. 47)
+- **Layout**: Three 2-column duality blocks separated by vertical rules (Art. 98 para. 2; Art. 99 para. 2; Art. 100 dual conclusions), alternating with full-width prose. Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Original comma in Art. 99 para. 1 (``die beiden Diagonalen, eines Vierkants``) preserved verbatim.
+  - Preserved 1847 orthography verbatim: ``andern``, ``ausserhalb``, ``erstern``, ``zu einander``, ``perspektivischen``, ``beziehlich``.
+  - Cross-folio continuity: completes Art. 98 para. 1 from p. 45 (folio ``0060``) and breaks both columns of Art. 100 onto p. 47 (folio ``0062``).

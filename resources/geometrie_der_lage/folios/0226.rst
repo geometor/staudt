@@ -1,0 +1,14 @@
+:folio: 0226
+:page: 209
+:section: anhang
+:language: de
+
+welche die Brennpunkte einer :math:`\left\{\begin{smallmatrix}\text{Ellipse}\\\text{Hyperbel}\end{smallmatrix}\right\}` mit einem Punkte der Curve verbinden, ist dem von derselben :math:`\left\{\begin{smallmatrix}\text{ein}\\\text{aus}\end{smallmatrix}\right\}`\ geschlossenem Stücke :math:`AB` der Hauptaxe gleich. Jeder Punkt einer Parabel steht von ihrem Brennpunkte und der Polare dieses Punktes gleichweit ab.
+
+Es wird hinreichend seyn, denjenigen von den obigen Sätzen zu beweisen, welcher auf eine Ellipse sich bezieht. Die Tangenten :math:`ST, BT` bilden nach dem Vorigen einen Winkel, welcher durch die Geraden :math:`FT, GT` in drei Theile :math:`\alpha, \beta, \gamma` getheilt wird, so dass :math:`\alpha = \gamma` und also :math:`\alpha + \beta = \beta + \gamma` ist. Man schneide nun in der Geraden :math:`AB` vom Punkte :math:`B` aus ein Stück :math:`BJ = BG` ab, so ist auch :math:`TJ = TG` und :math:`FJ = FB + BG = FB + FA = AB`. Es werde ferner die Gerade :math:`FS` von der Geraden, welche durch den Brennpunkt :math:`G` geht und zur Tangente :math:`ST` senkrecht ist, im Punkte :math:`K` geschnitten, so ist, weil die geraden Linien :math:`SG, SK` mit der Tangente :math:`ST` gleiche Winkel bilden, :math:`SG = SK` und also auch :math:`TG = TK`. Da endlich in dem Vierecke :math:`TJFK` die Seiten :math:`TJ, TK` einander gleich sind und der Winkel am Punkte :math:`T` durch die Diagonale :math:`TF` in zwei gleiche Theile (:math:`2\alpha + \beta = 2\gamma + \beta`) getheilt wird, so ist auch :math:`FK = FJ` d. i. :math:`FS + GS = AB`.
+
+**347.** Drei Gerade, welche in drei eigentlichen Punkten sich schneiden, bilden mit einander sechs Winkel, deren Halbirungslinien die Seiten eines vollständigen Vierecks sind. Die Eckpunkte dieses Vierecks sind die Mittelpunkte von vier Kreisen, deren jeder jene drei Geraden berührt. Hieher gehört auch (316) die erste von den drei folgenden Aufgaben, während die beiden übrigen besondere Fälle von 315 sind.
+
+Eine Curve II. Ordnung zu finden, welche durch die drei Eckpunkte eines gegebenen Dreiecks gehe und einen vierten in derselben Ebene gegebenen Punkt zum Brennpunkte habe. — Um ein gegebenes endliches Dreieck einen Kreis zu beschreiben. — In ein gegebenes Dreieck eine Curve II. Ordnung zu beschreiben, welche einen innerhalb des Dreiecks gegebenen Punkt zum Brennpunkt habe.
+
+**348.** Will man die Elemente eines räumlichen Systems involutorisch so paaren, dass je zwei einander zugeordnete einförmig

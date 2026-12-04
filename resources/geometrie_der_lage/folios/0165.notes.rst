@@ -1,0 +1,15 @@
+Folio 0165 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0165.png``
+- **Printed page**: 148
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 262, Art. 263 (dual-column problem statement + full-width solution), end of §. 19.
+- **Dual-column layouts**: Art. 263 problem statement set in two side-by-side duality columns separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top line continues mid-word ``tes M ...`` from ``Punk-`` at the bottom of p. 147 (``0164.png``).
+  - Centered horizontal rule at the bottom concludes §. 19 cleanly before §. 20 opens at the top of p. 149 (``0166.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``projektivisch``, ``projiciren``, ``projicirt``, ``sey``, ``seyn``, ``muss``, ``in einander``.
+  - Von Staudt's projective relation symbol rendered as ``\barwedge``; tangent notation ``DD`` preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

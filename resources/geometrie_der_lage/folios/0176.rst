@@ -1,0 +1,14 @@
+:folio: 0176
+:page: 159
+:section: sec_20
+:language: de
+
+Curven gar keinen Punkt entsprechend gemein haben, so haben sie auch mit der Geraden :math:`h` keinen Punkt gemein.
+
+**III.** Wenn irgend zwei Punkte der Curven :math:`s, s_1` und also auch zwei Strahlen der in I betrachteten Büschel, demnach (215) je zwei homologe Strahlen dieser Büschel und also auch je zwei homologe Punkte der Curven einander doppelt entsprechen, so müssen die Systeme, da jede Gerade, welche ein Paar homologe Punkte verbindet, sich selbst entspricht, einen Strahlenbüschel entsprechend gemein haben und folglich (227) involutorisch liegen.
+
+**IV.** Wenn drei Gerade :math:`AA_1, BB_1, CC_1`, deren jede einen Punkt der Curve :math:`s` mit dem homologen Punkte der Curve :math:`s_1` verbindet, in einem und demselben Punkte sich schneiden, so kann man ebenfalls schliessen, dass die Systeme involutorisch liegen. Da nämlich (251) dieser Schnittpunkt sowohl dem Schnittpunkte von :math:`AB_1` und :math:`A_1B` als auch dem Schnittpunkte von :math:`AC_1` :math:`A_1C` conjugirt und mithin der Pol der Geraden :math:`h` ist, folglich diese Gerade auch von den Geraden :math:`AB, A_1B_1` in einem und demselben Punkte geschnitten wird, so entspricht der Punkt :math:`B` der Curve :math:`s_1` dem Punkte :math:`B_1` der Curve :math:`s`. Dasselbe folgt auch aus 249 und 264.
+
+**V.** Die zu einander collineären ebenen Systeme haben die Gerade :math:`h`, die von je zwei Geraden :math:`PQ_1, P_1Q`, von welchen die eine irgend zwei nicht homologe Punkte der Curven :math:`s, s_1` und die andere die ihnen entsprechenden Punkte verbindet, in einem und demselben Punkte geschnitten wird, und eben so den Punkt :math:`H` (den Pol der Geraden :math:`h`), welcher (251) mit dem Schnittpunkte :math:`pq_1` von je zwei nicht homologen Tangenten der Curven :math:`s, s_1` und dem Schnittpunkte :math:`p_1q` der ihnen entsprechenden Tangenten in einer und derselben Geraden liegt, entsprechend gemein.
+
+Projicirt man aus dem erstern von den beiden Punkten :math:`P, P_1` die Curve :math:`s_1` und aus dem letztern die Curve :math:`s`, so erhält man zwei zu einander perspektivische Strahlenbüschel. Dass aber die Gerade, welche von je zwei homologen Strahlen dieser Büschel in einem und demselben Punkte geschnitten wird, mit der in II. erwähnten Geraden :math:`h` zusammenfällt, geht, wenn auch die collineären Systeme nicht involutorisch liegen und die Curven :math:`s, s_1` kei-

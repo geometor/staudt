@@ -1,0 +1,14 @@
+:folio: 0076
+:page: 61
+:section: sec_10
+:language: de
+
+dem Strahlenbüschel ein Strahlenbüschel, jedem ebenen Systeme ein ihm reciproker Strahlenbündel, jedem vollständigen ebenen nEcke ein vollständiges nSeit im Strahlenbündel, jedem vollständigen ebenen nSeite ein vollständiges nKant u. s. w.
+
+**122.** Zwei Systeme, welche entweder collineär oder reciprok sind, heissen auch zu einander projektivisch, weil in beiden Fällen jedem harmonischen Gebilde in dem einen Systeme ein harmonisches Gebilde im andern entspricht, und also (103) je zwei homologe einförmige Gebilde zu einander projektivisch sind. So entspricht z. B. in zwei reciproken ebenen Systemen jedem harmonischen geraden Gebilde :math:`ABCD` ein harmonischer Strahlenbüschel :math:`A_1 B_1 C_1 D_1`, da jedem vollständigen Vierecke, von welchem ein Paar Gegenseiten im Punkte :math:`A`, ein Paar Gegenseiten im Punkte :math:`C` sich schneiden, eine Seite durch den Punkt :math:`B` und eine Seite durch den Punkt :math:`D` geht, ein vollständiges Vierseit entspricht, von welchem jede der Geraden :math:`A_1, C_1` ein Paar Gegenpunkte, jede der Geraden :math:`B_1, D_1` aber einen der übrigen Eckpunkte enthält.
+
+In zwei reciproken ebenen Systemen entspricht jeder Strecke :math:`AB` ein Winkel :math:`A_1 B_1`, jeder Geraden, welche die Strecke :math:`AB` schneidet, ein Punkt, welcher in dem Winkel :math:`A_1 B_1` liegt, u. s. w. In zwei reciproken räumlichen Systemen entspricht jeder Strecke :math:`AB` ein Flächenwinkel :math:`A_1 B_1`, jeder Ebene, welche die Strecke :math:`AB` schneidet, ein Punkt, welcher in dem Flächenwinkel :math:`A_1 B_1` liegt, jedem ebenen Winkel, welcher die Strecke :math:`AB` projicirt, ein ebener Winkel, welcher von dem Flächenwinkel :math:`A_1 B_1` ein Schnitt ist, u. s. w.
+
+Haben zwei projektivische Systeme drei Elemente eines und desselben einförmigen Gebildes entsprechend gemein, so haben sie (106) alle Elemente desselben entsprechend gemein.
+
+**123.** Wenn zwei collineäre Grundgebilde der zweiten Stufe vier gleichartige Elemente, von welchen keine drei einem und demselben einförmigen Grundgebilde angehören, entsprechend gemein haben, so haben sie alle ihre Elemente entsprechend gemein. Haben z. B. zwei collineäre ebene Systeme die vier Eckpunkte und also auch (121) die sechs Seiten eines vollständigen Vierecks entsprechend gemein, so haben sie (122) jede Gerade, welche

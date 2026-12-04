@@ -1,0 +1,22 @@
+:folio: 0162
+:page: 145
+:section: sec_19
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Die Strahlenbüschel :math:`A, B` erzeugen die Curve :math:`k`, wenn sie projektivisch so aufeinander bezogen werden, dass den Strahlen :math:`AC, AD, AE` des erstern die Strahlen :math:`BC, BD, BE` des letztern entsprechen. — Von den beiden Strecken :math:`AB, A \cdot B` ist diejenige von der Curve :math:`k` eingeschlossen, welche von gar keiner der drei Geraden :math:`CD, CE, DE` oder von zweien derselben geschnitten wird. Die Punkte :math:`A, B` sind in der Curve :math:`k` im erstern Falle durch die Punkte :math:`C, D, E` nicht getrennt, im letztern aber getrennt.
+     - Die geraden Gebilde :math:`a, b` erzeugen den Strahlenbüschel :math:`s`, wenn sie projektivisch so aufeinander bezogen werden, dass den Punkten :math:`ac, ad, ae` des erstern die Punkte :math:`bc, bd, be` des letztern entsprechen. — Von den beiden Winkeln :math:`ab, a \cdot b` ist derjenige von der Curve :math:`s` ausgeschlossen, welcher gar keinen der drei Punkte :math:`cd, ce, de` oder zwei derselben in sich enthält. Die Strahlen :math:`a, b` sind in dem Büschel :math:`s` im erstern Falle durch die Strahlen :math:`c, d, e` nicht getrennt, im letztern aber getrennt.
+
+Eine Curve II. Ordnung ist auch bestimmt, wenn ein einbeschriebenes Viereck und die Tangente an einem Eckpunkte desselben oder ein umbeschriebenes Viereck und der Berührungspunkt einer Seite oder ein einbeschriebenes Dreieck und die Tangenten an zwei Eckpunkten desselben oder ein umbeschriebenes Dreieck und die Berührungspunkte zweier Seiten gegeben sind.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **259.** Liegen die drei Punkte, in deren jedem ein Paar Gegenseiten eines Sechsecks :math:`ABCDEF` sich schneiden, in einer und derselben Geraden, so liegen die sechs Eckpunkte des Sechsecks entweder in einer Curve II. Ordnung oder es liegen je drei, unter welcher keine zwei aufeinanderfolgende sind, in einer Geraden.
+     - Schneiden sich die drei Diagonalen, deren jede ein Paar Gegenpunkte eines Sechsecks verbindet, in einem und demselben Punkte, so berühren die sechs Seiten des Sechsecks entweder eine Curve II. Ordnung, oder es schneiden sich je drei, unter welchen keine zwei aufeinanderfolgende sind, in einem Punkte.
+
+Es werde die Gerade :math:`AB` von den Geraden :math:`CD, DE` in den Punkten :math:`K, M` und :math:`BC` von den Geraden :math:`AF, EF` in den Punkten :math:`L, N` geschnitten. Wenn nun der Schnittpunkt von :math:`KC` und

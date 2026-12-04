@@ -1,0 +1,10 @@
+- **IA Scan**: ``0091``
+- **Printed Page**: ``76``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 143 (end), Art. 144 (complete, full-width lead-in + dual-column), Art. 145 (start, continuing onto p. 77)
+- **Layout**: Single column with a 4-line dual-column duality block in Art. 144. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``in einander``, ``projicirt``, ``reciproken``, ``erstern``, ``endigt``, ``endigen``, ``Reciproke``.
+  - Two printer's turned-letter errors in Art. 144 silently emended: lead-in ``eiu`` → ``ein``; right col. ``Endpuukt`` → ``Endpunkt``.
+  - Punctuation after ``anschmiegt`` in Art. 144 lead-in prints as a low broken comma/period; normalized to comma ``anschmiegt, so ist``.
+  - Cross-folio continuity: continues mid-sentence from p. 75 (folio ``0090``) and breaks mid-word in Art. 145 at ``wel-`` onto p. 77 (folio ``0092``).

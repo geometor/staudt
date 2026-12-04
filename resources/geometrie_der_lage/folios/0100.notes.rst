@@ -1,0 +1,9 @@
+- **IA Scan**: ``0100``
+- **Printed Page**: ``85``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 158 (end), Art. 159 (complete), Art. 160 (start, continuing onto p. 86)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Projektion``, ``sey``, ``mit einander``, ``parer``, ``unparer``, ``pare``, ``unpare``, ``andern``, ``letztern``, ``erstern``, ``zu einander``, ``Axe``.
+  - Preserved original grammatical form in Art. 159 para. 1 line 5: ``aller Punkte, in welcher`` [sic: for ``in welchen``, cf. ``in welchen`` in para. 2 line 6].
+  - Cross-folio continuity: continues mid-clause from p. 84 (folio ``0099``) and breaks mid-word in Art. 160 para. 3 at ``be-`` onto p. 86 (folio ``0101``).

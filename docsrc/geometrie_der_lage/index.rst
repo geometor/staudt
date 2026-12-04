@@ -1,24 +1,23 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Geometry of Position
 :breadcrumb_title: Geometry of Position
-:layout: book
 :title: Geometry of Position
 :book_title: Geometry of Position
 :book_subtitle: Geometrie der Lage (1847) — Karl Georg Christian von Staudt
 :author: Karl Georg Christian von Staudt
 :year: 1847
-:tracks: English: index | German: title-de
-:excerpt: Karl Georg Christian von Staudt's foundational 1847 treatise Geometrie der Lage, liberating harmonic division, complete quadrangles, projectivities, and conic sections from metrical measurement through pure straightedge incidence.
-:kicker: Nuremberg · 1847 · 12 Sections · 4 Synchronized Tracks
-:description: Staudt's foundational 1847 treatise rebuilding projective geometry from pure incidence: ideal elements.
+:tracks: English: index | German: title-de | Summary: summary
+:kicker: Nuremberg · 1847 · 28 Units (§§ 1–25 + Appendix) · 236 Archival Folios · 4 Tracks
+:description: Complete 1847 Nuremberg witness of von Staudt's Geometrie der Lage assembled verbatim from 236 archival folios.
+:excerpt: Karl Georg Christian von Staudt's foundational 1847 treatise Geometrie der Lage, liberating harmonic division, complete quadrangles, projectivities, conics, and quadrics from metrical measurement through pure straightedge incidence.
 :card_image: _static/figures/unit2_complete_quadrangle_harmonic.svg
 
 .. _geometrie-index:
 .. _geometrie-der-lage-index:
 
-====================
 Geometry of Position
 ====================
 
@@ -27,9 +26,9 @@ Geometry of Position
 .. container:: title-page
 
    | **Author:** :person:`Karl Georg Christian von Staudt <staudt>`
-   | **First German Edition (1847):** *Geometrie der Lage*, Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847.
-   | **English Translation:** Original scholarly translation curated for the GEOMETOR Digital Scriptorium (2026).
-   | **Digital Critical Codex:** Synchronized 4-track edition (*English · German · Summary · Notes*) with calibrated vector figures.
+   | **First German Edition (1847):** *Geometrie der Lage*, Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847 (Internet Archive ``geometriederlage00stauuoft``, 236 scans).
+   | **English Translation:** Complete original scholarly translation directly from the 1847 Nuremberg witness for the GEOMETOR Digital Scriptorium.
+   | **Digital Critical Codex:** Synchronized 4-track edition (*English · German · Summary · Notes*) with exact straightedge SVG plates.
 
 .. epigraph::
 
@@ -39,12 +38,16 @@ Geometry of Position
 
 ----
 
+Sections
+--------
+
 .. collection::
    :sort: order
 
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Title Pages
+   :caption: Title & Summary
 
    title-de
+   summary

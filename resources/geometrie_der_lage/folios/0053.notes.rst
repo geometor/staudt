@@ -1,0 +1,8 @@
+- **IA Scan**: ``0053``
+- **Printed Page**: ``38``
+- **Section**: ``sec_07`` (§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.)
+- **Articles**: Art. 82 (end), Art. 83, Art. 84 (start, continuing onto p. 39)
+- **Layout**: Alternating single-column prose and two 2-column duality blocks separated by vertical rules (Art. 82 para. 2; Art. 84), rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography and compound forms verbatim: ``nKant``, ``nSeit``, ``nEcke``, ``nSeite``, ``nSeits``, ``nFlach``, ``nEck``, ``erstern``, ``letztern``, ``sey``, ``hiebei``.
+  - Cross-folio continuity: continues Art. 82 from p. 37 (folio ``0052``) and breaks both columns of Art. 84 (``Flä-`` / ``Kan-``) onto p. 39 (folio ``0054``).

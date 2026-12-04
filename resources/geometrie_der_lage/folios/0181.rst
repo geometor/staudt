@@ -1,0 +1,19 @@
+:folio: 0181
+:page: 164
+:section: sec_20
+:language: de
+
+Schnittpunkt :math:`M` von :math:`AA_1` und :math:`BB_1` mit dem Schnittpunkte :math:`N` von :math:`AB` und :math:`A_1B_1` verbindet, und dass die einander conjugirten Geraden :math:`ML, MN` durch die Geraden :math:`AA_1, BB_1` harmonisch getrennt sind.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **282.** Wenn die Eckpunkte eines Dreiecks in einer gegebenen Curve II. Ordnung sich bewegen, während zwei Seiten um zwei Punkte sich drehen, welche in Hinsicht auf die Curve einander conjugirt sind, so dreht sich (253) die dritte Seite um den Pol der Geraden, welche die beiden erstern Punkte verbindet.
+     - Wenn die drei Seiten eines Dreiecks eine gegebene Curve II. Ordnung berühren und zwei Eckpunkte desselben in zwei gegebenen Geraden liegen, welche in Hinsicht auf die Curve einander conjugirt sind, so liegt der dritte Eckpunkt in der Polare des Punktes, in welchem die beiden erstern Geraden sich schneiden.
+   * - **283.** Wenn die Eckpunkte eines :math:`n` Ecks :math:`A_1A_2A_3\ldots A_n` in einer gegebenen Curve II. Ordnung liegen und :math:`n - 1` Seiten desselben durch gegebene Punkte gehen, von welchen keiner in der Curve liegt, so geht die letzte Seite entweder ebenfalls durch einen gegebenen Punkt oder sie berührt eine gegebene Curve II. Ordnung.
+     - Wenn die Seiten eines :math:`n` Ecks eine gegebene Curve II. Ordnung berühren, und :math:`n - 1` Eckpunkte desselben in gegebenen Geraden liegen, von welchen keine die Curve berührt, so liegt der letzte Eckpunkt entweder ebenfalls in einer gegebenen Geraden oder in einer gegebenen Curve II. Ordnung.
+
+Die Punkte :math:`A_1, A_2, A_3, \ldots A_n` sind nämlich homologe Punkte von :math:`n` collineären Systemen, welche die gegebene Curve entsprechend gemein haben, und von welchen je zwei aufeinander folgende involutorisch liegen. Wenn nun auch das erste und letzte involutorisch liegen, so geht die Gerade :math:`A_nA_1` durch einen gegebenen Punkt. Ist aber diess nicht der Fall, so berührt (281) die Gerade :math:`A_nA_1` eine gegebene Curve II. Ordnung.
+
+----

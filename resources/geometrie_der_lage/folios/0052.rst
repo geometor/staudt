@@ -1,0 +1,24 @@
+:folio: 0052
+:page: 37
+:section: sec_07
+:language: de
+
+Eckpunkt und jeder Seite eine Seite gegenüberliegt, während im entgegengesetzten Falle das eine von zwei einander gegenüberliegenden Elementen ein Eckpunkt, das andere aber eine Seite ist.
+
+Jede Gerade, welche zwei nicht aufeinanderfolgende Eckpunkte eines ebenen nEcks verbindet, heisst eine Diagonale desselben. Die beiden Diagonalen des ebenen Vierecks :math:`ABCD` sind gemeinschaftliche Seiten der Vierecke :math:`ACBD, ACDB`.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **80.** Ein vollständiges ebenes nEck besteht aus :math:`n` Punkten (Eckpunkten), welche in einerlei Ebene, von welchen aber keine drei in einer und derselben Geraden liegen, und den :math:`\frac{n(n - 1)}{2}` Geraden (Seiten), deren jede zwei von den :math:`n` Punkten mit einander verbindet. In jedem Eckpunkte schneiden :math:`n - 1` Seiten, daher die Anzahl aller Seiten :math:`\frac{n(n - 1)}{2}` ist.
+     - Ein vollständiges ebenes nSeit besteht aus :math:`n` in einerlei Ebene liegenden Geraden (Seiten), von welchen keine drei durch einen und denselben Punkt gehen, und den :math:`\frac{n(n - 1)}{2}` Punkten (Eckpunkten), in deren jedem zwei von den :math:`n` Geraden sich schneiden. In jeder Seite liegen :math:`n - 1` Eckpunkte, daher die Anzahl aller Eckpunkte :math:`\frac{n(n - 1)}{2}` ist.
+
+**81.** Wenn in zwei reciproken Sätzen der ebenen Geometrie dem Ausdrucke nEck derselbe Ausdruck gegenübersteht, so versteht es sich von selbst, dass ein nEck gemeint sey, welches zugleich ein nSeit ist. Dasselbe ist der Fall, wenn von den Diagonalen eines nEcks gesprochen wird.
+
+.. list-table::
+   :class: duality-columns
+
+   * - Die vier Seiten und die beiden Diagonalen eines Vierecks sind die sechs Seiten eines vollständigen Vierecks. Je zwei Seiten, welche nicht durch einen und denselben Eckpunkt gehen, heissen einander gegenüberliegend.
+     - Die vier Eckpunkte eines Vierecks und die beiden Punkte, in deren jedem ein Paar Gegenseiten sich schneiden, sind die sechs Eckpunkte eines vollständigen Vierseits. Je zwei Eckpunkte, welche nicht in einer und derselben Seite liegen, heissen einander gegenüberliegend.
+
+**82.** Ist ein ebenes System ein Schnitt eines Strahlenbündels, so entspricht jedem nEcke, welches zugleich ein nSeit ist, ein

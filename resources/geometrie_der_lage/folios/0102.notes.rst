@@ -1,0 +1,9 @@
+- **IA Scan**: ``0102``
+- **Printed Page**: ``87``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 162 (end, dual-column continuation), Art. 163 (complete), Art. 164 (start, continuing onto p. 88)
+- **Layout**: Short dual-column duality block at top (continuing Art. 162 from p. 86), followed by single-column prose with four braced dual-term pairs (two in Art. 163, two in Art. 164). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``ausserhalb``, ``mit einander``, ``parer``, ``unparer``, ``parmal``, ``unparmal``, ``sey``, ``Vorigen``, ``hiebei``, ``n mal``.
+  - Printer's turned-letter error in Art. 164 para. 3 line 6: printed ``hiuwegbewegen`` (inverted ``n``), silently emended to ``hinwegbewegen``.
+  - Cross-folio continuity: continues both columns of Art. 162 from p. 86 (folio ``0101``) and breaks mid-phrase in Art. 164 after ``die Strecke`` onto p. 88 (folio ``0103``).

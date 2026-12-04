@@ -1,0 +1,9 @@
+- **IA Scan**: ``0226``
+- **Printed Page**: ``209``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 346 (end, focal sum/difference property of conics), Art. 347 (inscribed/escribed circles & focal conic problems), Art. 348 (start, continuing onto p. 210)
+- **Layout**: Single column with two braced dual-term pairs (``Ellipse / Hyperbel`` and ``ein / aus``) in Art. 346, inline metric equations with Greek letters ``\alpha, \beta, \gamma``, and gathering signature mark ``14`` in the bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``geschlossenem`` (strong dative ending after ``dem``), ``Hauptaxe``, ``gleichweit``, ``seyn``, ``Theile``, ``getheilt``, ``mit einander``, ``Halbirungslinien``, ``Hieher``.
+  - Original 1847 missing adjective ending ``einförmig`` (for ``einförmige``) at the bottom of Art. 348 preserved diplomatically.
+  - Cross-folio continuity: concludes Art. 346 from p. 208 (folio ``0225``) and continues Art. 348 mid-sentence onto p. 210 (folio ``0227``).

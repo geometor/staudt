@@ -1,0 +1,10 @@
+- **IA Scan**: ``0051``
+- **Printed Page**: ``36``
+- **Section**: ``sec_06`` (end, Art. 78) / ``sec_07`` (start, §. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung., Art. 79)
+- **Articles**: Art. 78 (end: α₁/α₂–γ₁/γ₂), Art. 79 (start, continuing onto p. 37)
+- **Layout**: Upper half is a 2-column duality block separated by a vertical rule (end of Art. 78, rendered as ``.. list-table::`` with ``:class: duality-columns``); short centered horizontal dividing rule above two-line centered heading ``§. 7.`` / ``Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.``; lower half single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Turned ``n`` letterpress sort in Art. 78 ``γ₁`` line 1 (``Werdeu`` for ``Werden``) silently emended to ``Werden``.
+  - Printer's dative slip ``dem zweitem`` (for ``dem zweiten``) in Art. 79 para. 2 preserved verbatim.
+  - Preserved 1847 orthography verbatim: ``projiciren``, ``ausserhalb``, ``nEcken``, ``nKanten``, ``nEcke``, ``nEcks``, ``u. s. w.``, ``andern``, ``hiebei``, ``heisst``, ``pare`` (single ``a``).
+  - Cross-folio continuity: continues Art. 78 ``α₁``/``α₂`` from p. 35 (folio ``0050``) and breaks mid-sentence in Art. 79 onto p. 37 (folio ``0052``).

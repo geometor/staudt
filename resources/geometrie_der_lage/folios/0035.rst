@@ -1,0 +1,11 @@
+.. note:: Printed page ``20`` (§. 4., Articles 47 cont.–49).
+
+eine dreiseitige Pyramide. Ein Tetraeder wird durch eine Ebene, welche dasselbe schneidet, entweder in zwei Tetraeder oder in eine dreiseitige und eine vierseitige Pyramide oder in ein Tetraeder und einen von zwei Dreiecken und drei Vierecken eingeschlossenen Körper oder in zwei solche Fünfflache getheilt, je nachdem nämlich die Ebene eine oder zwei oder drei oder vier Kanten des Tetraeders schneidet. In den drei erstern Fällen ist der Schnitt des Tetraeders mit der Ebene ein Dreieck, im vierten aber ein Viereck. Ist die schneidende Ebene zu zwei einander gegenüberliegenden Kanten parallel, so ist der Schnitt ein Parallelogramm.
+
+**48.** Ein Parallelepipedon ist ein Körper, welcher von sechs Parallelogrammen eingeschlossen ist, oder in welchem drei Parallelräume, deren Stellungen nicht alle drei eine und dieselbe Richtung enthalten, sich durchschneiden. Je zwei von drei solchen Parallelräumen schneiden sich nämlich in einem vierseitigen Strahlenprisma, dessen Schnitt mit dem dritten ein Parallelepipedon ist.
+
+Durch drei Gerade, deren Richtungen nicht in einer und derselben Stellung enthalten sind, und von welchen auch keine zwei sich schneiden, ist ein Parallelepipedon bestimmt, von welchem nämlich jede der drei Geraden eine Kante enthält, und welches entsteht, wenn man durch je zwei von den drei Geraden zwei zu einander parallele (die Richtungen beider enthaltende) Ebenen legt.
+
+**49.** Wenn jeder Eckpunkt eines Polyeders mit jedem andern durch eine Kante oder eine aus Kanten zusammengesetzte Linie verbunden werden kann, und seine Oberfläche durch jede aus Kanten zusammengesetzte geschlossene Linie, welche nicht öfter als einmal durch einen und denselben Punkt geht, in zwei Theile getheilt wird, so ist die Anzahl E der Eckpunkte mehr der Anzahl F der Flächen gleich der Anzahl K der Kanten mehr zwei.
+
+Wenn nämlich der Körper E Eckpunkte hat, so sind E − 1 Kanten, von welchen die erste zwei Eckpunkte unter sich, die zweite einen derselben mit einem dritten, die dritte einen der drei vorigen mit einem vierten u. s. w. verbindet, hinreichend

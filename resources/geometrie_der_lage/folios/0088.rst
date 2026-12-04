@@ -1,0 +1,14 @@
+:folio: 0088
+:page: 73
+:section: sec_11
+:language: de
+
+büschel, jeder Kegelfläche ein Strahlenbüschel und überhaupt jeder stetigen Aufeinanderfolge von Geraden wieder eine stetige Aufeinanderfolge von Geraden. Das Reciproke von einer aus Strecken zusammengesetzten Linie ist ein aus Winkeln zusammengesetzter Büschel.
+
+Lässt man in dem einen von zwei reciproken ebenen Systemen zwei Strahlen um zwei feste Punkte :math:`A, B` sich drehen, so dass ihr Schnittpunkt irgend eine Linie :math:`s` beschreibt, so beschreibt die diesem Punkte entsprechende Gerade des andern Systems, indem ihre Spuren in zwei festen Geraden :math:`A_1, B_1` sich bewegen, den Strahlenbüschel :math:`s_1`, welcher der Linie :math:`s` entspricht, und, wenn diese geschlossen ist, ebenfalls sich schliesst. Ist kein Stück der Linie :math:`s` gerade, so ist auch kein Stück des Strahlenbüschels :math:`s_1` ein Winkel. Wenn überdiess keine :math:`n` Punkte der Linie :math:`s` in einer und derselben Geraden liegen, so gehen auch keine :math:`n` Strahlen des Büschels :math:`s_1` durch einen und denselben Punkt.
+
+Lässt man in dem einen von zwei reciproken räumlichen Systemen drei Ebenen um die Seiten :math:`a, b, c` eines Dreiecks als feste Axen sich drehen, so dass ihr Schnittpunkt irgend eine Linie :math:`s` beschreibt, so beschreibt die diesem Punkte entsprechende Ebene des andern Systems, indem ihre Spuren in drei festen Geraden :math:`a_1, b_1, c_1` sich bewegen, den der Linie :math:`s` entsprechenden Ebenenbüschel :math:`s_1`. Liegen keine :math:`n` Punkte der Linie :math:`s` in einerlei Ebene, so gehen auch keine :math:`n` Ebenen des Büschels :math:`s_1` durch einen und denselben Punkt.
+
+**140.** In zwei reciproken räumlichen Systemen entspricht jeder Fläche :math:`F`, deren Elemente Punkte sind, ein Ebenenbündel :math:`F_1`, welcher der Inbegriff von allen den Ebenen ist, deren jede einem Punkte jener Fläche entspricht. Hat die Fläche :math:`F` mit keiner Geraden mehr als :math:`n` Punkte gemein, so können auch durch keine Gerade mehr als :math:`n` Ebenen des Bündels :math:`F_1` gehen. Betrachtet man die Fläche :math:`F` als eine stetige Aufeinanderfolge von Linien, so erscheint der Ebenenbündel :math:`F_1` als eine stetige Aufeinanderfolge von Ebenenbüscheln.
+
+Wenn man unter einer Regelfläche nur eine stetige Aufeinanderfolge von Geraden als Elementen versteht, so entspricht jeder Regelfläche :math:`R` eine Regelfläche :math:`R_1`. Betrachtet man aber Punkte

@@ -1,0 +1,15 @@
+Folio 0152 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0152.png``
+- **Printed page**: 135
+- **Section**: ``sec_18`` (§. 18. Polarsystem in der Ebene und im Strahlenbündel.)
+- **Articles**: Conclusion of Art. 240, Art. 241, statement of Art. 242.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line continues mid-word ``volutorisch ...`` from ``in-`` at the bottom of p. 134 (``0151.png``).
+  - Art. 242 ends with its enunciation at the page bottom; its proof begins on p. 136 (``0153.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``mit einander``, ``überdiess``, ``perspektivisch``, ``zu einander``, ``andern``, ``projektivisch``, ``aufeinander``, ``eben so``, ``conjugirt``.
+  - Line-break dittography in Art. 242 preserved verbatim: ``conjugirt sind,`` at line end followed by ``sind, mit seinem Polardreiecke`` on the final line.
+  - No diagrams or woodcuts (``graphics: []``).

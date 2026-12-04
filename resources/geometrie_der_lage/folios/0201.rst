@@ -1,0 +1,24 @@
+:folio: 0201
+:page: 184
+:section: sec_23
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - und zwei Punkte :math:`D, E`, welche vom Umfange desselben eingeschlossen sind, aber mit keinem der drei Eckpunkte in einer und derselben Geraden liegen, ist ein vollständiges Viereck bestimmt, von dessen sechs Seiten je zwei einander gegenüberliegende sowohl durch zwei Seiten des Dreiecks als auch durch die beiden gegebenen Punkte harmonisch getrennt sind.
+     - von seinem Umfange ausgeschlossene Gerade, deren Schnittpunkt nicht mit zwei Eckpunkten des Dreiecks in einer und derselben Geraden liegt, ist ein vollständiges Vierseit bestimmt, von dessen sechs Eckpunkten je zwei einander gegenüberliegende sowohl durch zwei Eckpunkte des Dreiecks als auch durch die beiden gegebenen Geraden harmonisch getrennt sind.
+
+Nach 310 enthält der Strahlenbüschel :math:`A` zwei Strahlen :math:`p, p_1`, welche sowohl durch die Geraden :math:`AB, AC` als auch durch die Punkte :math:`D, E` harmonisch getrennt sind. Eben so kann man in dem Büschel :math:`B` zwei Strahlen :math:`q, q_1` finden, welche sowohl durch die Geraden :math:`BA, BC` als auch durch die Punkte :math:`D, E` harmonisch getrennt sind. Bezeichnet man nun die Punkte :math:`pq, p_1q_1, pq_1, p_1q` durch :math:`M, N, S, T`, so sind :math:`A(BMCN), B(AMCN)` zwei harmonische und also auch zu einander projektivische Strahlenbüschel, welche den Strahl :math:`AB` gemein haben, daher die Punkte :math:`M, C, N` in einer Geraden liegen. Eben so lässt sich beweisen, dass die Gerade :math:`ST` durch den Punkt :math:`C` geht. Dass aber die Seiten :math:`MN, ST` des vollständigen Vierecks sowohl durch die Geraden :math:`CA, CB` als auch durch die Punkte :math:`D, E` harmonisch getrennt sind, folgt aus 99 und 223.
+
+   **Anm.** Würde die Gerade :math:`DE` durch den Punkt :math:`C` gehen, so würde eine von den Geraden :math:`MN, ST` mit der Geraden :math:`DE` zusammenfallen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **313.** In ein gegebenes Dreieck :math:`ABC` eine Curve II. Ordnung zu beschreiben, welche durch zwei innerhalb des Dreiecks gegebene Punkte :math:`D, E` gehe.
+     - Um ein gegebenes Dreieck eine Curve II. Ordnung zu beschreiben, welche zwei gegebene, vom Umfange des Dreiecks ausgeschlossene Gerade berühre.
+
+Geht die Gerade :math:`DE` durch keinen Eckpunkt des Dreiecks :math:`ABC`, so führt jeder von den vier Eckpunkten des im Vorigen betrachteten Vierecks :math:`MNST` (als Pol der Geraden :math:`DE`) auf

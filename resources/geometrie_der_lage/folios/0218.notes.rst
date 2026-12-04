@@ -1,0 +1,10 @@
+- **IA Scan**: ``0218``
+- **Printed Page**: ``201``
+- **Section**: ``sec_25`` (§ 25. Flächen II. Ordnung.)
+- **Articles**: Art. 332 (end), Art. 333, Art. 334 (start, continuing onto p. 202)
+- **Layout**: Full-width opening paragraph, two-column duality block (vertical rule) for Art. 333, full-width proof of Art. 333, and two-column duality block (vertical rule) opening Art. 334 at the bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``erstern``, ``Curve``, ``projicire``, ``seien``, ``projicirt``, ``conjugirt``, ``eben so``, ``ausserhalb``.
+  - Original 1847 grammatical slip in Art. 333 right column line 7 (``von welcher keine`` for ``von welchen keine``) preserved diplomatically.
+  - Preserved exact column punctuation difference in Art. 334: comma (``, man soll``) in left column vs. semicolon (``; man soll``) in right column.
+  - Cross-folio continuity: concludes Art. 332 from p. 200 (folio ``0217``) and breaks both duality columns of Art. 334 mid-sentence onto p. 202 (folio ``0219``).

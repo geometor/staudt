@@ -1,0 +1,20 @@
+:folio: 0158
+:page: 141
+:section: sec_19
+:language: de
+
+:math:`A, B` harmonisch getrennt und also in Hinsicht auf die Curve einander conjugirt. Da eben so der Schnittpunkt von :math:`CD` und :math:`p` dem Punkte :math:`P` conjugirt ist, so folgt, dass die Gerade :math:`p` die Polare des Punktes :math:`P` ist und demnach auch durch die Pole :math:`ab, cd` der Geraden :math:`AB, CD` geht.
+
+Die Diagonalen eines um eine Curve II. Ordnung beschriebenen Vierseits sind also einander conjugirt und durch die Diagonalen des ihm zugeordneten Vierecks harmonisch getrennt. Eben so sind die Punkte, in deren jedem ein Paar Gegenseiten dieses Vierecks sich schneiden, (die Pole der beiden erstern Diagonalen) einander conjugirt und durch die Punkte, in deren jedem ein Paar Gegenseiten jenes Vierseits sich schneiden, harmonisch getrennt.
+
+**252.** Wenn man in der Ebene eines ebenen Polarsystems irgend zwei einander nicht conjugirte
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Gerade annimmt und alsdann auf jeden Punkt der einen den ihm conjugirten Punkt der andern bezieht, so sind die geraden Gebilde, da jedes ein Schnitt des dem andern zugeordneten Strahlenbüschels ist, projektivisch und folglich, wenn ihr Schnittpunkt sich selbst conjugirt ist, perspektivisch.
+     - Punkte als Mittelpunkte von Strahlenbüscheln annimmt und alsdann auf jeden Strahl des einen Büschels den ihm conjugirten Strahl des andern bezieht, so sind die Büschel, da jeder ein Schein des dem andern zugeordneten geraden Gebildes ist, projektivisch und folglich, wenn ihr gemeinschaftlicher Strahl sich selbst conjugirt ist, perspektivisch.
+
+   * - **253.** Jede Gerade, welche einer Seite :math:`AB` eines in eine Curve II. Ordnung beschriebenen Dreiecks :math:`ABC` conjugirt ist, schneidet die beiden andern Seiten in conjugirten Punkten. Und wenn eine Gerade zwei Seiten :math:`AC, BC` des Dreiecks in zwei conjugirten Punkten
+     - Jeder Punkt, welcher einem Eckpunkte eines um eine Curve II. Ordnung beschriebenen Dreiecks conjugirt ist, wird aus den beiden andern Eckpunkten durch conjugirte Strahlen projicirt. Und wenn ein Punkt aus zwei Eckpunkten des Dreiecks durch zwei conjugirte Strahlen proji-

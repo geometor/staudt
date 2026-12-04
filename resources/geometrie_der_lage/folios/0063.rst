@@ -1,0 +1,18 @@
+:folio: 0063
+:page: 48
+:section: sec_08
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - ten sich schneiden, sowohl durch zwei Flächen des einen als auch durch zwei Flächen des andern Tetraeders harmonisch getrennt.
+     - wohl durch zwei Eckpunkte des einen als auch durch zwei Eckpunkte des andern Tetraeders harmonisch getrennt.
+   * - Projicirt man den Punkt :math:`S` aus jedem Eckpunkte des Tetraeders :math:`A_1 B_1 C_1 D_1` auf die diesem Eckpunkte gegenüberliegende Fläche, so erhält man die Eckpunkte eines Tetraeders :math:`A_2 B_2 C_2 D_2`, welches mit den beiden Tetraedern :math:`ABCD, A_1 B_1 C_1 D_1` perspektivisch liegt, und in das letztere beschrieben ist. Je drei homologe Kanten der drei Tetraeder schneiden sich in einem und demselben Punkte, weil es in jeder Kante des Tetraeders :math:`A_1 B_1 C_1 D_1` nur einen Punkt giebt, welcher durch die in der gegenüberliegenden Kante sich schneidenden Flächen vom Punkte :math:`S` harmonisch getrennt ist.
+     - Projicirt man jede Gerade, in welcher die Ebene :math:`U` von einer Fläche des Tetraeders :math:`ABCD` geschnitten wird, aus dem dieser Fläche gegenüberliegenden Eckpunkte, so erhält man die Flächen eines Tetraeders :math:`A^1 B^1 C^1 D^1`, welches mit den beiden Tetraedern :math:`ABCD, A_1 B_1 C_1 D_1` perspektivisch liegt, und um das erstere beschrieben ist. Je drei homologe Kanten der drei Tetraeder liegen in einerlei Ebene, weil es durch jede Kante des Tetraeders :math:`ABCD` nur eine Ebene giebt, welche durch die in der gegenüberliegenden Kante befindlichen Eckpunkte von der Ebene :math:`U` harmonisch getrennt ist.
+
+Durch irgend eines von den beiden Tetraedern :math:`ABCD, A_1 B_1 C_1 D_1` und irgend eines von den beiden Elementen :math:`S, U` ist auch das andere Tetraeder so wie auch das andere von den erwähnten Elementen bestimmt.
+
+**102.** Versteht man unter der Projektion eines Punktes auf eine Seite eines Dreiecks seine Projektion aus dem dieser Seite gegenüberliegenden Eckpunkte und unter der Projektion eines Punktes auf eine Kante eines Tetraeders seine Projektion aus der derselben gegenüberliegenden Kante, so hat man (nach 100 und 101) folgende Sätze:
+
+Wenn in jeder Seite eines Dreiecks zwei Punkte angenommen werden, welche durch die in derselben Seite befindlichen Eckpunkte harmonisch getrennt sind, und von den sechs angenommenen Punkten drei

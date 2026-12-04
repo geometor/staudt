@@ -1,0 +1,9 @@
+- **IA Scan**: ``0191``
+- **Printed Page**: ``174``
+- **Section**: ``sec_22`` (§. 22. Von den Linien II. Ordnung überhaupt.)
+- **Articles**: Art. 298 (end: proof), Art. 299 (start: dual-column Desargues's Involution Theorem + full-width proof + start of Remark I, continuing onto p. 175)
+- **Layout**: Mixed — single column (top 4 lines), 2-column duality layout separated by a vertical rule (Art. 299 statement), single column (proof and Remark I). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``seyen``, ``conjugirte``.
+  - Projectivity relation symbol rendered with ``\barwedge`` (``ABGH \barwedge BAHG \barwedge P(BADP_1)``, etc.).
+  - Cross-folio continuity: continues Art. 298 from p. 173 (folio ``0190``) and breaks mid-sentence in Art. 299 I (``... von zwei``) onto p. 175 (folio ``0192``).

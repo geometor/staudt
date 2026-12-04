@@ -1,0 +1,11 @@
+- **IA Scan**: ``0066``
+- **Printed Page**: ``51``
+- **Section**: ``sec_09`` (§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.)
+- **Articles**: Art. 106 (end), Art. 107, Art. 108 (start, continuing onto p. 52)
+- **Quire Signature**: ``4*`` at bottom footline.
+- **Layout**: Upper single-column prose (Art. 106 end, Art. 107), lower 2-column duality block separated by a vertical rule (Art. 108, rendered via ``.. list-table::`` with ``:class: duality-columns``). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Complementary segment notation ``B·A`` rendered as ``:math:`B \cdot A```.
+  - Faint print on ``gar`` (line 1) and umlaut dots of ``führt`` (line 3); wrong sort ``Gebiide`` (``i`` for ``l`` in Art. 107 line 4) silently emended to ``Gebilde``.
+  - Preserved 1847 orthography verbatim: ``giebt``, ``andern``, ``zu einander``, ``sey``, ``projicirt``, ``concentrisch``, ``Axen``.
+  - Cross-folio continuity: completes Art. 106 from p. 50 (folio ``0065``) and breaks both columns of Art. 108 para. 2 onto p. 52 (folio ``0067``).

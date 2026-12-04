@@ -1,0 +1,36 @@
+:folio: 0046
+:page: 31
+:section: sec_06
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - findlichen Punkt :math:`B` ist eine Ebene :math:`aB` bestimmt, welche die Gerade mit dem Punkte verbindet.
+     - Ebene :math:`B` ist ein Punkt :math:`aB` bestimmt, in welchem die Gerade und die Ebene sich schneiden.
+   * - :math:`\gamma_1`) Durch drei Punkte :math:`A, B, C`, welche nicht in einer und derselben Geraden liegen, ist eine Ebene :math:`ABC` bestimmt, welche durch die drei Punkte geht.
+     - :math:`\gamma_2`) Durch drei Ebenen :math:`A, B, C`, welche nicht durch eine und dieselbe Gerade gehen, ist ein Punkt :math:`ABC` bestimmt, in welchem die drei Ebenen sich schneiden.
+   * - :math:`\delta_1`) Zwei Gerade, welche einen Punkt gemein haben, liegen auch in einerlei Ebene.
+     - :math:`\delta_2`) Zwei Gerade, welche in einerlei Ebene liegen, haben auch einen Punkt gemein.
+
+**67.** Die vorigen Sätze führen auf folgende Aufgaben (Forderungen):
+
+.. list-table::
+   :class: duality-columns
+
+   * - :math:`\alpha_1`) Durch zwei gegebene Punkte eine Gerade zu ziehen.
+     - :math:`\alpha_2`) Die Schnittlinie von zwei gegebenen Ebenen zu finden.
+   * - :math:`\beta_1`) Durch eine gegebene Gerade und einen ausserhalb derselben gegebenen Punkt eine Ebene zu legen.
+     - :math:`\beta_2`) Den Schnittpunkt einer gegebenen Ebene mit einer nicht in ihr liegenden Geraden zu finden.
+   * - :math:`\gamma_1`) Durch drei gegebene nicht in einer und derselben Geraden liegende Punkte eine Ebene zu legen.
+     - :math:`\gamma_2`) Den Schnittpunkt von drei gegebenen nicht in einer und derselben Geraden sich schneidenden Ebenen zu finden.
+   * - :math:`\delta_1`) Durch zwei gegebene Gerade, welche einen Punkt mit einander gemein haben, eine Ebene zu legen.
+     - :math:`\delta_2`) Den Schnittpunkt von zwei gegebenen in einerlei Ebene liegenden Geraden zu finden.
+
+Legt man durch einen gegebenen eigentlichen Punkt eine Ebene, welche zwei gegebene Richtungen enthält, so hat man durch drei gegebene Punkte, von welchen zwei im Unendlichen liegen, eine Ebene gelegt. Weiss man von zwei Geraden, dass sie zu einander parallel sind, so ist durch die eine von beiden auch ihr Schnittpunkt gegeben.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **68.** Wenn :math:`A, B, C, D` vier Punkte sind, und die Geraden :math:`AB, CD` sich schneiden, so lie-
+     - Wenn :math:`A, B, C, D` vier Ebenen sind, und die Geraden :math:`AB, CD` sich schneiden, so gehen

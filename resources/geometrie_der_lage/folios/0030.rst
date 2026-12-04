@@ -1,0 +1,11 @@
+.. note:: Printed page ``15`` (§. 3., Articles 36 cont.–38).
+
+eine Ebene von einer Geraden einen Punkt und die Richtung, so liegt die Gerade in der Ebene. — Sind von einer Ebene ein Punkt und eine Richtung gegeben, so ist auch eine Gerade gegeben, durch welche die Ebene gehen muss. — Alle Ebenen, welche durch einen und denselben Punkt gehen und eine und dieselbe Richtung enthalten, bilden einen Ebenenbüschel, dessen Axe durch jenen Punkt geht und jene Richtung hat. — Zwei sich schneidende Ebenen enthalten nur eine Richtung gemeinschaftlich, nämlich die Richtung ihrer Schnittlinie. — Durch jede Gerade, welche eine gegebene Richtung nicht hat, ist *eine* Ebene möglich, welche die gegebene Richtung enthält. — Durch jeden Punkt ist *eine* Ebene möglich, welche zwei gegebene Richtungen enthält.
+
+**37.** Eine Ebene und eine Gerade heissen zu einander parallel, wenn sie keinen Punkt mit einander gemein haben, und also jede Ebene, welche die Gerade mit einem Punkte der erstern Ebene verbindet, diese in einer zu jener Geraden parallelen Geraden schneidet.
+
+Werden eine Ebene und eine Gerade angenommen, so muss die Gerade entweder in der Ebene liegen oder zu ihr parallel seyn oder sie schneiden. Da nun die Richtung der Geraden sowohl im ersten als auch (nach dem Obigen) im zweiten Falle in der Ebene enthalten, im dritten aber (36) nicht in ihr enthalten ist, so folgt, dass eine Ebene und eine Gerade sich nicht schneiden oder sich schneiden, je nachdem die Ebene die Richtung der Geraden enthält oder nicht enthält. Wenn daher eine Ebene zu der einen von zwei parallelen Geraden parallel ist oder durch die eine geht, so schneidet sie auch die andere nicht. Wenn aber eine Ebene und eine Gerade sich schneiden, so schneidet die Ebene auch jede zur erstern Geraden parallele Gerade.
+
+Durch jede von zwei Geraden, welche nicht in einerlei Ebene liegen, giebt es *eine* zur andern parallele (die Richtung der andern enthaltende) Ebene. — Ist eine Gerade zu zwei sich schneidenden Ebenen parallel, so ist sie auch zur Schnittlinie derselben parallel. 36.
+
+**38.** Zwei Ebenen, welche sich nicht schneiden und also keinen Punkt mit einander gemein haben, heissen zu einander pa-

@@ -1,0 +1,16 @@
+:folio: 0126
+:page: 111
+:section: sec_15
+:language: de
+
+Punkt :math:`B` gehenden Geraden aber in ihm :math:`\left\{\begin{smallmatrix}\text{geschnitten}\\\text{berührt}\end{smallmatrix}\right\}`. Im :math:`\left\{\begin{smallmatrix}\text{zweiten}\\\text{vierten}\end{smallmatrix}\right\}` Falle wird die Curve von jeder durch den Punkt :math:`B` gehenden Geraden in diesem Punkte :math:`\left\{\begin{smallmatrix}\text{geschnitten}\\\text{berührt}\end{smallmatrix}\right\}`. Im ersten Falle heisst die Curve im Punkte :math:`B` auf der Seite, auf welcher sie von der Geraden :math:`B` berührt wird, erhaben, auf der entgegengesetzten Seite aber hohl.
+
+Wenn der Curve :math:`s` in dem einen von zwei reciproken ebenen Systemen der Strahlenbüschel :math:`s_1` im andern und also dem Strahlenbüschel :math:`s` die Curve :math:`s_1` entspricht, und in Hinsicht auf den Punkt :math:`B` und den Strahl :math:`B` der Fall :math:`xy` Statt findet, so findet in Hinsicht auf den dieser Geraden entsprechenden Punkt :math:`B_1` der Curve :math:`s_1` und den dazu gehörigen Strahl des Büschels :math:`s_1` der Fall :math:`yx` Statt, daher die Anzahl der Wendepunkte in einer jeden von den beiden Curven der Anzahl der Rückkehrpunkte in der andern gleich ist. In collineären Systemen ist in dieser Beziehung zwischen zwei einander entsprechenden Fällen nie ein Unterschied.
+
+Bezeichnet :math:`xy` eine Combination aus den Zeichen :math:`-, +`, so soll unter :math:`\overline{xy}` das Zeichen :math:`-` oder :math:`+` verstanden werden, je nachdem die Anzahl der in der Combination enthaltenen :math:`-` Zeichen eine unpare oder pare Zahl ist.
+
+**199.** Bildet in einer Ebene eine krumme Linie eine Ecke, so wird sie in dem Eckpunkte von den Geraden, welche in ihm sich ihr anschmiegen, entweder berührt oder geschnitten oder von der einen berührt und von der andern geschnitten. Im letztern Falle ist der Eckpunkt zugleich ein Wendepunkt.
+
+Ist von zwei aufeinanderfolgenden Stücken :math:`AB, BC` das eine auf der einen Seite, das andere aber auf der entgegengesetzten Seite der Linie hohl, so muss der Punkt :math:`B` ein Wendepunkt derselben seyn.
+
+**200.** Wenn in einer Ebene die eine :math:`P` von zwei sich schneidenden Geraden, um einen ausserhalb der andern :math:`Q` befindlichen Punkte :math:`P` sich drehend, einen Strahlenbüschel beschreibt, so beschreibt der Schnittpunkt :math:`Q` der beiden Geraden eine Linie. Je-

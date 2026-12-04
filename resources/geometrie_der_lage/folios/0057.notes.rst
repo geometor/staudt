@@ -1,0 +1,9 @@
+- **IA Scan**: ``0057``
+- **Printed Page**: ``42``
+- **Section**: ``sec_07`` (§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.)
+- **Articles**: Art. 91 (uniqueness theorem for perspective complete quadrangles/quadrilaterals), Art. 92 (start, perspective tetrahedra, continuing onto p. 43)
+- **Layout**: Two 2-column duality blocks separated by vertical rules (Art. 91; Art. 92 proof), alternating with full-width prose (Art. 91 remark; Art. 92 statement). Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Turned ``n`` letterpress sort in Art. 91 left col line 6 (``Puukten`` for ``Punkten``) silently emended to ``Punkten``.
+  - Preserved 1847 orthography verbatim: ``auf einander``, ``andern``, ``perspektivisch``, ``projicirt``, ``projiciren``, ``u. s. w.``, ``eben so``, ``mit einander``, ``heissen``, ``zu einander``.
+  - Cross-folio continuity: starts cleanly at Art. 91 and breaks both columns of Art. 92 proof onto p. 43 (folio ``0058``).

@@ -1,0 +1,11 @@
+.. note:: Printed page ``5`` (§. 1., Articles 11 cont.–14).
+
+Werden in einem Halbstrahlenbündel, welcher durch eine einfache Winkelfläche in zwei Theile getheilt ist, zwei ausserhalb dieser Fläche liegende Halbstrahlen durch eine andere einfache Winkelfläche verbunden, so schneidet diese die erstere parmal oder unparmal, je nachdem jene Halbstrahlen auf einerlei oder entgegengesetzten Seiten derselben liegen. Zwei geschlossene einfache Winkelflächen, welche eine gemeinschaftliche Spitze haben, schneiden sich also parmal.
+
+**12.** Zwei einfache Winkel :math:`\left\{\begin{smallmatrix}\text{räume}\\\text{flächen}\end{smallmatrix}\right\}` sollen Scheitel :math:`\left\{\begin{smallmatrix}\text{räume}\\\text{flächen}\end{smallmatrix}\right\}` zu einander heissen, wenn jeder Halbstrahl, welcher dem einen von den beiden Gebilden angehört, seine Ergänzung im andern findet. Die Mäntel von Scheitelräumen sind Scheitelflächen zu einander. Jeder einfache Winkelraum, welcher ganz ausserhalb seines Scheitelraumes liegt, ohne dass der Mantel des einen den Mantel des andern berührt, heisst auch ein Halbstrahlenkegel.
+
+**13.** Ein vollkommner Winkelraum ist ein Theil von einem Strahlenbündel und also so beschaffen, dass jeder Strahl, welcher mit ihm (dem vollkommnen Winkelraume) einerlei Mittelpunkt hat und durch irgend einen Punkt in ihm geht, ganz in denselben fällt. Eine Fläche, welche die erwähnte Eigenschaft hat, welche man also von Strahlen, die einen gemeinschaftlichen Mittelpunkt haben, erfüllt sich denken kann, soll eine vollkommne Winkel- oder Kegelfläche heissen.
+
+Vollkommne Winkelräume werden durch vollkommne Winkelflächen, vollkommne Winkelflächen durch Strahlen begrenzt. Bewegt sich ein Strahl um seinen Mittelpunkt als festen Punkt, so beschreibt er eine vollkommne Winkelfläche. Unter vier Elementen einer geschlossenen vollkommnen Winkelfläche sind nur zwei Paar getrennte.
+
+**14.** Ein vollkommner Winkelraum, welcher aus zwei Halbstrahlenkegeln (Scheitelkegeln) besteht, von welchen aber, wenn Strahlen als Elemente betrachtet werden, nur wie von einem Raume gesprochen wird, heisst auch ein Strahlenkegel. Von jedem Strahle, welcher mit einem Strahlenkegel einerlei Mittelpunkt hat, aber nicht im Mantel desselben liegt, kann man sagen, dass

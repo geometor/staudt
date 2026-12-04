@@ -1,0 +1,10 @@
+- **IA Scan**: ``0082``
+- **Printed Page**: ``67``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 131 (end), Art. 132 (start: intro, I., II., continuing onto p. 68)
+- **Layout**: Single column. Quire signature ``5*`` below bottom line right of center. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``andern``, ``letztern``, ``erstern``, ``Projectionscentrum``, ``reciprok``, ``von einander``, ``Axen``, ``ausserhalb``, ``letzten``.
+  - Grammatical slip in Art. 132 II. line 3 preserved verbatim: ``ein ausserhalb desselben befindliches gerades Gebildes`` [sic: ``Gebildes`` for ``Gebilde``].
+  - Quire signature: ``5*`` at bottom of p. 67.
+  - Cross-folio continuity: continues mid-phrase from p. 66 (folio ``0081``); Art. 132 continues with III. on p. 68 (folio ``0083``).

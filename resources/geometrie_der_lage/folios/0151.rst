@@ -1,0 +1,12 @@
+:folio: 0151
+:page: 134
+:section: sec_18
+:language: de
+
+auch die beiden Geraden, deren jede durch den Pol der andern geht, einander conjugirt. Liegt ein Punkt in seiner Polare, so kann man von jedem dieser Elemente sagen, dass es auch sich selbst conjugirt sey. Es ist hiernach jeder Punkt allen Punkten, welche in seiner Polare liegen, und jede Gerade allen Geraden, welche durch ihren Pol gehen, conjugirt. Sind zwei Punkte einem und demselben Punkte conjugirt, so ist dieser der Pol der durch die beiden erstern Punkte bestimmten Geraden. Sind zwei Gerade einer und derselben Geraden conjugirt, so ist diese die Polare des durch die beiden erstern Geraden bestimmten Punktes.
+
+Jede Gerade :math:`P`, welche nicht durch ihren Pol :math:`P_1` geht, ist (235) der Träger eines involutorischen geraden Gebildes, jeder Punkt :math:`P_1`, welcher ausserhalb seiner Polare :math:`P` liegt, der Mittelpunkt eines involutorischen Strahlenbüschels, in welchem je zwei in Hinsicht auf das Polarsystem conjugirte Elemente einander zugeordnet sind.
+
+**240.** Wenn ein gerades Gebilde :math:`h` und ein Strahlenbüschel :math:`H`, welche zu einander projektivisch sind, entweder involutorisch liegen, oder die Gerade :math:`h` durch den Punkt :math:`H` geht und diesem Punkte des geraden Gebildes der Strahl :math:`h` des Büschels entspricht, so können die Gebilde als zwei einander zugeordnete Gebilde eines und desselben Polarsystems betrachtet werden. Man hat nur noch, damit das Polarsystem bestimmt sey, zu einem von :math:`H` verschiedenen, ausserhalb der Geraden :math:`h` befindlichen Punkte :math:`V` eine nicht durch den Punkt :math:`H` gehende Gerade :math:`v`, welche die Gerade :math:`u` in dem Pole :math:`B` der Geraden :math:`HV` schneidet, als Polare anzunehmen.
+
+Es seyen im erstern Falle :math:`A, A_1` zwei von :math:`B` verschiedene Punkte der Geraden :math:`u`, deren jeder in der Polare des andern liegt, so ist durch das Polardreieck :math:`HAA_1` und die einander zugeordneten Elemente :math:`V, v` ein Polarsystem bestimmt, in welchem den Punkten :math:`A, A_1, B` die Geraden :math:`HA_1, HA, HV` zugeordnet sind. — Es sey im letztern Falle, in welchem nicht nur der Punkt :math:`B` sondern auch der Punkt :math:`H` in der Geraden :math:`h` liegt, :math:`C` ein dritter Punkt dieser Geraden, welchem der Strahl :math:`c` des Büschels :math:`H` entspreche. Bezieht man nun das gerade Gebilde :math:`c` und den Strahlenbüschel :math:`C` projektivisch so aufeinander, dass sie in-

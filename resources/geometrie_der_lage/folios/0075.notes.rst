@@ -1,0 +1,10 @@
+- **IA Scan**: ``0075``
+- **Printed Page**: ``60``
+- **Section**: ``sec_09`` (end, Art. 120) / ``sec_10`` (start, §. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen., Art. 121)
+- **Articles**: Art. 120 (end), Art. 121 (start, continuing onto p. 61)
+- **Layout**: Single column with centered horizontal dividing rule above the two-line centered heading ``§. 10.`` / ``Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.``; two braced dual-term pairs in Art. 121. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``einstimmig-perspektivischen``, ``entgegengesetzt-perspektivischen``, ``heissen``, ``collineär``, ``reciprok``, ``andern``, ``erstern``, ``letztern``, ``seyn``, ``zu einander``, ``substituiren``, ``thun``, ``nEcke``, ``nSeit``, ``u. s. w.``.
+  - Punctuation after ``räumlichen Systemen`` in the section heading prints as a slightly tailed period/comma; normalized to standard heading period (``.``).
+  - Two braced dual-term pairs in Art. 121 rendered via ``\left\{\begin{smallmatrix}...\end{smallmatrix}\right\}``.
+  - Cross-folio continuity: continues mid-phrase from p. 59 (folio ``0074``) and breaks mid-word at ``je-`` onto p. 61 (folio ``0076``).

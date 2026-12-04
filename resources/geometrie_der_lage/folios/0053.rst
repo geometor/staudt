@@ -1,0 +1,22 @@
+:folio: 0053
+:page: 38
+:section: sec_07
+:language: de
+
+nKant, welches zugleich ein nSeit ist, jedem vollständigen nEcke ein vollständiges nKant, jedem vollständigen nSeite ein vollständiges nSeit. Ist von den Eckpunkten oder von den Kanten eines nSeits die Rede, so versteht es sich von selbst, dass im erstern Falle ein ebenes nSeit, im letztern aber ein nSeit im Strahlenbündel gemeint sey.
+
+.. list-table::
+   :class: duality-columns
+
+   * - Die vier Seiten und die beiden Diagonalen (Diagonalebenen) eines Vierkants sind die sechs Seiten eines vollständigen Vierkants.
+     - Die vier Kanten eines Vierkants und die beiden Geraden, in deren jeder ein Paar Gegenseiten sich schneiden, sind die sechs Kanten eines vollständigen Vierseits.
+
+**83.** Unter einem nEcke, welches zugleich nFlach ist, versteht man den Inbegriff von :math:`n` Punkten (Eckpunkten), den :math:`n` Geraden (Seiten, Kanten), deren jede zwei aufeinanderfolgende Eckpunkte verbindet, und den :math:`n` Ebenen (Flächen), deren jede durch drei aufeinanderfolgende Eckpunkte geht. Man denkt sich hiebei die :math:`n` Punkte in einer bestimmten Aufeinanderfolge, so dass auf den letzten wieder der erste folgt, und setzt voraus, dass keine vier aufeinanderfolgende in einerlei Ebene liegen.
+
+Wenn in einem Sechsecke, welches zugleich Sechsflach ist, je zwei einander gegenüberliegende Seiten (Kanten) sich schneiden, so gehen die drei Geraden, deren jede ein Paar Gegenpunkte verbindet, (als Schnittlinien von drei Ebenen) durch einen und denselben Punkt, während die drei Geraden, in deren jeder ein Paar Gegenflächen sich schneiden, (als Verbindungslinien von drei Punkten) in einer und derselben Ebene liegen.
+
+.. list-table::
+   :class: duality-columns
+
+   * - **84.** Ein vollständiges nEck im Raume besteht aus :math:`n` Punkten (Eckpunkten), von welchen keine vier in einerlei Ebene liegen, den Geraden (Kanten), deren jede zwei, und den Ebenen (Flächen), deren jede drei von den :math:`n` Punkten verbindet. In jedem Eckpunkte schneiden sich :math:`n - 1` Kanten, in jeder Kante :math:`n - 2` Flä-
+     - Ein vollständiges nFlach besteht aus :math:`n` Ebenen (Flächen), von welchen keine vier durch einen und denselben Punkt gehen, den Geraden (Kanten), in deren jeder zwei, und den Punkten (Eckpunkten), in deren jedem drei von den :math:`n` Ebenen sich schneiden. In jeder Fläche liegen :math:`n - 1` Kanten, in jeder Kan-

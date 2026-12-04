@@ -1,0 +1,16 @@
+Folio 0133 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0133.png``
+- **Printed page**: 118
+- **Section**: ``sec_15`` (end, Art. 212) / ``sec_16`` (start, ``§. 16. Involutionen.``, Arts. 213–214)
+- **Articles**: Conclusion of Art. 212 and ``§. 15.``; opening of ``§. 16.``, Art. 213, start of Art. 214.
+- **Dual-column layouts**: None.
+- **Layout**: Centered short horizontal dividing rule above the two-line centered section heading ``§. 16.`` / ``Involutionen.``.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``schnitten`` completing ``ge-`` from p. 117 (``0132.png``).
+  - Bottom line of Art. 214 breaks mid-word ``Ebenen-`` onto p. 119 (``0134.png``, ``büschel``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``parer``, ``unparer``, ``pare``, ``unpare``, ``sey``, ``seyen``, ``zu einander``, ``andern``, ``erstern``, ``letztern``, ``heissen``, ``hiebei``, ``mit einander``, ``so dass``, ``z. B.``, ``u. s. w.``.
+  - Art. 213 introduces von Staudt's involution symbol (two horizontal bars over inverted V), rendered cleanly as ``:math:`\doublebarwedge```, alongside the single-bar projectivity symbol ``:math:`\barwedge```.
+  - No diagrams or woodcuts (``graphics: []``).

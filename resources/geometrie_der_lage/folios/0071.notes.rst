@@ -1,0 +1,10 @@
+- **IA Scan**: ``0071``
+- **Printed Page**: ``56``
+- **Section**: ``sec_09`` (§. 9. Von zwei projektivischen einförmigen Gebilden)
+- **Articles**: Art. 114 (complete, dual-column + corollary), Art. 115 (start, continuing onto p. 57)
+- **Layout**: Dual-column duality block (Art. 114, separated by vertical rule), followed by single-column prose (special case of right-hand theorem and start of Art. 115). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``n Ecks`` (no hyphen), ``zu einander``, ``aufeinanderfolgende``, ``Schaar``, ``andern``, ``projektivisch gerade Gebilde``.
+  - Printer's turned-letter error at start of Art. 115: printed ``Wenu`` (inverted ``n``), silently emended to ``Wenn``.
+  - Stray ink speck next to ``n`` in left column line 9 (``Die n Eckpunkte``); read as ``n``.
+  - Cross-folio continuity: Art. 114 begins at top of page; Art. 115 continues onto p. 57 (folio ``0072``).

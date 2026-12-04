@@ -1,0 +1,4 @@
+- **IA Scan**: ``0005`` (leaf 4)
+- **Printed Page**: none
+- **Role**: ``blank`` (skipped)
+- **Notes**: Blank verso of front flyleaf with cloth hinge tape along right gutter edge. No printed text or graphics.

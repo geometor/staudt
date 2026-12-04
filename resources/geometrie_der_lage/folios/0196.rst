@@ -1,0 +1,17 @@
+:folio: 0196
+:page: 179
+:section: sec_23
+:language: de
+
+Curve in einerlei Ebene, so darf man nur, um diesen Fall auf den vorigen zurückzuführen, die beiden geraden Gebilde (drei Punkte des einen und die ihnen entsprechenden Punkte des andern) aus einem und demselben Punkte der Curve projiciren. Eben so kann jeder andere Fall durch Projiciren und Schneiden auf den zuerst betrachteten zurückgeführt werden.
+
+Wenn die einförmigen Gebilde involutorisch liegen und also nach den Ordnungselementen eines involutorischen einförmigen Gebildes gefragt wird, so sind schon durch zwei Elementenpaare :math:`aa_1, bb_1` zu drei Elementen :math:`a, b, a_1` des einen Gebildes die homologen Elemente :math:`a_1, b_1, a` des andern gegeben. Die oben erwähnte Gerade :math:`h` ist alsdann die Polare des Punktes, in welchem die Geraden :math:`AA_1, BB_1` sich schneiden.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **305.** Es sind in einer Ebene fünf Punkte :math:`A, B, C, D, E`, von welchen keine drei in einer Geraden liegen, und eine Gerade :math:`u` gegeben, welche durch keinen der fünf Punkte geht; man soll die Punkte finden, welche diese Gerade mit der durch die fünf gegebenen Punkte bestimmten Curve II. Ordnung :math:`s` gemein hat.
+     - Es sind in einer Ebene fünf Gerade, von welchen keine drei in einem Punkte sich schneiden, und ein Strahlenbüschel erster Ordnung gegeben, dessen Mittelpunkt in keiner der fünf Geraden liegt; man soll die Strahlen finden, welche dieser Büschel mit dem durch die fünf gegebenen Geraden bestimmten Strahlenbüschel II. Ordnung gemein hat.
+
+Man beziehe die Strahlenbüschel :math:`A, B` projektivisch so aufeinander, dass den Strahlen :math:`AC, AD, AE` des einen die Strahlen :math:`BC, BD, BE` des andern entsprechen, so werden diese Büschel von der Geraden :math:`u` in zwei zu einander projektivischen geraden Gebilden geschnitten, welche, wenn die Curve :math:`s` und die Gerade :math:`u` sich schneiden, diese Schnittpunkte entsprechend gemein haben. Haben die geraden Gebilde nur einen Punkt entsprechend gemein, so wird in ihm die Curve von der Geraden :math:`u` berührt. Wenn aber die geraden Gebilde keinen Punkt entsprechend gemein haben, so hat auch die Gerade :math:`u` mit der Curve keinen Punkt gemein. Wären statt der fünf Punkte :math:`A, B, C, D, E` fünf Tangenten der Curve :math:`s` gegeben, so dürfte man nur (260)

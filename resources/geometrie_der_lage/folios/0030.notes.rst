@@ -1,0 +1,6 @@
+- **IA Scan**: ``0030`` (leaf 29)
+- **Printed Page**: 15 (centered ``15`` at top)
+- **Section**: ``sec_03``
+- **Role**: ``content``
+- **Articles**: ``36.`` (cont.), ``37.``, ``38.`` (begins; continues on folio ``0031``)
+- **Notes**: Preserves 1847 orthography (``muss``, ``Axe``, ``heissen``, ``zu einander``, ``mit einander``, ``erstern``, ``seyn``, ``dass``, ``giebt``, ``andern``) and letterspaced *Sperrdruck* emphasis on ``*eine*`` (unique) in Articles 36 (lines 10 and 12) and 37 (paragraph 3 line 2). Typographical notes: turned ``n`` sort in ``uud`` (Article 37 paragraph 2 line 6, normalized to ``und``); lightly inked top stem of ``h`` in ``heissen`` (Article 37 line 1) and slightly worn ``m`` in ``angenommen`` (Article 37 paragraph 2 line 1). Word ``pa-`` breaks across page bottom onto folio ``0031`` (``rallel,``). No diagrams (``graphics: []``).

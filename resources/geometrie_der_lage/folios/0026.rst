@@ -1,0 +1,11 @@
+.. note:: Printed page ``11`` (§. 2., Articles 26 cont.–28).
+
+Gerade, welche zwischen Punkt und Ebene gleichsam die Mitte hält, erscheint im Strahlenbüschel als Element, während sie am geraden Gebilde der Träger von Punkten und am Ebenenbüschel die Schnittlinie von Ebenen ist.
+
+**27.** Häufig wird ein Gebilde in einem Büschel, wenn es auch nur aus einzelnen Elementen des vollständigen Büschels besteht, selbst ein Büschel genannt. Indessen soll solches in der Folge nur geschehen, wenn durch nähere Angaben jede Zweideutigkeit beseitigt ist.
+
+Ein aus vier Punkten bestehendes gerades Gebilde ABCD wird aus einem ausserhalb der Geraden befindlichen Punkte durch einen Strahlenbüschel abcd projicirt, welcher aus vier Strahlen besteht, und von welchem das gerade Gebilde ABCD ein Schnitt ist. Das gerade Gebilde BADC, welches vom ersten wohl zu unterscheiden ist, wird durch den Büschel badc, das gerade Gebilde CADB durch den Büschel cadb projicirt. Auf diese Weise muss allgemein, wenn für das eine von zwei Gebilden, welche auf einander bezogen sind, eine Permutation desselben gesetzt wird, auch die ihr entsprechende Permutation mit dem andern vorgenommen werden, wenn die vorige Beziehung noch fortbestehen soll.
+
+**28.** Da in einem Strahlenbündel unendlich viele Strahlenbüschel oder Ebenen enthalten sind, alle Ebenen aber, welche einen Strahl mit einander gemein haben, einen Ebenenbüschel bilden, so erscheinen in einem Strahlenbündel nicht nur Strahlen sondern auch Ebenen als Elemente, obgleich das Gebilde gewöhnlich nach den Elementen der erstern Art genannt wird. Eben so enthält ein Halbstrahlenbündel nicht nur unendlich viele Halbstrahlenbüschel sondern auch unendlich viele Halbebenenbüschel.
+
+Eine Ebene soll, in so ferne unendlich viele gerade Gebilde und Strahlenbüschel in ihr enthalten sind, auch ein ebenes System heissen. Das ebene System und der Strahlenbündel (oder auch Halbstrahlenbündel) sind die Grundgebilde der zweiten Stufe. Es entsprechen ihnen zwei besondere Theile der Geometrie, nämlich die Geometrie der Ebene und die des Strahlenbündels. Der Strahlenbüschel erscheint im ebenen Systeme als der Inbegriff von allen Geraden, welche durch einen und denselben Punkt ge-

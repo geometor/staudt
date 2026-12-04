@@ -1,0 +1,13 @@
+.. note:: Printed page ``6`` (§. 1., Articles 14 cont.–16).
+
+er ganz auf einerlei, nämlich entweder der innern oder äussern Seite dieser Fläche liege.
+
+Vollkommne Winkelflächen, welche einen gemeinschaftlichen Mittelpunkt haben (concentrisch sind), schneiden und berühren sich in Strahlen. Werden zwei Strahlen, welche mit einem Strahlenkegel einerlei Mittelpunkt haben, aber nicht im Mantel desselben liegen, durch eine vollkommne Winkelfläche verbunden, so schneidet diese die erstere parmal oder unparmal, je nachdem jene Strahlen auf einerlei oder entgegengesetzten Seiten derselben liegen.
+
+**15.** Eine vollkommne Winkelfläche heisst von parer Ordnung, wenn sie aus zwei geschlossenen einfachen Winkelflächen (Scheitelflächen) besteht, und also ein Strahl, welcher die Fläche beschreibt, zuletzt wieder in seine anfängliche Lage kommt; — von unparer Ordnung aber, wenn sie zugleich als eine einfache Winkelfläche betrachtet werden kann, und also ein Strahl, welcher die Fläche beschreibt, zuletzt in eine der anfänglichen entgegengesetzte Lage kommt, nämlich mit Verwechslung seiner beiden Hälften die ursprüngliche Stelle wieder einnimmt. Von der Ordnung einer Winkelfläche kann nur gesprochen werden, wenn die Fläche eine geschlossene vollkommne Winkelfläche ist.
+
+Eine Winkelfläche :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, welche sich selbst schneidet oder berührt, kann als der Inbegriff von zwei oder mehreren geschlossenen vollkommnen Winkelflächen betrachtet werden, von welchen keine öfter als einmal durch einen und denselben Strahl geht, und unter welchen eine :math:`\left\{\begin{smallmatrix}\text{pare}\\\text{unpare}\end{smallmatrix}\right\}` Anzahl von Winkelflächen unparer Ordnung sich befindet.
+
+**16.** Durch eine Kegelfläche parer Ordnung, welche sich selbst weder schneidet noch berührt, wird ein Strahlenbündel in zwei Theile getheilt, von welchen der eine ein Strahlenkegel ist, während im andern unendlich viele Winkelflächen unparer Ordnung denkbar sind.
+
+Durch eine Winkelfläche unparer Ordnung, welche sich selbst weder schneidet noch berührt, wird ein Strahlenbündel nicht getheilt, indem kein Strahl desselben von einem andern durch die

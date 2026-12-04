@@ -1,0 +1,16 @@
+Folio 0114 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0114.png``
+- **Printed page**: 99
+- **Quire signature**: ``7*`` (bottom margin)
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation and conclusion of Art. 183 (dual-column end of statement, proof paragraph, Remarks I and II, bottom dual-column corollary).
+- **Dual-column layouts**: Two dual-column blocks separated by a centered vertical rule (top continuation of Art. 183 from p. 98; bottom corollary of Remark II).
+- **Cross-folio continuity**:
+  - Top left column begins mid-word ``der Winkel`` completing ``Je-`` from p. 98 (``0113.png``); top right column continues from ``hat,`` on p. 98.
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``mit einander``, ``Aussenwinkel``, ``diess``, ``erstern``, ``getheilt``, ``theilt``, ``n Eck`` / ``n Ecks`` (without hyphen).
+  - First displayed inline fraction ``n(n - 1)/2`` is printed with a split/doubled minus glyph (``n(n--1)/2``); rendered as standard ``n(n - 1)/2``.
+  - Bottom right column line 2 prints ``aufeinaderfolgende`` (dropped ``n``, sic for ``aufeinanderfolgende``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

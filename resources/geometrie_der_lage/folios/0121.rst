@@ -1,0 +1,35 @@
+:folio: 0121
+:page: 106
+:section: sec_14
+:language: de
+
+von Geraden, welche mit ihr keinen Punkt gemein haben, durch :math:`W`, so gilt Folgendes:
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Jede Gerade des Systems :math:`V` wird durch die beiden Punkte, in welchen sie die Fläche :math:`k` schneidet, in zwei Strecken getheilt, von welchen die eine in den Körper :math:`K` beschrieben ist, die andere aber ausserhalb desselben liegt. Alle Ebenen, welche durch die Gerade gehen, liegen ausserhalb des Systems :math:`S`.
+     - Jeder Ebenenbüschel I. Ordnung, dessen Axe eine Gerade des Systems :math:`W` ist, wird durch die beiden Ebenen, welche er mit dem Ebenenbündel :math:`s` gemein hat, in zwei Winkel getheilt, von welchen der eine dem Systeme :math:`S` angehört, der andere aber um den Körper :math:`K` beschrieben ist. Alle Punkte der Geraden liegen ausserhalb des Körpers :math:`K`.
+
+Liegt eine Gerade :math:`h` in der gemeinschaftlichen Grenze der beiden Systeme :math:`V, W`, so hat
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - das gerade Gebilde :math:`h` mit der Fläche :math:`k` entweder :math:`\alpha)` nur einen Punkt oder :math:`\beta)` eine Strecke gemein.
+     - der Ebenenbüschel :math:`h` mit dem Ebenenbündel :math:`s` entweder :math:`\alpha_1)` nur eine Ebene oder :math:`\beta_1)` einen Winkel gemein.
+
+Wenn :math:`K` ein ebenflächiger Körper ist, so findet der Fall :math:`\alpha\alpha_1` oder :math:`\alpha\beta_1` oder :math:`\beta\alpha_1` oder :math:`\beta\beta_1` statt, je nachdem die Gerade :math:`h` die Fläche :math:`k` in einem in einer Kante befindlichen Punkte oder in einem Eckpunkte oder in einer Strecke, welche keine Kante oder eine Kante ist, berührt.
+
+Die gemeinschaftliche Grenze der beiden Systeme :math:`V, W` hat mit
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - jeder Ebene, welche ausserhalb des Systems :math:`S` liegt, einen Strahlenbüschel gemein, der die Linie umhüllt, in welcher die Ebene die Fläche :math:`k` schneidet.
+     - jedem Strahlenbündel, dessen Mittelpunkt ausserhalb des Körpers :math:`K` liegt, eine Kegelfläche gemein, welche der dem Strahlenbündel und dem Ebenenbündel :math:`s` gemeinschaftliche Ebenenbüschel umhüllt.
+
+**194.** In zwei reciproken Systemen entspricht jedem Körper :math:`K`, dessen Oberfläche :math:`k` von keiner Geraden in mehr als zwei

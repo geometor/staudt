@@ -1,0 +1,18 @@
+:folio: 0097
+:page: 82
+:section: sec_12
+:language: de
+
+Stück derselben in sich enthält, parmal oder unparmal geschnitten wird.
+
+Es werde die Linie :math:`s` von der Ebene :math:`U` in :math:`m` Punkten und von einer andern Ebene :math:`V`, welche kein Stück derselben in sich enthält, in :math:`n` Punkten geschnitten. Da nun die Linie :math:`s` sich schliesst und in jedem Punkte, in welchem sie die eine oder die andere von den beiden Ebenen schneidet, von einem der beiden Flächenwinkel :math:`UV, U\cdot V` in den andern übergeht, so folgt, dass :math:`m + n` eine pare Zahl sey, und dass also die Linie entweder von jeder der beiden Ebenen parmal oder von jeder unparmal geschnitten werde.
+
+Eine geschlossene ebene Linie ist hiernach von parer oder unparer Ordnung, je nachdem sie von einer Geraden (Linie erster Ordnung), welche kein Stück derselben in sich enthält, aber mit ihr in einerlei Ebene liegt, parmal oder unparmal geschnitten wird.
+
+**154.** Wenn drei Linien :math:`AMB, ANB, ARB` von denselben zwei Punkten begrenzt sind, so sind diejenigen Linien, deren jede aus zweien der drei erstern zusammengesetzt ist, entweder alle drei von parer Ordnung oder es ist die eine von parer Ordnung, während die beiden übrigen von unparer Ordnung sind.
+
+Es schneide eine Ebene, welche weder durch :math:`A` noch durch :math:`B` geht, die Linie :math:`AMB` in :math:`m` Punkten, die Linie :math:`ANB` in :math:`n` Punkten und die Linie :math:`ARB` in :math:`r` Punkten, so wird von derselben Ebene die eine der oben erwähnten geschlossenen Linien in :math:`m + n`, die andern in :math:`m + r` und die dritte in :math:`n + r` Punkten geschnitten. Da nun die Summe :math:`2m + 2n + 2r` dieser drei Zahlen eine pare Zahl ist, und also entweder alle drei pare Zahlen, oder die eine pare, die beiden übrigen aber unpare Zahlen sind, so folgt der Satz.
+
+Substituirt man in einer Linie :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, welche aus Strecken zusammengesetzt ist, für irgend eine dieser Strecken deren Ergänzung, so erhält man eine Linie :math:`\left\{\begin{smallmatrix}\text{unparer}\\\text{parer}\end{smallmatrix}\right\}` Ordnung.
+
+*Anm.* Wird von einem Gebilde gesagt, dass es von parer oder

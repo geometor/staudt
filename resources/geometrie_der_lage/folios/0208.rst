@@ -1,0 +1,18 @@
+:folio: 0208
+:page: 191
+:section: sec_24
+:language: de
+
+Ebenen conjugirt. Liegt ein Punkt in seiner Polare, so ist jedes von diesen beiden Elementen auch sich selbst conjugirt.
+
+**320.** Zwei Gerade :math:`a, b` sollen in einem räumlichen Polarsysteme einander conjugirt heissen, wenn die eine und also jede mit der Polare der andern in einerlei Ebene liegt. Ist durch die Gerade :math:`a` und die Polare :math:`b_1` der Geraden :math:`b` eine Ebene :math:`ab_1` bestimmt, so schneiden sich die Polare :math:`a_1` der Geraden :math:`a` und die Gerade :math:`b` im Pole jener Ebene.
+
+Eine Gerade ist hiernach sich selbst conjugirt, wenn sie entweder sich selbst zugeordnet ist, oder ihre Polare schneidet. Schneidet eine sich selbst zugeordnete Gerade :math:`c` die eine :math:`a` von zwei einander zugeordneten Geraden :math:`a, a_1`, so muss sie auch die andere schneiden. Der Pol der Ebene :math:`ca` muss sowohl in der Geraden :math:`c` als auch in der Geraden :math:`a_1` liegen.
+
+**321.** Ein räumliches Polarsystem soll, wenn nicht jeder Punkt sich selbst conjugirt ist, ein gewöhnliches Polarsystem, im Falle aber jeder Punkt in seiner Polare liegt, ein Nullsystem genannt werden. Wird irgend eine Gerade :math:`a` eines Polarsystems von ihrer Polare :math:`a_1` geschnitten, so ist das System ein gewöhnliches Polarsystem. Der Punkt :math:`aa_1` ist nämlich der Pol der Ebene :math:`aa_1`, jeder andere Punkt :math:`P` der Geraden :math:`a` aber der Pol von einer andern durch die Gerade :math:`a_1` gehenden Ebene, welche also nicht durch den Punkt :math:`P` geht.
+
+In einem Nullsysteme hat jeder Strahlenbündel :math:`S` mit dem ihm zugeordneten ebenen Systeme :math:`U` einen Strahlenbüschel entsprechend gemein. Jede Gerade, welche durch den Punkt :math:`S` geht und in der Ebene :math:`U` liegt, fällt mit ihrer Polare, da diese ebenfalls in der Ebene :math:`U` liegt und durch den Punkt :math:`S` geht, aber die erstere nicht schneidet, zusammen.
+
+**322.** In einem gewöhnlichen räumlichen Polarsysteme liegt jeder Strahlenbündel :math:`S`, dessen Mittelpunkt :math:`S` ausser seiner Polare :math:`U` sich befindet, mit dem ihm zugeordneten ebenen Systeme involutorisch, daher in dem räumlichen Polarsysteme unendlich viele ebene Polarsysteme, poläre Strahlenbündel, Polardreiecke, Polardreikante und Polartetraeder enthalten sind.
+
+Wenn nämlich dem Punkte :math:`A` der Ebene :math:`U` die Ebene :math:`Sa` zugeordnet ist, welche die Ebene :math:`U` in der Geraden :math:`a` schneidet,

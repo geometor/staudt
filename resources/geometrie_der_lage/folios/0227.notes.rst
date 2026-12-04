@@ -1,0 +1,8 @@
+- **IA Scan**: ``0227``
+- **Printed Page**: ``210``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 348 (end), Art. 349 (orthogonal polar bundle & dual theorems on complete 4-edges / 4-faces), Art. 350
+- **Layout**: Single column with a two-column duality block (vertical rule) in the second paragraph of Art. 349. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``congruent``, ``erstern``, ``gleichweit``, ``Symmetralebene``, ``Axe``, ``heissen``, ``conjugirte``, ``zu einander``, ``beziehlich``, ``concentrische``, ``andern``, ``projektivisch``, ``auf einander``, ``Axen``.
+  - Cross-folio continuity: concludes Art. 348 from p. 209 (folio ``0226``); Art. 350 ends cleanly at the bottom of p. 210.

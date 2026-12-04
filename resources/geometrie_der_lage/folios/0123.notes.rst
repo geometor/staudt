@@ -1,0 +1,16 @@
+Folio 0123 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0123.png``
+- **Printed page**: 108
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Conclusion of Art. 194, Art. 195, start of Art. 196 (dual-column continuing onto p. 109).
+- **Dual-column layouts**: Bottom dual-column opening of Art. 196 separated by a centered vertical rule (continues at the top of p. 109 / ``0124.png``).
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 107 (``0122.png``).
+  - Both columns of Art. 196 break mid-sentence onto p. 109 (``0124.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Aussenwinkel``, ``andern``, ``n Kanten``, ``n Ecke``, ``getheilt``.
+  - Turned-letter printer sort silently rectified in text and logged here: Art. 195 paragraph 2, line 7 prints ``Pnnkte`` (turned ``u``) for ``Punkte``.
+  - Denominator ``2.3`` in Art. 196 uses 1847 baseline multiplication dot ``2.3``; preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

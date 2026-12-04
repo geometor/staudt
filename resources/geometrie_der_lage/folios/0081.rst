@@ -1,0 +1,16 @@
+:folio: 0081
+:page: 66
+:section: sec_10
+:language: de
+
+Strahl des Büschels :math:`B` sich schneiden, eine Ebene, deren Spuren in den Ebenen :math:`A_1, B_1` jenen Punkten entsprechen, u. s. w. Im letztern Falle entspricht jeder Geraden, welche die geraden Gebilde :math:`A, B` in zwei Punkten schneidet, ein Strahl, in welchem die diesen Punkten entsprechenden Ebenen der Büschel :math:`A_1, B_1` sich schneiden, u. s. w.
+
+In dem obigen allgemeinen Satze sind noch drei Sätze IV, V, VI enthalten, von welchen der eine von einem ebenen Systeme und einem ihm collineären Strahlenbündel, der andere von zwei reciproken und der dritte von zwei collineären Strahlenbündeln handelt.
+
+**130.** Will man zwei Grundgebilde der zweiten Stufe projektivisch aufeinander beziehen, so kann man zu vier gleichartigen Elementen :math:`A, B, C, D` des einen, von welchen keine drei einem und demselben einförmigen Grundgebilde angehören, vier solche Elemente :math:`A_1, B_1, C_1, D_1` im andern, welche jenen entsprechen sollen, nach Belieben annehmen, wodurch aber alsdann jedem Elemente des einen Systems ein Element des andern zugewiesen ist.
+
+Um sich hievon zu überzeugen, darf man nur bemerken, dass auf die einförmigen Gebilde :math:`A, B` die einförmigen Gebilde :math:`A_1, B_1` projektivisch so bezogen werden können und müssen, dass den Elementen :math:`AB, AC, AD` des Gebildes :math:`A` die Elemente :math:`A_1 B_1, A_1 C_1, A_1 D_1` des Gebildes :math:`A_1` und den Elementen :math:`BA, BC, BD` des Gebildes :math:`B` die Elemente :math:`B_1 A_1, B_1 C_1, B_1 D_1` des Gebildes :math:`B_1` entsprechen.
+
+Ein vollständiges ebenes Viereck und ein vollständiges Vierseit sind hiernach immer reciprok. In der Aussage, dass ein vollständiges ebenes nEck und ein vollständiges nSeit, welche aufeinander bezogen sind, reciprok seyen, sind (116) :math:`2(n - 4)` von einander unabhängige einfache Aussagen enthalten. Es müssen nämlich zwei Strahlenbüschel, deren jeder aus :math:`n - 1` Seiten des nEcks besteht, den ihnen entsprechenden geraden Gebilden, deren jedes aus :math:`n` Eckpunkten des nSeits besteht, projektivisch seyn.
+
+**131.** Will man zwei in einerlei Ebene liegende Systeme perspektivisch so aufeinander beziehen, dass sie einen gegebenen Strahlenbüschel :math:`S` und ein gegebenes gerades Gebilde :math:`u` entsprechend gemein haben, so kann man noch in einem Strahle des

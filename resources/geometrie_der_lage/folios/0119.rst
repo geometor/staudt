@@ -1,0 +1,14 @@
+:folio: 0119
+:page: 104
+:section: sec_14
+:language: de
+
+nen zu einander parallel, so besteht jede Gruppe auz zwei Tetraedern der dritten und zwei Tetraedern der fünften Art. Ist unter den vier Ebenen die unendlich ferne Ebene, so sind alle acht Tetraeder von der vierten Art (einfache Dreikante.)
+
+**190.** Wenn die vier Eckpunkte eines Tetraeders und ein Punkt :math:`P`, welcher in ihm liegt, oder eine Ebene :math:`p`, welche mit seiner Oberfläche keinen Punkt gemein hat, gegeben sind, so ist das Tetraeder bestimmt. Jede Strecke, welche zwei von den vier gegebenen Eckpunkten verbindet, und von der Ebene, die durch die beiden übrigen und den Punkt :math:`P` bestimmt ist, geschnitten oder von der Ebene :math:`p` nicht geschnitten wird, ist eine Kante des Tetraeders.
+
+Hat man irgend eines der acht Tetraeder, welche die vier Punkte :math:`A, B, C, D` zu Eckpunkten haben, durch :math:`ABCD` bezeichnet, so können die drei übrigen Tetraeder derselben Gruppe durch :math:`AB \cdot CD, AC \cdot BD, AD \cdot BC` und die vier Tetraeder der andern Gruppe durch :math:`ABC \cdot D, ABD \cdot C, ACD \cdot B, BCD \cdot A` bezeichnet werden, so dass also z. B. das erste und vierte die Kanten :math:`AD, BC` gemein haben, das erste und letzte aber in dem Dreiecke :math:`BCD` aneinanderstossen.
+
+**191.** Drei Flächenwinkel :math:`ab, ac, ad`, welche einen Schenkel :math:`a` mit einander gemein haben, deren Axen aber nicht alle drei durch einen und denselben Punkt gehen, durchschneiden sich in einem Tetraeder, dem jeder Punkt angehört, in welchem eine Ebene des ersten, eine Ebene des zweiten und eine Ebene des dritten Winkels sich schneiden. Bezeichnet man die drei Winkel, von welchen je zwei in einem Dreikante sich durchschneiden, dessen Schnitt mit dem dritten jenes Tetraeder ist, durch :math:`p, q, r` und ihre Nebenwinkel durch :math:`p_1, q_1, r_1`, so kann man die acht Tetraeder, welche die vier Ebenen :math:`a, b, c, d` mit einander bilden, durch :math:`pqr, pq_1r_1, p_1qr_1, p_1q_1r, pqr_1, pq_1r, p_1qr, p_1q_1r_1` bezeichnen, so dass also im letzten die drei Winkel :math:`p_1, q_1, r_1` sich durchschneiden.
+
+**192.** Wenn die Oberfläche :math:`F` eines Körpers :math:`K` von keiner Geraden in mehr als zwei Punkten geschnitten wird, so gilt diess auch vom Umfange einer jeden ebenen Figur, welche ein Schnitt des Körpers ist. Jeder Punkt :math:`M`, welcher ausserhalb des Kör-

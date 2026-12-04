@@ -1,0 +1,9 @@
+- **IA Scan**: ``0038``
+- **Printed Page**: ``23``
+- **Section**: ``sec_04`` (end, Art. 53) / ``sec_05`` (start, §. 5. Unendlich ferne Elemente., Arts. 54–55)
+- **Articles**: Art. 53 (end), Art. 54, Art. 55 (start, continuing onto p. 24)
+- **Layout**: Single column with a short centered horizontal dividing rule above the two-line centered section heading ``§. 5.`` / ``Unendlich ferne Elemente.``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``nKants``, ``nEcks``, ``nEck``, ``unpare`` (single ``a``), ``diess``, ``so wie``, ``Theile``, ``getheilt``, ``unzweckmässig``, ``seyn``, ``Modifikationen``, ``andern``, ``ausserhalb``.
+  - Two turned ``n`` letterpress sorts in Art. 54 — ``Stelluug`` (for ``Stellung``) and ``au`` (for ``an``) — silently emended to ``Stellung`` and ``an`` in the diplomatic text.
+  - Cross-folio continuity: completes Art. 53 from p. 22 (folio ``0037``) and breaks mid-word ``Schnitt-`` onto p. 24 (folio ``0039``).

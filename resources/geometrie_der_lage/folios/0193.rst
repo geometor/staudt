@@ -1,0 +1,23 @@
+:folio: 0193
+:page: 176
+:section: sec_22
+:language: de
+
+**I.** Die sechs Eckpunkte der Dreiecke liegen in einer Linie II. Ordnung.
+
+**II.** Die sechs Seiten der Dreiecke gehören einem Strahlenbüschel II. Ordnung an.
+
+**III.** Die Dreiecke sind (absolute) Polardreiecke eines und desselben Polarsystems.
+
+**301.** Die in 299 enthaltenen Sätze lassen sich, wenn man nicht auf die letztern Rücksicht nehmen will, noch etwas kürzer beweisen. Liegen nämlich die Punkte :math:`A, B, C, D, P, P_1` in einer Curve II. Ordnung, so ist :math:`A(PP_1CD) \barwedge B(PP_1CD)`. Bezeichnet man also die Punkte, in welchen die Gerade :math:`PP_1` von den Geraden :math:`AC, AD, BC, BD` geschnitten wird, durch :math:`Q, R, R_1, Q_1`, so ist :math:`PP_1QR \barwedge PP_1R_1Q_1`, also auch :math:`PP_1QR \barwedge P_1PQ_1R_1` und mithin :math:`PP_1.QQ_1.RR_1` eine Involution.
+
+Lässt man den Punkt :math:`D` der Curve mit dem Punkte :math:`A` zusammenfallen, so dass :math:`AD` in eine Tangente übergeht, so wird die Gerade :math:`PP_1` in den Punkten :math:`Q, Q_1` von zwei Seiten des Dreiecks :math:`ABC`, im Punkte :math:`R` von der Geraden, welche die Curve im Schnittpunkte dieser Seiten berührt, und im Punkte :math:`R_1` von der dritten Seite geschnitten. Fällt überdiess :math:`C` mit :math:`B` und also auch :math:`Q` mit :math:`Q_1` zusammen, so sind in der Geraden :math:`PP_1` die Punkte :math:`R, R_1` die Spuren von zwei Tangenten, deren Berührungspunkte mit dem Punkte :math:`Q` in einer und derselben Geraden liegen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **302.** Wenn zwei Punkte :math:`P, P_1` durch je zwei Gegenseiten eines Vierecks :math:`ABCD` harmonisch getrennt sind, so sind sie in Hinsicht auf jede Curve II. Ordnung, welche durch die vier Eckpunkte des Vierecks geht, einander conjugirt, daher sie auch in Hinsicht auf das Viereck einander conjugirt heissen sollen.
+     - Wenn zwei Gerade durch je zwei Gegenpunkte eines Vierseits harmonisch getrennt sind, so sind sie in Hinsicht auf jede Curve II. Ordnung, welche die vier Seiten des Vierseits berührt, einander conjugirt, daher sie auch in Hinsicht auf das Vierseit einander conjugirt heissen sollen.
+
+Es sey :math:`M` der Schnittpunkt von :math:`AB` und :math:`CD`, :math:`N` der von :math:`AD` und :math:`BC` und :math:`S` der von :math:`AC` und :math:`BD`, so sind die Geraden

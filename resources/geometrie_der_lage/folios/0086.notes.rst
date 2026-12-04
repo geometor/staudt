@@ -1,0 +1,10 @@
+- **IA Scan**: ``0086``
+- **Printed Page**: ``71``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 135 (end), Art. 136 (complete), Art. 137 (complete), Art. 138 (start, continuing onto p. 72)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``Projektionscentrum``, ``andern``, ``eben so``, ``Axe``, ``einstimmig-perspektivisch``, ``entgegengesetzt-perspektivisch``, ``heissen``, ``diess``, ``reciprokes``, ``Reciprocität``, ``reciproken``, ``collineären``, ``collineäre``, ``letztern``, ``u. s. w.``.
+  - Preserved exact printed forms: ``dem Punkt R`` (no final ``e``) and ``die System`` [sic: for ``Systeme``] in Art. 136.
+  - Superscript numeral notation in Art. 137 (``G, G^1`` and ``G_1, G_1^1``) rendered verbatim in MathJax.
+  - Cross-folio continuity: continues mid-sentence from p. 70 (folio ``0085``) and breaks mid-phrase in Art. 138 after ``ein unendlich`` onto p. 72 (folio ``0087``).

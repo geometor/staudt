@@ -1,0 +1,17 @@
+Folio 0162 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0162.png``
+- **Printed page**: 145
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 258 (dual-column + full-width remark), start of Art. 259 (dual-column converse of Pascal/Brianchon + start of proof).
+- **Dual-column layouts**: Two side-by-side duality blocks separated by centered vertical rules (Art. 258 continuation at top; Art. 259 statements below middle paragraph).
+- **Cross-folio continuity**:
+  - Top dual-column block continues Art. 258 from p. 144 (``0161.png``).
+  - Bottom proof sentence of Art. 259 breaks after ``Schnittpunkt von KC und`` and finishes at the top of p. 146 (``0163.png``).
+- **Typographical & orthographic observations**:
+  - Quire signature mark ``10`` printed in the bottom margin.
+  - 1847 orthography preserved verbatim: ``Curve``, ``projektivisch``, ``aufeinander``, ``erstern``, ``letztern``, ``aufeinanderfolgende``.
+  - Complementary segment and angle dot notations preserved: ``AB, A \cdot B`` (left) and ``ab, a \cdot b`` (right).
+  - Original grammatical slip in Art. 259 left column preserved verbatim: ``unter welcher keine zwei`` (matching ``unter welchen keine zwei`` in the right column).
+  - No diagrams or woodcuts (``graphics: []``).

@@ -1,0 +1,12 @@
+- **IA Scan**: ``0097``
+- **Printed Page**: ``82``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 153 (end), Art. 154 (complete + start of Anm., continuing onto p. 83)
+- **Layout**: Single column with two braced dual-term pairs in Art. 154 para. 3 and spaced-out ``A n m.`` remark at bottom. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``parmal``, ``unparmal``, ``andern``, ``schliesst``, ``pare``, ``unpare``, ``parer``, ``unparer``, ``sey``, ``erstern``, ``Substituirt``.
+  - Complementary dihedral angle notation ``UV, U·V`` rendered as ``:math:`UV, U\cdot V```.
+  - Printer's duplicate comma in Art. 153 para. 2 line 3 (``enthält,, in``) normalized to single comma ``enthält, in``.
+  - Preserved original form in Art. 154 para. 2 line 5: ``die andern in m + r`` [sic: for singular ``die andere``].
+  - Spaced-out ``A n m.`` rendered as ``*Anm.*``.
+  - Cross-folio continuity: continues mid-phrase from p. 81 (folio ``0096``) and breaks mid-clause in ``*Anm.*`` after ``parer oder`` onto p. 83 (folio ``0098``).

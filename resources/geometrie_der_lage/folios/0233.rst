@@ -1,0 +1,14 @@
+:folio: 0233
+:page: 214
+:section: anhang
+:language: de
+
+einen das Stück :math:`AB`, von der andern das Stück :math:`CD` und von der dritten das Stück :math:`EF` einschliesst, so dass :math:`AB > CD > EF` ist, so wird die Fläche von der mit ihr concentrischen und durch die Punkte :math:`C, D` gehenden Kugelfläche in zwei Kreisen geschnitten. Die Kugelfläche schneidet die Ebene :math:`AEBF` in einem Kreise :math:`k`, dieser Kreis aber die Ellipse :math:`AEBF` in den vier Eckpunkten eines Rechtecks, dessen Diagonalen die zum Durchmesser :math:`CD` senkrechten Durchmesser jener Kreise sind. Die gemeinschaftlichen Tangenten der Ellipse :math:`AEBF` und des Kreises :math:`k` bezeichnen die Richtungen von zwei um das Ellipsoid beschriebenen Drehungscylindern.
+
+**357.** Jeder in einer Fläche II. Ordnung liegende Kreis :math:`s` gehört einem Systeme von Parallelkreisen an, welche die Fläche erfüllen.
+
+Es sey :math:`a` derjenige Durchmesser der Fläche, welcher der Ebene :math:`E` des Kreises :math:`s` conjugirt ist. Da nun der in dem Polarsysteme enthaltene involutorische Ebenenbüschel :math:`a` von der Ebene :math:`E` und mithin auch von jeder zu dieser Ebene parallelen Ebene in einem rechtwinkligen Strahlenbüschel geschnitten wird, so folgt der Satz.
+
+**358.** Jeder Durchmesser eines Hyperboloids ist der Diametralebene conjugirt, welche ihm in Hinsicht auf den Assymptotenkegel zugeordnet ist, daher die Axen des Assymptotenkegels zugleich die Axen des Hyperboloids sind. Ob eine Curve, in welcher das Hyperboloid von einer Ebene geschnitten wird, ein Kreis oder eine andere Ellipse oder eine Parabel oder eine Hyperbel sei, kann an der Curve erkannt werden, in welcher dieselbe Ebene oder eine zu ihr parallele Ebene den Assymptotenkegel schneidet.
+
+Jede Ebene, welche den Assymptotenkegel eines einschaligen Hyperboloids in einer Geraden berührt, schneidet das Hyperboloid in zwei Geraden, welche zu jener Geraden parallel sind und von ihr gleichweit abstehen. Durch je drei Gerade, welche einer und derselben Schaar angehören, ist (48) ein Parallelepipedon bestimmt, dessen Mittelpunkt zugleich der Mittelpunkt des Hyperboloids ist. Zieht man zu jeder der drei Geraden eine Parallele, welche die beiden übrigen schneidet, so erhält man drei Parallelstreifen, deren Halbirungslinien in dem erwähnten Punkte sich schneiden.

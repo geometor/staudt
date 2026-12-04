@@ -1,0 +1,11 @@
+.. note:: Printed page ``17`` (§. 3., Articles 40 cont.–42).
+
+oder nicht enthalten ist, hängt (38) nur von der Stellung der Ebene ab, daher man sagen kann, dass diese Stellung in dem einen Falle jene Richtung enthalte, im andern aber sie nicht enthalte. Kommen mehrere Richtungen und Stellungen in Betrachtung, so ist es in der Regel vortheilhaft, sie durch Strahlen und Ebenen anzuzeigen, welche alle durch einen und denselben Punkt gehen. Alle Richtungen, welche in einer und derselben Stellung enthalten sind, werden alsdann durch einen Strahlenbüschel, alle Stellungen aber, welche eine und dieselbe Richtung enthalten, durch einen Ebenenbüschel angezeigt.
+
+Durch zwei Richtungen ist eine Stellung bestimmt, welche nämlich beide Richtungen enthält. Durch zwei Stellungen ist eine Richtung bestimmt, welche nämlich in beiden Stellungen enthalten ist.
+
+**41.** Der Inbegriff von allen Geraden, welche nach einerlei Richtung in einer und derselben Ebene liegen, heisst ein Parallelstrahlenbüschel, der Inbegriff von allen Ebenen aber, welche einerlei Stellung haben, ein Parallelebenenbüschel. Der Parallelstrahlenbüschel ist als eine besondere Art von Strahlenbüschel, der Parallelebenenbüschel als eine besondere Art von Ebenenbüschel zu betrachten. Ein Strahlenbüschel hat hiernach entweder einen Mittelpunkt oder eine bestimmte Richtung, ein Ebenenbüschel aber entweder eine Axe oder eine bestimmte Stellung.
+
+Der Inbegriff von allen nur denkbaren Geraden, welche eine und dieselbe Richtung haben, soll ein Parallelstrahlenbündel heissen. In einem Parallelstrahlenbündel sind also nicht nur unendlich viele Parallelstrahlenbüschel, sondern auch unendlich viele gewöhnliche Ebenenbüschel und Parallelebenenbüschel enthalten. Eine Ebene gehört nämlich jedem Strahlenbündel an, dessen Mittelpunkt oder Richtung sie enthält.
+
+**42.** Von einer :math:`\left\{\begin{smallmatrix}\text{Geraden}\\\text{Ebene}\end{smallmatrix}\right\}` sagt man, dass sie nach ihrer :math:`\left\{\begin{smallmatrix}\text{Richtung}\\\text{Stellung}\end{smallmatrix}\right\}` jeden in ihr liegenden Punkt projicire. Ein gerades Gebilde wird also nach einer von seiner Richtung verschiedenen Richtung durch einen Parallelstrahlenbüschel, nach einer Stellung aber, welche seine Richtung nicht enthält, durch einen Parallel-

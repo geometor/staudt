@@ -1,0 +1,19 @@
+:folio: 0178
+:page: 161
+:section: sec_20
+:language: de
+
+jedem in ihr befindlichen Punkte durch eine Involution von drei Paar Strahlen projicirt und jede Involution :math:`aa_1.bb_1.cc_1` von drei Paar Tangenten der Curve von jeder Tangente derselben in einer Involution von drei Paar Punkten geschnitten.
+
+Wenn die Gerade :math:`h` die Curve in zwei Punkten :math:`P, Q` schneidet, so heissen in der Curve je zwei einander zugeordnete Punkte durch die Punkte :math:`P, Q` und in dem der Curve sich anschmiegenden Strahlenbüschel je zwei einander zugeordnete Strahlen durch die Strahlen :math:`HP, HQ` harmonisch getrennt. Im erstern Gebilde vertritt jeder von den beiden Punkten :math:`P, Q`, im letztern aber jeder von den beiden Strahlen die Stelle eines Paares.
+
+Sind also die Diagonalen eines in eine Curve II. Ordnung beschriebenen Vierecks einander conjugirt, so liegen in der Curve die vier Eckpunkte des Vierecks, die Tangenten an diesen Punkten aber in dem der Curve sich anschmiegenden Strahlenbüschel harmonisch. Die vier Eckpunkte des Vierecks werden aus jedem Punkte der Curve durch einen harmonischen Strahlenbüschel projicirt, die vier erwähnten Tangenten aber von jeder Tangente der Curve in einem harmonischen geraden Gebilde geschnitten.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **279.** Durch ein vollständiges Viereck sind (262) drei Curven II. Ordnung bestimmt, deren jede durch die vier Eckpunkte des Vierecks geht und in jedem dieser Punkte von einer Geraden berührt wird, welche mit den drei durch denselben Eckpunkt gehenden Seiten einen harmonischen Strahlenbüschel bildet. Jeder Punkt, aus welchem die Eckpunkte des Vierecks durch vier harmonisch liegende Strahlen projicirt werden, liegt in einer der drei Curven.
+     - Durch ein vollständiges Vierseit sind drei Curven II. Ordnung bestimmt, deren jede Seite des Vierseits in einem Punkte berührt, welcher mit den in derselben Seite befindlichen Eckpunkten harmonisch liegt. Jede Gerade, welche die vier Seiten des Vierseits in vier harmonisch liegenden Punkten schneidet, berührt eine von den drei Curven.
+   * - **280.** Durch eine Curve II. Ordnung :math:`s` und zwei Punkte :math:`H, P`, von welchen der letztere weder
+     - Durch eine Curve II. Ordnung :math:`s` und zwei Gerade :math:`h, p`, von welchen die letztere weder die

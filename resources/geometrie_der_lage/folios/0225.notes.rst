@@ -1,0 +1,8 @@
+- **IA Scan**: ``0225``
+- **Printed Page**: ``208``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 345 (end, foci defined via polar orthogonality involution), Art. 346 (opening line with braced dual-term pair, continuing onto p. 209)
+- **Layout**: Single column with braced dual-term pair ``Summe / Differenz`` in the opening line of Art. 346. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``conjugirte``, ``andern``, ``zu einander``, ``projektivisch``, ``Axe``, ``projektivischen``, ``Theil``, ``Curve``, ``heisst``, ``gleichweit``, ``Hauptaxe``, ``conjugirt``, ``halbiren``, ``mit einander``, ``halbirt``.
+  - Cross-folio continuity: concludes Art. 345 from p. 207 (folio ``0224``) and continues Art. 346 mid-sentence onto p. 209 (folio ``0226``).

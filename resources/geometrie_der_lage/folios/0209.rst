@@ -1,0 +1,14 @@
+:folio: 0209
+:page: 192
+:section: sec_24
+:language: de
+
+so ist dieser Geraden die Gerade :math:`SA` zugeordnet, welche den Pol der Ebene :math:`Sa` aus dem Pole der Ebene :math:`U` projicirt. Es erscheint hiernach die Ebene :math:`U` als Träger eines ebenen Polarsystems und der Punkt :math:`S` als Mittelpunkt eines polären Strahlenbündels, so dass im erstern dieser Systeme ein Punkt und eine Gerade, im letztern aber ein Strahl und eine Ebene einander zugeordnet sind, wenn sie in dem räumlichen Polarsysteme einander conjugirt sind. Jedes Polardreieck :math:`ABC` des ebenen Polarsystems wird aus dem Punkte :math:`S` durch ein Polardreikant des Strahlenbündels projicirt und bildet mit diesem Dreikante ein Polartetraeder :math:`ABCS`, in welchem jeder Eckpunkt der Pol der ihm gegenüberliegenden Fläche ist. Je zwei Gegenkanten des Tetraeders sind einander zugeordnet, je zwei sich schneidende Kanten aber einander conjugirt.
+
+Hat das ebene Polarsystem :math:`U` eine Ordnungscurve, so hat das Polarsystem im Strahlenbündel :math:`S` eine Ordnungsfläche, von welcher jene Curve ein Schnitt ist. In dem räumlichen Polarsysteme ist die Curve dem der Kegelfläche sich anschmiegenden Ebenenbüschel, die Kegelfläche dem der Curve sich anschmiegenden Strahlenbüschel, die von der Curve eingeschlossene Figur dem von der Kegelfläche ausgeschlossenen Systeme von Ebenen und der von der Kegelfläche eingeschlossene Strahlenkegel dem von der Curve ausgeschlossenen Systeme von Geraden zugeordnet.
+
+Jede Tangente der Curve wird im Berührungspunkte von dem ihr zugeordneten Strahle der Kegelfläche geschnitten, in welchem diese Fläche von der durch die beiden Geraden bestimmten Ebene berührt wird.
+
+**323.** In einem gewöhnlichen Polarsysteme liegt jedes gerade Gebilde :math:`a`, dessen Träger weder sich selbst zugeordnet ist, noch von seiner Polare geschnitten wird, mit dem ihm zugeordneten Ebenenbüschel :math:`a_1` involutorisch.
+
+Läge jeder Punkt :math:`F` der Geraden :math:`a` und eben so jeder Punkt :math:`G` der Geraden :math:`a_1` in seiner Polare, so wäre (318) jede Gerade :math:`FG`, welche die Geraden :math:`a, a_1` schneidet, sich selbst zugeordnet und also jede Ebene :math:`FGH` sich selbst conjugirt, was gegen die Annahme ist. Es sei nun :math:`V` ein Punkt, welcher in irgend einer von den beiden Geraden :math:`a, a_1`, etwa in der Geraden :math:`a`, aber nicht

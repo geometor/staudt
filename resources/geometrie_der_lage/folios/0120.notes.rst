@@ -1,0 +1,17 @@
+Folio 0120 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0120.png``
+- **Printed page**: 105
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Continuation and conclusion of Art. 192, start of Art. 193.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``pers`` completing ``Kör-`` from p. 104 (``0119.png``).
+  - Bottom sentence of Art. 193 breaks mid-sentence (``durch V und das System``) onto p. 106 (``0121.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Axe``, ``Lässt``, ``so dass``, ``giebt``, ``collineären``, ``getheilt``, ``Reciproke``, ``erstern``, ``letztern``.
+  - Art. 193 line 5 prints ``Durch den Ebenenbündel k`` (authorial/printer's slip: ``k`` is the surface ``Oberfläche k``, whereas the enveloping bundle of planes was just named ``s``); preserved verbatim.
+  - Art. 193 line 13 prints ``welcker n Ecken hat`` (printer's typo ``ck`` for ``ch``, sic for ``welcher``); preserved verbatim.
+  - Art. 193 line 20 omits closing comma before ``durch V`` (``welche die Fläche k schneiden durch V``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

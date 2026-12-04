@@ -1,0 +1,18 @@
+:folio: 0168
+:page: 151
+:section: sec_20
+:language: de
+
+Der Satz rechter Hand gilt auch, wenn die Curven nicht in einerlei Ebene liegen. Die beiden collineären Systeme, von welchen die Curven homologe Gebilde sind, haben, wenn diese die Gerade :math:`u` in einem und demselben Punkte berühren, jeden Punkt dieser Geraden entsprechend gemein.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **268.** Zwei Curven II. Ordnung, welche in zwei Ebenen liegen und die Schnittlinie dieser Ebenen in einem und demselben Punkte berühren, sind (267) Schnitte einer und derselben Kegelfläche II. Ordnung.
+     - Zwei nicht concentrische Kegelflächen II. Ordnung, welche einen Strahl mit einander gemein haben und in ihm von einer und derselben Ebene berührt werden, schneiden sich in einer Curve II. Ordnung.
+
+   * - **269.** Zwei Curven II. Ordnung, welche in einen und denselben Winkel beschrieben sind, können auf zweierlei Art perspektivisch so aufeinander bezogen werden, dass je zwei homologe Punkte aus dem Mittelpunkte :math:`S` des Winkels durch einen und denselben Strahl projicirt werden. Dasselbe gilt auch, wenn kein Strahl des Büschels :math:`S` die Curven berührt, aber wie im erstern Falle je zwei Strahlen desselben, welche in Hinsicht auf die eine Curve einander conjugirt sind, es auch in Hinsicht auf die andere sind.
+     - Zwei Curven II. Ordnung :math:`s, s_1`, welche von einer Geraden :math:`u` ein und dasselbe Stück einschliessen, können auf zweierlei Art perspektivisch so aufeinander bezogen werden, dass je zwei homologe Tangenten derselben jene Gerade in einem und demselben Punkte schneiden. Dasselbe gilt auch, wenn die Curven mit der Geraden gar keinen Punkt gemein haben, aber wie im erstern Falle je zwei Punkte dieser Linie, welche in Hinsicht auf die eine Curve einander conjugirt sind, es auch in Hinsicht auf die andere sind.
+
+Es seyen :math:`P, P_1` die Pole der Geraden :math:`u` in Hinsicht auf die Curven :math:`s, s_1`. Man ziehe durch den Punkt :math:`P` eine Gerade, welche die Curve :math:`s` in zwei Punkten :math:`A, B` schneidet, so wird auch die Gerade :math:`P_1E`, welche den Punkt :math:`P_1` mit dem Schnittpunkte :math:`E` von :math:`AB` und :math:`u` verbindet, die Curve :math:`s_1` in zwei Punkten :math:`A_1, B_1` schneiden. Es sey ferner in der Geraden :math:`u` dem Punkte :math:`E` der Punkt :math:`F` und dem Punkte :math:`G` der Punkt :math:`H` conjugirt. Werden

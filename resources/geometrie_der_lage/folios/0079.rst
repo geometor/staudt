@@ -1,0 +1,19 @@
+:folio: 0079
+:page: 64
+:section: sec_10
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - sprechend gemein. — Projicirt man nämlich das eine System auf eine andere durch die Gerade :math:`u` gehende Ebene, so erhält man ein drittes System, von welchem (126) auch das zweite eine Projektion ist, woraus (127) der Satz folgt.
+     - sprechend gemein. — Projicirt man nämlich das eine System aus irgend einem Punkte :math:`M` und das andere aus einem andern Punkte der Geraden :math:`SM`, so erhält man (126) zwei Strahlenbündel, welche Scheine eines und desselben dritten ebenen Systems sind, woraus (127) der Satz folgt.
+
+Aus diesen Beweisen und dem vorigen Satze geht hervor, dass die Erklärung 125, c mit der in 89 übereinstimmt.
+
+Haben zwei collineäre concentrische Strahlenbündel einen Strahlenbüschel entsprechend gemein, so haben sie auch einen Ebenenbüschel entsprechend gemein; und umgekehrt.
+
+**129.** Will man zwei Grundgebilde der zweiten Stufe projektivisch aufeinander beziehen, so darf man nur auf zwei einförmige Grundgebilde :math:`A, B` des einen, welche ein Element :math:`AB` gemein haben, zwei einförmige Grundgebilde :math:`A_1, B_1` des andern, welche ebenfalls ein Element :math:`A_1 B_1` gemein haben, projektivisch so beziehen, dass das gemeinschaftliche Element :math:`A_1 B_1` der beiden letztern Gebilde als Element eines jeden dem gemeinschaftlichen Elemente der beiden erstern entspricht.
+
+**I.** Sollen zwei ebene Systeme :math:`U, U_1` reciprok aufeinander bezogen werden, so darf man nur auf zwei Strahlenbüschel :math:`A, B` des einen zwei gerade Gebilde :math:`A_1, B_1` des andern projektivisch so beziehen, dass der Schnittpunkt :math:`A_1 B_1` der beiden geraden Gebilde als Punkt eines jeden dem gemeinschaftlichen Strahle :math:`AB` der beiden Büschel entspricht. Jedem Punkte, in welchem ein Strahl des Büschels :math:`A` von einem Strahle des Büschels :math:`B` geschnitten wird, entspricht eine Gerade, deren Spuren in den Geraden :math:`A_1, B_1` jenen Strahlen entsprechen. Jedem geraden Gebilde :math:`s`, welches entweder ein Schnitt des Büschels :math:`A` mit einer durch den Punkt :math:`B` gehenden Geraden oder ein Schnitt des Büschels :math:`B` mit einer durch den Punkt :math:`A` gehenden Geraden oder ein gemeinschaftlicher Schnitt von beiden ist, entspricht ein Strahlenbüschel :math:`s_1`, welcher im ersten Falle das gerade Gebilde :math:`A_1` aus

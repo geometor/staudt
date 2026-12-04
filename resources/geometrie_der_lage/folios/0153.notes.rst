@@ -1,0 +1,15 @@
+Folio 0153 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0153.png``
+- **Printed page**: 136
+- **Section**: ``sec_18`` (§. 18. Polarsystem in der Ebene und im Strahlenbündel.)
+- **Articles**: Proof of Art. 242, Art. 243, Art. 244 (dual-column), start of Art. 245.
+- **Dual-column layouts**: Art. 244 splits into two side-by-side duality columns after a full-width opening clause, separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top paragraph supplies the proof of Art. 242 whose statement closed p. 135 (``0152.png``).
+  - Bottom line breaks mid-word ``ein-`` (continued as ``ander ...`` on p. 137 / ``0154.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``conjugirt``, ``andern``, ``perspektivisch``, ``ausserhalb``, ``projicirt``.
+  - Bare trailing article reference ``242.`` at the end of Art. 243 preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

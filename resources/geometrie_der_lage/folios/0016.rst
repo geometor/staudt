@@ -1,0 +1,17 @@
+Geometrie der Lage.
+===================
+
+§. 1. Einleitung. Der Strahlenbündel. Winkelräume und Winkelflächen.
+---------------------------------------------------------------------
+
+**1.** Die Geometrie geht von der Vorstellung eines unbegrenzten Raumes aus; ein vollständig begrenztes Stück desselben heisst ein Körper.
+
+Körper und überhaupt körperliche Räume werden durch Flächen, Flächen durch Linien, Linien durch Punkte getheilt und begrenzt. Oberfläche eines Körpers ist die Fläche, welche ihn einschliesst, oder der Inbegriff der Flächen, welche ihn begrenzen.
+
+Jede Fläche hat zwei Seiten; dasselbe kann von jeder Linie in einer Fläche, so wie auch von jedem Punkte in einer Linie gesagt werden.
+
+**2.** Ein Punkt ist untheilbar. Bewegt sich ein Punkt, so beschreibt er eine Linie; durch die Bewegung einer Linie kann eine Fläche, durch die Bewegung einer Fläche ein körperlicher Raum erzeugt werden. Eine Linie geht durch jeden in ihr liegenden Punkt, eine Fläche aber durch alle in ihr liegenden Punkte und Linien.
+
+Körperliche Räume, Flächen, Linien, Punkte und Zusammensetzungen aus denselben sind geometrische Gebilde. Unter einer Figur versteht man gewöhnlich eine vollständig begrenzte Fläche. Umfang einer Figur ist die Linie, welche sie einschliesst, oder der Inbegriff der Linien, welche sie begrenzen.
+
+**3.** Jeder Punkt einer geschlossenen (in sich zurückkehrenden) Linie kann als Anfang und Ende derselben betrachtet werden. Beschreibt ein Punkt eine geschlossene Linie, welcher die drei Punkte A, B, C angehören, so muss er entweder im Sinne ABC,

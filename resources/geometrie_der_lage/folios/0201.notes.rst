@@ -1,0 +1,8 @@
+- **IA Scan**: ``0201``
+- **Printed Page**: ``184``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 312 (end: dual-column statement end + full-width proof + indented *Anm.*), Art. 313 (start: dual-column statement + start of solution, continuing onto p. 185)
+- **Layout**: Mixed — 2-column duality layout (top, Art. 312), single column + indented smaller-type ``Anm.`` paragraph, 2-column duality layout (Art. 313), single column (bottom 3 lines). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Eben so``, ``zu einander``.
+  - Cross-folio continuity: continues Art. 312 dual columns from p. 183 (folio ``0200``) and breaks mid-sentence in Art. 313 solution (``... (als Pol der Geraden DE) auf``) onto p. 185 (folio ``0202``).

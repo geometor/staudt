@@ -1,0 +1,9 @@
+- **IA Scan**: ``0069``
+- **Printed Page**: ``54``
+- **Section**: ``sec_09`` (§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.)
+- **Articles**: Art. 111 (end), Art. 112 (start, continuing onto p. 55)
+- **Layout**: Upper 2-column duality block separated by a vertical rule (Art. 111 para. 1 end, rendered via ``.. list-table::`` with ``:class: duality-columns``), followed by full-width prose (Art. 111 paras. 2–3; Art. 112 start). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Turned letterpress sorts silently emended: Art. 111 right col lines 5 and 13 ``nnd`` → ``und``; Art. 111 para. 2 line 7 ``anfeinauder`` (turned ``u`` and ``n``) → ``aufeinander``.
+  - Preserved 1847 orthography verbatim: ``Projicirt``, ``andern``, ``zu einander``, ``concentrische``, ``concentrisch``, ``Axe``, ``aufeinander`` (one word here), ``heissen``, ``perspektivisch``, ``Eben so``, ``so wie``.
+  - Cross-folio continuity: continues Art. 111 from p. 53 (folio ``0068``) and breaks mid-sentence in Art. 112 onto p. 55 (folio ``0070``).

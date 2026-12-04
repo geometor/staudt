@@ -1,0 +1,16 @@
+Folio 0172 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0172.png``
+- **Printed page**: 155
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Conclusion of Art. 272 (end of Case I, Cases II and III), start of Art. 273.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes Case I of Art. 272 begun at the bottom of p. 154 (``0171.png``).
+  - Bottom sentence of Art. 273 breaks after ``im dritten aber`` and continues onto p. 156 (``0173.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``Curven``, ``projektivisch``, ``seyen``, ``zu einander``, ``perspektivischen``, ``andern``, ``Projektionscentrum``, ``ausserhalb``, ``erstern``, ``hiedurch``, ``aneinander``, ``Eben so``, ``diess``.
+  - Original omission of verb ``haben`` in Art. 273 sentence 1 preserved verbatim (``gerade Gebilde u entsprechend gemein.``); likewise missing comma in ``aus dem Punkte S noch einem Punkte P`` (Art. 272 Case I).
+  - Two turned letterpress ``n`` sorts in Art. 273 (``ein uud dasselbe``, ``k_1 uud k_2``) normalized to ``und``.
+  - No diagrams or woodcuts (``graphics: []``).

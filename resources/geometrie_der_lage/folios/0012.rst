@@ -1,0 +1,6 @@
+Vorwort.
+========
+
+Man hat in den neuern Zeiten wohl mit Recht die Geometrie der Lage von der Geometrie des Masses unterschieden, indessen gleichwohl Sätze, in welchen von keiner Grösse die Rede ist, gewöhnlich durch Betrachtung von Verhältnissen bewiesen. Ich habe in dieser Schrift versucht, die Geometrie der Lage zu einer selbstständigen Wissenschaft zu machen, welche des Messens nicht bedarf. Um jedoch diejenigen Eigenschaften der Curven und Flächen II. Ordnung, welche auf Mittelpunkte, Axen, Brennpunkte u. s. w. sich beziehen, nicht ganz unberührt zu lassen, habe ich das Wesentliche hievon in einen Anhang aufgenommen.
+
+Jeder geometrische Unterricht muss von allgemeinen Betrachtungen ausgehen, welche den Schüler mit den verschiedenen Arten von geometrischen Gebilden bekannt machen und sein Anschauungsvermögen üben. Die meisten Lehrbücher der Geometrie gehen aber zu bald zum Besondern, nämlich zur Congruenz und Aehnlichkeit der Dreiecke über, daher sie auch manche Begriffe nicht in der gehörigen Allgemeinheit aufstellen. Aehnliche ebene Figuren sind nichts anderes als homologe Stücke von ähnlichen ebenen Systemen, ähnliche Körper aber homologe Stücke von ähnlichen räumlichen Systemen. Der Betrachtung von centrischen Figuren sollte die des centrischen ebenen Systems und der Betrachtung von symmetrischen Figuren die des symmetrischen ebenen Systems

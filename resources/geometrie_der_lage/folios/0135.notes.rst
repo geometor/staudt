@@ -1,0 +1,18 @@
+Folio 0135 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0135.png``
+- **Printed page**: 120
+- **Section**: ``sec_16`` (§. 16. Involutionen.)
+- **Articles**: Conclusion of Art. 217, Art. 218, start of Art. 219.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 119 (``0134.png``).
+  - Bottom sentence of Art. 219 breaks mid-sentence (``und jedes``) onto p. 121 (``0136.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``letztern``, ``zu einander``, ``heisst``, ``diess``, ``sey``.
+  - Art. 218 line 2 prints four dots after ``ABC....`` and three dots after ``A_1B_1C_1...``; normalized to ``\ldots``.
+  - Art. 218 paragraph 2, line 3 prints the double-bar involution symbol ``\doublebarwedge`` in ``AA_1BC \doublebarwedge A_1AB_1C_1`` (where single-bar ``\barwedge`` would parallel ``MAA_1B \barwedge MA_1AB_1`` on line 4 and Art. 219); every ``\doublebarwedge`` vs. ``\barwedge`` glyph in Art. 218 was verified individually and preserved verbatim.
+  - Art. 219 uses baseline period pair separators ``AA_1.BB_1.CC_1``, ``M.AA_1.BB_1``, ``M.N.AA_1``, distinct from the raised middle dot ``\cdot`` for complementary segments; preserved verbatim.
+  - Em-dash ``—`` preserved in Art. 219 paragraph 2.
+  - No diagrams or woodcuts (``graphics: []``).

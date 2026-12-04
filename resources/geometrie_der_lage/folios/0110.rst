@@ -1,0 +1,17 @@
+:folio: 0110
+:page: 95
+:section: sec_13
+:language: de
+
+wähnten Flächenwinkels. — Würden die drei Geraden :math:`a, b, c` in einerlei Ebene liegen, so würde diese um jede vierte Gerade, welche durch die beiden letztern von der erstern getrennt, so gedreht werden können, dass sie den Mantel des Strahlenkegels in vier Strahlen schneiden müsste.
+
+Wird der Umfang einer ebenen Figur von keiner Geraden in mehr als zwei Punkten geschnitten, so ist jeder Punkt ihrer Ergänzung der Mittelpunkt eines um sie beschriebenen ebenen Winkels, daher die Figur (169), wenn sie auch keine eigentliche Figur ist, doch als die Projektion einer eigentlichen Figur betrachtet werden kann.
+
+**179.** Wenn der Umfang :math:`f` einer ebenen Figur :math:`F` von keiner Geraden in mehr als zwei Punkten geschnitten wird, so soll die stetige Aufeinanderfolge :math:`g` von Geraden, welche die Linie :math:`f` berühren, der diese Linie oder auch der die Figur :math:`F` umhüllende Strahlenbüschel genannt werden. Durch den Strahlenbüschel :math:`g` wird das System von allen in der Ebene befindlichen Geraden in zwei Systeme getheilt, von welchen das eine :math:`G` von dem Büschel, so wie auch von der Linie :math:`f` ausgeschlossen ist, das andere :math:`G^1` aber unendlich viele Strahlenbüschel erster Ordnung in sich enthält. Eine Gerade, welche nicht in der gemeinschaftlichen Grenze dieser beiden Systeme liegt, gehört dem erstern oder dem letztern an, je nachdem sie die Linie :math:`f` nicht schneidet oder schneidet. Ist :math:`F` eine geradlinige Figur, so ist der Büschel :math:`g` aus den Aussenwinkeln derselben zusammengesetzt. Bildet aber die Linie :math:`f` keine Ecke, so ist :math:`g` der ihr sich anschmiegende Strahlenbüschel.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Eine Gerade hat mit der Linie :math:`f` entweder zwei Punkte :math:`A, B` oder gar keinen Punkt oder eine Strecke oder einen Punkt gemein, je nachdem sie nämlich in dem Systeme :math:`G^1` oder in dem Systeme :math:`G` enthalten ist, oder die Linie :math:`f` in einer Strecke oder in einem Punkte berührt. Im ersten Falle wird die Gerade
+     - Ein Strahlenbüschel erster Ordnung hat mit dem Büschel :math:`g` entweder zwei Strahlen :math:`a, b` oder gar keinen Strahl oder einen Winkel oder einen Strahl gemein, je nachdem nämlich sein Mittelpunkt in dem Systeme :math:`F^1` oder in dem Systeme :math:`F` enthalten oder ein Eckpunkt der Linie :math:`f` oder ein anderer

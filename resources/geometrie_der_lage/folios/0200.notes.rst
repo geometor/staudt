@@ -1,0 +1,8 @@
+- **IA Scan**: ``0200``
+- **Printed Page**: ``183``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 309 (end), Art. 310 (complete), Art. 311 (complete dual-column), Art. 312 (start dual-column, continuing onto p. 184)
+- **Layout**: Mixed — single column (Arts. 309–310), continuous 2-column duality layout separated by a vertical rule for Art. 311 and first line of Art. 312. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``mit einander``, ``giebt``, ``andern``, ``Statt``, ``überdiess``, ``projiciren``, ``seyn``, ``Axe``.
+  - Cross-folio continuity: continues Art. 309 from p. 182 (folio ``0199``) and breaks both dual columns of Art. 312 onto p. 184 (folio ``0201``).

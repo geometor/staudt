@@ -1,0 +1,6 @@
+- **IA Scan**: ``0016`` (leaf 15)
+- **Printed Page**: 1 (unnumbered opening text page; gathering signature ``1`` at bottom right)
+- **Section**: ``sec_01`` (§. 1. Einleitung. Der Strahlenbündel. Winkelräume und Winkelflächen.)
+- **Role**: ``content``
+- **Articles**: ``1.``, ``2.``, ``3.`` (begins; continues on folio ``0017``)
+- **Notes**: Main body opening headed ``Geometrie der Lage.`` above a wavy ornamental rule, followed by centered ``§. 1.`` and subtitle ``Einleitung. Der Strahlenbündel. Winkelräume und Winkelflächen.``. Article 1 opens with an ornamental drop-cap ``D`` in ``Die``. Preserves 1847 orthography (``heisst``, ``getheilt``, ``einschliesst``, ``so wie``, ``untheilbar``, ``muss``). Gathering signature ``1`` at bottom right. No diagrams (``graphics: []``).

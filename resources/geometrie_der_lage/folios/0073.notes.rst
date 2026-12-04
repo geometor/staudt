@@ -1,0 +1,10 @@
+- **IA Scan**: ``0073``
+- **Printed Page**: ``58``
+- **Section**: ``sec_09`` (§. 9. Von zwei projektivischen einförmigen Gebilden)
+- **Articles**: Art. 116 (continued and completed), Art. 117 (complete), Art. 118 (start, continuing onto p. 59)
+- **Layout**: Single column with centered/aligned projectivity deduction schema in Art. 116. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Von Staudt's 1847 projectivity symbol (Unicode U+2305 ``⌅``) is rendered in MathJax as ``\barwedge``.
+  - Notable 1847 typographical erratum on line 1 preserved diplomatically: printed ``BCDA ⌅ BCDA`` (for ``BCDA ⌅ bcda``).
+  - 1847 orthography preserved verbatim: ``zu einander``, ``von einander``, ``andern``, ``u. s. w.``, ``sey``, ``Projektion``.
+  - Cross-folio continuity: continues mid-formula from p. 57 (folio ``0072``, ``Ist also ABCD``) and breaks mid-formula at bottom after ``ABCD ⌅`` onto p. 59 (folio ``0074``).

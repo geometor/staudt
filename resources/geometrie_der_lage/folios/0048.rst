@@ -1,0 +1,22 @@
+:folio: 0048
+:page: 33
+:section: sec_06
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - Aufgabe auf die vorige zurückgeführt.
+     - Aufgabe auf die vorige zurückgeführt.
+
+Soll eine Gerade gezogen werden, welche drei gegebene Gerade, deren keine zwei in einerlei Ebene liegen, schneide, so wird man entweder in einer von den gegebenen Geraden einen beliebigen Punkt annehmen und alsdann durch diesen eine Gerade legen, welche die beiden andern schneidet; oder man wird, was das Reciproke ist, durch eine von den gegebenen Geraden eine beliebige Ebene legen und alsdann in dieser eine Gerade ziehen, welche die beiden andern schneidet.
+
+**73.** Wenn zwei Gebilde auf einander bezogen sind und ein Element des einen Gebildes mit dem ihm entsprechenden Elemente des andern zusammenfällt (identisch ist), so soll von diesem Elemente gesagt werden, dass es den beiden Gebilden entsprechend gemein sey.
+
+.. list-table::
+   :class: duality-columns
+
+   * - In zwei ebenen Systemen, welche Schnitte eines und desselben Strahlenbündels sind, entsprechen einander je zwei Elemente, welche von einem und demselben Elemente des Bündels die Spuren sind. Die Schnittlinie der beiden Ebenen entspricht sich selbst; dasselbe gilt von einem jeden in dieser Geraden befindlichen Punkte. Die beiden ebenen Systeme haben hiernach ein gerades Gebilde (alle Punkte desselben) entsprechend gemein.
+     - In zwei Strahlenbündeln, welche Scheine eines und desselben ebenen Systems sind, entsprechen einander je zwei Elemente, welche ein und dasselbe Element des ebenen Systems projiciren. Der den beiden Bündeln gemeinschaftliche Strahl entspricht sich selbst; dasselbe gilt von einer jeden durch ihn gehenden Ebene. Die beiden Strahlenbündel haben hiernach einen Ebenenbüschel (alle Elemente desselben) entsprechend gemein.
+   * - **74.** Zwei Strahlenbüschel, welche Schnitte eines und desselben Ebenenbüschels sind, haben entweder einen Strahl entsprechend gemein, oder sind zugleich Scheine eines und desselben geraden Gebildes, je
+     - Zwei Strahlenbüschel, welche Scheine eines und desselben geraden Gebildes sind, haben entweder einen Strahl entsprechend gemein, oder sind zugleich Schnitte eines und desselben Ebenenbüschels, je nachdem sie

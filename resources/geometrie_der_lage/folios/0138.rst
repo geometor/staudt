@@ -1,0 +1,22 @@
+:folio: 0138
+:page: 123
+:section: sec_16
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - in einer und derselben Diagonale. Folgt aus 219 und 222.
+     - schneiden, harmonisch getrennt, oder sie schneiden sich selbst in einem dieser Punkte.
+   * - Wenn daher je zwei Gegenseiten eines vollständigen Vierecks durch zwei andere Gerade harmonisch getrennt werden, und von diesen sechs andern Geraden drei in einem und demselben Punkte :math:`M` sich schneiden, so gehen auch die drei übrigen durch einen und denselben Punkt :math:`N`.
+     - Wenn daher je zwei Gegenpunkte eines vollständigen Vierseits durch zwei andere Punkte harmonisch getrennt werden, und von diesen sechs andern Punkten drei in einer und derselben Geraden liegen, so liegen auch die drei übrigen in einer und derselben Geraden.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **224.** Durch zwei projektivische gerade Gebilde :math:`s, s_1`, welche in einerlei Ebene, aber nicht in einer und derselben Geraden liegen, ist eine Gerade :math:`v` bestimmt, welche nämlich, wenn das eine von den beiden geraden Gebilden aus einem beliebigen Punkte des andern und das andere aus dem homologen Punkte des erstern projicirt wird, von je zwei homologen Strahlen der zu einander projektivischen Strahlenbüschel in einem und demselben Punkte geschnitten wird.
+     - Durch zwei projektivische Strahlenbüschel :math:`S, S_1`, welche in einerlei Ebene liegen, aber nicht concentrisch sind, ist ein Punkt :math:`V` bestimmt, welcher nämlich, wenn der eine von den beiden Büscheln von einem beliebigen Strahle des andern und der andere von dem homologen Strahle des erstern geschnitten wird, mit je zwei homologen Punkten der zu einander projektivischen Schnitte in einer und derselben Geraden liegt.
+
+Es entspreche der Schnittpunkt :math:`P_1`, der Geraden :math:`s, s_1` als Punkt der letztern dem Punkte :math:`P` der erstern und dem Punkte :math:`P_1` der erstern der Punkt :math:`P_2` der letztern. Ferner seyen :math:`A, B` irgend zwei andere Punkte der Geraden :math:`s` und :math:`A_1, B_1` die homologen Punkte der Geraden :math:`s_1`, so sind (108) die beiden Strahlenbüschel, von welchen der eine das gerade Gebilde :math:`s` aus dem Punkte :math:`A_1` und der andere das gerade Gebilde :math:`s_1` aus dem Punkte :math:`A` projicirt, Scheine eines und desselben geraden Gebildes :math:`v` und eben so die beiden Strahlenbüschel, von welchen der eine das

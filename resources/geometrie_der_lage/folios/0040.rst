@@ -1,0 +1,16 @@
+:folio: 0040
+:page: 25
+:section: sec_05
+:language: de
+
+Geraden, wenn die Stellung, welcher diese Gerade entspricht, die Richtung enthält, welcher jener Punkt entspricht. Ein unendlich fernes (uneigentliches) gerades Gebilde entspricht also dem Inbegriffe von allen Richtungen, welche in einer und derselben Stellung enthalten sind, ein unendlich ferner (uneigentlicher) Strahlenbüschel aber dem Inbegriffe von allen Stellungen, welche eine und dieselbe Richtung enthalten. Zu den Elementen eines Parallelstrahlenbündels gehören auch die unendlich ferne Ebene und jede unendlich ferne Gerade, welche durch seinen (uneigentlichen) Mittelpunkt geht.
+
+**58.** Durch die in diesem §. aufgestellte Ansicht, welche im Gegensatze zur gewöhnlichen die perspektivische heissen soll, werden oft anscheinend ganz verschiedene Sätze in eine Aussage zusammengefasst und die Ausnahmen beseitigt, welche ausserdem der Aufstellung allgemeiner Gesetze häufig im Wege stehen würden.
+
+Der Satz, dass eine Gerade durch zwei Punkte bestimmt sey, begreift zwei besondere Fälle in sich, indem der eine von den beiden Punkten oder auch beide im Unendlichen liegen können. Eine eigentliche Gerade ist nämlich auch durch einen Punkt und ihre Richtung, eine Stellung (unendlich ferne Gerade) aber durch zwei Richtungen bestimmt.
+
+Von dem Satze, dass durch eine Gerade und einen ausserhalb derselben befindlichen Punkt eine Ebene bestimmt ist, ist der besondere Fall, in welchem der gegebene Punkt im Unendlichen liegt (statt des Punktes eine Richtung gegeben ist), in 36 und der besondere Fall, in welchem die gegebene Gerade im Unendlichen liegt (statt einer eigentlichen Geraden die Stellung der Ebene gegeben ist), in 38 enthalten. Liegen die gegebenen Elemente beide im Unendlichen, so ist die durch sie bestimmte Ebene die unendlich ferne Ebene selbst.
+
+**59.** Zwei Grundgebilde heissen auf einander bezogen, wenn jedem Elemente eines jeden ein Element des andern zugewiesen ist, welches jenem entsprechend heisst. Wenn also von beliebig vielen Gebilden das zweite auf das erste und jedes folgende auf eines der vorhergehenden bezogen ist, so sind alle auf einander bezogen.
+
+Die einfachste Art, ein gerades Gebilde :math:`s` und einen Ebenen-

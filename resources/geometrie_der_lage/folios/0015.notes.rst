@@ -1,0 +1,6 @@
+- **IA Scan**: ``0015`` (leaf 14)
+- **Printed Page**: VI (centered Roman numeral ``VI`` at top)
+- **Section**: ``inhalt``
+- **Role**: ``content``
+- **Entries**: ``§. 13.`` through ``§. 25.`` and ``Anhang`` (pp. 90–216)
+- **Notes**: Concludes the Table of Contents with ``Seite`` header on right, dot leaders, and a short centered horizontal rule at the bottom. Note slight page-number ink bleed on ``137`` in §. 18–19 (``131—137`` and ``137—148`` confirmed). Preserves 1847 orthography (``Curven``, ``Projektivische``, ``II. Ordnung``). No diagrams (``graphics: []``).

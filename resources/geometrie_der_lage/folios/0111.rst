@@ -1,0 +1,17 @@
+:folio: 0111
+:page: 96
+:section: sec_13
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - durch die beiden Punkte :math:`A, B` in zwei Strecken getheilt, von welchen die eine in die Figur :math:`F` beschrieben, die andere aber in der Ergänzung :math:`F^1` dieser Figur enthalten ist. In den übrigen Fällen liegt kein Punkt der Geraden in der Figur :math:`F`.
+     - Punkt derselben ist. Im ersten Falle wird der Strahlenbüschel erster Ordnung durch die beiden Strahlen :math:`a, b` in zwei Winkel getheilt, von welchen der eine dem Systeme :math:`G` angehört, der andere aber um die Figur :math:`F` beschrieben ist. In den übrigen Fällen liegt kein Strahl des Strahlenbüschels in dem Systeme :math:`G`.
+
+**180.** In zwei reciproken ebenen Systemen :math:`\Sigma, \Sigma_1` entspricht jeder Figur :math:`F`, deren Umfang :math:`f` von keiner Geraden in mehr als zwei Punkten geschnitten wird, ein vom Umfange einer solchen Figur ausgeschlossenes System :math:`F_1` von Geraden. Gleichwie nämlich der die Linie :math:`f` umhüllende Strahlenbüschel :math:`g` mit einem Strahlenbüschel erster Ordnung, dessen Mittelpunkt in der Linie :math:`f` liegt, entweder nur einen Strahl oder einen Winkel, mit einem andern Strahlenbüschel erster Ordnung aber entweder gar keinen Strahl oder zwei Strahlen gemein hat, so hat die Linie :math:`g_1` mit einer Geraden, welche dem Büschel :math:`f_1` angehört, entweder nur einen Punkt oder eine Strecke, mit einer andern Geraden aber entweder gar keinen Punkt oder zwei Punkte gemein. Jeder Winkel, welcher um die von der Linie :math:`g_1` eingeschlossene Figur :math:`G_1` beschrieben ist, entspricht einer Strecke, welche von einer in die Figur :math:`F` beschriebenen Strecke die Ergänzung ist, u. s. w.
+
+Wenn die Linie :math:`f` aus :math:`m` Strecken und :math:`n` Curven zusammengesetzt ist und :math:`r` Ecken bildet, so muss die Linie :math:`g_1` aus :math:`r` Strecken und :math:`n` Curven zusammengesetzt seyn und :math:`m` Ecken bilden. Ist :math:`F` ein :math:`n` Eck, so ist auch :math:`G_1` ein :math:`n` Eck. Jeder Seite des einen entspricht ein Aussenwinkel des andern.
+
+Nimmt man an, dass das zweite :math:`\Sigma_1` von den zu einander reciproken Systemen ein Strahlenbündel ist, so ist :math:`G_1` ein Strahlenkegel, dessen Mantel :math:`g_1` von keiner Ebene in mehr als zwei Geraden geschnitten wird, und :math:`F_1` das von der Fläche :math:`g_1` und dem sie umhüllenden Ebenenbüschel ausgeschlossene System von Ebenen. Je zwei Nebenwinkeln, von welcher der eine um die

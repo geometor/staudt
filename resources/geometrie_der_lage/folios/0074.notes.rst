@@ -1,0 +1,12 @@
+- **IA Scan**: ``0074``
+- **Printed Page**: ``59``
+- **Section**: ``sec_09`` (§. 9. Von zwei projektivischen einförmigen Gebilden)
+- **Articles**: Art. 118 (end), Art. 119 (complete), Art. 120 (start, continuing onto p. 60)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``mit einander``, ``so wie``, ``sey``, ``seyen``, ``Eben so``, ``projicirt``, ``andern``, ``erstern``, ``letztern``, ``das gerade Gebild`` (without final ``e`` in Art. 120 para. 2).
+  - Printer's dropped-sort defect in Art. 120 line 2: printed ``MNA_1B ,`` (blank gap where subscript ``1`` dropped out after ``B``); restored to ``MNA_1B_1`` per Art. 120 para. 2.
+  - Printer's turned-letter error in Art. 120 line 5: printed ``uud demselben`` (inverted ``n``), silently emended to ``und demselben``.
+  - Faintly inked subscript ``1`` on ``A_1`` in bottom paragraph line 3 (appears as two dots); read as ``A_1``.
+  - Complementary projective segment notation ``M·N`` (middle dot separating endpoints of the complementary segment to ``MN``) rendered as ``:math:`M\cdot N```.
+  - Cross-folio continuity: continues mid-formula from p. 58 (folio ``0073``, ``ABCD ⌅``) and breaks mid-phrase after ``in der`` onto p. 60 (folio ``0075``).

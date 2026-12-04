@@ -1,0 +1,16 @@
+Folio 0134 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0134.png``
+- **Printed page**: 119
+- **Section**: ``sec_16`` (§. 16. Involutionen.)
+- **Articles**: Conclusion of Art. 214, Art. 215, Art. 216, opening line of Art. 217.
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``büschel`` completing ``Ebenen-`` from p. 118 (``0133.png``).
+  - Bottom line of Art. 217 breaks mid-sentence onto p. 120 (``0135.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``erstern``, ``letztern``, ``andern``, ``Axe``, ``projicirt``.
+  - Art. 215 paragraph 3, line 1 prints ``desses Axe`` (printer's typo ``s`` for ``n``, sic for ``dessen``); preserved verbatim.
+  - Art. 215 paragraph 2 concludes with standalone reference ``112.``; paragraph 3 preserves complementary-segment dot notation ``A_1 \cdot A`` vs. ``A_1A``.
+  - No diagrams or woodcuts (``graphics: []``).

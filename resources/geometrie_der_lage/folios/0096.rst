@@ -1,0 +1,17 @@
+:folio: 0096
+:page: 81
+:section: sec_12
+:language: de
+
+:math:`\left\{\begin{smallmatrix}\text{schneidet}\\\text{berührt}\end{smallmatrix}\right\}`, entspricht eine Fläche :math:`F_1`, welche die unendlich ferne Ebene in einer Linie :math:`s_1` :math:`\left\{\begin{smallmatrix}\text{schneidet}\\\text{berührt}\end{smallmatrix}\right\}`. Berührt die Fläche :math:`F` die Ebene :math:`U` nur in einem Punkte, so berührt auch die Fläche :math:`F_1` die unendlich ferne Ebene nur in einem Punkte. Wenn endlich die Fläche :math:`F` mit der Ebene :math:`U` gar keinen Punkt gemein hat, so sind alle Punkte der Fläche :math:`F_1` eigentliche Punkte.
+
+**152.** Jede eigentliche Gerade, welche einer Curve in einem unendlich fernen Punkte sich anschmiegt, heisst eine Assymptote derselben. Projicirt man eine ins Unendliche gehende gewundene Curve :math:`AB` nach der Richtung, in welcher ihr unendlich ferner Endpunkt :math:`B` liegt, so erhält man eine Cylinderfläche :math:`A^1 B`, welcher in ihrem Endschenkel :math:`B` (dem Endschenkel der Regelfläche :math:`AB`) der Endschenkel :math:`B` des Ebenenbüschels :math:`AB` sich anschmiegt. Jede Ebene, welche jene Richtung nicht enthält, schneidet die Cylinderfläche in einer Curve :math:`a^1 b`, welcher in ihrem Endpunkte :math:`b` die Spur :math:`b` der Ebene :math:`B` sich anschmiegt. Ist die Gerade :math:`B` eine Assymptote der Curve :math:`AB`, so ist auch der Punkt :math:`b` ein eigentlicher Punkt. Ist die Gerade :math:`B` eine unendlich ferne Gerade, aber doch die Ebene :math:`B` eine eigentliche Ebene, so ist die Gerade :math:`b` eine Assymptote der ins Unendliche gehenden Curve :math:`a^1 b`. Wenn endlich die Ebene :math:`B` die unendlich ferne Ebene ist, so sind die Elemente :math:`B, b` sämmtlich uneigentliche Elemente.
+
+Ist eine Curve der Schnitt einer eigentlichen Kegelfläche mit einer eigentlichen Ebene :math:`E`, so entspricht jedem Strahle der Kegelfläche, welcher zur Ebene :math:`E` parallel ist, ein unendlich ferner Punkt der Curve, und jeder Ebene, welche zur Ebene :math:`E` nicht parallel ist, aber der Kegelfläche in einem zu dieser Ebene parallelen Strahle sich anschmiegt, eine Assymptote der Curve.
+
+----
+
+§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.
+=====================================================================================================================
+
+**153.** Eine geschlossene Linie :math:`s` heisst von parer oder unparer Ordnung, je nachdem sie von einer Ebene :math:`U`, welche kein

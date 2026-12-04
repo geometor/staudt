@@ -1,0 +1,14 @@
+:folio: 0098
+:page: 83
+:section: sec_12
+:language: de
+
+unparer Ordnung ist, so versteht es sich von selbst, dass das Gebilde geschlossen ist.
+
+**155.** Eine Fläche ist geschlossen, wenn sie von keiner Linie begrenzt ist. Das Reciproke von einer solchen Fläche ist ein geschlossener Ebenenbündel, welcher nämlich von keinem Ebenenbüschel begrenzt ist. Eine einfache Winkelfläche ist, wenn auch ihr Endschenkel mit ihrem Anfangsschenkel zusammenfällt, von einer unendlich fernen Linie begrenzt und also nicht als eine wirklich geschlossene Fläche, sondern nur als eine sich schliessende stetige Aufeinanderfolge von begrenzten Linien (Halbstrahlen) zu betrachten.
+
+Wenn gesagt wird, dass zwei geschlossene Flächen :math:`F, G` in einer Linie :math:`FG` :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung sich schneiden, so heisst diess nichts anderes, als dass die Anzahl der Linien unparer Ordnung, in welchen die Flächen sich schneiden, eine :math:`\left\{\begin{smallmatrix}\text{pare}\\\text{unpare}\end{smallmatrix}\right\}` Zahl sey. Man kann hier auch unter :math:`FG` den Inbegriff aller Linien verstehen, welche die beiden Flächen mit einander gemein haben; nur ist alsdann jede Linie, in welcher sie sich berühren, doppelt zu zählen.
+
+**156.** Eine geschlossene Fläche :math:`F` heisst von parer oder unparer Ordnung, je nachdem eine Gerade :math:`a`, von welcher kein Stück in der Fläche liegt, dieselbe parmal oder unparmal schneidet.
+
+Es sey :math:`c` eine andere Gerade, von welcher kein Stück in der Fläche :math:`F` liegt. Man nehme ferner zwei Ebenen an, von welchen die eine :math:`G` durch die Gerade :math:`a` und die andere :math:`H` durch die Gerade :math:`c` geht, so dass aber die Fläche :math:`F` weder von der Ebene :math:`G` noch von der Ebene :math:`H` noch von der Schnittlinie :math:`b` der beiden Ebenen ein Stück in sich enthält. Wenn nun die Fläche :math:`F` und die Ebene :math:`G` in einer Linie parer Ordnung sich schneiden, so wird diese Linie und also auch die Fläche :math:`F` von jeder der Geraden :math:`a, b` parmal geschnitten. Ist aber die Linie :math:`FG` von unparer Ordnung, so wird die Fläche :math:`F` von jeder der Geraden :math:`a, b` unparmal geschnitten. Eben so wird die Fläche :math:`F` von der Geraden :math:`c` parmal oder unparmal geschnitten, je nachdem sie von

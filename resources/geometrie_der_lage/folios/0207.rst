@@ -1,0 +1,26 @@
+:folio: 0207
+:page: 190
+:section: sec_24
+:language: de
+
+§. 24. Polarsysteme im Raume.
+=============================
+
+**318.** In einem räumlichen Polarsysteme ist jedem Punkte eine Ebene, jedem ebenen Systeme ein Strahlenbündel zugeordnet, dessen Strahlen und Ebenen den Geraden und Punkten des ebenen Systems zugeordnet sind. Jede Ebene wird die Polare des ihr zugeordneten Punktes und dieser der Pol jener Ebene genannt, so dass also die Polaren von allen Punkten, welche in einer und derselben Ebene liegen, durch den Pol dieser Ebene gehen, und die Pole von allen Ebenen, welche durch einen und denselben Punkt gehen, in der Polare dieses Punktes liegen. Ist der Geraden :math:`a` die Gerade :math:`a_1` zugeordnet, so ist dem geraden Gebilde :math:`a` der Ebenenbüschel :math:`a_1` und dem Ebenenbüschel :math:`a` das gerade Gebilde :math:`a_1` zugeordnet. Da hiernach die Polaren von allen Punkten, welche in der einen von den beiden Geraden liegen, in der andern sich schneiden, so heisst auch jede von den beiden Geraden die Polare der andern.
+
+Wenn die Pole :math:`A, B` von zwei Ebenen :math:`A_1, B_1` in der Schnittlinie :math:`A_1B_1` derselben liegen, so ist diese Gerade sich selbst (der Geraden :math:`AB`) zugeordnet. Ist von zwei sich schneidenden Geraden die eine der andern oder jede sich selbst zugeordnet, so ist ihr Schnittpunkt der Pol der Ebene, in welcher sie liegen.
+
+**319.** In einem räumlichen Polarsysteme heissen einander conjugirt:
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Zwei Punkte, wenn der eine und also jeder in der Polare des andern liegt.
+
+       Ein Punkt und eine Gerade, wenn die Gerade in der Polare des Punktes und also der Punkt in der Polare der Geraden liegt.
+     - Zwei Ebenen, wenn die eine und also jede durch den Pol der andern geht.
+
+       Eine Ebene und eine Gerade, wenn die Gerade durch den Pol der Ebene und also die Ebene durch die Polare der Geraden geht.
+
+Es ist hiernach ein Punkt allen Punkten und Geraden, welche in seiner Polare liegen, eine Ebene allen Ebenen und Geraden, welche durch ihren Pol gehen, eine Gerade aber allen in ihrer Polare befindlichen Punkten und allen durch ihre Polare gehenden

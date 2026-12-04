@@ -1,0 +1,9 @@
+- **IA Scan**: ``0214``
+- **Printed Page**: ``197``
+- **Section**: ``sec_25`` (§ 25. Flächen II. Ordnung.)
+- **Articles**: Art. 328 (continuation, continuing onto p. 198)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``ausserhalb``, ``Axe``, ``andern``, ``conjugirten``, ``Theile``, ``theilt``, ``conjugirte``, ``Schaar``.
+  - Preserved von Staudt's centered-dot complementary angle notation :math:`p \cdot a` in para 2 line 10.
+  - Cross-folio continuity: continues Art. 328 from p. 196 (folio ``0213``) and breaks mid-sentence onto p. 198 (folio ``0215``).

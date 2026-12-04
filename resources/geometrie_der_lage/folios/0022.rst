@@ -1,0 +1,20 @@
+.. note:: Printed page ``7`` (§. 1., Articles 16 cont.–17; §. 2., Articles 18–19).
+
+Fläche getrennt ist. Ein Halbstrahlenbündel wird durch eine Fläche der erwähnten Art in ein Paar Scheitelräume getheilt, welche einen gemeinschaftlichen Mantel haben, daher die beiden Hälften eines jeden Strahles, welcher der Fläche nicht angehört, aber durch ihren Mittelpunkt geht, auf entgegengesetzten Seiten derselben liegen, und jede einfache Winkelfläche, welche zwei solche Halbstrahlen zu Schenkeln hat, die erstere unparmal schneidet.
+
+Da eine Winkelfläche unparer Ordnung als einfache Winkelfläche betrachtet, durch jeden in ihr liegenden Strahl in ein Paar Scheitelflächen getheilt wird, und also die beiden Hälften eines jeden andern Strahles der Fläche auf entgegengesetzten Seiten des erstern liegen, so wird überhaupt von zwei Geraden, welche durch einen und denselben Punkt gehen, gesagt, dass sie in diesem Punkte sich schneiden.
+
+**17.** Zwei geschlossene vollkommne Winkelflächen, welche einen gemeinschaftlichen Mittelpunkt haben, schneiden sich parmal, wenn entweder beide von parer Ordnung sind, oder die eine von parer und die andere von unparer Ordnung ist; — unparmal aber, wenn beide von unparer Ordnung sind. Folgt aus 15 und 16.
+
+----
+
+§. 2. Die Ebene. Der Strahlenbüschel und der Ebenenbüschel.
+------------------------------------------------------------
+
+**18.** Eine Ebene ist eine Winkelfläche unparer (erster) Ordnung, in welcher jeder Punkt als Mittelpunkt betrachtet werden kann.
+
+Geht also eine Gerade durch zwei Punkte einer Ebene, so fällt sie ganz in dieselbe. Von einer nicht in ihr liegenden Geraden kann hiernach eine Ebene höchstens einen Punkt enthalten.
+
+Haben eine Ebene und eine ausserhalb derselben liegende Gerade einen Punkt gemein, so (16) schneiden sie sich in diesem Punkte, welcher die Spur der Geraden in der Ebene oder auch die Spur der Ebene in der Geraden heisst.
+
+**19.** Durch zwei Punkte und also auch durch eine Gerade sind unendlich viele Ebenen denkbar. Durch drei Punkte, welche

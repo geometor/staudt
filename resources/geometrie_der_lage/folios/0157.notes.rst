@@ -1,0 +1,16 @@
+Folio 0157 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0157.png``
+- **Printed page**: 140
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 249, Art. 250 (including dual-column passage), start of Art. 251.
+- **Dual-column layouts**: Art. 250 includes a two-column duality block separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top line completes the final sentence of Art. 249 begun on p. 139 (``0156.png``).
+  - Bottom sentence of Art. 251 breaks after ``durch die Punkte`` and continues onto p. 141 (``0158.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``letztern``, ``Theile``, ``getheilt``, ``heisst``, ``Curve``, ``erstern``, ``perspektivisch``, ``n Eck`` / ``n Ecke`` / ``n Seit`` (unhyphenated).
+  - Turned letterpress sort in Art. 250 proof (``die Puukte E, F``) normalized to ``Punkte``; line order ``gG`` preserved verbatim.
+  - Original 1847 print typo in Art. 251 preserved verbatim: ``sich sichneiden`` (for ``sich schneiden``).
+  - No diagrams or woodcuts (``graphics: []``).

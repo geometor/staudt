@@ -1,0 +1,10 @@
+- **IA Scan**: ``0183``
+- **Printed Page**: ``166``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: Art. 285 (end), Art. 286 (complete), Art. 287 (complete: dual-column + full-width proof), Art. 288 (start dual-column, continuing onto p. 167)
+- **Layout**: Mixed — single column (Arts. 285–286), 2-column duality layout (Art. 287), single column (proof of Art. 287), 2-column duality layout (bottom 3 lines, start of Art. 288). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``getheilt``, ``pare``, ``sey``, ``gleich wie``, ``unpare``, ``heisst``, ``mit einander``, ``Eben so``.
+  - Two turned letterpress sorts silently emended in Art. 287 left column: line 21L ``Puukten`` (turned ``n``) → ``Punkten``; line 22L ``eiu-ander`` (turned ``n``) → ``ein-ander``.
+  - Slightly ink-blotted period at end of Art. 286 (``Winkel.``) and line 29 (``gemein.``) visually verified as periods.
+  - Cross-folio continuity: continues Art. 285 from p. 165 (folio ``0182``) and breaks both dual columns of Art. 288 (``so haben sie`` / ``entwe-``) onto p. 167 (folio ``0184``).

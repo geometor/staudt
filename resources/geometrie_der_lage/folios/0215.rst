@@ -1,0 +1,12 @@
+:folio: 0215
+:page: 198
+:section: sec_25
+:language: de
+
+der Fläche :math:`F` liegt, ist der Mittelpunkt eines Strahlenkegels, dessen Mantel die Fläche :math:`F` in der Curve :math:`s` berührt, in welcher dieselbe von der Polare jenes Punktes geschnitten wird. Jede Ebene, welche die Kegelfläche :math:`S` in einem Strahle :math:`h` berührt und also auch durch eine Tangente :math:`h_1` der Curve :math:`s` geht, schneidet die Fläche :math:`F` in zwei Geraden, welche durch die einander zugeordneten Geraden :math:`h, h_1` harmonisch getrennt sind. Jede Ebene, welche die Kegelfläche :math:`S` in zwei Geraden und also den Strahlenkegel :math:`S` in einem Winkel schneidet, schneidet die Fläche :math:`F` in einer Curve, welche in den Nebenwinkel jenes Winkels beschrieben ist. Wenn endlich eine durch den Punkt :math:`S` gehende Ebene mit der Kegelfläche :math:`S` gar keinen Strahl gemein hat, so schneidet sie die Fläche :math:`F` in einer Curve, welche jenen Punkt einschliesst.
+
+**329.** Jede Regelfläche :math:`F`, welche noch von einer andern Schaar von Geraden erfüllt wird, ist eine Regelfläche II. Ordnung.
+
+Es seien :math:`a, b, c` drei Gerade der einen Schaar und :math:`p, q, r` drei Gerade der andern Schaar. Bezieht man nun zwei räumliche Systeme projektivisch so aufeinander, dass den Punkten :math:`ap, aq, bp, bq, cr` des einen die Ebenen :math:`ap, aq, bp, bq, cr` des andern entsprechen, so haben die beiden Systeme die Gerade :math:`a`, welche den Punkt :math:`ap` mit dem Punkte :math:`aq` verbindet und zugleich die Schnittlinie der Ebenen :math:`ap, aq` ist, und eben so die Geraden :math:`b, p, q` entsprechend gemein. Da ferner der Geraden :math:`c`, welche die Geraden :math:`p, q` schneidet und durch den Punkt :math:`cr` geht eine Gerade entsprechen muss, welche die Geraden :math:`p, q` schneidet und in der Ebene :math:`cr` liegt, demnach die Systeme auch die Gerade :math:`c` und eben so die Gerade :math:`r` entsprechend gemein haben, so entsprechen den Ebenen :math:`ap, aq, bp, bq, cr` des erstern Systems die Punkte :math:`ap, aq, bp, bq, cr` des letztern, woraus man (133) schliessen kann, dass je zwei homologe Elemente einander doppelt entsprechen und dass die Fläche :math:`F` die Ordnungsfläche des Polarsystems sei.
+
+Zwei einander zugeordnete Gerade :math:`h, h_1`, welche sich schneiden, berühren (328) in ihrem Schnittpunkte die Fläche :math:`F` auf entgegengesetzten Seiten. Wenn aber zwei einander zugeordnete Gerade nicht in einerlei Ebene liegen, so hat die Fläche :math:`F` entweder mit

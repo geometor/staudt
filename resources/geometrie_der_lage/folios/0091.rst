@@ -1,0 +1,21 @@
+:folio: 0091
+:page: 76
+:section: sec_11
+:language: de
+
+also die Gerade :math:`P` die Regelfläche :math:`s` und die Ebene :math:`P` den Ebenenbüschel :math:`s` beschreibt, so bewegt sich der Punkt :math:`P` in der Geraden :math:`P`, während die Gerade :math:`P` in der Ebene :math:`P` um den Punkt :math:`P` und die Ebene :math:`P` um die Gerade :math:`P` sich dreht.
+
+Wenn :math:`s` eine ebene Curve ist (alle Ebenen des Ebenenbüschels :math:`s` in einander fallen), und der Punkt :math:`P` die Curve :math:`s`, also die Gerade :math:`P` den Strahlenbüschel :math:`s` beschreibt, so bewegt sich der Punkt :math:`P` in der Geraden :math:`P`, während diese Gerade in der festen Ebene :math:`s` um jenen Punkt sich dreht. Wenn endlich die Regelfläche :math:`s` eine Kegelfläche ist (alle Punkte der Curve :math:`s` in einander fallen) und der Strahl :math:`P` die Kegelfläche, folglich die Ebene :math:`P` den derselben sich anschmiegenden Ebenenbüschel :math:`s` beschreibt, so dreht sich die Gerade :math:`P` um den festen Punkt :math:`s` in der Ebene :math:`P`, während diese Ebene um jene Gerade sich dreht.
+
+**144.** Wenn :math:`AB` (141) eine ebene Curve ist, der also ein Strahlenbüschel :math:`AB` sich anschmiegt, so ist
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - der Strahl :math:`B` der Endschenkel des Winkels, welcher die Curve :math:`AB` aus dem Punkte :math:`B` projicirt.
+     - der Punkt :math:`B` der Endpunkt der Strecke, in welcher der Strahlenbüschel :math:`AB` von der Geraden :math:`B` geschnitten wird.
+
+**145.** In zwei reciproken ebenen Systemen entspricht jeder Curve :math:`ABC` ein Strahlenbüschel :math:`A_1 B_1 C_1`, welcher der Curve :math:`A_1 B_1 C_1` sich anschmiegt, die dem der erstern Curve sich anschmiegenden Strahlenbüschel :math:`ABC` entspricht. Da nämlich die Strecke, in welcher der Büschel :math:`AB` von der Geraden :math:`B` geschnitten wird, im Punkte :math:`B` sich endigt, so muss auch der jener Strecke entsprechende Winkel, welcher aus dem Punkte :math:`B_1` die Curve :math:`A_1 B_1` projicirt, in dem Strahle :math:`B_1` sich endigen, welcher dem Punkte :math:`B` entspricht.
+
+Das Reciproke von einer geschlossenen Curve :math:`s`, welcher, weil sie eine Ecke bildet, ein nicht geschlossener Strahlenbüschel sich anschmiegt, ist ein geschlossener Strahlenbüschel :math:`s_1`, welcher einer nicht geschlossenen Curve sich anschmiegt. Dem Eckpunkte der Curve :math:`s`, in welchem also derselben zwei Strahlen sich anschmiegen, entspricht der Strahl, welcher der Curve :math:`s_1` in ihren beiden Grenzpunkten sich anschmiegt und also zwei Mittelpunkte hat. Das Reciproke von einer geschlossenen Curve, wel-

@@ -1,0 +1,13 @@
+- **IA Scan**: ``0059``
+- **Printed Page**: ``44``
+- **Section**: ``sec_08`` (§. 8. Harmonische Gebilde.)
+- **Articles**: Art. 93 (end: proof of separation of :math:`A, C` by :math:`B, D`), Art. 94, Art. 95 (start, continuing onto p. 45)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Two 1847 wrong-sort misprints preserved verbatim:
+
+    1. Art. 93 para. 2 line 4 prints ``Strabl`` (``b`` for ``h`` in ``Strahl``).
+    2. Art. 94 para. 1 line 6 prints ``geechnitten`` (``e`` for ``s`` in ``geschnitten``).
+
+  - Preserved 1847 orthography verbatim: ``ausserhalb``, ``projicirt``, ``construire``, ``Projicirt``, ``Axe``, ``projicire``, ``andern``.
+  - Cross-folio continuity: completes Art. 93 from p. 43 (folio ``0058``) and breaks mid-sentence in Art. 95 onto p. 45 (folio ``0060``).

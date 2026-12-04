@@ -1,0 +1,11 @@
+- **IA Scan**: ``0045``
+- **Printed Page**: ``30``
+- **Section**: ``sec_05`` (end, Art. 65) / ``sec_06`` (start, §. 6. Gesetz der Reciprocität., Art. 66)
+- **Articles**: Art. 65 (end), Art. 66 (start, dual columns α₁/α₂ and β₁/β₂ continuing onto p. 31)
+- **Layout**: Single column through Art. 65 and Art. 66 intro; short centered horizontal dividing rule above two-line centered heading ``§. 6.`` / ``Gesetz der Reciprocität.``; bottom block transitions into a 2-column duality layout separated by a vertical rule (rendered as ``.. list-table::`` with ``:class: duality-columns``). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Complementary dihedral-angle notation ``EF, E·F`` rendered as ``:math:`EF, E \cdot F```.
+  - Turned ``n`` letterpress sort in Art. 65 line 2 (``Puukt`` for ``Punkt``) silently emended to ``Punkt``.
+  - Printer's inflectional slip ``von der unendlichen fernen Ebene`` (for ``unendlich fernen``) in Art. 65 para. 2 preserved verbatim.
+  - Preserved 1847 orthography verbatim: ``ausserhalb``, ``andern``, ``zu einander``, ``einstimmig- oder entgegengesetzt-parallel``, ``erstern``, ``letztern``, ``getheilt``, ``Reciprocität``, ``reciproke``, ``u. s. w.``, ``mit einander``, ``neben einander``.
+  - Cross-folio continuity: completes Art. 65 from p. 29 (folio ``0044``) and breaks both columns of Art. 66 ``β₁``/``β₂`` onto p. 31 (folio ``0046``).

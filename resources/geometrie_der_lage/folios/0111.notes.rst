@@ -1,0 +1,17 @@
+Folio 0111 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0111.png``
+- **Printed page**: 96
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation of Art. 179 (dual-column conclusion), start of Art. 180.
+- **Dual-column layouts**: Top dual-column continuation of Art. 179 from p. 95 (``0110.png``), separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top dual columns complete the two mid-sentence breaks from p. 95 (``0110.png``).
+  - Bottom sentence of Art. 180 breaks mid-sentence (``von welcher der eine um die``) onto p. 97 (``0112.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``getheilt``, ``reciproken``, ``Gleichwie``, ``andern``, ``u. s. w.``, ``Curven``, ``seyn``, ``Aussenwinkel``, ``zu einander``.
+  - Printer's grammatical slip preserved verbatim on final line: ``von welcher der eine`` (sic for ``welchen``).
+  - Clear typographic distinction between complement superscript ``F^1`` (Art. 179) and reciprocal-system subscripts ``\Sigma_1``, ``F_1``, ``g_1``, ``f_1``, ``G_1`` (Art. 180).
+  - ``n Eck`` printed without hyphen.
+  - No diagrams or woodcuts (``graphics: []``).

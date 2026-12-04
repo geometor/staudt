@@ -1,0 +1,17 @@
+Folio 0126 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0126.png``
+- **Printed page**: 111
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 198, Art. 199, start of Art. 200.
+- **Dual-column layouts**: None. Contains three inline braced dual-term pairs in the top paragraph of Art. 198 (``{geschnitten / berührt}``, ``{zweiten / vierten}``, ``{geschnitten / berührt}``).
+- **Cross-folio continuity**:
+  - Top line completes the bottom sentence of p. 110 (``0125.png``).
+  - Bottom line of Art. 200 breaks mid-word ``Je-`` onto p. 112 (``0127.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``Curven``, ``heisst``, ``reciproken``, ``andern``, ``Statt findet``, ``Statt``, ``collineären``, ``Combination``, ``unpare``, ``pare``, ``letztern``, ``seyn``, ``ausserhalb``.
+  - Turned-letter printer sort silently rectified in text and logged here: paragraph 2, line 8 prints ``vou`` (turned ``n``) for ``von``.
+  - Paragraph 3 introduces von Staudt's overbar parity notation ``\overline{xy}`` (horizontal bar set directly above ``xy`` on line 22).
+  - Art. 200 line 2–3 prints ``um einen ausserhalb der andern Q befindlichen Punkte P`` (accusative ``einen`` with ``Punkte``); preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

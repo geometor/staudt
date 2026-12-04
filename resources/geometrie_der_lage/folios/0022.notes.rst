@@ -1,0 +1,6 @@
+- **IA Scan**: ``0022`` (leaf 21)
+- **Printed Page**: 7 (centered ``7`` at top)
+- **Section**: ``sec_01`` (ends) / ``sec_02`` (begins: ``§. 2. Die Ebene. Der Strahlenbüschel und der Ebenenbüschel.``)
+- **Role**: ``content``
+- **Articles**: ``16.`` (cont.), ``17.`` (§. 1); ``18.``, ``19.`` (begins; §. 2)
+- **Notes**: Short horizontal rule separates §. 1 from §. 2 mid-page. Preserves 1847 orthography (``getheilt``, ``unparmal``, ``unparer``, ``andern``, ``erstern``, ``dass``, ``vollkommne``, ``parmal``, ``parer``, ``ausserhalb``, ``heisst``). Typographical notes: in Article 18 paragraph 2 line 1, ``Punkte`` is printed with a turned ``u`` sort (``Pnnkte``), normalized here to ``Punkte``; the final punctuation mark after ``Ebenenbüschel`` has a slight ink tail resembling a comma. No diagrams (``graphics: []``).

@@ -1,0 +1,14 @@
+:folio: 0143
+:page: 126
+:section: sec_17
+:language: de
+
+von je zwei homologen Punkten, daher die Systeme auch involutorisch liegen.
+
+Will man ein ebenes System als ein involutorisches betrachten, so darf man nur in der Ebene eine Gerade :math:`u` als Ordnungslinie und einen ausserhalb dieser Linie befindlichen Punkt :math:`S` als Ordnungspunkt annehmen und alsdann in jeder Geraden, welche durch den Ordnungspunkt geht, den Punkt, in welchem sie die Ordnungslinie schneidet, als den andern Ordnungspunkt, in jedem Strahlenbüschel aber, dessen Mittelpunkt in der Ordnungslinie liegt, den Strahl, welcher durch den Ordnungspunkt geht, als den andern Ordnungsstrahl betrachten.
+
+**228.** Jede Curve :math:`SAT`, welche den Ordnungspunkt :math:`S` eines involutorischen ebenen Systems mit einem Punkte :math:`T` der Ordnungslinie :math:`u` verbindet, bildet mit der ihr zugeordneten Curve :math:`SA_1T` eine involutorische Curve unparer Ordnung, in welcher der Punkt :math:`S` ein gewöhnlicher Wendepunkt, der Punkt :math:`T` aber ein gewöhnlicher Punkt oder ein gewöhnlicher Rückkehrpunkt oder ein Eckpunkt ist, je nachdem in diesem Punkte der Curve :math:`SAT` die Gerade :math:`TS` oder die Gerade :math:`u` oder eine dritte Gerade sich anschmiegt. Die Gerade :math:`u` bildet nämlich mit jeder durch den Punkt :math:`S` gehenden Geraden zwei einander zugeordnete Winkel, daher die involutorische Curve im Punkt :math:`S` von jeder durch ihn gehenden Geraden geschnitten, im Punkte :math:`T` hingegen von der Geraden :math:`ST` berührt, von der Geraden :math:`u` aber geschnitten wird. Schneidet eine durch den Punkt :math:`S` gehende Gerade die Curve in dem einen von zwei einander zugeordneten Punkten, so schneidet sie dieselbe auch im andern, daher die Anzahl der von :math:`S` verschiedenen Schnittpunkte eine pare Zahl ist.
+
+Jede Linie :math:`TAU`, welche von zwei Punkten der Ordnungslinie begrenzt ist, bildet mit der ihr zugeordneten Linie :math:`TA_1U` eine involutorische Linie parer Ordnung, welche, wenn sie nicht öfter als einmal durch einen und denselben Punkt geht, der Umfang einer involutorischen Figur ist, die durch das in ihr liegende Stück der Ordnungslinie in zwei einander zugeordnete Theile getheilt wird. Der Ordnungspunkt :math:`S` liegt ausserhalb der Figur.
+
+Jede Linie :math:`ABA_1`, welche von zwei einander zugeordneten Punkten begrenzt ist, bildet mit der ihr zugeordneten Linie :math:`A_1B_1A`

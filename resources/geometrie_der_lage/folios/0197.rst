@@ -1,0 +1,14 @@
+:folio: 0197
+:page: 180
+:section: sec_23
+:language: de
+
+von drei Tangenten :math:`a, b, c` die Berührungspunkte :math:`A, B, C` suchen und alsdann die Büschel :math:`A, B` projektivisch so aufeinander beziehen, dass den Strahlen :math:`a, AB, AC` des erstern die Strahlen :math:`BA, b, BC` des letztern entsprechen. Ein anderes Verfahren, die obige Aufgabe auf 304 zurückzuführen, besteht in Folgendem:
+
+Es seyen :math:`M, N` die Spuren der Geraden :math:`AB, AC` in der Geraden :math:`u`. Man suche (260) den Punkt :math:`F` der Curve :math:`s`, welcher aus dem Punkte :math:`C` durch die Gerade :math:`CM` projicirt wird, so ist die Gerade, welche den Schnittpunkt von :math:`AF` und :math:`BC` mit dem Schnittpunkte von :math:`AC` und :math:`BF` verbindet, die Polare des Punktes :math:`M` und mithin ihre Spur :math:`M_1` in der Geraden :math:`u` dem Punkte :math:`M` conjugirt. Sucht man auf diese Weise auch den Punkt :math:`N_1` der Geraden :math:`u`, welcher dem Punkte :math:`N` conjugirt ist, so kommt es alsdann nur darauf an, ob die Punkte :math:`N, N_1` in einer und derselben Strecke :math:`MM_1` liegen, oder ob der Punkt :math:`N_1` mit dem Punkte :math:`M_1` zusammenfällt, oder ob die Punkte :math:`N, N_1` durch die Punkte :math:`M, M_1` getrennt sind. Im ersten Falle schneiden sich die Curve :math:`s` und die Gerade :math:`u` in den Punkten, welche sowohl durch die Punkte :math:`M, M_1` als auch durch die Punkte :math:`N, N_1` harmonisch getrennt und also die Ordnungspunkte des involutorischen geraden Gebildes :math:`u` sind. Im zweiten Falle haben die Curve :math:`s` und die Gerade :math:`u` nur den Punkt :math:`M_1`, im dritten Falle aber gar keinen Punkt mit einander gemein.
+
+**306.** Eine Gerade zu finden, welche vier gegebene Gerade :math:`a, b, c, d`, von welchen keine zwei in einerlei Ebene liegen, schneide.
+
+Man projicire das gerade Gebilde :math:`c` sowohl aus der Axe :math:`a` als auch aus der Axe :math:`b` auf die Gerade :math:`d`, so erhält man zwei projektivische gerade Gebilde, welche in einer und derselben Geraden :math:`d` liegen. Haben diese Gebilde drei Punkte und also alle ihre Punkte entsprechend gemein, so giebt es durch jeden Punkt der Geraden :math:`d` eine Gerade, welche die vier gegebenen Geraden schneidet. Ist aber diess nicht der Fall, so ist die Aufgabe auf 304 zurückgeführt.
+
+**307.** In :math:`n` gegebenen Geraden :math:`a_1, a_2, a_3, a_4, \ldots a_n`, von welchen jede folgende die vorhergehende, die letzte aber auch die erste schneidet, :math:`n` Punkte :math:`P_1, P_2, P_3, P_4, \ldots P_n` zu finden, so dass die :math:`n` Geraden :math:`P_1P_2, P_2P_3, P_3P_4, \ldots P_nP_1` der Ordnung

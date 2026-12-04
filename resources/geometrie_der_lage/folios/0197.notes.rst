@@ -1,0 +1,8 @@
+- **IA Scan**: ``0197``
+- **Printed Page**: ``180``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 305 (end), Art. 306 (complete), Art. 307 (start, continuing onto p. 181)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``aufeinander``, ``erstern``, ``letztern``, ``seyen``, ``projicirt``, ``conjugirt``, ``mit einander``, ``projicire``, ``Axe``, ``giebt``, ``diess``.
+  - Cross-folio continuity: continues Art. 305 from p. 179 (folio ``0196``) and breaks mid-sentence in Art. 307 (``... der Ordnung``) onto p. 181 (folio ``0198``).

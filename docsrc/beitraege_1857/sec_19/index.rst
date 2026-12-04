@@ -4,6 +4,7 @@
 :order: 1
 :folio: § 19
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Definition of a projective throw (Wurf) and pure straightedge construction of addition S = X + Y via parabolic double perspectivities fixing P_inf (Articles 256–267).
 
 .. _beitraege-sec_19-en:
 .. _beitraege-sec_19:

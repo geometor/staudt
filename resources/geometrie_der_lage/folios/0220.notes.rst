@@ -1,0 +1,9 @@
+- **IA Scan**: ``0220``
+- **Printed Page**: ``203``
+- **Section**: ``sec_25`` (end, Art. 335) / ``anhang`` (start, *Anhang.*, Art. 336)
+- **Articles**: Art. 335 (end of § 25), Art. 336 (start of *Anhang.*, continuing onto p. 204)
+- **Layout**: Two-column duality block (vertical rule) concluding Art. 335 statement, full-width proof of Art. 335, centered horizontal dividing rule, bold letterspaced heading ``Anhang.``, and single-column Art. 336 below. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Curve``, ``conjugirt``, ``collineärer``, ``Verwandschaft`` (without ``t``), ``Aehnlichkeit``, ``Congruenz``, ``congruenten``, ``zu einander``, ``projektivische``, ``andern``, ``überdiess``, ``congruent``, ``auf einander``.
+  - Original 1847 misprint ``Fbene`` (for ``Ebene``) in Art. 335 proof line 10 preserved diplomatically.
+  - Cross-folio continuity: concludes Art. 335 and § 25 from p. 202 (folio ``0219``) and continues Art. 336 mid-sentence onto p. 204 (folio ``0221``).

@@ -1,0 +1,25 @@
+:folio: 0159
+:page: 142
+:section: sec_19
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - schneidet, so geht sie durch den Pol der dritten Seite.
+     - cirt wird, so liegt er in der Polare des dritten Eckpunktes.
+
+Da nämlich die Polare :math:`a` des Punktes :math:`A` die Geraden :math:`AC, BC` in zwei conjugirten Punkten schneidet und dasselbe von der Polare :math:`b` des Punktes :math:`B` gilt, so ist (252) :math:`ab` der Punkt, welcher mit je zwei conjugirten Punkten der Seiten :math:`AC, BC` in einer und derselben Geraden liegt. Projicirt man aus den Eckpunkten :math:`A, B` einen und denselben Punkt :math:`D` der Curve auf die ihnen gegenüberliegenden Seiten, so erhält man (251) zwei einander conjugirte Punkte dieser Seiten, woraus hervorgeht, wie die obigen Sätze auch mit den in 251 enthaltenen zusammenhängen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **254.** Wenn zwei Eckpunkte eines Dreiecks in einer Curve II. Ordnung liegen und die ihnen gegenüberliegenden Seiten von irgend einer Geraden, welche durch den Pol der dritten Seite, aber durch keinen von jenen beiden Punkten geht, in conjugirten Punkten geschnitten werden, so liegt auch der dritte Eckpunht des Dreiecks in der Curve. Folgt aus 109 und 252.
+     - Wenn zwei Seiten eines Dreiecks eine Curve II. Ordnung berühren und die ihnen gegenüberliegenden Eckpunkte aus irgend einem Punkte, welcher in der Polare des dritten Eckpunktes, aber nicht in der Curve liegt, durch conjugirte Strahlen projicirt werden, so wird die Curve auch von der dritten Seite des Dreiecks berührt.
+
+   * - **255.** Zwei Strahlenbüschel :math:`A` :math:`B`, welche eine Curve II. Ordnung aus zwei in ihr liegenden Punkten :math:`A, B` projiciren, sind zu einander projektivisch.
+     - Zwei gerade Gebilde, welche eine Curve II. Ordnung berühren und Schnitte des ihr sich anschmiegenden Strahlenbüschels sind, sind zu einander projektivisch.
+
+Jeder Punkt :math:`C` der Curve wird aus dem Punkte :math:`A` durch einen Strahl :math:`AC` des Büschels :math:`A` und aus dem Punkte :math:`B` durch den homologen Strahl :math:`BC` des Büschels :math:`B` projicirt. Da nun die Büschel (nach 239 und 253) von jeder Geraden, welche durch den Pol der Geraden :math:`AB`, aber durch keinen von den beiden Punkten :math:`A, B` geht, in zwei involutorisch liegenden projektivischen geraden Gebilden geschnitten werden, so folgt der Satz.

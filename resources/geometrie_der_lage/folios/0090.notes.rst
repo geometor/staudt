@@ -1,0 +1,9 @@
+- **IA Scan**: ``0090``
+- **Printed Page**: ``75``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 141 (end), Art. 142 (complete), Art. 143 (start, continuing onto p. 76)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``im Punkt B`` (without ``e``, contrasting with ``Punkte`` elsewhere in Art. 142), ``projicirt``, ``Axe``, ``ausserhalb``, ``Gegentheil``.
+  - Greek letter ``\beta`` used in Art. 142 (``b, \beta`` and ``b\beta``).
+  - Cross-folio continuity: continues mid-phrase from p. 74 (folio ``0089``) and breaks mid-sentence in Art. 143 after ``Curve s,`` onto p. 76 (folio ``0091``).

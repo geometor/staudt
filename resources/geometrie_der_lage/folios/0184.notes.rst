@@ -1,0 +1,8 @@
+- **IA Scan**: ``0184``
+- **Printed Page**: ``167``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: Art. 288 (end), Art. 289 (complete: dual-column + full-width proof), Art. 290 (complete), Art. 291 (start, continuing onto p. 168)
+- **Layout**: Mixed — 2-column duality layout (top 3 lines, end of Art. 288), single column, 2-column duality layout (Art. 289), single column (rest of page). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``mit einander``, ``einschliesst``, ``letztern``, ``getheilt``, ``unpare``, ``aussen``.
+  - Cross-folio continuity: continues Art. 288 dual columns from p. 166 (folio ``0183``) and breaks mid-word ``gemein-`` in Art. 291 onto p. 168 (folio ``0185``).

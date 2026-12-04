@@ -1,0 +1,17 @@
+Folio 0145 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0145.png``
+- **Printed page**: 128
+- **Section**: ``sec_17`` (§. 17. Involutorische Systeme.)
+- **Articles**: Conclusion of Art. 229, start of Art. 230.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes the sentence begun with ``Wenn`` at the bottom of p. 127 (``0144.png``).
+  - Bottom sentence of Art. 230 breaks after ``mit einem`` and continues onto p. 129 (``0146.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``letztern``, ``giebt``, ``Theile``, ``theilt``, ``collineär``, ``aufeinander`` / ``auf einander``, ``eben so``, ``zu einander``, ``perspektivisch``, ``muss``, ``andern``.
+  - Von Staudt's projective relation symbol rendered as ``\barwedge`` (``MNAA_1 \barwedge MHBB_1 \barwedge GHCC_1``).
+  - Suspended hyphenation ``einstimmig- oder entgegengesetzt-projektivisch`` preserved.
+  - Point symbol ``J`` clearly distinguished from ``I`` in ``G, H, J, K, A`` and ``GJ``.
+  - No diagrams or woodcuts (``graphics: []``).

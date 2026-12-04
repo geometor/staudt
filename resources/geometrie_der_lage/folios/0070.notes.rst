@@ -1,0 +1,11 @@
+- **IA Scan**: ``0070``
+- **Printed Page**: ``55``
+- **Section**: ``sec_09`` (§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.)
+- **Articles**: Art. 112 (end: continuity & same/opposite sense of projectivities), Art. 113 (inscribed/circumscribed triangle porism)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - German opening/closing quotes ``„projektivisch“`` preserved.
+  - Complementary segment/angle notation ``A₁·B₁`` and ``A·B`` rendered as ``:math:`A_1 \cdot B_1``` and ``:math:`A \cdot B```.
+  - Mechanical letterpress sort errors silently emended: Art. 112 para. 1 line 5 ``projektivischeu`` (turned ``n``) → ``projektivischen``; Art. 112 para. 2 line 6 ``Strahleubüschel`` (turned ``n``) → ``Strahlenbüschel``; Art. 113 para. 2 line 1 ``geradeu`` (turned ``n``) → ``geraden``; Art. 113 para. 2 last line ``un`` (wrong/broken sort for ``um``) → ``um``.
+  - Preserved 1847 orthography verbatim: ``zu einander``, ``andern``, ``concentrische``, ``überdiess``, ``Axe``, ``einstimmig- oder entgegengesetzt-projektivisch``, ``heissen``, ``letztern``, ``erstern``, ``schliessen``, ``giebt``, ``aufeinander``.
+  - Cross-folio continuity: continues Art. 112 from p. 54 (folio ``0069``) and ends cleanly at the close of Art. 113.

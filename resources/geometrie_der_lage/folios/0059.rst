@@ -1,0 +1,14 @@
+:folio: 0059
+:page: 44
+:section: sec_08
+:language: de
+
+so entspricht der aus den drei Strecken :math:`CHE, EFA, ABC` zusammengesetzten Linie der Mantel der dreiseitigen Strahlenpyramide, welche die drei Strahlen :math:`SC, SE, SA` zu Kanten hat und den Strabl :math:`SG` in sich enthält. Da nun die Gerade :math:`HF` die Strecken :math:`CHE, EFA` und also die Ebene :math:`SHF` die diesen Strecken entsprechenden Seiten der erwähnten Strahlenpyramide schneidet, so folgt, dass die dritte Seite von der Ebene :math:`SHF` und also auch die Strecke :math:`ABC` von der Geraden :math:`HF` nicht geschnitten werde.
+
+**94.** Ein harmonisches gerades Gebilde :math:`ABCD` wird aus jedem ausserhalb der Geraden befindlichen Punkte :math:`S` durch einen harmonischen Strahlenbüschel projicirt, welcher nämlich von jeder Geraden, die mit ihm in einerlei Ebene liegt, aber nicht durch seinen Mittelpunkt geht, in einem harmonischen geraden Gebilde :math:`A_1 B_1 C_1 D_1` geechnitten wird.
+
+Man construire in einer Ebene, welche durch die Gerade :math:`AB` aber nicht durch den Punkt :math:`S` geht, ein Viereck, so dass zwei einander gegenüberliegende Seiten desselben im Punkte :math:`A`, die beiden übrigen Seiten im Punkte :math:`C` sich schneiden, eine Diagonale durch den Punkt :math:`B` und also die andere durch den Punkt :math:`D` geht. Projicirt man nun dieses Viereck aus dem Punkte :math:`S` auf eine durch die Gerade :math:`A_1 B_1` gehende Ebene, so erhält man ein Viereck, von welchem zwei einander gegenüberliegende Seiten im Punkte :math:`A_1`, die beiden übrigen Seiten im Punkte :math:`C_1` sich schneiden, die eine Diagonale durch den Punkt :math:`B_1` und die andere durch den Punkt :math:`D_1` geht, was zu beweisen war.
+
+**95.** Ein harmonisches gerades Gebilde :math:`ABCD` wird aus jeder Axe :math:`s`, welche mit ihm nicht in einerlei Ebene liegt, ein harmonischer Strahlenbüschel also aus jedem ausserhalb seiner Ebene befindlichen Punkte durch einen harmonischen Ebenenbüschel projicirt, welcher nämlich von jeder Geraden, die seine Axe nicht schneidet, in einem harmonischen geraden Gebilde :math:`A_1 B_1 C_1 D_1` und also von jeder Ebene, die nicht durch seine Axe geht, in einem harmonischen Strahlenbüschel geschnitten wird.
+
+Man nehme in der Axe :math:`s` zwei beliebige Punkte an und projicire aus dem einen das Gebilde :math:`ABCD` und aus dem andern das Gebilde :math:`A_1 B_1 C_1 D_1`, so erhält man zwei Strahlenbüschel,

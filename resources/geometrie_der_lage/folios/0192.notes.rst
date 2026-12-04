@@ -1,0 +1,10 @@
+- **IA Scan**: ``0192``
+- **Printed Page**: ``175``
+- **Section**: ``sec_22`` (§. 22. Von den Linien II. Ordnung überhaupt.)
+- **Articles**: Art. 299 (end: Remarks I end, II, III, IV), Art. 300 (start, continuing onto p. 176)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``giebt``, ``eben so``, ``erstern``, ``letztern``, ``mit einander``.
+  - Letterspaced (*gesperrt*) emphasis in Remark III (line 19) rendered as ``*eine*`` (``so giebt es *eine* Curve II. Ordnung s``).
+  - Preserved missing period in original 1847 print in Remark III (line 22): ``durch den Punkt D geht Der Berührungspunkt N``.
+  - Cross-folio continuity: continues Art. 299 I from p. 174 (folio ``0191``) and continues Art. 300 (the three numbered statements) onto p. 176 (folio ``0193``).

@@ -1,0 +1,22 @@
+:folio: 0050
+:page: 35
+:section: sec_06
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - **77.** :math:`\alpha_1`) Werden in einer Ebene zwei Punkte (als Mittelpunkte) angenommen, so ist jeder dritte Punkt der Ebene, welcher mit jenen beiden nicht in einer und derselben Geraden liegt, durch die beiden Strahlen bestimmt, welche ihn aus den angenommenen Punkten projiciren.
+     - :math:`\alpha_2`) Werden in einer Ebene zwei Gerade angenommen, so ist jede dritte Gerade der Ebene, welche nicht durch den Schnittpunkt der beiden erstern geht, durch ihre Spuren in den angenommenen Geraden bestimmt.
+   * - :math:`\alpha_3`) Werden in einem Strahlenbündel zwei Strahlen als Axen angenommen, so ist jeder dritte Strahl desselben, welcher mit jenen beiden nicht in einer und derselben Ebene liegt, durch die beiden Ebenen bestimmt, welche ihn aus den angenommenen Axen projiciren.
+     - :math:`\alpha_4`) Werden in einem Strahlenbündel zwei Ebenen angenommen, so ist jede dritte Ebene desselben, welche nicht durch die Schnittlinie der beiden erstern geht, durch ihre Spuren (Strahlen) in den angenommenen Ebenen bestimmt.
+
+In der Folge werden von vier solchen zusammengehörigen Sätzen, von welchen zwei der Geometrie der Ebene und zwei der Geometrie des Strahlenbündels angehören, gewöhnlich nur die beiden erstern ausgesprochen werden, da aus ihnen die beiden letztern hervorgehen, wenn man ein ebenes System als Schnitt eines Strahlenbündels betrachtet, und also für die Ausdrücke: Punkt, Gerade, gerades Gebilde u. s. w. die Ausdrücke: Strahl, Ebene, Strahlenbüschel u. s. w. substituirt. Stellt man Punkt und Ebene einander gegenüber, so ist :math:`\alpha_4` das Reciproke von :math:`\alpha_1` und :math:`\alpha_3` das Reciproke von :math:`\alpha_2`.
+
+**78.** Die einfachsten Arten, die Elemente eines körperlichen Systems durch die Elemente von andern Grundgebilden zu bestimmen, sind in nachstehenden Sätzen enthalten.
+
+.. list-table::
+   :class: duality-columns
+
+   * - :math:`\alpha_1`) Werden eine Gerade und ein Punkt angenommen, welcher mit der Geraden eine Ebene bestimmt, so ist jeder ausserhalb dieser Ebene befindliche Punkt durch die Ebene und den
+     - :math:`\alpha_2`) Werden eine Gerade und eine Ebene angenommen, welche in einem Punkte sich schneiden, so ist jede nicht durch diesen Punkt gehende Ebene durch ihre Spuren in der angenommenen

@@ -1,0 +1,17 @@
+:folio: 0125
+:page: 110
+:section: sec_15
+:language: de
+
+§. 15. Rückkehrelemente.
+========================
+
+**197.** Man nehme an, dass ein Punkt :math:`P` in einer Geraden :math:`P` sich bewege, oder die Gerade :math:`P` in der Ebene :math:`P` um den Punkt :math:`P` oder die Ebene :math:`P` um die Gerade :math:`P` sich drehe, oder dass auf diese Weise zwei von den drei Elementen :math:`P` oder alle drei zugleich sich bewegen. Hat nun der Punkt :math:`P` sich bewegt und in der Stelle :math:`B` den Sinn seiner Bewegung in der Geraden :math:`P` geändert, so soll der Punkt :math:`B` ein Rückkehrpunkt der vom Punkte :math:`P` beschriebenen Linie oder auch, wenn diese krumm ist (die Gerade :math:`P` zugleich um den Punkt :math:`P` sich gedreht hat), eine Spitze derselben genannt werden. Hat die Gerade :math:`P` sich gedreht und in der Stelle :math:`B` den Sinn der Drehung geändert, so ist die Gerade :math:`B` ein Rückkehrstrahl der von der Geraden :math:`P` beschriebenen Regelfläche. Wenn endlich die Ebene :math:`P` sich gedreht und in der Stelle :math:`B` den Sinn der Drehung geändert hat, so ist die Ebene :math:`B` eine Rückkehrebene des von der Ebene :math:`P` beschriebenen Ebenenbüschels. Der Mittelpunkt eines Rückkehrstrahles in einem Strahlenbüschel, welcher einer ebenen Curve sich anschmiegt, heisst auch ein Wendepunkt dieser Curve.
+
+**198.** Bezeichnet man den Fall, in welchem ein Element :math:`B` kein Rückkehrelement ist, durch :math:`-`, den Fall aber, in welchem dasselbe ein Rückkehrelement ist, durch :math:`+`, so muss in Hinsicht auf jeden Punkt :math:`B` einer ebenen Curve :math:`s` und den dazu gehörigen Strahl :math:`B` des ihr sich anschmiegenden Strahlenbüschels :math:`s` einer von den vier Fällen
+
+.. math::
+
+   -\;-, \quad -\;+, \quad +\;-, \quad +\;+
+
+Statt finden. Der Punkt :math:`B` ist im ersten Falle ein gewöhnlicher Punkt der Curve, im zweiten ein gewöhnlicher Wendepunkt, im dritten eine gewöhnliche Spitze und im vierten, in welchem sowohl der Punkt :math:`B` ein Rückkehrpunkt der Curve :math:`s` als auch der Strahl :math:`B` ein Rückkehrstrahl des Büschel :math:`s` ist, Spitze und Wendepunkt zugleich. Die Curve :math:`s` wird im :math:`\left\{\begin{smallmatrix}\text{ersten}\\\text{dritten}\end{smallmatrix}\right\}` Falle im Punkte :math:`B` von der Geraden :math:`B` :math:`\left\{\begin{smallmatrix}\text{berührt}\\\text{geschnitten}\end{smallmatrix}\right\}`, von jeder andern durch den

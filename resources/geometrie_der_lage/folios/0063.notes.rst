@@ -1,0 +1,10 @@
+- **IA Scan**: ``0063``
+- **Printed Page**: ``48``
+- **Section**: ``sec_08`` (§. 8. Harmonische Gebilde.)
+- **Articles**: Art. 101 (end), Art. 102 (start, continuing onto p. 49)
+- **Layout**: Upper 2-column duality block (Art. 101, rendered via ``.. list-table::`` with ``:class: duality-columns``), followed by full-width closing remark of Art. 101 and single-column opening of Art. 102. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Circumscribed tetrahedron in Art. 101 para. 2 right column uses superscript numerals ``A¹ B¹ C¹ D¹``; rendered as ``:math:`A^1 B^1 C^1 D^1```.
+  - Turned ``n`` letterpress sort in Art. 102 para. 1 line 4 (``Puuktes`` for ``Punktes``) silently emended to ``Punktes``.
+  - Preserved 1847 orthography verbatim: ``andern``, ``Projicirt``, ``perspektivisch``, ``giebt``, ``so wie``.
+  - Cross-folio continuity: continues Art. 101 (``Kan-`` / ``ten`` and ``so-`` / ``wohl``) from p. 47 (folio ``0062``) and breaks mid-sentence in Art. 102 onto p. 49 (folio ``0064``).

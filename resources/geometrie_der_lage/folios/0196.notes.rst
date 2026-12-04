@@ -1,0 +1,8 @@
+- **IA Scan**: ``0196``
+- **Printed Page**: ``179``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 304 (end), Art. 305 (start: dual-column problem statement + start of solution, continuing onto p. 180)
+- **Layout**: Mixed — single column (Art. 304), 2-column duality layout separated by a vertical rule (Art. 305 statement), single column (Art. 305 solution). Printer's signature ``12*`` at bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``andern``, ``projiciren``, ``Eben so``, ``Projiciren``, ``aufeinander``, ``zu einander``.
+  - Cross-folio continuity: continues Art. 304 from p. 178 (folio ``0195``) and breaks mid-sentence in Art. 305 (``... so dürfte man nur (260)``) onto p. 180 (folio ``0197``).

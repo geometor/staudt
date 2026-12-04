@@ -1,0 +1,24 @@
+:folio: 0114
+:page: 99
+:section: sec_13
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - der Winkel, welchen zwei der :math:`n` Geraden mit einander bilden, ist von zwei solchen Figuren ein Aussenwinkel.
+     - und diejenigen der :math:`n` Punkte, welche keine Eckpunkte derselben sind, in sich enthält. Jede Strecke, welche zwei der :math:`n` Punkte verbindet, ist eine gemeinschaftliche Seite von zwei solchen Figuren.
+
+Der Ausdruck :math:`\frac{n(n - 1)}{2}` stellt die Anzahl der Punkte vor, in welchen die :math:`n` Geraden sich schneiden. Um sich nun zu überzeugen, dass die Anzahl der Systeme jene Zahl immer um eins übertreffe, darf man nur bemerken, dass diess für :math:`n = 2` (auch für :math:`n = 1`) gilt, und dass, wenn zu :math:`m` Geraden noch eine hinzukommt, jede von den beiden Zahlen um :math:`m` vermehrt wird, indem die letzte Gerade durch die :math:`m` Punkte, in welchen sie die :math:`m` erstern schneidet, in :math:`m` Strecken getheilt wird, deren jede eines der vorigen Systeme selbst wieder in zwei Systeme theilt. Es lassen sich hieran noch folgende Bemerkungen knüpfen.
+
+**I.** Wenn die Ebene eine eigentliche Ebene ist, aber unter den :math:`n` Geraden die unendlich ferne Gerade derselben sich befindet, und die Anzahl der übrigen durch :math:`r` bezeichnet wird, so ist die Anzahl der ins Unendliche gehenden Figuren :math:`= 2r` und also die Anzahl der endlichen Figuren :math:`= \frac{r(r + 1)}{2} + 1 - 2r = \frac{r(r - 3)}{2} + 1`.
+
+**II.** Ist unter den Figuren ein :math:`n` Eck, so sind die übrigen Figuren :math:`n` Dreiecke und :math:`\frac{n(n - 3)}{2}` Vierecke.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Je zwei aufeinanderfolgende Aussenwinkel des :math:`n` Ecks durchschneiden sich in einem Dreiecke, je zwei nicht aufeinanderfolgende Aussenwinkel aber in einem Vierecke.
+     - Jedes System von Geraden, welches zwei aufeinaderfolgende Seiten des :math:`n` Ecks schneidet, ist vom Umfange eines Dreiecks, jedes System aber, welches zwei nicht aufeinanderfolgende Seiten schneidet, vom Umfange eines Vierecks ausgeschlossen.

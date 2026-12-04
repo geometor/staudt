@@ -1,0 +1,9 @@
+- **IA Scan**: ``0056``
+- **Printed Page**: ``41``
+- **Section**: ``sec_07`` (§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.)
+- **Articles**: Art. 89 (end), Art. 90 (Desargues's theorem and its dual / Desargues 10_3 configuration)
+- **Layout**: Full-width opening (Art. 89 end + Art. 90 lead-in), 2-column duality block separated by a vertical rule (Art. 90 dual statements and 3D proofs, rendered via ``.. list-table::`` with ``:class: duality-columns``), and full-width closing remark on the 10-point / 10-line Desargues configuration. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Turned letterpress sorts silently emended: Art. 90 left col line 6 ``liegeu`` → ``liegen``; Art. 90 right col line 15 ``nnd`` → ``und``.
+  - Preserved 1847 orthography verbatim: ``auf einander``, ``mit einander``, ``perspektivisch``, ``Projicirt``, ``andern``, ``von einander``.
+  - Cross-folio continuity: completes Art. 89 from p. 40 (folio ``0055``) and ends cleanly at the close of Art. 90.

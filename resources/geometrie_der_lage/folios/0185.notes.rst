@@ -1,0 +1,10 @@
+- **IA Scan**: ``0185``
+- **Printed Page**: ``168``
+- **Section**: ``sec_21`` (§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.)
+- **Articles**: Art. 291 (end), Art. 292 (complete), Art. 293 (start: dual-column theorem + start of proof, continuing onto p. 169)
+- **Layout**: Mixed — single column (Arts. 291–292), 2-column duality layout separated by a vertical rule (Art. 293 theorem), single column (bottom 1 line). No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``aussen``, ``andern``, ``projicirt``, ``mit einander``, ``sey``.
+  - Projectivity relation symbol rendered with ``\barwedge`` (``E(ABCD_2) \barwedge E_1(ABCD_1)``, etc.).
+  - One turned letterpress sort silently emended: line 7 ``Pnnkte`` (turned ``u``) → ``Punkte``.
+  - Cross-folio continuity: continues Art. 291 from p. 167 (folio ``0184``) and breaks mid-word ``Schnitt-`` in Art. 293 proof onto p. 169 (folio ``0186``).

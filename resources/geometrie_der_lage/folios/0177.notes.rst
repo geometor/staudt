@@ -1,0 +1,9 @@
+- **IA Scan**: ``0177``
+- **Printed Page**: ``160``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 276 (end), Art. 277 (dual-column theorem + full-width proof), Art. 278 (start, continuing onto p. 161)
+- **Layout**: Mixed — single column, then 2-column duality layout separated by a vertical rule for Art. 277, then single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``collineären``, ``andern``, ``(4n + 2) Ecks``, ``(4n + 2) Seits``, ``collineär``, ``aufeinander``, ``erstern``, ``letztern``, ``u. s. w.``, dot-separated involution notation ``AA_1.BB_1.CC_1``.
+  - One turned letterpress sort silently emended: line 23 ``uun`` (turned ``n``) → ``nun``.
+  - Cross-folio continuity: continues Art. 276 V from p. 159 (folio ``0176``) and breaks mid-sentence in Art. 278 (``... der Curve aus``) onto p. 161 (folio ``0178``).

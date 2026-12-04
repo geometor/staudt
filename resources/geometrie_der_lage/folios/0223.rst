@@ -1,0 +1,16 @@
+:folio: 0223
+:page: 206
+:section: anhang
+:language: de
+
+den), welcher von je zwei Punkten der Curve, die mit ihm in einer und derselben Geraden liegen, gleichweit absteht. Wenn nun je zwei conjugirte Durchmesser, von welchen also jeder der Richtung des andern zugeordnet ist, zu einander senkrecht sind, folglich jeder Durchmesser eine Axe ist, so ist die Curve, da alle Punkte derselben vom Mittelpunkte gleichweit abstehen, ein Kreis. Wenn aber diess nicht der Fall ist, so hat die Curve (313) zwei Axen, nämlich zwei Durchmesser, welche einander conjugirt und zugleich zu einander senkrecht sind.
+
+Man nehme an, dass den Durchmessern :math:`MA, MB` die Durchmesser :math:`MA_1, MB_1` conjugirt, und dass :math:`M, A, B, A_1, B_1` die Punkte sind, in welchen die vier Durchmesser von einem durch den Mittelpunkt der Curve gelegten Kreise geschnitten werden, so erhält man (278) die Axen der Curve, wenn man aus dem Punkte :math:`M` diejenigen Punkte des Kreises projicirt, welche mit seinem Mittelpunkte und dem Schnittpunkte der Geraden :math:`AB_1`, :math:`A_1, B` in einer und derselben Geraden liegen.
+
+Die Hauptaxe einer Hyperbel halbirt den Assymtotenwinkel und schneidet die Curve in ihren beiden Scheitelpunkten. Eine Ellipse hat vier Scheitelpunkte und schliesst von ihrer Hauptaxe ein grösseres Stück ein, als von der andern Axe.
+
+**343.** Die Mittelpunkte von allen Curven II. Ordnung, welche die vier Seiten eines gegebenen vollständigen Vierseits berühren, liegen in einer Geraden, welche (302) jede von zwei Gegenpunkten des vollständigen Vierseits begrenzte endliche Strecke halbirt.
+
+Schneiden sich je zwei Gegenseiten eines vollständigen Vierecks in einem eigentlichen Punkte, so liegen (303) diese drei Punkte mit den Mittelpunkten der endlichen Strecken, deren jede von zwei Eckpunkten des Vierecks begrenzt ist, in einer Curve II. Ordnung, welche von jeder durch die vier Eckpunkte des Vierecks gehenden Curve II. Ordnung den Mittelpunkt enthält. Sind je zwei Gegenseiten des Vierecks zu einander senkrecht, so ist jene Curve ein Kreis.
+
+**344.** Wenn von einem Dreiecke, dessen Eckpunkte in einer gegebenen Curve II. Ordnung :math:`s` liegen, ein Eckpunkt :math:`S` gegeben ist und die in ihm sich schneidenden Seiten zu einander senkrecht

@@ -1,0 +1,33 @@
+:folio: 0064
+:page: 49
+:section: sec_09
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - die Projektionen eines und desselben Punktes sind, so sind die drei übrigen die Spuren einer und derselben Geraden.
+     - die Spuren einer und derselben Geraden sind, so sind die drei übrigen die Projektionen eines und desselben Punktes.
+
+Wenn in jeder Kante eines Tetraeders zwei Punkte angenommen werden, welche durch die in derselben Kante befindlichen Eckpunkte harmonisch getrennt sind, und von den zwölf angenommenen Punkten sechs
+
+.. list-table::
+   :class: duality-columns
+
+   * - die Projektionen eines und desselben Punktes sind, so sind die sechs übrigen die Spuren einer und derselben Ebene.
+     - die Spuren einer und derselben Ebene sind, so sind die sechs übrigen die Projektionen eines und desselben Punktes.
+
+----
+
+§. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden.
+==================================================================
+
+**103.** Zwei einförmige Grundgebilde heissen zu einander projektivisch (:math:`\barwedge`), wenn sie so auf einander bezogen sind, dass jedem harmonischen Gebilde in dem einen ein harmonisches Gebilde im andern entspricht.
+
+Wenn von beliebig vielen Gebilden das zweite dem ersten, jedes folgende einem der vorhergehenden projektivisch ist, so sind alle zu einander projektivisch. Dieser Satz gilt nicht nur von einförmigen, sondern auch, wie aus spätern Erklärungen hervorgehen wird, von andern Gebilden, daher er auch, um Wiederholungen zu vermeiden, sogleich allgemein ausgesprochen wurde.
+
+**104.** Zwei projektivische einförmige Gebilde können überdiess perspektivisch liegen. Es heissen aber zu einander perspektivisch, nämlich projektivisch und zugleich perspektivisch liegend:
+
+- :math:`\alpha`) ein gerades Gebilde und ein Büschel oder ein Strahlenbüschel und ein Ebenenbüschel, wenn das eine Gebilde ein Schnitt des andern ist;
+- :math:`\beta`) zwei gerade Gebilde, wenn sie Schnitte eines und desselben Strahlenbüschels sind;
+- :math:`\gamma`) zwei Strahlenbüschel, wenn sie entweder Scheine eines und desselben geraden Gebildes oder Schnitte eines und desselben Ebenenbüschels oder beides zugleich sind;

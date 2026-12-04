@@ -1,0 +1,20 @@
+:folio: 0117
+:page: 102
+:section: sec_14
+:language: de
+
+:math:`K` ein Körper :math:`K_1`, dessen Oberfläche :math:`F_1` der Oberfläche :math:`F` des erstern entspricht. Hat die Fläche :math:`F` mit derjenigen Ebene :math:`U` des erstern Systems, welcher die unendlich ferne Ebene des andern entspricht, keinen Punkt gemein, so ist :math:`K_1` ein endlicher (eigentlicher) Körper. Es ist alsdann jeder Punkt in der Ebene :math:`U` der Mittelpunkt eines um den Körper :math:`K` beschriebenen Strahlenkegels, dem ein um den Körper :math:`K_1` beschriebener Strahlencylinder entspricht, und jede Gerade in der Ebene :math:`U` die Axe eines um den Körper :math:`K` beschriebenen Flächenwinkels, dem ein um den Körper :math:`K_1` beschriebener Parallelraum entspricht.
+
+Wenn die Fläche :math:`F` von der Ebene :math:`U` in einem Punkte :math:`B` oder in einer Linie oder in einem Stücke berührt wird, so geht der Körper :math:`K_1` ins Unendliche. Wenn ferner im ersten von diesen Fällen jede Gerade, welche die Ebene :math:`U` im Punkte :math:`B` schneidet, aus zwei Strecken besteht, von welchen die eine in dem Körper :math:`K`, die andere aber ausserhalb desselben liegt, so wird jede eigentliche Gerade, welche durch den unendlich fernen Punkt :math:`B_1` geht, durch den eigentlichen Punkt, in welchem sie die Fläche :math:`F_1` schneidet, in zwei Halbstrahlen getheilt, von welchen der eine in dem Körper :math:`K_1`, der andere aber ausserhalb desselben liegt.
+
+Wird der Körper :math:`K` durch die Ebene :math:`U` in zwei Theile getheilt, so besteht der Körper :math:`K_1` aus zwei Theilen, welche in einem Stücke der unendlich fernen Ebene aneinanderstossen und also nach der gewöhnlichen Ansicht nicht zusammenhängen.
+
+**188.** Versteht man unter einem Tetraeder einen von vier Dreiecken eingeschlossenen Körper, so giebt es acht Arten von Tetraedern.
+
+Die Flächen eines Tetraeders können nämlich seyn:
+
+1) Vier endliche Dreiecke, was beim endlichen Tetraeder der Fall ist.
+2) Ein endliches Dreieck und drei Dreiecke der zweiten Art.
+3) Zwei Dreiecke der zweiten und zwei Dreiecke der dritten Art.
+4) Drei Dreiecke der dritten und ein Dreieck der sechsten Art.
+5) Zwei Dreiecke der dritten und zwei Dreiecke der vierten Art.

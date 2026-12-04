@@ -1,0 +1,21 @@
+:folio: 0058
+:page: 43
+:section: sec_08
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - drei, welche in einer und derselben Fläche des einen Tetraeders liegen, auch in der homologen Fläche des andern und mithin in einer und derselben Geraden liegen, so sind jene sechs Punkte die Eckpunkte eines vollständigen Vierseits, dessen Seiten die Geraden :math:`(q)` sind.
+     - durch einen und denselben Eckpunkt des einen Tetraeders gehen, auch durch den homologen Eckpunkt des andern und mithin durch eine und dieselbe Gerade gehen, so sind jene sechs Ebenen die Seiten eines vollständigen Vierkants, dessen Kanten die Geraden :math:`(p)` sind.
+
+Es kommen hier 15 Punkte, 20 Gerade und 15 Ebenen in Betrachtung, welche die Eckpunkte, Kanten und Flächen von 15 Paar perspektivischen Tetraedern, dann von 6 vollständigen Fünfecken und 6 vollständigen Fünfflachen sind. Die 10 Eckpunkte und die 10 Kanten eines jeden dieser Fünfflache liegen in den 10 Kanten und den 10 Flächen des vollständen Fünfecks, welches die fünf übrigen von den 15 Punkten zu Eckpunkten hat.
+
+----
+
+§. 8. Harmonische Gebilde.
+==========================
+
+**93.** Wenn in einer Geraden drei Punkte :math:`A, B, C` gegeben sind, und alsdann ein Viereck so construirt wird, dass eine Diagonale durch den zweiten der gegebenen Punkte geht, in jedem der beiden übrigen aber zwei einander gegenüberliegende Seiten sich schneiden, so schneidet die andere Diagonale des Vierecks jene Gerade in einem vierten Punkte :math:`D`, welcher durch die drei gegebenen Punkte bestimmt ist und zu denselben der vierte harmonische Punkt heisst. Ist nämlich :math:`EFGH` ein anderes Viereck, von welchem eine Diagonale :math:`EG` durch den Punkt :math:`B` geht, ein Paar einander gegenüberliegende Seiten :math:`EF, GH` im Punkte :math:`A` und die beiden übrigen Seiten :math:`FG, HE` im Punkte :math:`C` sich schneiden, so schneidet seine andere Diagonale (nach 88 und 91) die Gerade :math:`AB` in demselben Punkte :math:`D`, in welchem diese Linie von der andern Diagonale des erstern Vierecks geschnitten wird.
+
+Die Punkte :math:`A, C` sind durch die Punkte :math:`B, D` getrennt. Betrachtet man nämlich das ebene System, dessen Träger die Ebene :math:`ACE` ist, als Schnitt eines gewöhnlichen Strahlenbündels :math:`S`,

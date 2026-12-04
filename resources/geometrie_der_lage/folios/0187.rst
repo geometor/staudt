@@ -1,0 +1,14 @@
+:folio: 0187
+:page: 170
+:section: sec_21
+:language: de
+
+andern, welche die Gerade :math:`u` und die Curve :math:`k` im Punkte :math:`A_1` schneiden muss, weil diese die Gerade :math:`AA_1` im Punkte :math:`A` schneidet und die Gerade :math:`u` im Punkte :math:`A_1` berührt. Da endlich je zwei homologe Punkte der beiden Curven aus dem Punkte :math:`A_1` durch einen und denselben Strahl projicirt werden, so folgt:
+
+**I.** Wenn die beiden Curven in noch drei Punkten :math:`P, Q, R` sich schneiden, so haben die collineären Systeme die Eckpunkte und also auch die Seiten des Dreiecks :math:`PQR` entsprechend gemein.
+
+**II.** Wenn die Curven nur noch in einem Punkte :math:`P` sich schneiden, in einem Punkte :math:`Q` aber sich berühren, so haben die Systeme zwei Punkte :math:`P, Q` und zwei Gerade :math:`PQ`, von welchen nämlich die letztere die Curven im Punkte :math:`Q` berührt, entsprechend gemein.
+
+**III.** Wenn die Curven nur noch in einem Punkte :math:`P` sich schneiden und in diesem Punkte von einer und derselben Geraden :math:`p` berührt werden, so haben die Systeme nur den Punkt :math:`P` und die durch ihn gehende Gerade :math:`p` entsprechend gemein. — Dass keine durch den Punkt :math:`P` gehende, von :math:`p` verschiedene Gerade :math:`PB` mit der ihr entsprechenden Geraden :math:`PB_1` zusammenfällt, geht daraus hervor, weil je zwei homologe Punkte :math:`B, B_1` der Curven aus dem Punkte :math:`A_1` durch eine und dieselbe Gerade projicirt werden. Eine Gerade :math:`q` aber, welche nicht durch den Punkt :math:`P` geht, kann desshalb sich nicht selbst entsprechen, weil der Punkt :math:`pq` sich nicht selbst entspricht.
+
+**IV.** Wenn die Curven nur noch einen Punkt :math:`P` gemein haben, in diesem Punkte aber nicht von einer und derselben Geraden berührt werden, so haben die Systeme nur den Punkt :math:`P` und eine nicht durch ihn gehende Gerade entsprechend gemein. — Nach dem, was in III bemerkt wurde, haben die Systeme weder eine durch den Punkt :math:`P` gehende Gerade noch mehr als eine Gerade entsprechend gemein. Um sich aber zu überzeugen, dass es eine Gerade giebt, welche sich selbst entspricht, darf man nur zwei homologe gerade Gebilde :math:`c, c_1` betrachten, welche im Punkte :math:`P` sich schneiden und also Schnitte eines und desselben Strahlenbüschels :math:`S` sind. Wenn nun dem Punkte :math:`S` des einen Systems der Punkt :math:`S_1` des andern entspricht und die Gerade :math:`SS_1` die Geraden :math:`c, c_1` in den Punkten :math:`C, C_1` schneidet, so entspricht die

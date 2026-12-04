@@ -1,0 +1,17 @@
+Folio 0128 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0128.png``
+- **Printed page**: 113
+- **Quire signature**: ``8`` (bottom margin)
+- **Section**: ``sec_15`` (§. 15. Rückkehrelemente.)
+- **Articles**: Conclusion of Art. 203 (dual-column clause + proof), Art. 204, opening of Art. 205 (two-line display of 8 sign triples).
+- **Dual-column layouts**: Short 3-line dual-column duality clause completing the statement of Art. 203, separated by a centered vertical rule.
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``sener`` completing ``geschlos-`` from p. 112 (``0127.png``).
+  - Art. 205 continues with a new paragraph at the top of p. 114 (``0129.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``pare``, ``unpare``, ``parer``, ``unparer``, ``Curve``, ``Statt findet``, ``Combination``, ``sey``, ``z. B.``, ``so dass``, ``hiedurch``, ``Statt finden``, ``heisst``.
+  - Overbar parity notation ``\overline{xy}`` and ``\overline{xy_1}`` verified visually in Art. 204.
+  - Centered two-line display of the 8 sign combinations in Art. 205 has no trailing comma at the end of line 1.
+  - No diagrams or woodcuts (``graphics: []``).

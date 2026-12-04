@@ -1,0 +1,22 @@
+:folio: 0219
+:page: 202
+:section: sec_25
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - che durch die gegebene Curve gehe und den vier Flächen des gegebenen Tetraeders sich anschmiege.
+     - finden, welche die gegebene Kegelfläche in einer Curve berühre und durch die vier Eckpunkte des gegebenen Tetraeders gehe.
+
+Man lege durch die Gerade :math:`AB` die Ebenen :math:`p, p_1`, durch die Gerade :math:`BC` die Ebenen :math:`q, q_1` und durch die Gerade :math:`CA` die Ebenen :math:`r, r_1`, so dass von diesen sechs Ebenen je zwei, welche durch eine und dieselbe Kante des Tetraeders :math:`ABCD` gehen, durch zwei Flächen desselben harmonisch getrennt sind und die Ebene :math:`U` der gegebenen Curve :math:`s` in zwei in Hinsicht auf diese Curve einander conjugirten Geraden schneiden. Wenn nun der Punkt :math:`pqr` ausserhalb der Ebene :math:`U` liegt, und also die Curve :math:`s` aus dem Punkte :math:`pqr` durch eine Kegelfläche :math:`S` projicirt wird, so kann man (332) eine andere Fläche II. Ordnung :math:`F` finden, welche die erwähnte Kegelfläche in der gegebenen Curve berührt und der Ebene :math:`ABC` sich anschmiegt. Da aber die Geraden :math:`pU, p_1U` in Hinsicht auf die Curve :math:`s`, mithin die Ebenen :math:`p, p_1` in Hinsicht auf dte Kegelfläche :math:`S` und folglich auch in Hinsicht auf die Fläche :math:`F` einander conjugirt und durch die Ebenen :math:`ABC, ABD` harmonisch getrennt sind, so muss die Fläche :math:`F` auch der Ebene :math:`ABD` und eben so den Ebenen :math:`BCD, CAD` sich anschmiegen.
+
+Was von dem Punkte :math:`pqr` gesagt wurde, gilt von jedem Punkte, in welchem eine von den beiden Ebenen :math:`p, p_1`, eine von den beiden Ebenen, :math:`q, q_1` und eine von den beiden Ebenen :math:`r, r_1` sich schneiden, so dass also, wenn diese acht Punkte ausserhalb der Ebene :math:`U` liegen, die Aufgabe acht Auflösungen zulässt.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **335.** Es sind eine Fläche II. Ordnung und ein Tetraeder gegeben, von dessen vier Flächen keine jener Fläche sich anschmiegt und auch keine zwei durch den jener Fläche sich anschmiegenden Ebenenbündel getrennt sind; man soll eine Fläche II. Ordnung finden, welche die gegebene Fläche in einer
+     - Es sind eine Fläche II. Ordnung :math:`G` und ein Tetraeder :math:`ABCD` gegeben, von dessen vier Eckpunkten keiner in jener Fläche liegt und auch keine zwei durch jene Fläche getrennt sind; man soll eine Fläche II. Ordnung finden, welche die gegebene Fläche in einer Curve berühre und durch die vier

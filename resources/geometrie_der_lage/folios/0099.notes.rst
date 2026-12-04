@@ -1,0 +1,9 @@
+- **IA Scan**: ``0099``
+- **Printed Page**: ``84``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 156 (end), Art. 157 (complete), Art. 158 (start, continuing onto p. 85)
+- **Layout**: Single column with two braced dual-term pairs in Art. 156 para. 2. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``parmal``, ``unparmal``, ``parer``, ``unparer``, ``pare``, ``projicirt``, ``Uebereinstimmung``, ``Uebergange``, ``ausserhalb``, ``andern``, ``sey``.
+  - Printer's turned-letter error in Art. 156 para. 2 line 2: printed ``derselben iu`` (inverted ``n``), silently emended to ``derselben in``.
+  - Cross-folio continuity: continues mid-phrase from p. 83 (folio ``0098``) and breaks mid-clause in Art. 158 after ``kein Stück`` onto p. 85 (folio ``0100``).

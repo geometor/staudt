@@ -1,0 +1,17 @@
+:folio: 0191
+:page: 174
+:section: sec_22
+:language: de
+
+Es seyen :math:`E, F` die Pole der Geraden :math:`AB, CD`, so liegen (251) die drei Punkte, in deren jedem ein Paar Gegenseiten des Sechsecks :math:`AEBCFD` sich schneiden, in einer und derselben Geraden, woraus (259) der Satz folgt.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **299.** Wenn man in einer Ebene ein vollständiges Viereck :math:`ABCD` und eine Gerade :math:`d` annimmt, welche durch keinen Eckpunkt desselben geht, und je zwei Punkte :math:`P, P_1` der Geraden :math:`d`, welche mit den vier Eckpunkten des Vierecks in einer Linie II. Ordnung liegen, einander zugeordnet nennt, so sind die Elemente des geraden Gebildes :math:`d` involutorisch gepaart.
+     - Wenn man in einer Ebene ein vollständiges Vierseit :math:`abcd` und einen Punkt :math:`D` annimmt, welcher in keiner Seite desselben liegt, und je zwei Strahlen des Strahlenbüschels :math:`D`, welche mit den vier Seiten des Vierseits in einem Strahlenbüschel II. Ordnung liegen, einander zugeordnet nennt, so sind die Elemente des Büschels :math:`D` involutorisch gepaart.
+
+Es werde die Gerade :math:`AB` von der Geraden :math:`d` oder :math:`PP_1` im Punkte :math:`G` und von der Geraden :math:`PD` im Punkte :math:`H` geschnitten, so ist (119) :math:`ABGH \barwedge BAHG \barwedge P(BADP_1)`. Da aber nach der Annahme :math:`P(BADP_1) \barwedge C(BADP_1)` ist, so ist auch :math:`ABGH \barwedge C(BADP_1)`, woraus hervorgeht, dass in dem Polarsysteme, in welchem (237) die Eckpunkte :math:`A, B, C` des Dreiecks :math:`ABC` die Pole der ihnen gegenüberliegenden Seiten :math:`a, b, c` sind, und dem Punkte :math:`D` die Gerade :math:`d`, folglich dem Punkte :math:`G` oder :math:`cd` die Gerade :math:`CD` zugeordnet ist, der Punkt :math:`H` der Pol der Geraden :math:`CP_1`, mithin der Punkt :math:`P_1`, in welchem diese Gerade von der Geraden :math:`d` geschnitten wird, der Pol der Geraden :math:`HD` oder :math:`DP` ist, und dass also :math:`P, P_1` conjugirte Punkte und :math:`DP_1, DP` conjugirte Gerade des erwähnten Polarsystems sind. Der Linie II. Ordnung :math:`s`, welche durch die Punkte :math:`A, B, C, D, P, P_1` geht, ist ein Strahlenbüschel II. Ordnung :math:`s_1` zugeordnet, welchem die Geraden :math:`a, b, c, d, DP_1, DP` angehören. Es bieten sich hier noch folgende Bemerkungen dar:
+
+**I.** Wenn der Punkt :math:`P` in einer Seite des vollständigen Vierecks :math:`ABCD` liegt, so liegt der Punkt :math:`P_1` in der gegenüberliegenden Seite, so dass alsdann die Linie :math:`s` der Inbegriff von zwei

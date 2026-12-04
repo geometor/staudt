@@ -1,0 +1,10 @@
+- **IA Scan**: ``0205``
+- **Printed Page**: ``188``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 316 (end), Art. 317 (start, continuing onto p. 189)
+- **Layout**: Full-width opening paragraph, two-column duality block (vertical rule separating dual statements of Art. 317, each with an indented sub-paragraph stating the problem), and full-width proof beginning below. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``lässt``, ``Curve``, ``conjugirt``, ``überdiess``, ``Eben so``.
+  - Both columns end the lead-in sentence with a semicolon (``Aufgabe;``).
+  - Original 1847 misprint in the penultimate line preserved diplomatically: ``pp1`` (:math:`pp_1`) is printed where ``pq`` is mathematically intended for the first intersection point :math:`M` of pencils :math:`A` and :math:`B`.
+  - Cross-folio continuity: concludes Art. 316 from p. 187 (folio ``0204``) and continues Art. 317 mid-sentence onto p. 189 (folio ``0206``).

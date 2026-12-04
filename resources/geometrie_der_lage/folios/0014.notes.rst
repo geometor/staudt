@@ -1,0 +1,6 @@
+- **IA Scan**: ``0014`` (leaf 13)
+- **Printed Page**: V (unnumbered opening page of *Inhalt*; folio ``0015`` carries printed ``VI``)
+- **Section**: ``inhalt``
+- **Role**: ``content``
+- **Entries**: ``§. 1.`` through ``§. 12.`` (pp. 1–89)
+- **Notes**: First page of the Table of Contents (*Inhalt.* letterspaced above a wavy ornamental rule), with dot leaders leading to the right-hand ``Seite`` column. Preserves 1847 orthography (``nEcken``, ``nKanten`` in §. 4; ``n Ecken``, ``n Kanten``, ``andern`` in §. 7; ``Reciprocität``; ``Projektivische``; ``Eintheilung``; ``parer`` / ``unparer``). No diagrams (``graphics: []``).

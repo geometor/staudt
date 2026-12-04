@@ -1,0 +1,18 @@
+Folio 0106 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0106.png``
+- **Printed page**: 91
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation of Art. 170 (dual-column ending + full-width paragraph), Art. 171 (dual-column enunciation + full-width proof), start of Art. 172.
+- **Dual-column layouts**: Two side-by-side duality passages separated by a centered vertical rule (top continuation of Art. 170; Art. 171 statement).
+- **Cross-folio continuity**:
+  - Top left column continues mid-sentence from p. 90 (``Ordnung in sich enthält), ...``).
+  - Top right column continues mid-word from p. 90 (``nen Strahlenbüschel ...``, continuation of ``kei-nen``).
+  - Bottom sentence of Art. 172 ends with colon (``nämlich seyn:``), continuing with enumerated list ``1)``–``6)`` on p. 92 (``0107.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``unparer``, ``parer``, ``parmal``, ``getheilt``, ``aneinander stossen``, ``giebt``, ``seyn``, ``andern``, ``reciprok``, ``von einander``, ``zu einander``, ``eben so oft``.
+  - Mathematical indices: lowercase ``f_1`` is set with a baseline/subscript ``1`` in the right column of Art. 170, while uppercase ``F^1`` in Art. 171 is set with a raised/superscript ``1``.
+  - Comma preserved verbatim in Art. 171 right column: ``liegenden Geraden, in zwei Systeme getheilt wird``.
+  - ``n Ecke`` and ``n Strecken`` printed without hyphens in Art. 172.
+  - No diagrams or woodcuts (``graphics: []``).

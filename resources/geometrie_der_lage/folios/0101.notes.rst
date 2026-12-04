@@ -1,0 +1,9 @@
+- **IA Scan**: ``0101``
+- **Printed Page**: ``86``
+- **Section**: ``sec_12`` (§. 12. Eintheilung der geschlossenen Linien, Flächen u. s. w. in solche von parer und in solche von unparer Ordnung.)
+- **Articles**: Art. 160 (end), Art. 161 (complete, full-width lead-in + dual-column), Art. 162 (start, dual-column, continuing onto p. 87)
+- **Layout**: Single column at top (end of Art. 160 with two braced dual-term pairs + lead-in of Art. 161), followed by continuous dual-column duality block spanning Arts. 161 and 162 with eight braced dual-term pairs across both columns. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Substituirt``, ``parer``, ``unparer``, ``pare``, ``unpare``, ``ausserhalb``, ``Axen``.
+  - Printer's missing-letter typo in Art. 161 right col. line 1: printed ``Stahlenbü-schel`` (missing ``r``), silently emended to ``Strahlenbüschel``.
+  - Cross-folio continuity: continues mid-word ``be-schreibt`` from p. 85 (folio ``0100``) and breaks in both columns of Art. 162 (``befindlichen`` / ``aus-``) onto p. 87 (folio ``0102``).

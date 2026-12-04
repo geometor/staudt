@@ -1,0 +1,12 @@
+:folio: 0156
+:page: 139
+:section: sec_19
+:language: de
+
+streifen, im zweiten (62) ein Winkel der dritten und im dritten ein Winkel der vierten Art. Betrachtet man das ebene System als den Schnitt eines Parallelstrahlenbündels, so entspricht der Curve im ersten Falle eine elliptische, im zweiten eine parabolische und im dritten eine hyperbolische Cylinderfläche.
+
+Der Schnitt einer eigentlichen Kegelfläche II. Ordnung mit einer Ebene, welche nicht durch den Mittelpunkt der Fläche geht, ist eine Ellipse, Parabel oder Hyperbel, je nachdem die Kegelfläche mit der durch ihren Mittelpunkt gehenden zur erstern Ebene parallelen Ebene gar keinen Strahl oder einen Strahl oder zwei Strahlen gemein hat. Im letzten Falle schmiegen in diesen Strahlen der Kegelfläche die Ebenen sich an, von welchen die Assymptoten der Hyperbel die Spuren sind. Von den beiden Winkeln, welche die Assymptoten einer Hyperbel mit einander bilden, heisst derjenige, welcher um die Hyperbel beschrieben ist, der Assymptotenwinkel.
+
+Eine Curve II. Ordnung kann auch, was im Obigen nicht angenommen wurde, im Unendlichen liegen, so dass sie also der Schnitt einer Kegelfläche II. Ordnung mit der unendlich fernen Ebene ist.
+
+**249.** Wenn man (227) einen Punkt :math:`S`, welcher mit einer Curve II. Ordnung in einerlei Ebene, aber nicht in der Curve liegt, als Ordnungspunkt und seine Polare :math:`u` als Ordnungslinie annimmt, so erscheint die Curve als eine involutorische Curve. Je zwei Punkte :math:`A, B` der Curve, welche mit dem Punkte :math:`S` in einer und derselben Geraden :math:`V` liegen, sind (246) durch diesen Punkt und einen Punkt :math:`R` der Geraden :math:`u` und eben so je zwei Tangenten :math:`A, B` der Curve, welche (235) die Gerade :math:`u` in einem und demselben Punkte schneiden, durch diese Gerade und eine durch den Punkt :math:`S` gehende Gerade harmonisch getrennt. Wird die Gerade :math:`V` um den Punkt :math:`S` gedreht, so bewegen sich ihr Pol (der Schnittpunkt der Tangenten :math:`A, B`) und ihre Spur in der Geraden :math:`u` in einem und demselben oder im entgegengesetzten Sinne, je nachdem die Curve und die Gerade :math:`u` sich nicht schneiden oder sich schneiden. Die von der Curve eingeschlossene in Hinsicht auf die Ordnungslinie :math:`u` und den Ordnungspunkt :math:`S` involutorische Figur wird im erstern Falle durch jede durch diesen

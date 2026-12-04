@@ -1,0 +1,17 @@
+:folio: 0165
+:page: 148
+:section: sec_19
+:language: de
+
+tes :math:`M` die Curve II. Ordnung, welche durch die vier gegebenen Punkte geht und im Punkte :math:`D` die Gerade :math:`DD` berührt. — Wenn umgekehrt der Mittelpunkt :math:`M` des Strahlenbüschels :math:`M(ABCD)`, der dem gegebenen :math:`abcd` projektivisch ist, in einer gegebenen Curve II. Ordnung liegt, und drei Strahlen desselben gegebene Punkte :math:`A, B, C` der Curve projiciren, so projicirt auch der vierte Strahl einen gegebenen Punkt der Curve.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **263.** Es sind in einer Ebene fünf Punkte :math:`A, B, C, D, E` gegeben, von welchen keine vier in einer und derselben Geraden liegen; man soll einen Punkt :math:`M` finden, so dass der Strahlenbüschel :math:`M(ABCDE)` einem gegebenen :math:`abcde` projektivisch sey.
+     - Es sind in einer Ebene fünf Gerade :math:`a, b, c, d, e` gegeben, von welchen keine vier durch einen und denselben Punkt gehen; man soll eine sechste Gerade :math:`p` finden, so dass das gerade Gebilde :math:`p(abcde)` einem gegebenen projektivisch sey.
+
+Liegen die Punkte :math:`A, B, C` in einer und derselben Geraden, so nehme man in dieser Geraden die Punkte :math:`D_1, E_1` so, dass :math:`ABCD_1E_1 \barwedge abcde` ist. Zieht man alsdann die Geraden :math:`DD_1, EE_1`, so schneiden sich diese in dem gesuchten Punkte. Wenn aber keine drei von den fünf gegebenen Punkten in einer und derselben Geraden liegen, so ziehe man durch den Punkt :math:`D` zwei Gerade :math:`DD, DE_1`, so dass :math:`D(ABCDE_1) \barwedge abcde` ist, und suche alsdann (260) in der Curve II. Ordnung, welche durch die vier Punkte :math:`A, B, C, D` geht und im Punkte :math:`D` die Gerade :math:`DD` berührt, den Punkt :math:`E_2`, welcher aus dem Punkte :math:`D` durch die Gerade :math:`DE_1` projicirt wird. Wenn nun :math:`M(ABCDE) \barwedge abcde \barwedge D(ABCDE_2)` seyn soll, und :math:`E` ein vom Punkte :math:`E_2` verschiedener Punkt ist, so muss :math:`M` derjenige Punkt der Curve seyn, welcher aus dem Punkte :math:`E_2` durch die Gerade :math:`E_2E` projicirt wird. Fallen aber die Punkte :math:`E, E_2` in einander, so leistet jeder Punkt der Curve der Aufgabe Genüge.
+
+----

@@ -1,0 +1,17 @@
+:folio: 0133
+:page: 118
+:section: sec_16
+:language: de
+
+schnitten wird, :math:`n + r` Rückkehrpunkte, woraus man (203) schliessen kann, dass der der Curve :math:`K` sich anschmiegende Strahlenbüschel und mithin auch (165) der Ebenenbüschel :math:`s` von parer oder unparer Ordnung sey, je nachdem :math:`n + r` eine pare oder unpare Zahl ist.
+
+----
+
+§. 16. Involutionen.
+====================
+
+**213.** Wenn in zwei zu einander projektivischen Grundgebilden je zwei homologe Elemente :math:`P, P_1` einander doppelt (abwechselnd) entsprechen, nämlich dem Elemente :math:`P` des einen Gebildes das Element :math:`P_1` des andern und dem Elemente :math:`P_1` des erstern das Element :math:`P` des letztern entspricht, so heissen die Gebilde involutorisch liegend (:math:`\doublebarwedge`). Es wird hiebei vorausgesetzt, dass die zu einander projektivischen Grundgebilde nicht alle ihre Elemente entsprechend gemein haben, aber doch jedes Element des einen auch ein Element des andern sey.
+
+Gewöhnlich wird von zwei involutorisch liegenden Gebilden nur wie von einem Gebilde gesprochen, dessen Elemente involutorisch gepaart seyen, daher das Gebilde, wenn in ihm je zwei einander zugeordnete Elemente mit einander vertauscht werden, so dass dasjenige, welches vorher als das erstere betrachtet wurde, alsdann als das letztere erscheint, dieser seiner Permutation projektivisch sey. Sind z. B. :math:`AA_1, BB_1, CC_1` drei Elementenpaare, so ist :math:`AA_1BB_1CC_1 \barwedge A_1AB_1BC_1C`, :math:`AB_1CA_1BC_1 \barwedge A_1BC_1AB_1C` u. s. w.
+
+**214.** Zwei ungleichartige einförmige Gebilde oder ein ebenes System :math:`U` und ein Strahlenbündel :math:`S`, welche zu einander projektivisch sind, sollen involutorisch liegend heissen, wenn das eine Gebilde mit einem Schnitte des andern involutorisch liegt. Entspricht dem Elemente :math:`P` des ebenen Systems das Element :math:`SP_1` des Strahlenbündels, welches nämlich die Ebene :math:`U` in :math:`P_1` schneidet, so muss, wenn die Gebilde involutorisch liegen, dem Elemente :math:`P_1` des ebenen Systems das Element :math:`SP` des Strahlenbündels entsprechen. Liegen ein gerades Gebilde :math:`u` und ein Ebenen-

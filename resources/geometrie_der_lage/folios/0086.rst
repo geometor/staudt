@@ -1,0 +1,14 @@
+:folio: 0086
+:page: 71
+:section: sec_10
+:language: de
+
+die Ebene :math:`U` aber die (perspektivische) Spurebene der beiden Systeme genannt werden.
+
+**136.** Wenn zwei räumliche Systeme :math:`\Sigma, \Sigma_1` zu einander perspektivisch sind, so ist jedes gerade Gebilde :math:`SAA_1R`, welches aus dem Projektionscentrum :math:`S`, einem Punkte :math:`A` des Systems :math:`\Sigma`, dem homologen Punkte :math:`A_1` des Systems :math:`\Sigma_1` und dem Punkt :math:`R` besteht, in welchem die Gerade :math:`AA_1` die Spurebene :math:`U` schneidet, jedem andern solchen Gebilde projektivisch. Sind nämlich :math:`SBB_1N`, :math:`SCC_1R` zwei andere solche Gebilde, so ist :math:`SBB_1N` eine Projektion von :math:`SAA_1R` aus dem Punkte, in welchem die einander entsprechenden Geraden :math:`AB, A_1B_1` die Spurebene schneiden, und eben so :math:`SCC_1R` eine Projektion von :math:`SBB_1N`, woraus der Satz folgt. Sind die Punkte :math:`A, A_1` durch die Punkte :math:`S, R` nicht getrennt, so sind je zwei homologe gerade Gebilde, welche in einem Strahle des Bündels :math:`S` liegen, und also auch je zwei homologe Ebenenbüschel, deren Axe in der Ebene :math:`U` liegt, einstimmig-perspektivisch, daher alsdann die Systeme selbst einstimmig-perspektivisch heissen sollen. Sind aber die Punkte :math:`A, A_1` durch die Punkte :math:`S, R` getrennt, so sind die System entgegengesetzt-perspektivisch.
+
+Alles diess gilt auch, wenn Spurlinie für Spurebene, Strahlenbüschel für Ebenenbüschel gesetzt wird, von zwei in einerlei Ebene liegenden perspektivischen Systemen.
+
+**137.** Da zu jedem Systeme :math:`\Sigma` ein ihm reciprokes System angenommen werden kann, und dadurch das in §. 6 angedeutete Gesetz der Reciprocität bewiesen ist, so ist es in der Folge hinreichend, wenn von zwei reciproken Sätzen der eine oder der andere bewiesen wird. Je zwei unter sich collineären Gebilden :math:`G, G^1` in :math:`\Sigma` entsprechen zwei unter sich collineäre Gebilde :math:`G_1, G_1^1` in :math:`\Sigma_1`. Jedem Elemente in :math:`\Sigma`, welches die beiden ersten Gebilde entsprechend gemein haben, entspricht ein Element in :math:`\Sigma_1`, welches die beiden letztern Gebilde entsprechend gemein haben u. s. w.
+
+**138.** Zwei collineäre Systeme, deren jedes sowohl eigentliche als auch unendlich ferne Elemente enthält, heissen affin (eigentlich verwandt), wenn jedem eigentlichen Elemente ein eigentliches Element und also jedem unendlich fernen Elemente ein unendlich

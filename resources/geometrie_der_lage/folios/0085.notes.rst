@@ -1,0 +1,11 @@
+- **IA Scan**: ``0085``
+- **Printed Page**: ``70``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 134 (end, dual-column continuation + closing remark), Art. 135 (start, continuing onto p. 71)
+- **Layout**: Dual-column duality block at top (continuing Art. 134 from p. 69, two aligned paragraphs per column), followed by single-column prose. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Page number ``70`` has an ink blot over the digit ``7``, clearly ``70`` in sequence between pp. 69 and 71.
+  - 1847 orthography preserved verbatim: ``aufeinander``, ``andern``, ``letztern``, ``erstern``, ``Projektionscentrum`` (note ``k`` here vs. ``Projectionscentrum`` with ``c`` on p. 67).
+  - Preserved singular ``homologe Punkt A, A_1`` [sic: for ``Punkte``] in Art. 134 left col. para. 2 verbatim.
+  - Two printer's turned-letter errors silently emended: closing remark of Art. 134 ``iu 128`` → ``in 128``; Art. 135 line 4 ``kaun`` → ``kann``.
+  - Cross-folio continuity: continues mid-word in both columns of Art. 134 (``entspre-chend``) from p. 69 (folio ``0084``) and breaks mid-sentence in Art. 135 after ``Projektionscentrum,`` onto p. 71 (folio ``0086``).

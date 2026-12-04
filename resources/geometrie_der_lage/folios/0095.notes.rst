@@ -1,0 +1,9 @@
+- **IA Scan**: ``0095``
+- **Printed Page**: ``80``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 149 (end), Art. 150 (complete), Art. 151 (start, continuing onto p. 81)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``andern``, ``reciproken``, ``erstern``, ``Curve``, ``collineären``, ``ausserhalb``, ``projicirt``, ``projiciren``, ``letztern``, ``Aesten``, ``endigt``.
+  - Original printed forms preserved diplomatically: Art. 150 para. 2 ``in welchen`` [sic: for ``in welchem``]; Art. 151 para. 1 ``Stüke`` [sic: for ``Stücke``] and ``aus der Spitze S`` [sic: for ``S_1``]; Art. 151 para. 2 ``unendlichen fernen Punkte`` [sic: for ``unendlich``].
+  - Cross-folio continuity: continues mid-clause from p. 79 (folio ``0094``) and breaks in Art. 151 para. 3 after ``in einer Linie s`` immediately before the braced pair on p. 81 (folio ``0096``).

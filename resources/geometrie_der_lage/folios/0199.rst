@@ -1,0 +1,12 @@
+:folio: 0199
+:page: 182
+:section: sec_23
+:language: de
+
+Punkten :math:`A_1, B_1, C_1` des ersten Systems die homologen Punkte :math:`A_{n+1}, B_{n+1}, C_{n+1}` des letzten sucht und alsdann den Schnittpunkt von :math:`A_1B_{n+1}` und :math:`A_{n+1}B_1` mit dem Schnittpunkte von :math:`A_1C_{n+1}` und :math:`A_{n+1}C_1` durch eine Gerade :math:`h` verbindet, ob und welche Punkte der Curve :math:`s` das erste und letzte System entsprechend gemein haben.
+
+**309.** Es sind zwei involutorische einförmige Gebilde gegeben, welche entweder in einer und derselben Geraden liegen, oder concentrisch sind und in einerlei Ebene liegen, oder eine gemeinschaftliche Axe haben; man soll zwei Elemente finden, welche in jedem der beiden Gebilde einander zugeordnet sind.
+
+Man nenne drei Elemente :math:`V, V_1, V_2` einander entsprechend, wenn in dem einen involutorischen Gebilde dem Elemente :math:`V` das Element :math:`V_1` und im andern dem Elemente :math:`V` das Element :math:`V_2` zugeordnet ist, so hat man offenbar drei projektivische Gebilde :math:`v, v_1, v_2`, von welchen das erste mit jedem der beiden übrigen involutorisch liegt, daher es nur darauf ankommt, die Elemente zu finden, welche die Gebilde :math:`v_1, v_2` entsprechend gemein haben.
+
+Ist irgend eine Curve II. Ordnung gegeben, so kann man ferner annehmen, dass die gegebenen involutorischen Gebilde Strahlenbüschel sind, welche einen Punkt :math:`M` der Curve zum gemeinschaftlichen Mittelpunkt haben und mit ihr in einerlei Ebene liegen, indem auf diesen Fall (wie in 304) jeder andere Fall zurückgeführt werden kann. Es seyen nun in dem einen involutorischen Büschel den Strahlen :math:`MA, MB`, welche die Punkte :math:`A, B` der Curve projiciren, die Strahlen :math:`MA_1, MB_1` zugeordnet, welche die Punkte :math:`A_1, B_1` der Curve projiciren, so werden (278) je zwei Punkte der Curve, welche mit dem Schnittpunkte :math:`H` von :math:`AA_1` und :math:`BB_1` in einer Geraden liegen, durch zwei einander zugeordnete Strahlen jenes Büschels projicirt. Eben so findet man einen Punkt :math:`J`, welcher mit je zwei Punkten :math:`A, A_2` der Curve, die aus dem Punkte :math:`M` durch zwei einander zugeordnete Strahlen des andern involutorischen Büschels projicirt werden, in einer Geraden liegt. Wenn also die Gerade :math:`HJ` die Curve in zwei Punkten :math:`P, Q` schneidet, so sind die Strahlen :math:`MP, MQ` in jedem der beiden involutorischen Büschel einander zugeordnet. Wird aber die Curve von der Geraden :math:`HJ` nur in einem Punkte :math:`P` be-

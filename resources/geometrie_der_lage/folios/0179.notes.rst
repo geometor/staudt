@@ -1,0 +1,9 @@
+- **IA Scan**: ``0179``
+- **Printed Page**: ``162``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 280 (continued: dual-column end, full-width proof, second dual-column passage continuing onto p. 163)
+- **Layout**: Mixed — 2-column duality layout (top), full-width single column (middle), 2-column duality layout (bottom), both dual sections separated by a vertical rule. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``erstern``, ``letztern``, ``sey``, ``eben so``, ``seyn``, ``andern``, ``projicirt``, involution notation ``F.AA_1.GG_1``.
+  - One turned letterpress sort silently emended: line 7R ``Bedinguug`` (turned ``n``) → ``Bedingung``.
+  - Cross-folio continuity: continues Art. 280 dual columns from p. 161 (folio ``0178``) and breaks both bottom dual columns (``Po-`` / ``demselben``) onto p. 163 (folio ``0180``).

@@ -1,0 +1,20 @@
+:folio: 0060
+:page: 45
+:section: sec_08
+:language: de
+
+welche (74) Scheine eines und desselben dritten geraden Gebildes :math:`A_2 B_2 C_2 D_2` sind. Da nun das Gebilde :math:`ABCD` harmonisch ist, so gilt diess auch (94) von dem Gebilde :math:`A_2 B_2 C_2 D_2` und mithin auch von dem Gebilde :math:`A_1 B_1 C_1 D_1`.
+
+**96.** Wenn :math:`ABCD` ein harmonisches Gebilde ist, so sind auch :math:`BCDA, CDAB, DABC, DCBA, CBAD, BADC, ADCB` harmonische Gebilde.
+
+Es sey :math:`ABCD` ein harmonisches gerades Gebilde, so kann man ein Viereck :math:`EFGH` construiren, so dass die Seiten :math:`EF, GH` im Punkte :math:`A`, die Seiten :math:`FG, HE` im Punkte :math:`C` sich schneiden, die Diagonale :math:`EG` durch den Punkt :math:`B` und die Diagonale :math:`FH` durch den Punkt :math:`D` geht, woraus sogleich erhellt, dass auch :math:`ADCB, CDAB, CBAD` harmonische Gebilde sind. Es sey ferner :math:`K` der Schnittpunkt von :math:`EG` und :math:`FH`, so sind (90) :math:`EFC, DBK` zwei zu einander perspektivische Dreiecke, daher die drei Geraden :math:`ED, FB, CK` in einem und demselben Punkte :math:`L` sich schneiden. Bemerkt man nun, dass von dem Vierecke :math:`EKFL` zwei einander gegenüberliegende Seiten im Punkte :math:`B`, die beiden übrigen im Punkte :math:`D` sich schneiden, die eine Diagonale durch :math:`A` und die andere durch :math:`C` geht, so folgt, dass auch :math:`BADC, BCDA, DABC, DCBA` harmonische Gebilde sind.
+
+**97.** Nach dem Bisherigen ist durch drei Elemente eines harmonischen Gebildes und durch die Angabe, von welchem derselben das vierte getrennt ist, auch das vierte bestimmt. Wenn daher :math:`ABCD, abcd` zwei ungleichartige harmonische Gebilde sind, und die Elemente :math:`A, B, C` bezüglich in den Elementen :math:`a, b, c` liegen, so ist das erstere Gebilde ein Schnitt des letztern.
+
+.. list-table::
+   :class: duality-columns
+
+   * - Liegen drei Punkte :math:`A, B, C` eines harmonischen geraden Gebildes :math:`ABCD` in drei gegebenen Ebenen, welche in einer und derselben Geraden sich schneiden, so liegt auch der vierte Punkt in einer gegebenen, durch diese Gerade gehenden Ebene.
+     - Schneiden drei Ebenen :math:`a, b, c` eines harmonischen Ebenenbüschels :math:`abcd` eine Gerade in gegebenen Punkten, so wird diese Gerade auch von der vierten Ebene in einem gegebenen Punkte geschnitten.
+
+**98.** Je zwei getrennte Elemente eines harmonischen Gebildes sollen durch die beiden übrigen harmonisch getrennt heissen. Ist

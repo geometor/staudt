@@ -1,0 +1,8 @@
+- **IA Scan**: ``0046``
+- **Printed Page**: ``31``
+- **Section**: ``sec_06`` (§. 6. Gesetz der Reciprocität.)
+- **Articles**: Art. 66 (end: β₁/β₂–δ₁/δ₂), Art. 67 (α₁/α₂–δ₁/δ₂ and remark), Art. 68 (start, continuing onto p. 32)
+- **Layout**: Three separate 2-column duality blocks separated by vertical rules (end of Art. 66; Art. 67 α–δ; start of Art. 68), alternating with full-width single-column prose (Art. 67 intro and closing remark). Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``ausserhalb``, ``mit einander``, ``Weiss``, ``zu einander``.
+  - Cross-folio continuity: continues ``be-`` / ``findlichen`` and ``gehende`` / ``Ebene`` from p. 30 (folio ``0045``); breaks both columns of Art. 68 (``lie-`` / ``gehen``) onto p. 32 (folio ``0047``).

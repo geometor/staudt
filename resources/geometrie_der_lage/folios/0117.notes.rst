@@ -1,0 +1,15 @@
+Folio 0117 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0117.png``
+- **Printed page**: 102
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Conclusion of Art. 187, start of Art. 188 (items ``1)``–``5)`` of the eight kinds of tetrahedra).
+- **Dual-column layouts**: None.
+- **Cross-folio continuity**:
+  - Top line continues mid-sentence from p. 101 (``0116.png``).
+  - Enumerated list continues with items ``6)``–``8)`` on p. 103 (``0118.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``erstern``, ``andern``, ``Strahlencylinder``, ``Axe``, ``ausserhalb``, ``getheilt``, ``Theile``, ``Theilen``, ``aneinanderstossen``, ``giebt``, ``seyn``.
+  - Subscript indices ``K_1``, ``F_1``, ``B_1`` rendered in math mode.
+  - No diagrams or woodcuts (``graphics: []``).

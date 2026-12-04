@@ -1,0 +1,22 @@
+:folio: 0164
+:page: 147
+:section: sec_19
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - ner festen Geraden oder in einer Curve II. Ordnung, welche durch jene festen Elemente bestimmt ist.
+     - um welchen sie sich dreht, indem derselbe in ihr sich bewegt, eine durch jene festen Elemente bestimmte Curve II. Ordnung.
+
+Die Geraden :math:`a_1, a_2, a_3, \ldots a_n` sind nämlich homologe Strahlen von :math:`n` Strahlenbüscheln :math:`A_1, A_2, A_3, \ldots A_n`, von welchen jeder folgende dem vorhergehenden und mithin auch der letzte dem ersten projektivisch ist. Stellt man das veränderliche :math:`n` Eck in drei Zuständen dar, so hat man zu drei Strahlen des Büschels :math:`A_1` die homologen Strahlen des Büschels :math:`A_n`. Da übrigens die Büschel :math:`A_1, A_2` auch projektivisch sind, wenn der Punkt :math:`a_1a_2` in einer durch die beiden Punkte :math:`A_1, A_2` gehenden Curve II. Ordnung sich bewegt, und Analoges von den Büscheln :math:`A_2, A_3` u. s. w. gilt, so lassen sich die obigen Sätze und die in (311) enthaltenen Aufgaben leicht noch verallgemeinern.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **262.** Wenn von zwei zu einander projektivischen Strahlenbüscheln der eine gegeben ist, und vier Strahlen des andern, welche gegebenen Strahlen :math:`a, b, c, d` des erstern entsprechen, durch vier gegebene Punkte :math:`A, B, C, D` gehen, die nicht alle vier in einer und derselben Geraden liegen, so liegt der Mittelpunkt :math:`M` des andern Büschels entweder in einer gegebenen Geraden oder in einer gegebenen Curve II. Ordnung.
+     - Wenn von zwei zu einander projektivischen geraden Gebilden das eine gegeben, und vier Punkte des andern, welche gegebenen Punkten des erstern entsprechen, in vier gegebenen Geraden liegen, die nicht alle vier durch einen und denselben Punkt gehen, so geht die Gerade, in welcher das andere Gebilde liegt, entweder durch einen gegebenen Punkt oder sie berührt eine gegebene Curve II. Ordnung.
+
+Liegen nämlich die Punkte :math:`A, B, C,` in einer und derselben Geraden, so giebt es in dieser Geraden einen Punkt :math:`D_1`, so dass :math:`ABCD_1 \barwedge abcd` ist. In diesem Falle ist offenbar die Gerade :math:`DD_1` der geometrische Ort des Punktes :math:`M`. Liegen aber keine drei von den vier Punkten :math:`A, B, C, D` in einer und derselben Geraden, so ist, wenn durch den Punkt :math:`D` eine Gerade :math:`DD` gelegt wird, so dass :math:`D(ABCD) \barwedge abcd` ist, auch :math:`M(ABCD) \barwedge D(ABCD)` und mithin (256) der geometrische Ort des Punk-

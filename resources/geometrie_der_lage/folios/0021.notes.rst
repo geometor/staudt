@@ -1,0 +1,6 @@
+- **IA Scan**: ``0021`` (leaf 20)
+- **Printed Page**: 6 (centered ``6`` at top)
+- **Section**: ``sec_01``
+- **Role**: ``content``
+- **Articles**: ``14.`` (cont.), ``15.``, ``16.`` (begins; continues on folio ``0022``)
+- **Notes**: Contains two braced dual-term pairs in Article 15 (``{ parer / unparer }`` and ``{ pare / unpare }``). Preserves 1847 orthography (``innern``, ``äussern``, ``Vollkommne``, ``concentrisch``, ``parmal``, ``unparmal``, ``heisst``, ``parer``, ``unparer``, ``Verwechslung``, ``Theile``, ``getheilt``, ``andern``). No diagrams (``graphics: []``).

@@ -1,0 +1,51 @@
+.. note:: Printed page ``VI`` (continuation and conclusion of *Inhalt*).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 73 15
+
+   * -
+     -
+     - Seite
+   * - §. 13.
+     - Von den ebenen Figuren und den ihnen verwandten Gebilden
+     - 90—100
+   * - §. 14.
+     - Von den Körpern und den ihnen verwandten Gebilden
+     - 100—109
+   * - §. 15.
+     - Rückkehrelemente
+     - 110—118
+   * - §. 16.
+     - Involutionen
+     - 118—125
+   * - §. 17.
+     - Involutorische Systeme
+     - 125—131
+   * - §. 18.
+     - Polarsysteme in der Ebene und im Strahlenbündel
+     - 131—137
+   * - §. 19.
+     - Curven und Kegelflächen II. Ordnung
+     - 137—148
+   * - §. 20.
+     - Projektivische Beziehungen zwischen Curven II. Ordnung
+     - 149—164
+   * - §. 21.
+     - Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung
+     - 165—172
+   * - §. 22.
+     - Von den Linien II. Ordnung überhaupt
+     - 172—178
+   * - §. 23.
+     - Aufgaben vom zweiten Grade
+     - 178—189
+   * - §. 24.
+     - Polarsysteme im Raume
+     - 190—197
+   * - §. 25.
+     - Flächen II. Ordnung
+     - 197—203
+   * - Anhang
+     -
+     - 203—216

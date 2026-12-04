@@ -1,0 +1,4 @@
+- **IA Scan**: ``0006`` (leaf 5)
+- **Printed Page**: none
+- **Role**: ``duplicate_title`` (skipped)
+- **Notes**: Uncropped earlier/wider scan of the same title leaf (*Geometrie der Lage*, Nürnberg, Verlag der Friedr. Korn'schen Buchhandlung) that is captured more cleanly and closely cropped on folio ``0008``. Identical library pencil marks (``A``, ``3918``, ``K C``, ``513.5 / S79``). No graphics.

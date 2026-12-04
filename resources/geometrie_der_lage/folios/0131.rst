@@ -1,0 +1,29 @@
+:folio: 0131
+:page: 116
+:section: sec_15
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * -
+     - tern Fällen fällt der Punkt :math:`hB` mit dem Punkte :math:`B` zusammen.
+
+Wenn z. B. :math:`h` die Gerade :math:`B` ist, und der Punkt :math:`P` bei seinem Durchgange durch den Punkt :math:`B` von der einen Seite der Ebene :math:`B` auf die andere Seite dieser Ebene und in der Ebene :math:`hP` von der einen Seite der Geraden :math:`h` auf die andere Seite dieser Geraden übergeht, oder auch, wenn weder das eine noch das andere der Fall ist, so muss die Ebene :math:`B` eine Rückkehrebene des Büschels :math:`h` seyn.
+
+**209.** Angenommen dass :math:`s, B, xyz` das Vorige bedeuten, so werden
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - die Curve :math:`s` und die Regelfläche :math:`s` aus jedem Punkte :math:`M` durch eine Kegelfläche :math:`S` und den derselben sich anschmiegenden Ebenenbüschel :math:`S` projicirt. In Hinsicht auf den Strahl :math:`MB` der Kegelfläche, welcher nämlich den Punkt :math:`B` projicirt, und die ihm zugehörige Ebene :math:`MB` des Ebenenbüschels :math:`S` findet der Fall :math:`yz` oder :math:`\overline{xy}z` oder :math:`x\overline{yz}` oder :math:`xy` statt, je nachdem der Punkt :math:`M` der Punkt :math:`B` oder ein anderer Punkt der Geraden :math:`B` oder ein ausserhalb dieser Geraden befindlicher Punkt der Ebene :math:`B` ist, oder ausserhalb dieser Ebene liegt. In den drei ersten Fällen fällt die Ebene :math:`MB` mit der Ebene :math:`B`, in den beiden ersten auch die Gerade :math:`MB` mit der Geraden :math:`B` zusammen.
+     - die Regelfläche :math:`s` und der Ebenenbüschel :math:`s` von jeder Ebene :math:`N` in einer Curve :math:`K` und dem derselben sich anschmiegenden Strahlenbüschel :math:`K` geschnitten. In Hinsicht auf den Punkt :math:`NB` der Curve :math:`K`, in welchem nämlich die Ebene :math:`N` von der Geraden :math:`B` geschnitten wird, und den ihm zugehörigen Strahl des Büschels :math:`K` findet der Fall :math:`xy` oder :math:`x\overline{yz}` oder :math:`\overline{xy}z` oder :math:`yz` statt, je nachdem die Ebene :math:`N` die Ebene :math:`B` oder eine andere durch die Gerade :math:`B` gehende Ebene ist, oder diese Gerade im Punkte :math:`B` oder in einem andern Punkte schneidet. In den drei ersten Fällen fällt der Punkt :math:`NB` mit dem Punkte :math:`B`, in den beiden ersten auch die Gerade :math:`NB` mit der Geraden :math:`B` zusammen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **210.** Eine Curve :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird aus jedem Punkte, welcher in ihr liegt, aber
+     - Ein Ebenenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung, der einer Regelfläche sich anschmiegt, wird von jeder

@@ -1,0 +1,16 @@
+Folio 0163 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0163.png``
+- **Printed page**: 146
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of proof of Art. 259, Art. 260, start of Art. 261 (dual-column).
+- **Dual-column layouts**: Art. 261 begins at the bottom of the page as a two-column duality block separated by a centered vertical rule, continuing onto p. 147 (``0164.png``).
+- **Cross-folio continuity**:
+  - Top line completes the proof of Art. 259 begun at the bottom of p. 145 (``0162.png``).
+  - Both columns of Art. 261 break at the page bottom (left column mid-word ``ei-``) and continue at the top of p. 147 (``0164.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``zu einander``, ``projektivisch``, ``Curve``, ``projicirt``, ``muss``, ``u. s. w.``, ``Aehnliche``, ``n Ecks``.
+  - Turned letterpress sort in Art. 260 line 3 (``Pnnkt`` for ``Punkt``, inverted ``u``) normalized to ``Punkt``.
+  - In Art. 261 left column, ``a_2a_3..a_{n-1}a_n`` is printed with two leader dots in the original and normalized to ``\ldots`` in math mode.
+  - No diagrams or woodcuts (``graphics: []``).

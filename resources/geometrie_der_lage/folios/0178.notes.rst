@@ -1,0 +1,9 @@
+- **IA Scan**: ``0178``
+- **Printed Page**: ``161``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 278 (end), Art. 279 (complete dual-column), Art. 280 (start dual-column, continuing onto p. 162)
+- **Layout**: Mixed — single column (Art. 278), then continuous 2-column duality layout separated by a vertical rule for Art. 279 and start of Art. 280. Printer's signature ``11`` at bottom margin. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``projicirt``, ``heissen``, ``erstern``, ``letztern``, ``conjugirt``, dot-separated involution notation ``aa_1.bb_1.cc_1``.
+  - Preserved original 1847 haplography in Art. 279 right column (line 22R): ``deren jede Seite des Vierseits`` (for ``deren jede jede Seite``).
+  - Cross-folio continuity: continues Art. 278 from p. 160 (folio ``0177``) and breaks both dual columns of Art. 280 onto p. 162 (folio ``0179``).

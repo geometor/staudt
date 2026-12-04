@@ -2,6 +2,19 @@
 Changelog
 =========
 
+0.2.0 (2026-12-04)
+==================
+
+* **Complete 1847 Archival Folio Witness (236 Scans)**: Ingested and visually transcribed all 236 scans of Karl Georg Christian von Staudt's *Geometrie der Lage* (Nürnberg: Fr. Korn, 1847; Internet Archive ``geometriederlage00stauuoft``, University of Toronto Library) into ``resources/geometrie_der_lage/folios/`` (**221 unique printed pages** across 28 units + **15 documented skipped/rescan leaves**).
+* **Deterministic Source-First Assembler (``geometor.staudt.assemble``)**: Added ``src/geometor/staudt/assemble.py`` (``EDITION_SLUG = "geometrie_der_lage"``, ``assemble_edition``) compiling 100% of ``docsrc/geometrie_der_lage/`` directly from ``resources/geometrie_der_lage/``—Book Root ``.. collection::`` container, 28-unit German ``title-de.rst``, book-root ``summary.rst``, and all 28 units (*Vorwort*, *Inhalt*, §§ 1–25, *Anhang*, Arts. 1–360 + *Berichtigung*) across 4 synchronized tracks (``index.rst``, ``de.rst``, ``summary.rst``, ``notes.rst``) with lossless mid-page section splitting, cross-folio German hyphenation and 2-column ``duality-columns`` table merging, preserved canonical + legacy anchors, and deterministic **Archival Folio Provenance** tables.
+* **Book Codex Audit Compliance (``beitraege_1857`` & Sources)**: Added ``docsrc/beitraege_1857/summary.rst``, synchronized book-root track tabs and hidden toctree, added curated ``:excerpt:`` fields across ``beitraege_1857/sec_{19,20,29}``, and documented the 236-scan archival provenance and 15-leaf skip/rescan ledger in ``docsrc/sources/``.
+* **Regression Test Suite (``tests/test_assemble.py``)**: Added deterministic tests verifying 236-scan partitioning, lossless mid-page boundary splits, cross-folio duality-table healing, byte-for-byte cold rebuild parity, ``--check`` dry-run cleanliness, and zero ``.. py_file::`` / ``.. folio::`` directives.
+
+0.1.5 (2026-11-15)
+==================
+
+* Rebuilt codex documentation with ``photon-platform/publish`` ``v0.4.6`` so every inline ``.euclid-graphic`` SVG carries explicit ``viewBox`` pixel dimensions, per-diagram scoped ``<style>`` rules, and Nocturnal Codex dark/light theme parity.
+
 0.1.4 (2026-11-15)
 ==================
 
@@ -32,10 +45,4 @@ Changelog
 * **Codex II (*Vorlesungen über neuere Geometrie* 1882)**: Synchronized 4-track Bilingual Book Codex across 2 curated units covering Pasch's *Grundbegriffe* / *Grundsätze*, linear betweenness (§ 1), Pasch's Line–Triangle Separation Axiom (*IV. Grundsatz* in § 2, p. 21 & *10. Lehrsatz*, p. 25), ideal elements, and the § 12 hypothetico-deductive criterion (pp. 98–100).
 * **Exact Symbolic Straightedge-Only Library (``geometor.staudt``)**: Implemented ``construct_harmonic_fourth_straightedge``, ``verify_quadrangle_independence``, ``construct_von_staudt_addition``, ``construct_von_staudt_multiplication``, ``verify_golden_throw_identity``, ``demonstrate_pasch_axiom``, and symbolic Euclid ``I.16`` / ``I.21`` order-gap analyses with zero ``Float`` values and zero compass circles.
 * **Visual & Cross-Corpus Apparatus**: Generated 8 theme-adaptive ``.euclid-graphic`` SVGs, 4 runnable ``demos/`` scripts, SHA-256 verified German archival source witnesses, and cross-corpus concordance linking ``euclid``, ``elements``, ``pappus``, ``hilbert``, ``bertrand-russell``, ``hoenen``, ``altshiller-court``, ``lemoine``, and ``codes`` (``GeoCoq`` / ``LeanEuclid``).
-
-0.1.5
------
-*2026-11-15*
-
-- Rebuilt codex documentation with ``photon-platform/publish`` ``v0.4.6`` so every inline ``.euclid-graphic`` SVG carries explicit ``viewBox`` pixel dimensions, per-diagram scoped ``<style>`` rules, and Nocturnal Codex dark/light theme parity.
 

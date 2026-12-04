@@ -1,0 +1,9 @@
+- **IA Scan**: ``0088``
+- **Printed Page**: ``73``
+- **Section**: ``sec_11`` (§. 11. Von den Linien, Flächen und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 139 (end), Art. 140 (start, continuing onto p. 74)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``Reciproke``, ``Lässt``, ``reciproken``, ``andern``, ``schliesst``, ``überdiess``, ``Axen``, ``der Ebenenbündel`` (masculine gender).
+  - Faintly inked subscript ``1`` on ``s_1.`` in Art. 139 para. 3 line 7 (prints as a faint dot before the period); clearly ``s_1.`` matching ``des Büschels s_1`` on the next line.
+  - Cross-folio continuity: continues mid-word ``Ebenen-büschel`` from p. 72 (folio ``0087``) and breaks mid-phrase in Art. 140 after ``Punkte`` onto p. 74 (folio ``0089``).

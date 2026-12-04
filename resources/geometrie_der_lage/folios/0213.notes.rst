@@ -1,0 +1,11 @@
+- **IA Scan**: ``0213``
+- **Printed Page**: ``196``
+- **Section**: ``sec_24`` (end, Art. 327 II.) / ``sec_25`` (start, § 25. Flächen II. Ordnung., Art. 328)
+- **Articles**: Art. 327 II. (end of §. 24), Art. 328 (start of § 25, continuing onto p. 197)
+- **Layout**: Single column with a centered horizontal dividing rule above the two-line centered heading ``§ 25.`` / ``Flächen II. Ordnung.``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``mit einander``, ``andern``, ``gibt``, ``conjugirte``, ``conjugirten``, ``ausserhalb``, ``heissen``.
+  - Preserved von Staudt's centered-dot complementary tetrahedron notation :math:`AC \cdot BD` in Art. 327 II. line 3.
+  - Note that ``§ 25.`` is printed without a period after ``§`` (unlike ``§. 24.`` on p. 190), and begins on p. 196 (whereas the Table of Contents on p. VI lists ``197—203``).
+  - Omitted subscript on ``Ebene E`` (for ``E_1`` of p. 195) in line 1, and printed cross-reference ``(328)`` (likely intended for ``(324)``) in Art. 328 para 2 line 1, both preserved diplomatically.
+  - Cross-folio continuity: completes Art. 327 and §. 24 from p. 195 (folio ``0212``) and continues Art. 328 mid-sentence onto p. 197 (folio ``0214``).

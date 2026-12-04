@@ -1,0 +1,24 @@
+:folio: 0115
+:page: 100
+:section: sec_14
+:language: de
+
+**III.** Ist :math:`n = 4`, so sind die Figuren vier Dreiecke und drei Vierecke.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Die zwölf Seiten der vier Dreiecke sind zugleich die zwölf Seiten der drei Vierecke. Je zwei von den vier Geraden enthalten von einem der drei Vierecke zwei einander gegenüberliegende Seiten, von jedem der beiden übrigen aber zwei aufeinanderfolgende Seiten.
+     - Die zwölf Aussenwinkel der vier Dreiecke sind zugleich die zwölf Aussenwinkel der drei Vierecke. Je zwei von den vier Punkten sind in einem der drei Vierecke zwei einander gegenüberliegende, in jedem der beiden übrigen aber zwei aufeinanderfolgende Eckpunkte.
+
+**IV.** Ist :math:`n = 5`, so sind die Figuren fünf Dreiecke, fünf Vierecke und ein Fünfeck. Kommt nämlich zu vier Geraden, durch welche die Ebene in vier Dreiecke und drei Vierecke getheilt wird, noch eine fünfte Gerade hinzu, welche die erstern in vier Punkten schneidet, so werden durch die fünfte Gerade zwei von den vier Dreiecken und zwei von den drei Vierecken getheilt. Dass aber nicht jedes von diesen beiden Vierecken in ein Fünfeck und ein Dreieck und auch nicht jedes in zwei Vierecke getheilt werde, folgt aus II und III.
+
+----
+
+§. 14. Von den Körpern und den ihnen verwandten Gebilden.
+=========================================================
+
+**184.** Jeder körperliche Raum, welcher keine Linie unparer Ordnung in sich enthält, soll von nun an ein Körper und von der Fläche, welche ihn von dem übrigen Theile des unbegrenzten Raumes trennt, eingeschlossen heissen. Da hiernach der Schnitt eines Körpers mit einer Ebene entweder eine Figur oder der Inbegriff von zwei oder mehrern Figuren ist, und also ausserhalb eines Körpers unendlich viele Linien unparer Ordnung denkbar sind, so folgt, dass die Ergänzung eines Körpers kein Körper ist.
+
+Das Reciproke von einem Körper ist ein von einem Ebenenbündel begrenztes System von Ebenen, welches keinen Ebenen-

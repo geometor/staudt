@@ -1,0 +1,30 @@
+:folio: 0061
+:page: 46
+:section: sec_08
+:language: de
+
+das eine von zwei harmonischen Gebilden ein Schnitt des andern, so kann man auch sagen, dass je zwei getrennte Elemente eines jeden durch die ihnen nicht entsprechenden Elemente des andern harmonisch getrennt sind.
+
+.. list-table::
+   :class: duality-columns
+
+   * - Durch zwei Ebenen und einen ausserhalb derselben befindlichen Punkt ist eine dritte Ebene bestimmt, welche durch die Schnittlinie der beiden erstern geht und jeden Punkt enthält, der von dem gegebenen Punkte durch die gegebenen Ebenen harmonisch getrennt ist.
+     - Durch eine Ebene und zwei ausserhalb derselben befindliche Punkte ist ein dritter Punkt bestimmt, in welchem jede Ebene, welche von der gegebenen Ebene durch die gegebenen Punkte harmonisch getrennt ist, die durch diese Punkte bestimmte Gerade schneidet.
+
+Man kann hier für die Ausdrücke: Ebene, Schnittlinie, die Ausdrücke: Gerade, Schnittpunkt setzen, wenn man nur Elemente einer und derselben Ebene betrachtet.
+
+**99.** Die beiden Diagonalen eines ebenen Vierecks sind (93) durch die beiden Punkte, die beiden Diagonalen, eines Vierkants also durch die beiden Strahlen, in deren jedem ein Paar Gegenseiten sich schneiden, harmonisch getrennt.
+
+.. list-table::
+   :class: duality-columns
+
+   * - In einem vollständigen ebenen Vierecke sind je zwei Gegenseiten durch die beiden Punkte, in deren jedem von den vier übrigen Seiten zwei einander gegenüberliegende sich schneiden, harmonisch getrennt.
+     - In einem vollständigen Vierseite sind je zwei Gegenpunkte durch die beiden Geraden, deren jede von den vier übrigen Eckpunkten zwei einander gegenüberliegende verbindet, harmonisch getrennt.
+
+**100.** Wenn von zwei zu einander perspektivischen Dreiecken das eine :math:`ABC` um das andere :math:`A_1 B_1 C_1` und also dieses in das erstere beschrieben ist, so dass nämlich die Eckpunkte :math:`A_1, B_1, C_1` beziehlich in den Seiten :math:`BC, CA, AB` liegen, so ist (99)
+
+.. list-table::
+   :class: duality-columns
+
+   * - der Punkt :math:`S`, welcher mit je zwei homologen Eckpunkten in einer und derselben Geraden liegt, von jedem Punkte, in welchem ein Paar homologe Seiten sich schneiden, sowohl durch die
+     - die Gerade :math:`u`, welche je zwei homologe Seiten in einem und demselben Punkte schneidet, von jeder Geraden, welche ein Paar homologe Eckpunkte verbindet, sowohl durch die übrigen Eck-

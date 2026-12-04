@@ -1,0 +1,18 @@
+:folio: 0149
+:page: 132
+:section: sec_18
+:language: de
+
+Polare, so liegt jeder andere Punkt dieser Geraden ausserhalb seiner Polare.
+
+Jedes gerade Gebilde :math:`P`, welches nicht durch seinen Pol :math:`P_1` geht, liegt (215) mit dem ihm zugeordneten Strahlenbüschel :math:`P_1` involutorisch. Wenn nämlich der Punkt :math:`A` der Geraden :math:`P` der Pol der Geraden :math:`P_1A_1` ist, so ist auch der Punkt :math:`A_1`, in welchem diese Gerade von der Geraden :math:`P` geschnitten wird, der Pol der Geraden :math:`P_1A`. Die Gerade :math:`P` enthält entweder gar keinen Punkt, welcher in seiner Polare liegt, oder zwei solche Punkte, je nachdem der Winkel, welcher aus dem Punkte :math:`P_1` die Strecke :math:`AA_1` projicirt, der Strecke :math:`A_1 \cdot A` oder der Strecke :math:`A_1A` zugeordnet ist.
+
+Um noch, was hier vorausgesetzt wurde, zu beweisen, dass nämlich nicht jeder Punkt der Geraden :math:`P` in seiner Polare liege, nehme man an, dass die Punkte :math:`A, B` der Geraden :math:`P` die Pole der Geraden :math:`P_1A, P_1B` sind. Wenn nun dem Punkte :math:`G` der Geraden :math:`P_1A` die Gerade :math:`AH` zugeordnet ist, so ist auch dem Punkte :math:`H`, in welchem diese Gerade von der Geraden :math:`BP_1` geschnitten wird, die Gerade :math:`BG`, folglich der Geraden :math:`GH` der Schnittpunkt :math:`Q` von :math:`AH` und :math:`BG` und mithin dem Schnittpunkte :math:`C` von :math:`P` und :math:`GH` die Gerade :math:`P_1Q` zugeordnet, deren Spur in der Geraden :math:`P` vom Punkte :math:`C` durch die Punkte :math:`A, B` harmonisch getrennt ist.
+
+Liegt ein Punkt :math:`P_1` in seiner Polare :math:`P`, so giebt es nach dem Obigen in jeder andern Geraden, welche durch den Punkt :math:`P_1` geht, noch einen Punkt, welcher in seiner Polare liegt, und eben so in jedem Strahlenbüschel, dessen Mittelpunkt ein von :math:`P_1` verschiedener Punkt der Geraden :math:`P` ist, noch eine Gerade, welche durch ihren Pol geht.
+
+**236.** In einem ebenen Polarsysteme sind unendlich viele (absolute) Polardreiecke enthalten.
+
+Nimmt man nämlich in einer Geraden, welche nicht durch ihren Pol :math:`A` geht, einen Punkt :math:`B` an, dessen Polare die Gerade in einem andern Punkte :math:`C` schneidet, so ist jeder Eckpunkt des Dreiecks :math:`ABC` der Pol der ihm gegenüberliegenden Seite, daher dasselbe ein Polardreieck heisst.
+
+Sind den Eckpunkten eines Dreiecks die Seiten eines andern und also den Seiten des erstern die Eckpunkte des letztern zu-

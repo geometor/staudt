@@ -1,0 +1,12 @@
+:folio: 0129
+:page: 114
+:section: sec_15
+:language: de
+
+Wenn der Fall, welcher Statt findet, durch :math:`xyz` bezeichnet wird, und dem Ebenenbüschel :math:`s` in dem einen von zwei reciproken Systemen die Curve :math:`s_1` im andern entspricht, so findet in Hinsicht auf den der Ebene :math:`B` entsprechenden Punkt :math:`B_1` der Curve :math:`s_1`, den dazu gehörigen Strahl der ihr sich anschmiegenden Regelfläche und die dazu gehörige Ebene des beiden Gebilden sich anschmiegenden Ebenenbüschels der Fall :math:`zyx` Statt.
+
+**206.** Wenn in Hinsicht auf den Strahl :math:`B` einer abwickelbaren Regelfläche und die Ebene :math:`B` des ihr sich anschmiegenden Ebenenbüschels der Fall :math:`yz` Statt findet, und :math:`\overline{yz} = z^1` gesetzt wird, so erkennt man an der Combination :math:`yz^1`, in welcher das Zeichen :math:`-` Schneiden, das Zeichen :math:`+` aber Berühren bedeutet, ob die Fläche von einer durch die Gerade :math:`B` gehenden Ebene in dieser Geraden geschnitten oder berührt wird. Das letztere Zeichen in der Combination bezieht sich auf die Ebene :math:`B`, das erstere aber auf eine andere durch die Gerade :math:`B` gehende Ebene.
+
+Es ist hier ganz einerlei, ob ein die Fläche beschreibender Strahl um einen festen Punkt oder um einen in ihm sich bewegenden Punkt sich dreht. Im erstern Falle, in welchem die Fläche eine Kegelfläche ist, entspricht der Satz dem in 204 enthaltenen.
+
+**207.** Wenn in Hinsicht auf den Punkt :math:`B` einer gewundenen Curve :math:`s`, den Strahl :math:`B` der ihr sich anschmiegenden Regelfläche :math:`s` und die Ebene :math:`B` des beiden Gebilden sich anschmiegenden Ebenenbüschels :math:`s` der Fall :math:`xyz` Statt findet, und :math:`\overline{xy} = y_1`, :math:`\overline{xyz}` (oder :math:`\overline{y_1z}) = z_1` ist, so erkennt man an der Combination :math:`xy_1z_1`, in welcher das Zeichen :math:`-` Schneiden, das Zeichen :math:`+` aber Berühren bedeutet, ob die Curve von einer durch den Punkt :math:`B` gehenden Ebene in diesem Punkte geschnitten oder berührt wird. Das letzte Zeichen in der Combination bezieht sich auf die Ebene :math:`B`, das mittlere auf eine andere durch die Gerade :math:`B` gehende Ebene :math:`b` und das erste auf eine Ebene :math:`a`, welche die Gerade :math:`B` im Punkte :math:`B` schneidet. Ist z. B. :math:`xyz = -\;-\;-` und folglich :math:`xy_1z_1 = -\;+\;-`, so wird die Curve im Punkte :math:`B` von den Ebenen :math:`a, B` geschnitten, von der Ebene :math:`b` aber berührt. Ist :math:`xyz = -\;+\;+` und folglich :math:`xy_1z_1 = -\;-\;-`, so wird

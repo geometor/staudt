@@ -1,0 +1,14 @@
+:folio: 0222
+:page: 205
+:section: anhang
+:language: de
+
+senkrecht. Im erstern Falle soll der Büschel symmetrisch, im letztern aber rechtwinklig heissen.
+
+Nennt man in einer unendlich fernen Geraden je zwei Punkte, welche in zwei zu einander senkrechten Richtungen liegen, einander zugeordnet, so sind die Elemente des geraden Gebildes involutorisch gepaart. Wenn daher zwei Seiten eines vollständigen ebenen Vierecks, welche in einem Eckpunkte desselben sich schneiden, zu den ihnen gegenüberliegenden Seiten beziehlich senkrecht sind, so sind auch (222) die beiden übrigen Seiten zu einander senkrecht.
+
+**340.** Will man die Elemente eines ebenen Systems involutorisch so paaren, dass je zwei einander zugeordnete Gebilde congruent sind, so darf man nur entweder einen Punkt als Mittelpunkt oder eine Gerade als Axe (Symmetrallinie) annehmen. Im erstern Falle sind je zwei Punkte, welche vom Mittelpunkte gleichweit abstehen und mit ihm in einer und derselben Geraden liegen im letztern aber je zwei Punkte, welche von der Axe gleichweit abstehen und in einer zu ihr senkrechten Geraden liegen, einander zugeordnet. In einem centrischen ebenen Systeme ist also die Ordnungslinie die unendlich ferne Gerade, daher je zwei einander zugeordnete Gerade parallel sind und vom Mittelpunkte gleichweit abstehen. In einem symmetrischen ebenen Systeme ist der Ordnungspunkt der unendlich ferne Punkt, welcher in der zur Axe (Ordnungslinie) senkrechten Richtung liegt, daher je zwei einander zugeordnete Gerade einen Winkel einschliessen, welcher durch die Axe halbirt wird.
+
+**341.** In einem ebenen Polarsysteme heisst jede Gerade, welche der unendlich fernen Geraden, aber nicht sich selbst conjugirt ist, ein Durchmesser und der Richtung zugeordnet, in welcher ihr unendlich ferner Pol liegt. Jeder Durchmesser einer Curve II. Ordnung halbirt also (249) jede endliche Strecke, welche die ihm zugeordnete Richtung hat und von zwei Punkten der Curve begrenzt ist. — Alle Durchmesser einer Parabel sind zu einander parallel und mithin zu einer und derselben Richtung senkrecht, welcher die Axe der Parabel zugeordnet ist.
+
+**342.** Alle Durchmesser einer Ellipse oder Hyperbel schneiden sich in ihrem Mittelpunkte (dem Pole der unendlich fernen Gera-

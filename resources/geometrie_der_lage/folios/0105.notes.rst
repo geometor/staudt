@@ -1,0 +1,10 @@
+- **IA Scan**: ``0105``
+- **Printed Page**: ``90``
+- **Section**: ``sec_13`` (§. 13. Von den ebenen Figuren und den ihnen verwandten Gebilden.)
+- **Articles**: Art. 169 (complete), Art. 170 (start, dual-column, continuing onto p. 91)
+- **Layout**: Centered two-line section heading ``§. 13.`` / ``Von den ebenen Figuren und den ihnen verwandten Gebilden.`` at top, single-column prose for Art. 169, and dual-column duality block at bottom for Art. 170. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``heissen``, ``parer``, ``unparer``, ``Theile``, ``getheilt``, ``Projektion``, ``Projicirt``, ``ausserhalb``.
+  - Printer's wrong-sort/defective letter in Art. 169 para. 2 line 4: printed ``geschnitten vird`` (``v`` for ``w``), silently emended to ``geschnitten wird``.
+  - Period after ``13`` in ``§. 13.`` prints with a faint lower tail resembling a comma; normalized to period ``§. 13.``.
+  - Cross-folio continuity: §. 13 opens cleanly at top of p. 90; both columns of Art. 170 break onto p. 91 (folio ``0106``) at ``unparer`` / ``kei-``.

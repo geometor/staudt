@@ -1,0 +1,17 @@
+Folio 0159 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0159.png``
+- **Printed page**: 142
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 253 (dual-column ending + proof), Art. 254 (dual-column), Art. 255 (dual-column + proof).
+- **Dual-column layouts**: Two dual-column blocks separated by centered vertical rules — top 2-line continuation concluding Art. 253, and two-row block containing Art. 254 and Art. 255.
+- **Cross-folio continuity**:
+  - Top left and right columns complete the sentences broken at the bottom of p. 141 (``0158.png``).
+  - Art. 255 finishes cleanly at the bottom of p. 142; Art. 256 begins at the top of p. 143 (``0160.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``conjugirten``, ``Projicirt``, ``projicirt``, ``Curve``, ``projiciren``, ``zu einander``, ``projektivisch``.
+  - Turned letterpress sort in Art. 254 left column (``eiuer`` for ``einer``) normalized to ``einer``.
+  - Original foul-case misprint in Art. 254 left column preserved verbatim: ``Eckpunht`` (``h`` for ``k``).
+  - In Art. 255 left column, line wrap after ``Strahlenbüschel A`` omits the comma before ``B,``; preserved without inserting a comma (``:math:`A` :math:`B```).
+  - No diagrams or woodcuts (``graphics: []``).

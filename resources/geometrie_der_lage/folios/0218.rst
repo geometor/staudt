@@ -1,0 +1,22 @@
+:folio: 0218
+:page: 201
+:section: sec_25
+:language: de
+
+tern Systems die Ebene :math:`U` in der imaginären Ordnungscurve des erstern schneide und in dieser Curve die imaginäre Kegelfläche berühre, welche dieselbe aus dem Pole :math:`S` der Ebene :math:`U` projicire.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **333.** Eine Fläche II. Ordnung zu finden, welche durch eine gegebene Curve II. Ordnung :math:`s` und durch die vier Eckpunkte eines gegebenen Tetraeders :math:`ABCD` gehe, von welchen keiner in der Ebene :math:`U` der gegebenen Curve liegt.
+     - Eine Fläche II. Ordnung zu finden, welche eine gegebene Kegelfläche II. Ordnung in einer Curve berühre und den vier Flächen eines gegebenen Tetraeders sich anschmiege, von welcher keine durch den Mittelpunkt der gegebenen Kegelfläche geht.
+
+Es werde die Ebene :math:`U` von den Geraden :math:`AB, AC, AD` in den Punkten :math:`P, Q, R` geschnitten, deren Polaren in Hinsicht auf die gegebene Curve die Geraden :math:`p, q, r` seien. Sucht man nun in den Geraden :math:`AB, AC, AD` die Punkte :math:`P_1, Q_1, R_1`, so dass :math:`APBP_1, AQCQ_1, ARDR_1` harmonische Gebilde sind, so schneiden sich die Ebenen :math:`P_1p, Q_1q, R_1r` in dem Mittelpunkte :math:`S` der Kegelfläche, welche die gesuchte Fläche in der gegebenen Curve berührt. Liegt nämlich der Punkt :math:`A` nicht in der Kegelfläche :math:`S`, welche aus dem Schnittpunkte :math:`S` die Curve :math:`s` projicirt, so kann man nach 332 eine Fläche II. Ordnung :math:`F` finden, welche die Kegelfläche :math:`S` in der Curve :math:`s` berührt und durch den Punkt :math:`A` geht. Da nun in Hinsicht auf die Fläche :math:`F` der Punkt :math:`P` der Pol der Ebene :math:`Sp`, also dem Punkte :math:`P_1` conjugirt und :math:`APBP_1` ein harmonisches Gebilde ist, so geht die Fläche :math:`F` auch durch den Punkt :math:`B` und eben so durch die Punkte :math:`C, D`. Liegt aber der Punkt :math:`A` in der Kegelfläche :math:`S`, so geht diese auch durch die Punkte :math:`B, C, D` und ist also selbst die gesuchte Fläche.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **334.** Es sind ein Tetraeder :math:`ABCD` und eine Curve II. Ordnung :math:`s` gegeben, welche entweder mit keiner Fläche des Tetraeders einen Punkt gemein hat oder von jeder dieser vier Ebenen geschnitten wird, man soll eine Fläche II. Ordnung finden, wel-
+     - Es sind eine Kegelfläche II. Ordnung und ein Tetraeder gegeben, dessen Eckpunkte entweder alle vier in dem von der Kegelfläche eingeschlossenen Strahlenkegel oder alle vier ausserhalb desselben liegen; man soll eine Fläche II. Ordnung

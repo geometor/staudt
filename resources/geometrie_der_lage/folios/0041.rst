@@ -1,0 +1,12 @@
+:folio: 0041
+:page: 26
+:section: sec_05
+:language: de
+
+büschel, dessen Axe das erstere Gebilde nicht schneidet, auf einander zu beziehen, besteht darin, dass man das gerade Gebilde als einen Schnitt des Ebenenbüschels (mit der Geraden :math:`s`) betrachtet. Es liegt alsdann jeder Punkt des geraden Gebildes in der ihm entsprechenden Ebene des Büschels. Ist von einem Ebenenbüschel ein Strahlenbüschel und von diesem ein gerades Gebilde ein Schnitt, so ist auch das gerade Gebilde ein Schnitt des Ebenenbüschels.
+
+In zwei Strahlenbüscheln, welche Schnitte eines und desselben Ebenenbüschels sind, entsprechen einander je zwei Strahlen, welche in einer und derselben Ebene des Ebenenbüschels liegen, in zwei Strahlenbüscheln aber, welche Scheine eines und desselben geraden Gebildes sind, je zwei Strahlen, welche einen und denselben Punkt des geraden Gebildes projiciren.
+
+**60.** Betrachtet man ein ebenes System :math:`S` als Schnitt eines Strahlenbündels :math:`S_1`, dessen Mittelpunkt nämlich ausserhalb der Ebene :math:`S` liegt, und also den Strahlenbündel als einen Schein des ebenen Systems, so entspricht jedem Gebilde in :math:`S_1` ein Gebilde in :math:`S`, welches vom erstern die Spur ist, und jedem Gebilde in :math:`S` ein Gebilde in :math:`S_1`, welches das erstere projicirt. Ist :math:`S_1` ein gewöhnlicher Strahlenbündel und :math:`S` eine eigentliche Ebene, so entspricht der zu dieser Ebene parallelen Ebene :math:`P` des Bündels die unendlich ferne Gerade des ebenen Systems, jeder andern Ebene eine eigentliche Gerade, jedem Ebenenbüschel, dessen Axe in der Ebene :math:`P` liegt, ein Parallelstrahlenbüschel, jedem andern Ebenenbüschel ein gewöhnlicher Strahlenbüschel u. s. w. Ist :math:`S_1` ein Parallelstrahlenbündel, so entspricht jedem eigentlichen Elemente ein eigentliches Element und jedem uneigentlichen Elemente ein uneigentliches Element. Wenn endlich :math:`S` die unendlich ferne Ebene ist, so entspricht jedem Strahle des Bündels ein unendlich ferner Punkt, jeder Ebene eine unendlich ferne Gerade, jedem Strahlenbüschel ein unendlich fernes gerades Gebilde und jedem Ebenenbüschel ein unendlich ferner Strahlenbüschel.
+
+Nennt man in zwei gewöhnlichen Strahlenbündeln je zwei Strahlen, welche einerlei Richtung haben, einander entsprechend, so betrachtet man die Strahlenbündel als Scheine eines und desselben ebenen Systems, dessen Träger nämlich die unendlich ferne Ebene

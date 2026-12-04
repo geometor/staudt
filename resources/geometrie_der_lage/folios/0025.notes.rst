@@ -1,0 +1,6 @@
+- **IA Scan**: ``0025`` (leaf 24)
+- **Printed Page**: 10 (centered ``10`` at top)
+- **Section**: ``sec_02``
+- **Role**: ``content``
+- **Articles**: ``23.`` (cont.), ``24.``, ``25.``, ``26.`` (begins; continues on folio ``0026``)
+- **Notes**: Preserves 1847 orthography and syntax (``getheilt``, ``andern``, ``heisst``, ``ausserhalb``, ``eines flachen Winkel`` [printed verbatim without genitive ``-s``], ``heissen``, ``zu einander``, ``vollkommne``, ``erstern``). Introduces von Staudt's raised-dot complementary-angle notation ``ab, a·b`` in Article 25. Typographical notes: turned ``n`` sort in ``Strahleu-`` (Article 25 paragraph 2 line 1, normalized to ``Strahlen-``) and ``jm Sinne`` for ``im Sinne`` (Article 25 paragraph 3 line 2, normalized to ``im``). No diagrams (``graphics: []``).

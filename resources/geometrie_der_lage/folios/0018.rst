@@ -1,0 +1,15 @@
+.. note:: Printed page ``3`` (§. 1., Articles 6 cont.–8).
+
+Theile einer jeden von den beiden Flächen auf :math:`\left\{\begin{smallmatrix}\text{einerlei}\\\text{entgegengesetzten}\end{smallmatrix}\right\}` Seite (n) der andern liegen. Zwei Flächen berühren sich in einem Punkte, durch welchen beide gehen, wenn der zunächst um ihn herum liegende Theil einer jeden von den beiden Flächen ganz auf einerlei Seite der andern liegt.
+
+Wenn eine Linie, welche in der einen von zwei sich schneidenden Flächen liegt, die Schnittlinie derselben in einem Punkte :math:`\left\{\begin{smallmatrix}\text{schneidet}\\\text{berührt}\end{smallmatrix}\right\}`, so :math:`\left\{\begin{smallmatrix}\text{schneidet}\\\text{berührt}\end{smallmatrix}\right\}` sie in demselben Punkte auch die andere Fläche. Berühren sich zwei Flächen in einem Punkte oder in einer Linie, so wird auch jede von den beiden Flächen von allen Linien berührt, welche in der andern liegen und durch den Berührungspunkt oder einen Punkt der Berührungslinie gehen.
+
+**7.** Eine Linie, welche, wenn sie in zwei Punkten festgehalten ist, ihre Lage nicht ändern kann, heisst gerade. Eine Linie heisst gebrochen, wenn sie aus geraden Linien zusammengesetzt ist, ohne gerade zu seyn; — krumm, wenn kein Theil derselben gerade ist; — gemischt, wenn sie aus geraden und krummen Linien zusammengesetzt ist.
+
+Ein gerades Gebilde ist im Allgemeinen der Inbegriff von allen Punkten (Elementen), welche eine Gerade (unbegrenzte gerade Linie) erfüllen, und von welchen man annehmen kann, dass jeder seine Stelle in der Geraden, auch wenn diese bewegt wird, unverrückt beibehalte. Ein gerades Gebilde im engern Sinne besteht aus einzelnen Punkten oder auch Stücken einer Geraden.
+
+Eine Fläche, welche durch die Bewegung einer Geraden erzeugt werden kann, heisst eine Regelfläche.
+
+**8.** Zwischen je zwei Punkten ist eine von ihnen begrenzte, durch je zwei Punkte eine unbegrenzte gerade Linie möglich. Zwei Gerade können hiernach, wenn sie nicht ganz in einander fallen sollen, höchstens einen Punkt gemein haben. Ist ein nicht gerades Gebilde nur in zwei Punkten festgehalten, so kann es noch um die durch diese beiden Punkte bestimmte Gerade gedreht werden.
+
+Eine Gerade wird, wenn sie als Element erscheint, auch ein Strahl genannt und durch jeden in ihr angenommenen Punkt in

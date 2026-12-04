@@ -1,0 +1,16 @@
+Folio 0166 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0166.png``
+- **Printed page**: 149
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 264, start of Art. 265.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Opens §. 20 cleanly at the top of p. 149 after the closing rule on p. 148 (``0165.png``).
+  - Bottom sentence of Art. 265 breaks after ``sowohl unter sich als auch`` and continues onto p. 150 (``0167.png``).
+- **Typographical & orthographic observations**:
+  - Two-line centered section heading ``§. 20.`` / ``Projektivische Beziehungen zwischen Curven II. Ordnung.``.
+  - 1847 orthography preserved verbatim: ``Curven``, ``Curve``, ``projektivisch``, ``aufeinander``, ``andern``, ``collineär``, ``muss``, ``zu einander``, ``projicirt``, ``projiciren``, ``Eben so``.
+  - Two original 1847 print misprints preserved verbatim: ``D_1`` (for ``P_1``) in Art. 264 paragraph 2 (``die Punkte A_1, B_1, C_1, D_1 des andern``), and ``projektieisch`` (``e`` for ``v``) in Art. 265 paragraph 1.
+  - No diagrams or woodcuts (``graphics: []``).

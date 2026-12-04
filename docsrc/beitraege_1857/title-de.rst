@@ -8,7 +8,7 @@
 :persons_label: Personenregister
 :bibliography_label: Bibliographie
 :glossary_label: Glossar
-:tracks: English: index | German: title-de
+:tracks: English: index | German: title-de | Summary: summary
 
 .. _beitraege-1857-title-de:
 

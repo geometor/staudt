@@ -1,0 +1,12 @@
+:folio: 0225
+:page: 208
+:section: anhang
+:language: de
+
+strahlenbüschel, von welchen der eine die Richtung der Geraden :math:`p` und der andere die Richtung der Geraden :math:`p_1` hat, wenn auf jeden Strahl des einen der ihm conjugirte Strahl des andern bezogen wird, zu einander projektivisch sind, demnach von der Axe :math:`a` in zwei zu einander projektivischen geraden Gebilden geschnitten werden, und je zwei homologe Punkte dieser Gebilde einander doppelt entsprechen, so folgt auch der letztere Theil des Satzes.
+
+Wenn die Curve eine Parabel ist und also die beiden Parallelstrahlenbüschel die unendlich ferne Gerade entsprechend gemein haben, so ist der unendlich ferne Punkt :math:`G` des involutorischen geraden Gebildes :math:`a` sich selbst zugeordnet, daher der andere Ordnungspunkt :math:`F` derselben, welcher der Brennpunkt der Parabel heisst, von je zwei einander zugeordneten Punkten gleichweit absteht. Ist aber die Curve eine Ellipse oder Hyperbel, so enthält das erwähnte Gebilde, da dem unendlich fernen Punkte :math:`U` desselben der Mittelpunkt :math:`M` der Curve zugeordnet ist, entweder zwei von diesem Punkte gleichweit abstehende Ordnungspunkte (Brennpunkte) oder gar keinen Ordnungspunkt, je nachdem die Gerade :math:`a` die Hauptaxe oder die andere Axe der Curve ist (je nachdem die Geraden :math:`p, p_1` durch die Punkte :math:`M, U` nicht getrennt oder getrennt sind).
+
+Schneiden sich also zwei zu einander senkrechte Gerade im Brennpunkte :math:`F` einer Parabel oder in einem von den beiden Brennpunkten :math:`F, G` einer Ellipse oder Hyperbel, welche nämlich mit ihnen in einerlei Ebene liegt, so sind sie in Hinsicht auf die Curve einander conjugirt. Dasselbe ist der Fall, wenn die zu einander senkrechten Gerade :math:`SP, SP_1` durch die Punkte :math:`F, G` harmonisch getrennt sind und also die von den beiden Geraden :math:`SF, SG` eingeschlossenen Winkel halbiren. Liegt der Punkt :math:`S` in der Curve, so ist die eine von den beiden Geraden :math:`SP, SP_1` eine Tangente derselben. Wenn aber im Punkte :math:`S` zwei Tangenten der Curve sich schneiden, so werden auch die Winkel, welche diese Tangenten mit einander bilden, durch die Geraden :math:`SP, SP_1` halbirt.
+
+**346.** Die :math:`\left\{\begin{smallmatrix}\text{Summe}\\\text{Differenz}\end{smallmatrix}\right\}` von je zwei endlichen Strecken :math:`FS, GS`,

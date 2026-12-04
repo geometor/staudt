@@ -1,0 +1,10 @@
+- **IA Scan**: ``0055``
+- **Printed Page**: ``40``
+- **Section**: ``sec_07`` (§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.)
+- **Articles**: Art. 87 (end), Art. 88 (3D complete quadrangle theorem + proof remark), Art. 89 (start, continuing onto p. 41)
+- **Layout**: Upper prose (Art. 87 end), large 2-column duality block separated by a vertical rule covering Art. 87 para. 2 and Art. 88 (rendered via ``.. list-table::`` with ``:class: duality-columns``), followed by full-width proof note and Art. 89. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Printer's misprint ``Dreiechs`` (for ``Dreiecks``) at the end of Art. 87 para. 2 right column preserved verbatim.
+  - Turned ``n`` letterpress sorts silently emended: Art. 88 right col ``übrigeu`` → ``übrigen``; Art. 89 bottom line ``eiuen`` → ``einen`` and ``Geradeu`` → ``Geraden``.
+  - Preserved 1847 orthography and inflection verbatim: ``jeder Seiten`` (weak dative singular), ``andern``, ``heisst``, ``heissen``, ``nSeiten``, ``nKanten``, ``nEcke``, ``nSeite``, ``u. s. w.``, ``auf einander``, ``zu einander``, ``concentrisch``, ``perspektivisch``.
+  - Cross-folio continuity: continues Art. 87 from p. 39 (folio ``0054``) and breaks mid-sentence in Art. 89 onto p. 41 (folio ``0056``).

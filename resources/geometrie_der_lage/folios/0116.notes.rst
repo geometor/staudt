@@ -1,0 +1,15 @@
+Folio 0116 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0116.png``
+- **Printed page**: 101
+- **Section**: ``sec_14`` (§. 14. Von den Körpern und den ihnen verwandten Gebilden.)
+- **Articles**: Conclusion of Art. 184, Art. 185 (dual-column statement + proof), Art. 186 (dual-column statement + proof), opening line of Art. 187.
+- **Dual-column layouts**: Two side-by-side duality passages separated by centered vertical rules (Art. 185 statement; Art. 186 statement).
+- **Cross-folio continuity**:
+  - Top line begins mid-word ``büschel`` completing ``Ebenen-`` from p. 100 (``0115.png``).
+  - Bottom line of Art. 187 breaks mid-sentence onto p. 102 (``0117.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``unparer``, ``parer``, ``heissen``, ``Theile``, ``Theil``, ``Raumtheilen``, ``getheilt``, ``aneinanderstossen``, ``eben so oft``, ``mehrern``, ``andern``, ``sey``, ``erstern``, ``seyn``, ``collineären``.
+  - Art. 186 proof prints ``mit dem Punkt B`` (without dative ``-e``) alongside ``vom Punkte B`` two lines below; preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

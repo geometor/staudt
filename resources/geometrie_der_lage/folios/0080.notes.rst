@@ -1,0 +1,10 @@
+- **IA Scan**: ``0080``
+- **Printed Page**: ``65``
+- **Section**: ``sec_10`` (§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.)
+- **Articles**: Art. 129 (continued: end of I., complete II., start of III., continuing onto p. 66)
+- **Layout**: Single column. Quire signature ``5`` centered-right below bottom line. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - 1847 orthography preserved verbatim: ``projicirt``, ``auf einander`` (I.) / ``aufeinander`` (II., III.), ``diess``, ``ausserhalb``, ``collineär``, ``reciprok``, ``andern``, ``erstern``, ``letztern``, ``u. s. w.``.
+  - Two printer's turned-letter errors in III. silently emended: line 2 ``anfeinander`` → ``aufeinander``; bottom line ``eiu`` → ``ein``.
+  - Quire signature: ``5`` at bottom of p. 65.
+  - Cross-folio continuity: continues mid-phrase from p. 64 (folio ``0079``) and breaks mid-phrase at ``und ein`` onto p. 66 (folio ``0081``).

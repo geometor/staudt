@@ -1,0 +1,10 @@
+- **IA Scan**: ``0189``
+- **Printed Page**: ``172``
+- **Section**: ``sec_22`` (§. 21 conclusion; §. 22. Von den Linien II. Ordnung überhaupt. — start)
+- **Articles**: Art. 295 (end: cases 4–6 + remark on imaginary order curves), §. 22 heading, Art. 296 (complete)
+- **Layout**: Single column with centered section-closing horizontal rule separating §. 21 and §. 22. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``giebt``, ``mit einander``, ``andern``, ``conjugirt``, ``sey``, ``Statt finden``, ``hievon``.
+  - Four turned letterpress sorts silently emended: line 3 ``iu`` (turned ``n``) → ``in``; line 20 ``schueiden`` (turned ``n``) → ``schneiden``; line 25 ``findeu`` (turned ``n``) → ``finden``; §. 22 heading ``Vou`` (turned ``n``) → ``Von``.
+  - Cross-reference ``(309)`` in case 6 points forward to §. 23.
+  - Cross-folio continuity: concludes Art. 295 and §. 21 from p. 171 (folio ``0188``); opens §. 22 with complete Art. 296.

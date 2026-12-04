@@ -1,0 +1,9 @@
+- **IA Scan**: ``0224``
+- **Printed Page**: ``207``
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: Art. 344 (end, Frégier point & osculating circle), Art. 345 (start, focal involution on axes, continuing onto p. 208)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Grösse``, ``mit einander``, ``Curve``, ``collineär``, ``aufeinander``, ``andern``, ``erstern``, ``letztern``, ``am Innigsten``, ``projicirt``, ``Projektion``, ``Axe``, ``Axen``, ``gibt``, ``conjugirte``, ``zu einander``, ``sey``, ``conjugirten``, ``schliessen``.
+  - Missing comma after ``p eine Gerade`` in Art. 345 para 2 line 1 preserved verbatim.
+  - Cross-folio continuity: concludes Art. 344 from p. 206 (folio ``0223``) and breaks mid-word ``Parallel-`` in Art. 345 onto p. 208 (folio ``0225``).

@@ -1,0 +1,16 @@
+:folio: 0099
+:page: 84
+:section: sec_12
+:language: de
+
+der Geraden :math:`b` und also auch von der Geraden :math:`a` parmal oder unparmal geschnitten wird.
+
+Eine Fläche :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung wird hiernach von jeder Ebene (Fläche erster Ordnung), welche kein Stück derselben in sich enthält, in einer Linie :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung geschnitten.
+
+Wird eine Winkelfläche von einer nicht durch ihren Mittelpunkt gehenden Geraden in :math:`n` Punkten geschnitten, so wird sie von der Ebene, welche diese Gerade aus jenem Punkte projicirt, in :math:`n` Strahlen geschnitten, woraus hervorgeht, dass die obige Erklärung mit 20 und also auch mit 17 in Uebereinstimmung ist. Der Mittelpunkt einer geschlossenen Winkelfläche parer Ordnung ist, wenn Punkte als Elemente der Fläche betrachtet werden, ein Punkt, in welchem sie sich selbst berührt, welcher also, wenn in ihm die Fläche von einer Geraden geschnitten wird, zweimal zu zählen ist.
+
+**157.** Zwei geschlossene Linien, welche in einerlei Ebene liegen, schneiden sich parmal, wenn entweder beide von parer Ordnung sind, oder die eine von parer und die andere von unparer Ordnung ist; — unparmal aber, wenn beide von unparer Ordnung sind. Folgt aus 17, wenn man das ebene System als einen Schnitt eines gewöhnlichen Strahlenbündels betrachtet.
+
+**158.** Eine geschlossene Fläche :math:`F` und eine ausserhalb derselben befindliche geschlossene Linie :math:`s` schneiden sich unparmal, wenn beide von unparer Ordnung sind, in jedem andern Falle aber parmal.
+
+Es sey :math:`st` eine stetige Aufeinanderfolge von geschlossenen Linien, deren jede ausserhalb der Fläche :math:`F` liegt, so wird diese Fläche entweder von jeder der Linien parmal oder von jeder unparmal geschnitten, indem die Anzahl der Schnittpunkte beim stetigen Uebergange von einer Linie zu einer andern nur um eine pare Zahl sich vermehren oder vermindern kann. Aus demselben Grunde sind die Linien entweder alle von parer oder alle von unparer Ordnung. Da man nun annehmen kann, dass die Linie :math:`t` in einer Ebene :math:`G` liege, welche von der Fläche :math:`F` kein Stück

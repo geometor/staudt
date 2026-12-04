@@ -1,0 +1,26 @@
+:folio: 0128
+:page: 113
+:section: sec_15
+:language: de
+
+sener Strahlenbüschel :math:`s` sich anschmiegt, hat eine pare oder unpare Anzahl von
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Wendepunkten, je nachdem sie von parer oder unparer Ordnung ist.
+     - Rückkehrpunkten, je nachdem der Strahlenbüschel :math:`s` von parer oder unparer Ordnung ist.
+
+Wenn nämlich die Curve :math:`m` Wendepunkte hat, und von einer Geraden :math:`u`, welche weder durch einen dieser Punkte geht, noch dem Strahlenbüschel :math:`s` angehört, in :math:`n` Punkten geschnitten wird, so enthält (201) der Schnitt dieses Büschels mit der Geraden :math:`u` :math:`m + n` Rückkehrpunkte, woraus man (202) schliessen kann, dass die Zahlen :math:`m, n` entweder beide pare oder beide unpare Zahlen sind.
+
+**204.** Wenn in Hinsicht auf einen Punkt :math:`B` einer ebenen Curve und den dazu gehörigen Strahl :math:`B` des ihr sich anschmiegenden Strahlenbüschels der Fall :math:`xy` Statt findet, und :math:`\overline{xy}` durch :math:`y_1` bezeichnet (:math:`= y_1` gesetzt) wird, so kann man an der Combination :math:`xy_1`, in welcher das Zeichen :math:`-` Schneiden, das Zeichen :math:`+` aber Berühren bedeutet, sogleich erkennen, ob die Curve von einer durch den Punkt :math:`B` gehenden Geraden in diesem Punkte geschnitten oder berührt wird. Das erstere Zeichen in der Combination bezieht sich auf eine von :math:`B` verschiedene Gerade, das letztere aber auf diese Gerade. Will man umgekehrt aus der Combination :math:`xy_1` die Combination :math:`xy` ableiten, so darf man nur bemerken, dass :math:`y = \overline{xy_1}` ist. Es sey z. B. :math:`xy_1 = -\;-`, so dass also die Curve von jeder durch den Punkt :math:`B` gehenden Geraden in diesem Punkte geschnitten wird, so ist :math:`xy = -\;+` und mithin der Punkt :math:`B` ein gewöhnlicher Wendepunkt. Es sind hiedurch die in 198 enthaltenen Sätze unter ein einfaches Gesetz gebracht.
+
+**205.** In Hinsicht auf einen Punkt :math:`B` einer gewundenen Curve :math:`s`, den dazu gehörigen Strahl :math:`B` der ihr sich anschmiegenden Regelfläche und die dazu gehörige Ebene des beiden Gebilden sich anschmiegenden Ebenenbüschels muss einer von den acht Fällen
+
+.. math::
+
+   -\;-\;-, \quad -\;-\;+, \quad -\;+\;-, \quad -\;+\;+ \\
+   +\;-\;-, \quad +\;-\;+, \quad +\;+\;-, \quad +\;+\;+
+
+Statt finden. Im ersten Falle heisst der Punkt :math:`B` ein gewöhnlicher Punkt der Curve.

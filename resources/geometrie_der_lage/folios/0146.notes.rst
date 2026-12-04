@@ -1,0 +1,16 @@
+Folio 0146 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0146.png``
+- **Printed page**: 129
+- **Section**: ``sec_17`` (§. 17. Involutorische Systeme.)
+- **Articles**: Conclusion of Art. 230, Art. 231, start of Art. 232.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes the final sentence of Art. 230 from p. 128 (``0145.png``).
+  - Bottom line breaks mid-word ``Bün-`` (continued as ``dels A ...`` on p. 130 / ``0147.png``).
+- **Typographical & orthographic observations**:
+  - Quire signature mark ``9`` printed in the bottom margin.
+  - 1847 orthography preserved verbatim: ``collineären``, ``diess``, ``andern``, ``projicirt``, ``Curve``, ``unparer``, ``parer``, ``Theile``, ``theilt``, ``getheilt``, ``collineär``, ``aufeinander`` / ``auf einander``, ``perspektivisch``, ``concentrische``.
+  - Original print variants preserved verbatim: ``Ordnunglinien`` (line 13–14, lacking linking ``s``) and ``Jedem Punkts P`` (final line, typographical error for ``Punkte``).
+  - No diagrams or woodcuts (``graphics: []``).

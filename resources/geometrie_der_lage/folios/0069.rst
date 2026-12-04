@@ -1,0 +1,16 @@
+:folio: 0069
+:page: 54
+:section: sec_09
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - desselben dritten geraden Gebildes betrachtet werden. Projicirt man nämlich das gerade Gebilde :math:`u` aus irgend einem Punkte :math:`M` und das gerade Gebilde :math:`u_1` aus einem andern Punkte :math:`M_1` der Geraden :math:`MA`, so erhält man zwei zu einander projektivische Strahlenbüschel, welche den Strahl :math:`MM_1` entsprechend gemein haben und also (108) Scheine eines und desselben dritten Gebildes :math:`u_2` sind.
+     - trachtet werden, welche Schnitte eines und desselben dritten Büschels sind. Wird nämlich der Büschel :math:`S` von irgend einer Geraden :math:`v` und der Büschel :math:`S_1` von einer andern durch den Punkt :math:`av` gehenden Geraden :math:`v_1` geschnitten, so erhält man zwei zu einander projektivische gerade Gebilde, welche den Punkt :math:`vv_1` entsprechend gemein haben und also Schnitte eines und desselben Strahlenbüschels sind.
+
+Wenn die Gerade :math:`u_2`, welche von je zwei homologen Strahlen :math:`MB, M_1 B_1` der Büschel :math:`M, M_1` in einem und demselben Punkte geschnitten wird, nicht durch den Punkt :math:`A` geht, so haben die Gebilde :math:`u, u_1` noch einen Punkt entsprechend gemein. Sollen also zwei in einer und derselben Geraden befindliche gerade Gebilde (oder zwei concentrische Strahlenbüschel, welche in einerlei Ebene liegen, oder zwei Ebenenbüschel, welche eine gemeinschaftliche Axe haben) projektivisch so aufeinander bezogen werden, dass sie nur ein Element :math:`A`, welches gegeben ist, entsprechend gemein haben, so kann man nur noch zu einem Elemente :math:`B` des einen Gebildes das homologe Element :math:`B_1` des andern nach Belieben annehmen.
+
+In 104 wurde noch nicht beachtet, dass projektivische gerade Gebilde in einer und derselben Geraden liegen können. Zwei solche Gebilde heissen perspektivisch liegend, wenn wenigstens ein Element des einen mit dem homologen Elemente des andern zusammenfällt. Eben so heissen zwei Strahlenbüschel, welche concentrisch sind und zugleich in einerlei Ebene liegen, so wie auch zwei Ebenenbüschel, welche eine gemeinschaftliche Axe haben, perspektivisch liegend, wenn sie wenigstens ein Element entsprechend gemein haben.
+
+**112.** Aus 110 geht hervor, dass zwei projektivische gerade Gebilde, wenn sie auch nicht Schnitte eines und desselben Strahlenbüschels sind, doch als das erste und letzte von drei oder vier

@@ -1,0 +1,6 @@
+- **IA Scan**: ``0019`` (leaf 18)
+- **Printed Page**: 4 (centered ``4`` at top)
+- **Section**: ``sec_01``
+- **Role**: ``content``
+- **Articles**: ``8.`` (cont.), ``9.``, ``10.``, ``11.`` (continues onto folio ``0020``)
+- **Notes**: Preserves 1847 orthography (``getheilt``, ``andern``, ``heissen``, ``projicirt``, ``erstern``, ``letztern``, ``Theil``, ``dass``, ``Winkelraume``, ``mit einander``). Small ink speck between ``den`` and ``Punkt`` in Article 8 paragraph 2 final line. No diagrams (``graphics: []``).

@@ -1,0 +1,15 @@
+Folio 0170 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0170.png``
+- **Printed page**: 153
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Conclusion of Art. 270 (dual-column ending + second dual-column corollary + full-width remark), start of Art. 271 (enunciation + start of Case I).
+- **Dual-column layouts**: Top dual-column block containing two rows separated by a centered vertical rule (completing the broken sentence of Art. 270 from p. 152 / ``0169.png`` and adding its dual corollary).
+- **Cross-folio continuity**:
+  - Top left and right columns complete Art. 270 from the bottom of p. 152 (``0169.png``).
+  - Bottom line breaks after ``Jedes gerade Gebilde SPP_1R;`` and continues onto p. 154 (``0171.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``Curve``, ``Curven``, ``conjugirt``, ``projiciren``, ``mit einander``, ``collineäre``, ``andern``, ``erstern``, ``letztern``, ``Theile``, ``einstimmig- oder entgegengesetzt-perspektivisch``, ``seyen``, ``sey``, ``ausserhalb``.
+  - Original grammatical/punctuation quirks preserved verbatim: ``der Winkel a_1u, welche die ...`` (for ``welcher``) and trailing semicolon ``SPP_1R;`` before the relative clause ``welches`` on p. 154.
+  - No diagrams or woodcuts (``graphics: []``).

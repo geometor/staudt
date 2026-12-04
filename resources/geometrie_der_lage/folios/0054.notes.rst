@@ -1,0 +1,11 @@
+- **IA Scan**: ``0054``
+- **Printed Page**: ``39``
+- **Section**: ``sec_07`` (§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.)
+- **Articles**: Art. 84 (end), Art. 85 (+ Anm.), Art. 86, Art. 87 (start, continuing onto p. 40)
+- **Layout**: Three 2-column duality blocks separated by vertical rules (end of Art. 84; Art. 85; Art. 86), separated by full-width prose and a smaller-type indented note (``A n m.`` letterspaced). Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Multiplication dot in denominators printed on baseline as ``2.3``; rendered unambiguously as ``2 \cdot 3``.
+  - Turned ``n`` letterpress sorts silently emended: Art. 84 left col ``n(u-1)`` → ``n(n - 1)``; Art. 86 right col line 4 ``vou`` → ``von``.
+  - Printer's misprint ``ebeno`` (for ``ebene``) in ``Anm.`` line 3 preserved verbatim.
+  - Preserved 1847 orthography verbatim: ``nEck``, ``nKant``, ``nFlach``, ``nSeite``, ``nSeit``, ``nKante``, ``nEcke``, ``u. s. w.``, ``projicirt``, ``heissen``, ``auf einander``.
+  - Cross-folio continuity: completes Art. 84 from p. 38 (folio ``0053``) and breaks mid-sentence in Art. 87 onto p. 40 (folio ``0055``).

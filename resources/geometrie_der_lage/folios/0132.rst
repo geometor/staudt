@@ -1,0 +1,21 @@
+:folio: 0132
+:page: 117
+:section: sec_15
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - kein Rückkehrpunkt derselben ist, durch eine Winkelfläche :math:`\left\{\begin{smallmatrix}\text{unparer}\\\text{parer}\end{smallmatrix}\right\}` Ordnung, aus jedem Rückkehrpunkte aber durch eine Winkelfläche :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung projicirt.
+     - Ebene, die ihm angehört, aber keine Rückkehrebene desselben ist, in einem Strahlenbüschel :math:`\left\{\begin{smallmatrix}\text{unparer}\\\text{parer}\end{smallmatrix}\right\}` Ordnung, von jeder Rückkehrebene aber in einem Strahlenbüschel :math:`\left\{\begin{smallmatrix}\text{parer}\\\text{unparer}\end{smallmatrix}\right\}` Ordnung geschnitten.
+
+Wenn nämlich eine Ebene, welche durch den Punkt :math:`S` der Curve, aber nicht durch die in diesem Punkte derselben sich anschmiegende Gerade geht, die Curve in :math:`n` Punkten schneidet, so schneidet sie die Fläche, welche aus dem Punkte :math:`S` die Curve projicirt, in :math:`n` oder :math:`n - 1` Strahlen, je nachdem der Punkt :math:`S` ein Rückkehrpunkt oder kein Rückkehrpunkt der Curve ist.
+
+**211.** Die Anzahl :math:`m` der Rückkehrpunkte einer geschlossenen gewundenen Curve :math:`s` ist eine pare oder unpare Zahl, je nachdem die der Curve sich anschmiegende Regelfläche :math:`s` von parer oder unparer Ordnung ist. Dasselbe gilt von der Anzahl :math:`n` der Rückkehrebenen des der Regelfläche :math:`s` sich anschmiegenden Ebenenbüschels :math:`s`.
+
+Die Regelfläche :math:`s` wird nämlich nach 209 von jeder Ebene, welche durch keinen Strahl derselben geht, in einer Curve geschnitten, welche :math:`n` Wendepunkte hat, woraus (203) der letztere Satz folgt. Es ist aber hiedurch auch der erstere (reciproke) Satz bewiesen. 167.
+
+**212.** Die Anzahl :math:`r` der Rückkehrstrahlen einer geschlossenen Regelfläche :math:`s`, welche einer gewundenen Curve sich anschmiegt, ist eine pare Zahl, wenn die Curve :math:`s` und der ihr sich anschmiegende Ebenenbüschel entweder beide von parer oder beide von unparer Ordnung sind. Ist aber das eine von diesen beiden Gebilden von parer und das andere von unparer Ordnung, so ist :math:`r` eine unpare Zahl.
+
+Es werde die Curve :math:`s` von einer Ebene, welche weder durch einen ungewöhnlichen Punkt der Curve noch durch einen Strahl der Regelfläche :math:`s` geht, in :math:`n` Punkten geschnitten, so hat (209) die Curve :math:`K`, in welcher die Regelfläche :math:`s` von jener Ebene ge-

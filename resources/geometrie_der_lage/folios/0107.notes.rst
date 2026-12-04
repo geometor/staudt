@@ -1,0 +1,15 @@
+Folio 0107 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0107.png``
+- **Printed page**: 92
+- **Section**: ``sec_13`` (verified against following section heading)
+- **Articles**: Continuation of Art. 172 (list items ``1)``–``6)`` and two paragraphs), start of Art. 173.
+- **Dual-column layouts**: None.
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``getheilt``, ``Eben so``, ``giebt``, ``so dass``, ``mit einander``.
+  - Printer's grammatical slip preserved verbatim in paragraph 3, line 5: ``welchen den fünf ersten Arten von Dreiecken entsprechen`` (sic for ``welche``).
+  - Item-ending punctuation in list ``1)``–``6)`` preserved verbatim as printed: periods on items ``1)``, ``2)``, ``4)``; commas on items ``3)`` (``Strecke,``), ``5)`` (``Strecken,``), and ``6)`` (``Ebene ist,`` — printer's comma at sentence end).
+  - ``n Kante``, ``n seitige``, ``n seitiges`` printed without hyphens.
+  - Lightly inked ``n`` in ``verbinden,`` (line 29) and ``von`` (line 30) near the bottom margin of Art. 173; both readings are clear from ink remnants and grammar.
+  - No diagrams or woodcuts (``graphics: []``).

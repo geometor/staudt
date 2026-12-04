@@ -1,0 +1,8 @@
+- **IA Scan**: ``0202``
+- **Printed Page**: ``185``
+- **Section**: ``sec_23`` (§. 23. Aufgaben vom zweiten Grade.)
+- **Articles**: Art. 313 (end), Art. 314 (start, continuing onto p. 186)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``überdiess``, ``conjugirt``, ``eben so``, ``projicire``, ``seyen``, ``seyn``.
+  - Cross-folio continuity: continues Art. 313 from p. 184 (folio ``0201``) and continues Art. 314 solution onto p. 186 (folio ``0203``).

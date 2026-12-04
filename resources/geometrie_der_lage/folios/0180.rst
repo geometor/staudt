@@ -1,0 +1,17 @@
+:folio: 0180
+:page: 163
+:section: sec_20
+:language: de
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - lare des Punktes :math:`F` geschnitten wird, ist nämlich von diesem sowohl durch die Punkte :math:`A, A_1` als auch durch die Punkte :math:`G, G_1` harmonisch getrennt.
+     - Punkte, so ist, wenn die Gerade, welche aus diesem Punkte den Punkt :math:`H` projicirt, durch :math:`f` bezeichnet wird, :math:`f.aa_1.gg_1` eine Involution.
+
+Es folgt hieraus ferner, dass die beiden Curven keinen ausserhalb der Geraden :math:`h` befindlichen Punkt und also entweder gar keinen oder nur einen Punkt oder zwei Punkte mit einander gemein haben, je nachdem sie den Punkt :math:`H` einschliessen oder in diesem Punkte die Gerade :math:`h` berühren oder von dieser Geraden geschnitten werden, und dass im ersten so wie auch (274) im zweiten Falle die eine Curve von der andern eingeschlossen ist, im dritten Falle aber in ihren gemeinschaftlichen Punkten entweder die eine die andere von innen oder jede die andere von aussen berührt, je nachdem sie in einen und denselben oder nicht in einen und denselben von den beiden Winkeln beschrieben sind, welche ihre gemeinschaftlichen Tangenten mit einander bilden.
+
+**281.** Wenn zwei collineäre ebene Systeme eine Curve II. Ordnung :math:`s` aber nicht alle ihre Punkte entsprechend gemein haben und auch nicht involutorisch liegen, so berühren die Geraden :math:`AA_1, BB_1, CC_1` u. s. w., deren jede ein Paar homologe Punkte der Curve :math:`s` verbindet, eine andere Curve II. Ordnung :math:`k`, während die Punkte :math:`aa_1, bb_1, cc_1` u. s. w., in deren jedem ein Paar homologe Tangenten der Curve :math:`s` sich schneiden, in einer dritten Curve II. Ordnung liegen, welche in Hinsicht auf die Curve :math:`s` dem der Curve :math:`k` sich anschmiegenden Strahlenbüschel zugeordnet ist.
+
+Nach dem vorigen Satze ist durch die Curve :math:`s`, durch die in 276 erwähnte Gerade :math:`h` und die Gerade :math:`AA_1` eine Curve II. Ordnung :math:`k` bestimmt, welche die letztere Gerade berührt und die Bedingung erfüllt, dass die Polare eines jeden in der erstern befindlichen Punktes in Hinsicht auf beide Curven dieselbe sey. Um sich nun zu überzeugen, dass die Curve :math:`k` auch von jeder andern Geraden :math:`BB_1`, welche ein Paar homologe Punkte der Curve :math:`s` verbindet, berührt werde, darf man nur bemerken, dass (251) der Punkt :math:`L`, in welchem die Gerade :math:`h` von den Geraden :math:`AB_1, A_1B` geschnitten wird, der Pol der Geraden ist, welche den

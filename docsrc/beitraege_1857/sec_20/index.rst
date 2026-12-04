@@ -4,6 +4,7 @@
 :order: 2
 :folio: § 20
 :tracks: English: index | German: de | Summary: summary | Notes: notes
+:excerpt: Pure straightedge multiplication of throws P = X * Y via hyperbolic double perspectivities fixing P_0 and P_inf, establishing the full field laws of projective algebra (Articles 268–269).
 
 .. _beitraege-sec_20-en:
 .. _beitraege-sec_20:

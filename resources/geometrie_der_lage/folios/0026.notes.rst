@@ -1,0 +1,6 @@
+- **IA Scan**: ``0026`` (leaf 25)
+- **Printed Page**: 11 (centered ``11`` at top)
+- **Section**: ``sec_02``
+- **Role**: ``content``
+- **Articles**: ``26.`` (cont.), ``27.``, ``28.`` (begins; continues on folio ``0027``)
+- **Notes**: Preserves 1847 orthography (``ausserhalb``, ``projicirt``, ``muss``, ``auf einander``, ``andern``, ``mit einander``, ``erstern``, ``Eben so``, ``in so ferne``, ``heissen``, ``Theile``, ``Systeme``). Word ``ge-`` breaks across page bottom onto folio ``0027`` (``hen,``). No diagrams (``graphics: []``).

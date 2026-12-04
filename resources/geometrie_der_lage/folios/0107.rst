@@ -1,0 +1,17 @@
+:folio: 0107
+:page: 92
+:section: sec_13
+:language: de
+
+1) Drei endliche Strecken, was beim endlichen Dreiecke der Fall ist.
+2) Eine endliche Strecke und zwei (einstimmig-parallele) Halbstrahlen.
+3) Zwei Halbstrahlen und eine im Unendlichen liegende Strecke,
+4) Zwei (entgegengesetzt-parallele) Halbstrahlen und eine durch das Unendliche gehende Strecke.
+5) Eine endliche und zwei durch das Unendliche gehende Strecken,
+6) Drei im Unendlichen liegende Strecken, so dass also das Dreieck der Schnitt einer dreiseitigen Strahlenpyramide mit der unendlich fernen Ebene ist,
+
+Durch die in ihm liegende unendlich ferne Strecke wird ein Dreieck der vierten Art in zwei Dreiecke der dritten Art, ein Dreieck der fünften Art aber in ein Dreieck und ein Viereck getheilt.
+
+Eben so giebt es, wenn man unter einem :math:`n` Kante eine (eigentliche) :math:`n` seitige Strahlenpyramide oder ein :math:`n` seitiges Strahlenprisma versteht, sechs Arten von Dreikanten, nämlich das gewöhnliche Dreikant, welches einen eigentlichen Mittelpunkt hat, und fünf Arten von dreiseitigen Strahlenprismen, welchen den fünf ersten Arten von Dreiecken entsprechen, wenn ein ebenes System als ein Schnitt eines Parallelstrahlenbündels betrachtet wird. Jedem Dreiecke der ersten Art entspricht ein eigentliches dreiseitiges Strahlenprisma. Jedem Dreiecke der dritten Art (hohlen ebenen Winkel) entspricht ein dreiseitiges Strahlenprisma der dritten Art (ein hohler Flächenwinkel).
+
+**173.** Eine Ebene wird durch drei Gerade, welche nicht in einem und demselben Punkte sich schneiden, in vier Dreiecke getheilt, von welchen je zwei eine Seite und den ihr gegenüberliegenden Winkel mit einander gemein haben. Je zwei von den drei Geraden bilden nämlich mit einander zwei Winkel, deren jeder durch seinen Schnitt mit der dritten Geraden in zwei Dreiecke getheilt wird. Liegen zwei Punkte in einem und demselben von den vier Dreiecken, so wird von den beiden Strecken, welche sie verbinden, die eine von keiner der drei Geraden und also die andere von jeder derselben geschnitten.

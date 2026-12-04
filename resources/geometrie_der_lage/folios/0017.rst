@@ -1,0 +1,13 @@
+.. note:: Printed page ``2`` (§. 1., Articles 3 cont.–6).
+
+welcher mit dem von BCA oder CAB ganz einerlei ist, oder in dem dem erstern entgegengesetzten Sinne, welcher durch BAC oder ACB oder CBA angezeigt werden kann, sich bewegen.
+
+Werden in einer Linie, welche sich nicht schliesst, drei Punkte angenommen, so sind die beiden äussern durch den mittlern getrennt. Unter vier Punkten einer geschlossenen Linie sind zwei Paar getrennte.
+
+**4.** Von einer Fläche und einer Linie, welche durch einen und denselben Punkt gehen, sagt man, dass sie in diesem Punkte sich :math:`\left\{\begin{smallmatrix}\text{berühren}\\\text{schneiden}\end{smallmatrix}\right\}`, wenn die ihm zunächstliegenden Theile der Linie auf :math:`\left\{\begin{smallmatrix}\text{einerlei}\\\text{entgegengesetzten}\end{smallmatrix}\right\}` Seite (n) der Fläche liegen. Werden in einem körperlichen Raume, welcher durch eine Fläche in zwei Theile getheilt ist, zwei ausserhalb dieser Fläche befindliche Punkte durch eine Linie verbunden, so schneidet diese die Fläche parmal (gar nicht oder zweimal oder viermal u. s. w.) oder unparmal, je nachdem jene Punkte auf einerlei oder entgegengesetzten Seiten derselben liegen.
+
+**5.** Zwei Linien, welche in einer und derselben Fläche liegen und durch einen und denselben Punkt gehen, :math:`\left\{\begin{smallmatrix}\text{berühren}\\\text{schneiden}\end{smallmatrix}\right\}` sich in diesem Punkte, wenn die ihm zunächstliegenden Theile einer jeden von den beiden Linien auf :math:`\left\{\begin{smallmatrix}\text{einerlei}\\\text{entgegengesetzten}\end{smallmatrix}\right\}` Seite (n) der andern liegen. Werden in einer Fläche, welche durch eine Linie in zwei Theile getheilt ist, zwei ausserhalb dieser Linie befindliche Punkte durch eine andere Linie verbunden, so schneidet diese die erstere parmal oder unparmal, je nachdem jene Punkte auf einerlei oder entgegengesetzten Seiten derselben liegen.
+
+Eine Linie kann auch sich selbst schneiden oder berühren und daher ein zweien Linien gemeinschaftlicher Punkt ein vielfacher (öfter als einmal zu zählender) Schnitt- oder Berührungspunkt oder auch beides zugleich seyn.
+
+**6.** Zwei Flächen, welche durch eine und dieselbe Linie gehen, :math:`\left\{\begin{smallmatrix}\text{berühren}\\\text{schneiden}\end{smallmatrix}\right\}` sich in dieser Linie, wenn die ihr zunächstliegenden

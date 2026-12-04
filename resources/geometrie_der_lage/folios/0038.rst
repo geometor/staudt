@@ -1,0 +1,17 @@
+:folio: 0038
+:page: 23
+:section: sec_05
+:language: de
+
+eines nKants oder die Oberfläche eines Polyeders von keiner Geraden in mehr als zwei Punkten geschnitten wird, so hat das Gebilde offenbar lauter ausspringende Winkel. Umgekehrt kann man, wie man sich leicht überzeugt, aus der letztern Eigenschaft immer auf die erstere schliessen.
+
+Der Umfang eines nEcks kann von einer Geraden höchstens in :math:`n` Punkten und folglich, wenn :math:`n` eine unpare Zahl ist, höchstens in :math:`n - 1` Punkten geschnitten werden. Hat ein ebenes nEck lauter ausspringende Winkel, so gilt diess auch von jeder Pyramide, welche das nEck zur Grundfläche hat. Hat ein Polyeder lauter ausspringende Winkel, so gilt diess auch von jedem Schnitte desselben, so wie auch von jedem der beiden Theile, in welche das Polyeder durch die schneidende Ebene getheilt wird.
+
+----
+
+§. 5. Unendlich ferne Elemente.
+===============================
+
+**54.** Aus den Sätzen des vorletzten §. ist zu ersehen, dass in vielen Fällen ein Punkt durch eine Richtung, eine Gerade aber durch eine Stellung vertreten wird, und dass also zu den Elementen einer Geraden auch noch ihre Richtung, zu den Elementen einer Ebene aber auch noch ihre Stellung und alle in derselben enthaltenen Richtungen gehören. Zwei Gerade, welche in einerlei Ebene liegen, haben entweder einen Punkt gemein oder einerlei Richtung. Zwei Ebenen haben entweder eine Gerade gemein oder einerlei Stellung. Eine Ebene enthält von einer nicht in ihr liegenden Geraden entweder nur einen Punkt oder nur die Richtung. Es wird hiernach nicht unzweckmässig seyn für Richtung und Stellung noch andere Ausdrücke einzuführen, welche an das, was sie vertreten, unmittelbar erinnern und Sätze, welche nur besondere Modifikationen von andern sind, auch als solche bezeichnen.
+
+**55.** Wenn in einer Ebene die eine von zwei sich schneidenden Geraden um einen ausserhalb der andern befindlichen Punkt in unverändertem Sinne gedreht wird, so rückt der Schnitt-

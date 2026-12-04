@@ -1,0 +1,17 @@
+:folio: 0186
+:page: 169
+:section: sec_21
+:language: de
+
+punkt von :math:`AC` und :math:`BD` und :math:`R` der Schnittpunkt von :math:`AD` und :math:`BC`. Wenn nun etwa der Punkt :math:`A_1` in der Geraden :math:`AB` liegt, und :math:`A_1B_1` diejenige Seite des zweiten Vierecks ist, welche durch den Punkt :math:`M` geht, so fällt diese Seite mit der Seite :math:`AB` und folglich, da alsdann diese Gerade durch die Geraden :math:`MN, MR` sowohl von :math:`CD` als auch von :math:`C_1D_1` harmonisch getrennt ist, auch die Seite :math:`CD` mit der Seite :math:`C_1D_1` zusammen. Lässt sich aber durch die fünf Punkte :math:`A, B, C, D, A_1` eine Curve II. Ordnung legen, so geht diese, da die Punkte :math:`A_1, B_1` durch den Punkt :math:`M` und den Schnittpunkt von :math:`A_1B_1` und :math:`NR` harmonisch getrennt und die letztern Punkte (251) einander conjugirt sind, auch durch den Punkt :math:`B_1` und eben so durch die Punkte :math:`C_1, D_1`. Es ergeben sich hieraus und aus 251 noch folgende Sätze:
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - Haben zwei Curven II. Ordnung vier gemeinschaftliche Tangenten, so liegen die acht Berührungspunkte dieser Tangenten entweder in einer dritten Curve II. Ordnung oder in zwei Geraden. Der letztere Fall kann vorkommen, wenn die Curven sich nicht schneiden.
+     - Schneiden sich zwei Curven II. Ordnung in vier Punkten, so berühren die acht Geraden, deren jede eine von den beiden Curven in einem jener Punkte berührt, entweder eine dritte Curve II. Ordnung, oder es schneiden sich vier in einem Punkte und die vier übrigen in einem andern Punkte.
+
+**294.** Zwei collineäre Systeme, welche in einerlei Ebene, aber nicht perspektivisch liegen, haben entweder die drei Eckpunkte und die drei Seiten eines Dreiecks oder nur zwei Punkte und zwei Gerade, von welchen die eine durch beide Punkte, die andern aber durch einen derselben geht, oder nur einen Punkt und eine Gerade entsprechend gemein.
+
+Es entspreche dem Punkte :math:`A` des einen Systems der Punkt :math:`A_1` des andern, so entspricht der Geraden :math:`AA_1` des erstern Systems eine durch den Punkt :math:`A_1` gehende Gerade :math:`u` des andern. Wenn nun, was man annehmen kann, diese Linien nicht in einander fallen, so erzeugen (256) die Strahlenbüschel :math:`A, A_1` eine Curve II. Ordnung :math:`k`, welche offenbar durch jeden Punkt geht, welchen die collineären Systeme entsprechend gemein haben. Der Curve :math:`k` des erstern Systems entspricht ferner eine Curve :math:`k_1` des

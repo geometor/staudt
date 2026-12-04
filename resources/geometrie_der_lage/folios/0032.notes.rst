@@ -1,0 +1,6 @@
+- **IA Scan**: ``0032`` (leaf 31)
+- **Printed Page**: 17 (centered ``17`` at top; gathering signature ``2`` at bottom right)
+- **Section**: ``sec_03``
+- **Role**: ``content``
+- **Articles**: ``40.`` (cont.), ``41.``, ``42.`` (begins; continues on folio ``0033``)
+- **Notes**: Contains two inline braced dual-term pairs in Article 42 (``{ Geraden / Ebene }`` and ``{ Richtung / Stellung }``). Preserves 1847 orthography (``dass``, ``andern``, ``vortheilhaft``, ``heisst``, ``Axe``, ``heissen``, ``projicire``). Gathering signature ``2`` at bottom right. Word ``Parallel-`` breaks across page bottom onto folio ``0033`` (``ebenenbüschel``). No diagrams (``graphics: []``).

@@ -1,0 +1,9 @@
+- **IA Scan**: ``0041``
+- **Printed Page**: ``26``
+- **Section**: ``sec_05`` (§. 5. Unendlich ferne Elemente.)
+- **Articles**: Art. 59 (continuation/end), Art. 60 (continuing onto p. 27)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``Axe``, ``auf einander``, ``projiciren``, ``projicirt``, ``ausserhalb``, ``erstern``, ``andern``, ``u. s. w.``.
+  - Subscript notation ``S₁`` rendered as ``:math:`S_1```.
+  - Cross-folio continuity: continues ``Ebenen-`` / ``büschel`` from p. 25 (folio ``0040``) and breaks mid-sentence in Art. 60 onto p. 27 (folio ``0042``).

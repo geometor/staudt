@@ -1,0 +1,8 @@
+- **IA Scan**: ``0216``
+- **Printed Page**: ``199``
+- **Section**: ``sec_25`` (§ 25. Flächen II. Ordnung.)
+- **Articles**: Art. 329 (end), Art. 330 (with indented *Anm.*), Art. 331 (start, continuing onto p. 200)
+- **Layout**: Single column with an indented smaller-type remark paragraph (``Anm.``) between Arts. 330 and 331. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``heisst``, ``Curve``, ``ausserhalb``, ``Assymptotenkegels`` (spelled with double ``s`` in both paragraphs of Art. 330), ``erstern``, ``Schaar``, ``andern``, ``letztern``, ``äussern``, ``conjugirte``.
+  - Cross-folio continuity: concludes Art. 329 from p. 198 (folio ``0215``) and breaks mid-word ``wel-`` in Art. 331 onto p. 200 (folio ``0217``).

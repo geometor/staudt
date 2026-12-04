@@ -1,0 +1,18 @@
+:folio: 0077
+:page: 62
+:section: sec_10
+:language: de
+
+durch einen Eckpunkt des Vierecks geht, und mithin jeden Punkt (Schnittpunkt von zwei solchen Geraden) entsprechend gemein. Es gehört hieher auch noch folgender Satz:
+
+Wenn ein ebenes System einem Strahlenbündel collineär ist, und vier gleichartige Elemente des erstern Systems, von welchen keine drei einem und demselben einförmigen Grundgebilde angehören, in den homologen Elementen des letztern liegen, so ist das ebene System ein Schnitt des Strahlenbündels.
+
+**124.** Wenn zwei collineäre räumliche Systeme vier gleichartige Elemente, von welchen keine drei einem und demselben einförmigen Grundgebilde, welche aber alle vier einem und demselben Grundgebilde der zweiten Stufe angehören, entsprechend gemein haben, so haben sie (123) alle Elemente dieses Gebildes entsprechend gemein. Haben zwei collineäre Systeme fünf Punkte, von welchen keine vier in einerlei Ebene liegen, oder fünf Ebenen, von welchen keine vier durch einen und denselben Punkt gehen, entsprechend gemein, so haben sie alle Elemente entsprechend gemein. Die beiden Systeme haben nämlich, um nur den einen Fall zu betrachten, jede Gerade, welche zwei der fünf Punkte verbindet, mithin nach dem erstern Satze auch jede Gerade, welche durch einen der fünf Punkte geht, und folglich jeden Punkt (Schnittpunkt von solchen Geraden) entsprechend gemein.
+
+**125.** Zwei collineäre Systeme können überdiess perspektivisch liegen. Es heissen nämlich zu einander perspektivisch:
+
+a) ein ebenes System und ein Strahlenbündel, wenn das erstere System ein Schnitt des letztern ist.
+b) Zwei ebene Systeme, welche nicht in einerlei Ebene liegen, wenn sie Schnitte eines und desselben Strahlenbündels sind.
+c) Zwei in einerlei Ebene liegende collineäre Systeme, wenn sie ein gerades Gebilde und einen Strahlenbüschel (alle Elemente dieser Gebilde) entsprechend gemein haben.
+d) Zwei nicht concentrische Strahlenbündel, wenn sie Scheine eines und desselben ebenen Systems sind.
+e) Zwei collineäre concentrische Strahlenbündel, wenn sie einen Strahlenbüschel und einen Ebenenbüschel entsprechend gemein haben.

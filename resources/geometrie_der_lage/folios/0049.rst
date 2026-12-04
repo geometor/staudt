@@ -1,0 +1,38 @@
+:folio: 0049
+:page: 34
+:section: sec_06
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - nachdem sie nämlich concentrisch oder nicht concentrisch sind.
+     - nämlich in einerlei oder nicht in einerlei Ebene liegen.
+
+**75.** Das System von allen im Raume denkbaren
+
+.. list-table::
+   :class: duality-columns
+
+   * - Punkten wird durch zwei Ebenen :math:`A, B` in zwei Systeme getheilt, welche die beiden Ebenen (als Träger von Punkten) zu gemeinschaftlichen Grenzen haben und von welchen das eine im Winkel :math:`AB` und das andere im Winkel :math:`A \cdot B` enthalten ist.
+     - Ebenen wird durch zwei Punkte :math:`P, Q` in zwei Systeme getheilt, welche die Ebenenbündel :math:`P, Q` zu gemeinschaftlichen Grenzen haben und von welchen das eine die Strecke :math:`PQ` und das andere die Strecke :math:`P \cdot Q` schneidet.
+
+Sind zwei Elemente durch zwei andere getrennt, so sind auch diese durch jene getrennt. Wenn z. B. der eine von den beiden Punkten :math:`P, Q` in dem Winkel :math:`AB` und der andere in dem Winkel :math:`A \cdot B` liegt, so schneidet auch die eine von den beiden Ebenen :math:`A, B` die Strecke :math:`PQ` und die andere die Strecke :math:`P \cdot Q`.
+
+**76.** In der Ebene stehen der Punkt und die Gerade, im Strahlenbündel aber der Strahl und die Ebene einander gegenüber. Z. B.
+
+Das System von allen in einer und derselben Ebene befindlichen
+
+.. list-table::
+   :class: duality-columns
+
+   * - Punkten wird durch zwei Gerade :math:`A, B` in zwei Systeme getheilt, welche die beiden Geraden zu gemeinschaftlichen Grenzen haben und von welchen das eine in dem Winkel :math:`AB` und das andere in dem Winkel :math:`A \cdot B` enthalten ist.
+     - Geraden wird durch zwei Punkte :math:`A, B` in zwei Systeme getheilt, welche die beiden Strahlenbüschel :math:`A, B` zu gemeinschaftlichen Grenzen haben und von welchen das eine die Strecke :math:`AB` und das andere die Strecke :math:`A \cdot B` schneidet
+
+Das System von allen einem Strahlenbündel zugehörigen
+
+.. list-table::
+   :class: duality-columns
+
+   * - Strahlen wird durch zwei Ebenen :math:`A, B` in zwei Systeme geheilt, welche die Ebenen (Strahlenbüschel) :math:`A, B` zu gemeinschaftlichen Grenzen haben und von welchen das eine in dem Winkel :math:`AB` und das andere in dem Winkel :math:`A \cdot B` enthalten ist.
+     - Ebenen wird durch zwei Strahlen :math:`A, B` in zwei Systeme getheilt, welche die Ebenbüschel :math:`A, B` zu gemeinschaftlichen Grenzen haben und von welchen das eine den Winkel :math:`AB` und das andere den Winkel :math:`A \cdot B` schneidet.

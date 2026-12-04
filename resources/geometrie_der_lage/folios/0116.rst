@@ -1,0 +1,26 @@
+:folio: 0116
+:page: 101
+:section: sec_14
+:language: de
+
+büschel unparer Ordnung in sich enthält und daher von jenem Ebenenbündel ausgeschlossen heissen soll.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **185.** Jede Fläche, durch welche der unbegrenzte Raum (als System von Punkten) in zwei Theile :math:`P, Q` getheilt wird, die in jedem Stücke der Fläche aneinanderstossen, ist (156) von parer Ordnung.
+     - Jeder Ebenenbündel, durch welchen das System von allen im Raume denkbaren Ebenen in zwei Systeme getheilt wird, die den Ebenenbündel zur gemeinschaftlichen Grenze haben, ist von parer Ordnung.
+
+Eine Gerade geht nämlich eben so oft von :math:`P` in :math:`Q` als von :math:`Q` in :math:`P` über. Ist in dem einen von diesen Raumtheilen eine Ebene enthalten, welche mit der Fläche keinen Punkt gemein hat, so ist der andere, da keine Linie unparer Ordnung in ihm denkbar ist, ein Körper.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **186.** Durch jede Fläche :math:`F`, welche von parer Ordnung, aber nicht aus zwei oder mehrern geschlossenen Flächen zusammengesetzt ist, wird das System von allen im Raume denkbaren Punkten in zwei Systeme getheilt. Jede Linie, welche einen Punkt des einen dieser Systeme mit einem Punkte des andern verbindet, hat mit der Fläche :math:`F` wenigstens einen Punkt gemein.
+     - Durch jeden Ebenenbündel parer Ordnung, welcher nicht aus zwei oder mehrern geschlossenen Ebenenbündeln zusammengesetzt ist, wird das System von allen im Raume denkbaren Ebenen in zwei Systeme getheilt. Jeder Ebenenbüschel, welcher eine Ebene des einen dieser Systeme mit einer Ebene des andern verbindet, hat mit jenem Ebenenbündel wenigstens eine Ebene gemein.
+
+Es sey :math:`AB` irgend eine Linie, welche die Fläche :math:`F` in einem Punkte schneidet, so muss auch (158) jede andere Linie, welche den Punkt :math:`A` mit dem Punkt :math:`B` verbindet, da sie mit der erstern eine geschlossene Linie bildet, die Fläche :math:`F` schneiden, woraus hervorgeht, dass durch diese Fläche der Punkt :math:`A` vom Punkte :math:`B` getrennt ist, und also der Raum getheilt wird. Da aber jeder Theil von einer geschlossenen Fläche begrenzt seyn muss, und diese keine andere als die Fläche :math:`F` seyn kann, so folgt, dass es nur zwei Theile sind.
+
+**187.** In zwei collineären Systemen entspricht jedem Körper

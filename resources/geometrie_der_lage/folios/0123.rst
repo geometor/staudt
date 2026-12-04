@@ -1,0 +1,19 @@
+:folio: 0123
+:page: 108
+:section: sec_14
+:language: de
+
+bildet, von welchen der eine den Körper :math:`K`, der andere aber den Punkt :math:`M` in sich enthält.
+
+Ist :math:`K` ein ebenflächiger Körper, so ist auch :math:`S_1` ein ebenflächiger Körper. Jeder Kante des einen Körpers entspricht alsdann ein Aussenwinkel des andern, jedem Eckpunkte des einen, in welchem :math:`n` Kanten zusammenstossen, eine Ebene, welche die Oberfläche des andern in einem :math:`n` Ecke berührt.
+
+**195.** Durch vier Punkte :math:`A, B, C, D`, welche nicht in einerlei Ebene liegen, wird (189) das System von allen im Raume denkbaren Ebenen in acht Systeme getheilt, deren jedes von der Oberfläche eines Tetraeders ausgeschlossen ist, welches jene Punkte zu Eckpunkten hat. Jede Ebene, welche durch keinen der vier Punkte geht, bildet mit jeder andern solchen Ebene zwei Winkel, von welchen entweder der eine gar keinen der vier Punkte und also der andere alle vier, oder jeder zwei oder der eine einen und also der andere drei in sich enthält, je nachdem nämlich die beiden Ebenen in einem und demselben Systeme oder in zwei Systemen einer und derselben Gruppe oder nicht in einer und derselben Gruppe liegen.
+
+Das System :math:`ABC \cdot D`, welches nämlich von der Oberfläche des Tetraeders :math:`ABC \cdot D` ausgeschlossen ist, schneidet die drei Kanten :math:`AD, BD, CD` des Tetraeders :math:`ABCD`, während das System :math:`AB \cdot CD` die vier Kanten :math:`AC, AD, BC, BD` des Tetraeders :math:`ABCD` schneidet. Jede Ebene des Systems :math:`ABCD` bildet also mit jeder Ebene des Systems :math:`ABC \cdot D` zwei Winkel, von welchen der eine die drei Punkte :math:`A, B, C` und der andere den Punkt :math:`D` in sich enthält, mit jeder Ebene des Systems :math:`AB \cdot CD` aber zwei Winkel, von welchen der eine die Punkte :math:`A, B` und der andere die Punkte :math:`C, D` in sich enthält.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **196.** Der unbegrenzte Raum wird als System von Punkten durch :math:`n` Ebenen, von welchen keine drei durch eine und dieselbe Gerade und keine vier durch einen und denselben Punkt gehen, in :math:`n + \frac{n(n - 1)(n - 2)}{2.3}`
+     - Das System von allen im Raume denkbaren Ebenen wird durch :math:`n` Punkte, von welchen keine drei in einer und derselben Geraden und keine vier in einerlei Ebene liegen, in :math:`n + \frac{n(n - 1)(n - 2)}{2.3}` Systeme getheilt. Ist :math:`n > 3`, so

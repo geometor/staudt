@@ -1,0 +1,10 @@
+- **IA Scan**: ``0047``
+- **Printed Page**: ``32``
+- **Section**: ``sec_06`` (§. 6. Gesetz der Reciprocität.)
+- **Articles**: Art. 68 (end), Art. 69, Art. 70, Art. 71, Art. 72 (start, continuing onto p. 33)
+- **Layout**: Alternating full-width prose / shared lead-ins and four 2-column duality blocks separated by vertical rules (end of Art. 68; Art. 69; Art. 70; start of Art. 72). Rendered via ``.. list-table::`` with ``:class: duality-columns``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - In Art. 69, ``einem`` is letterspaced (``gesperrt``) in both columns; rendered as ``*einem*``.
+  - Turned ``u`` letterpress sort in Art. 71 line 5 (``nnd`` for ``und``) silently emended to ``und``.
+  - Preserved 1847 orthography verbatim: ``so wie``, ``seyn``, ``ausserhalb``, ``andern``, ``gegenüber gestellt``.
+  - Cross-folio continuity: continues ``lie-`` / ``gen`` and ``gehen`` / ``die`` in Art. 68 from p. 31 (folio ``0046``); breaks both columns of Art. 72 onto p. 33 (folio ``0048``).

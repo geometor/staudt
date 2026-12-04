@@ -1,0 +1,15 @@
+Folio 0155 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0155.png``
+- **Printed page**: 138
+- **Section**: ``sec_19`` (§. 19. Curven und Kegelflächen II. Ordnung.)
+- **Articles**: Conclusion of Art. 247, start of Art. 248.
+- **Dual-column layouts**: None; Art. 247 contains three braced dual-term pairs (``curve`` / ``fläche``, ``Punkte der Curve`` / ``Strahle der Fläche``, and ``Kegelfläche`` / ``Curve``) rendered with ``\left\{\begin{smallmatrix}...\end{smallmatrix}\right\}``.
+- **Cross-folio continuity**:
+  - Top line completes the hyphenated compound ``Ordnungs-`` from the bottom of p. 137 (``0154.png``) with ``{curve / fläche}``.
+  - Bottom line breaks mid-word ``Parallel-`` (continued as ``streifen, ...`` on p. 139 / ``0156.png``).
+- **Typographical & orthographic observations**:
+  - Original 1847 typesetter inversion in the third braced pair of Art. 247 preserved verbatim: ``Kegelfläche`` appears in the upper row and ``Curve`` in the lower row, reversing the order of the preceding braced pairs (``ebene Curve`` / ``Kegelfläche``, ``curve`` / ``fläche``, ``Punkte der Curve`` / ``Strahle der Fläche``).
+  - 1847 orthography preserved verbatim: ``projektivisch``, ``heisst``, ``reciproken``, ``andern``, ``u. s. w.``, ``erstern``, ``letztern``, ``Ordnungscurve``, ``sey``, ``ausserhalb``, ``projicirt``, ``zu einander``, ``collineär``, ``mit einander``.
+  - No diagrams or woodcuts (``graphics: []``).

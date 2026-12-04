@@ -1,0 +1,17 @@
+:folio: 0075
+:page: 60
+:section: sec_10
+:language: de
+
+Strecke :math:`N\cdot M` auf den Punkt :math:`B_1` der Punkt :math:`B` folgen. Es sind alsdann :math:`MANB, MA_1NB_1` homologe Gebilde von zwei einstimmig-perspektivischen, hingegen :math:`MAA_1N, MBB_1N` homologe Gebilde von zwei entgegengesetzt-perspektivischen Grundgebilden.
+
+----
+
+§. 10. Projektivische Verwandtschaft zwischen Grundgebilden der zweiten Stufe und zwischen räumlichen Systemen.
+================================================================================================================
+
+**121.** Zwei Grundgebilde der zweiten Stufe oder auch zwei räumliche Systeme heissen :math:`\left\{\begin{smallmatrix}\text{collineär}\\\text{reciprok}\end{smallmatrix}\right\}`, wenn sie so aufeinander bezogen sind, dass je zwei ungleichartigen Elementen :math:`P, q` des einen Systems, von welchen das erstere :math:`P` im letztern liegt, zwei ungleichartige Elemente :math:`P_1, q_1` des andern entsprechen, von welchen das erstere :math:`P_1` :math:`\left\{\begin{smallmatrix}\text{ebenfalls im letztern liegt}\\\text{durch das letztere geht}\end{smallmatrix}\right\}`. Wenn also den Elementen :math:`A, B` des einen Systems die Elemente :math:`A_1, B_1` des andern entsprechen, und durch die beiden erstern Elemente ein drittes Element :math:`AB` bestimmt ist, so muss auch durch die Elemente :math:`A_1, B_1` ein Element :math:`A_1 B_1` bestimmt seyn, welches dem Elemente :math:`AB` entspricht.
+
+Zwei Systeme, welche einem und demselben dritten reciprok sind, sind unter sich collineär, daher in der Betrachtung von reciproken Systemen die Betrachtung von collineären Systemen, wenn nicht auf eine besondere Lage derselben Rücksicht genommen wird, begriffen ist. Handelt es sich nur von Grundgebilden der zweiten Stufe, so kann man, wenn ihre Lage zu einander nicht in Betrachtung kommt, für jeden Büschel irgend einen Schnitt desselben substituiren, damit man es nur mit ebenen Systemen zu thun habe.
+
+In zwei reciproken ebenen Systemen entspricht jedem geraden Gebilde ein Strahlenbüschel, jedem vollständigen nEcke ein vollständiges nSeit u. s. w. In zwei reciproken räumlichen Systemen entspricht jedem geraden Gebilde ein Ebenenbüschel, je-

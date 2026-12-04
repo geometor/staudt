@@ -1,0 +1,17 @@
+:folio: 0198
+:page: 181
+:section: sec_23
+:language: de
+
+nach durch :math:`n` gegebene Punkte :math:`C_1, C_2, C_3, \ldots C_n` gehen. Es wird hiebei vorausgesetzt, dass der Punkt :math:`C_1` in der Ebene :math:`a_1a_2`, aber in keiner von den beiden Geraden :math:`a_1, a_2` liege, dass man also das gerade Gebilde :math:`a_1` aus dem Punkte :math:`C_1` auf die Gerade :math:`a_2`, eben so das gerade Gebilde :math:`a_2` (die Projektion von :math:`a_1`) aus dem Punkte :math:`C_2` auf die Gerade :math:`a_3`, das gerade Gebilde :math:`a_3` aus dem Punkte :math:`C_3` auf die Gerade :math:`a_4` u. s. w. und das gerade Gebilde :math:`a_n` aus dem Punkte :math:`C_n` auf die Gerade :math:`a_1` projiciren könne. Man erhält alsdann :math:`n + 1` zu einander projektivische gerade Gebilde, von welchen jedes folgende eine Projektion des vorhergehenden ist, das letzte aber mit dem ersten in einer und derselben Geraden liegt. Haben nun diese beiden Gebilde drei Punkte und also alle ihre Punkte entsprechend gemein, so kann jeder Punkt der Geraden :math:`a_1` der Punkt :math:`P_1` seyn. Ist aber diess nicht der Fall, so ist die Aufgabe auf 304 zurückgeführt. Wenn die gegebenen Geraden die Seiten eines :math:`n` Ecks sind, so kann die Aufgabe auch so ausgesprochen werden:
+
+In ein gegebenes :math:`n` Eck ein :math:`n` Eck zu beschreiben, dessen Seiten der Ordnung nach durch :math:`n` gegebene Punkte gehen.
+
+.. list-table::
+   :class: duality-columns
+   :widths: 50 50
+
+   * - **308.** In eine gegebene Curve II. Ordnung :math:`s` ein :math:`n` Eck zu beschreiben, dessen Seiten der Ordnung nach durch :math:`n` gegebene Punkte :math:`Q_1, Q_2, Q_3, \ldots Q_n` gehen, von welchen keiner in der gegebenen Curve liegt.
+     - Um eine gegebene Curve II. Ordnung ein :math:`n` Eck zu beschreiben, dessen Eckpunkte der Ordnung nach in :math:`n` gegebenen Geraden liegen, von welchen keine die gegebene Curve berührt.
+
+Nennt man :math:`n + 1` Punkte :math:`P_1, P_2, P_3, P_4, \ldots P_n, P_{n+1}` der Curve :math:`s` einander entsprechend, wenn die Geraden :math:`P_1P_2, P_2P_3, P_3P_4, \ldots P_nP_{n+1}` der Ordnung nach durch die Punkte :math:`Q_1, Q_2, Q_3, \ldots Q_n` gehen, so hat man :math:`n + 1` ebene Systeme projektivisch so aufeinander bezogen, dass alle die Curve :math:`s` entsprechend gemein haben und jedes folgende mit dem vorhergehenden involutorisch liegt. Wenn nun das erste und letzte drei Punkte der Curve :math:`s` und also alle ihre Punkte entsprechend gemein haben, so lässt die Aufgabe unendlich viele Auflösungen zu. Ist aber diess nicht der Fall, so findet man auf die in 276 angegebene Weise, indem man nämlich zu drei in der Curve :math:`s` befindlichen

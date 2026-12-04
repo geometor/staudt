@@ -1,0 +1,8 @@
+- **IA Scan**: ``0229``
+- **Printed Page**: none (defective motion-blurred capture of turning leaf over p. 210 / p. 212)
+- **Section**: ``anhang`` (*Anhang.*)
+- **Articles**: none (duplicate / defective scan; skipped)
+- **Layout**: Left strip shows the outer margin of p. 210 (Arts. 348–350); right leaf shows a heavily motion-blurred turning capture of p. 212. No figures or graphics.
+- **Archival Notes**:
+  - Marked ``"skip": true`` and ``"role": "duplicate"`` in ``0229.json``.
+  - Clean full transcription of printed p. 212 is recorded on folio ``0231``.

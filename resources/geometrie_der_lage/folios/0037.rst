@@ -1,0 +1,16 @@
+:folio: 0037
+:page: 22
+:section: sec_04
+:language: de
+
+6Flach, im dritten ein 6eckiges 8Flach, im vierten ein 20eckiges 12Flach und im fünften ein 12eckiges 20Flach.
+
+**51.** Da die aus den beiden Schenkeln eines einfachen ebenen Winkels zusammengesetzte Linie durch ein beliebiges die Spitze des Winkels in sich enthaltendes Stück derselben bestimmt ist, so sagt man, dass jede aus zwei geraden Linien zusammengesetzte gebrochene Linie einen hohlen und einen erhabenen ebenen Winkel und eben so jede aus zwei ebenen Flächen zusammengesetzte gebrochene Fläche einen hohlen und einen erhabenen Flächenwinkel bilde.
+
+Von den beiden einfachen Winkeln, welche zwei aufeinanderfolgende Seiten eines ebenen nEcks oder einfachen nKants oder Strahlenprismas oder zwei aneinanderstossende Flächen eines Polyeders mit einander bilden, betrachtet man gewöhnlich entweder nur den innern oder nur den hohlen, welcher im Falle er zugleich der innere ist, ein ausspringender, im entgegengesetzten Falle aber ein einspringender Winkel genannt wird. Die Nebenwinkel eines ausspringenden Winkels sollen positive, die Nebenwinkel eines einspringenden Winkels aber negative Aussenwinkel heissen.
+
+**52.** In der Folge ist, wenn nicht ausdrücklich das Gegentheil bemerkt wird, unter einem Winkel immer ein vollkommner Winkel und unter einem nKante immer ein nKant im Strahlenbündel zu verstehen.
+
+Alle Strahlen, welche den Umfang eines ebenen nEcks in einem und demselben Eckpunkte berühren, erfüllen, je nachdem die Berührung auf der äussern oder innern Seite statt findet, einen positiven oder negativen Aussenwinkel, dessen Nebenwinkel im erstern Falle ein ausspringender, im letztern Falle aber ein einspringender Winkel der Figur ist und alle Strahlen enthält, welche den Umfang derselben in jedem Eckpunkte schneiden. Eben so erfüllen alle Ebenen, welche den Mantel eines nKants oder die Oberfläche eines Polyeders in einer und derselben Kante (von aussen oder von innen) berühren, einen Aussenwinkel, welcher von einem (ausspringenden oder einspringenden) Winkel des Gebildes der Nebenwinkel ist.
+
+**53.** Wenn der Umfang eines ebenen nEcks oder der Mantel

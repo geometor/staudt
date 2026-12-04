@@ -1,0 +1,16 @@
+Folio 0154 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0154.png``
+- **Printed page**: 137
+- **Section**: ``sec_19`` (concludes ``sec_18`` at top, opens ``§. 19. Curven und Kegelflächen II. Ordnung.``)
+- **Articles**: Conclusion of Art. 245, Art. 246, start of Art. 247.
+- **Dual-column layouts**: None; Art. 247 introduces a braced dual-term pair (``ebene Curve`` / ``Kegelfläche``) rendered with ``\left\{\begin{smallmatrix}...\end{smallmatrix}\right\}``.
+- **Cross-folio continuity**:
+  - Top line continues mid-word ``ander ...`` from ``ein-`` at the bottom of p. 136 (``0153.png``).
+  - Bottom line breaks mid-word ``Ordnungs-`` and continues onto p. 138 (``0155.png``).
+- **Typographical & orthographic observations**:
+  - Centered horizontal rule separates §. 18 from the two-line centered heading ``§. 19.`` / ``Curven und Kegelflächen II. Ordnung.``.
+  - 1847 orthography preserved verbatim: ``mit einander``, ``zu einander``, ``reciprok``, ``andern``, ``projicirt``, ``giebt``, ``conjugirt``, ``Curve``, ``parer``, ``Ordnungscurve``, ``ausserhalb``.
+  - Grammatical gender in Art. 246 preserved verbatim: ``ein Strahlenbüschel V zugeordnet, welches mit dem Strahlenbüschel s ...``.
+  - No diagrams or woodcuts (``graphics: []``).

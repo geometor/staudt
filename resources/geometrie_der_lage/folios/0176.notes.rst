@@ -1,0 +1,10 @@
+- **IA Scan**: ``0176``
+- **Printed Page**: ``159``
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Art. 276 (continued: II end, III, IV, V start, continuing onto p. 160)
+- **Layout**: Single column. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Preserved 1847 orthography verbatim: ``schliessen``, ``conjugirt``, ``zu einander``, ``collineären``, ``eben so``, ``Projicirt``, ``erstern``, ``letztern``.
+  - Preserved missing conjunction/comma in IV (line 15): ``Schnittpunkte von AC_1 A_1C`` (no ``und`` or comma between ``AC_1`` and ``A_1C``).
+  - One turned letterpress sort silently emended: line 37 ``involntorisch`` (turned ``u``) → ``involutorisch``.
+  - Cross-folio continuity: continues Art. 276 II from p. 158 (folio ``0175``) and breaks mid-word ``kei-`` in Art. 276 V onto p. 160 (folio ``0177``).

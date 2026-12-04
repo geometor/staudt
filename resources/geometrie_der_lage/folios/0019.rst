@@ -1,0 +1,15 @@
+.. note:: Printed page ``4`` (§. 1., Articles 8 cont.–11).
+
+zwei Halbstrahlen getheilt, welche eine gemeinschaftliche Spitze aber entgegengesetzte Richtungen haben, und von welchen jeder die Ergänzung des andern heissen soll.
+
+Aus einem gegebenen Mittelpunkte A wird ein anderer Punkt B durch den Strahl AB projicirt, welcher durch beide Punkte geht. Der Halbstrahl AB projicirt den Punkt B aus der Spitze A.
+
+**9.** Ein Strahlenbündel ist der Inbegriff von allen Strahlen, welche durch einen und denselben Punkt (Mittelpunkt) denkbar sind. Der Inbegriff von allen nur denkbaren Halbstrahlen, welche einen und denselben Punkt zur gemeinschaftlichen Spitze haben, soll ein Halbstrahlenbündel heissen. Bei einem Gebilde der erstern Art werden Strahlen, bei einem Gebilde der letztern Art aber Halbstrahlen als Elemente betrachtet.
+
+**10.** Ein einfacher Winkelraum ist ein Theil von einem Halbstrahlenbündel und also so beschaffen, dass jeder Halbstrahl, welcher mit ihm (dem einfachen Winkelraume) einerlei Spitze hat und durch irgend einen Punkt in ihm geht, ganz in denselben fällt. Eine Fläche, welche die erwähnte Eigenschaft hat, welche man also von Halbstrahlen, die eine gemeinschaftliche Spitze haben, erfüllt sich denken kann, soll eine einfache Winkel- oder Kegelfläche heissen.
+
+Einfache Winkelräume werden durch einfache Winkelflächen, einfache Winkelflächen durch Halbstrahlen begrenzt. Die Grenze eines Winkelraumes nennt man seinen Mantel, die Grenzen einer Winkelfläche aber ihre Schenkel.
+
+Bewegt sich ein Halbstrahl um seine Spitze als festen Punkt, so beschreibt er eine einfache Winkelfläche. Jeder Halbstrahl in einer geschlossenen einfachen Winkelfläche kann als Anfang und Ende derselben betrachtet werden, daher unter vier Elementen einer solchen Fläche nur zwei Paar getrennte sind.
+
+**11.** Wenn einfache Winkelflächen, welche eine gemeinschaftliche Spitze haben, sich schneiden oder berühren, so geschieht solches in Halbstrahlen. Würde gesagt, dass zwei geschlossene einfache Winkelflächen, welche nur die Spitze mit einander gemein haben, in diesem Punkte sich berühren, so würden nicht mehr Halbstrahlen sondern Punkte als Elemente der beiden Flächen betrachtet werden.

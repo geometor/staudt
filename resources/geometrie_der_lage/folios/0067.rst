@@ -1,0 +1,18 @@
+:folio: 0067
+:page: 52
+:section: sec_09
+:language: de
+
+.. list-table::
+   :class: duality-columns
+
+   * - sind, aber in zwei Ebenen liegen, die Schnittlinie dieser Ebenen entsprechend gemein, so sind sie Schnitte eines und desselben Ebenenbüschels.
+     - schneiden, die durch diese Linien bestimmte Ebene entsprechend gemein, so sind sie Scheine eines und desselben Strahlenbüschels.
+   * - **109.** Wenn zwei projektivische gerade Gebilde in einerlei Ebene, aber nicht in einer und derselben Geraden liegen, und von den Geraden, deren jede ein Paar homologe Punkte verbindet, irgend drei in einem Punkte sich schneiden, so sind die beiden geraden Gebilde Schnitte eines und desselben Strahlenbüschels. Sind also zwei sich schneidende gerade Gebilde projektivisch, ohne perspektivisch zu liegen, so schneiden sich von den Geraden, deren jede ein Paar homologe Punkte verbindet, keine drei in einem Punkte.
+     - Wenn zwei projektivische Strahlenbüschel in einerlei Ebene liegen, aber nicht concentrisch sind, und von den Punkten, in deren jedem ein Paar homologe Strahlen sich schneiden, irgend drei in einer Geraden liegen, so sind die beiden Büschel Scheine eines und desselben geraden Gebildes. Sind also zwei in einerlei Ebene liegende, nicht concentrische Strahlenbüschel projektivisch, ohne perspektivisch zu liegen, so liegen von den Punkten, in deren jedem ein Paar homologe Strahlen sich schneiden, keine drei in einer Geraden.
+
+Die Beweise dieser Sätze, welchen zwei Sätze aus der Geometrie des Strahlenbündels entsprechen, stimmen mit den vorigen ganz überein.
+
+**110.** Will man zwei einförmige Grundgebilde projektivisch auf einander beziehen, so kann man zu drei Elementen des einen drei Elemente des andern, welche jenen entsprechen sollen, nach Belieben annehmen, wodurch aber alsdann jedem Elemente des einen Gebildes ein Element im andern zugewiesen ist.
+
+**I.** Sollen zwei sich schneidende gerade Gebilde :math:`u, u_1` projektivisch so auf einander bezogen werden, dass sie ihren Schnittpunkt :math:`A` entsprechend gemein haben und den Punkten :math:`B, C` des einen die Punkte :math:`B_1, C_1` des andern entsprechen, so muss (108) das eine eine Projektion des andern aus dem Punkte seyn, in welchem die Geraden :math:`BB_1, CC_1` sich schneiden.

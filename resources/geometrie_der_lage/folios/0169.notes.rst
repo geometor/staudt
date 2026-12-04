@@ -1,0 +1,15 @@
+Folio 0169 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0169.png``
+- **Printed page**: 152
+- **Section**: ``sec_20`` (§. 20. Projektivische Beziehungen zwischen Curven II. Ordnung.)
+- **Articles**: Conclusion of proof and spatial remark of Art. 269, start of Art. 270 (dual-column).
+- **Dual-column layouts**: Art. 270 begins in the lower half of the page as a two-column duality block separated by a centered vertical rule, continuing onto p. 153 (``0170.png``).
+- **Cross-folio continuity**:
+  - Top line completes the proof sentence begun with ``Werden`` at the bottom of p. 151 (``0168.png``).
+  - Both columns of Art. 270 break mid-sentence at the page bottom and conclude at the top of p. 153 (``0170.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``collineär``, ``aufeinander``, ``andern``, ``perspektivisch``, ``Curve``, ``Curven``, ``Eben so``, ``Projektionscentrum``, ``erstern``, ``letztern``, ``giebt``, ``concentrische``, ``conjugirt``.
+  - Original plural form ``die Gerade FA_1, FB_1`` (contrasting with ``die Geraden FA, FB`` two lines earlier) and commas before ``und`` (``von AA_1, und BB_1``, ``von AB_1, und A_1B``) preserved verbatim.
+  - No diagrams or woodcuts (``graphics: []``).

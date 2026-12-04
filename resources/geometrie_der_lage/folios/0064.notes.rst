@@ -1,0 +1,11 @@
+- **IA Scan**: ``0064``
+- **Printed Page**: ``49``
+- **Section**: ``sec_08`` (end, Art. 102) / ``sec_09`` (start, §. 9. Projektivische Verwandtschaft zwischen einförmigen Gebilden., Arts. 103–104)
+- **Articles**: Art. 102 (end), Art. 103 (definition of projectivity :math:`\barwedge` via harmonic nets), Art. 104 (start: α–γ, continuing onto p. 50)
+- **Quire Signature**: ``4`` at bottom footline.
+- **Layout**: Upper portion contains two 2-column duality blocks for Art. 102 separated by vertical rules (rendered via ``.. list-table::`` with ``:class: duality-columns``); short centered horizontal dividing rule above two-line centered heading ``§. 9.`` / ``Projektivische Verwandtschaft zwischen einförmigen Gebilden.``; lower half single column with hanging indented items ``α)``, ``β)``, ``γ)``. No figures or graphics.
+- **Typographical & Philological Notes**:
+  - Von Staudt's projectivity symbol (horizontal bar over inverted V) in Art. 103 rendered cleanly as ``:math:`\barwedge```.
+  - Two mechanical letterpress sort errors silently emended: Art. 103 para. 1 line 2 ``slnd`` (wrong sort ``l`` for ``i``) → ``sind``; Art. 104 ``α)`` line 2 ``uud`` (turned ``n``) → ``und``.
+  - Preserved 1847 orthography verbatim: ``heissen``, ``zu einander``, ``auf einander``, ``andern``, ``spätern``, ``überdiess``, ``perspektivisch``.
+  - Cross-folio continuity: completes Art. 102 from p. 48 (folio ``0063``) and breaks after item ``γ)`` of Art. 104 onto p. 50 (folio ``0065``).

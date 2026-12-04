@@ -1,0 +1,12 @@
+:folio: 0175
+:page: 158
+:section: sec_20
+:language: de
+
+man zwei ebene Systeme perspektivisch so aufeinander bezieht, dass sie den Strahlenbüschel :math:`S` und das gerade Gebilde :math:`u` entsprechend gemein haben, und dass der Punkt :math:`A_1` demjenigen Punkte der gegebenen Curve entspricht, welcher aus dem Punkt :math:`S` durch die Gerade :math:`SA_1` projicirt wird. Eben so leicht lassen die reciproken Aufgaben sich auflösen.
+
+**276.** Sollen zwei in einerlei Ebene liegende Systeme projektivisch so einander bezogen werden, dass sie eine gegebene Curve II. Ordnung entsprechend gemein haben, so kann man (264) in dieser Curve zu drei Punkten :math:`A, B, C` des einen Systems die homologen Punkte :math:`A_1, B_1, C_1` des andern nach Belieben annehmen, wodurch aber alsdann jedem Elemente des einen Systems ein Element des andern zugewiesen ist. Wenn nun die gegebene Curve als Gebilde des einen Systems durch :math:`s` und als Gebilde des andern durch :math:`s_1` bezeichnet wird, und die Systeme nicht alle ihre Elemente entsprechend gemein haben, was nur der Fall wäre, wenn :math:`A` mit :math:`A_1`, :math:`B` mit :math:`B_1` und :math:`C` mit :math:`C_1` zusammenfiele, so gilt Folgendes.
+
+**I.** Projicirt man die Curven :math:`s, s_1` aus einem und demselben in ihnen befindlichen Punkte :math:`M`, so erhält man (265) zwei zu einander projektivische Strahlenbüschel, welche zwei Strahlen oder nur einen Strahl oder gar keinen Strahl entsprechend gemein haben, je nachdem die Curven zwei Punkte oder nur einen Punkt oder gar keinen Punkt entsprechend gemein haben. Den Strahlen :math:`MA, MB, MC` des einen Büschels entsprechen die Strahlen :math:`MA_1, MB_1, MC_1` des andern.
+
+**II.** Projicirt man die Curve :math:`s_1` aus einem sich nicht selbst entsprechende Punkte :math:`A` der Curve :math:`s` und diese aus dem homologen Punkte :math:`A_1` der Curve :math:`s_1`, so erhält man (noch 108 und 265) zwei zu einander perspektivische Strahlenbüschel. Den Strahlen :math:`AA_1, AB_1, AC_1` des erstern Büschels entsprechen die Strahlen :math:`A_1A, A_1B, A_1C` des letztern. Die Gerade :math:`h`, welche von je zwei homologen Strahlen dieser Büschel in einem und demselben Punkte geschnitten wird, geht, wenn die Curven :math:`s, s_1` zwei Punkte entsprechend gemein haben, durch diese beiden Punkte. Haben die Curven nur einen Punkt entsprechend gemein, so werden sie in diesem Punkte von der Geraden :math:`h` berührt. Wenn aber die

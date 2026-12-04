@@ -1,0 +1,15 @@
+Folio 0151 — Philological & Typographical Notes
+===============================================
+
+- **Scan**: ``0151.png``
+- **Printed page**: 134
+- **Section**: ``sec_18`` (§. 18. Polarsystem in der Ebene und im Strahlenbündel.)
+- **Articles**: Conclusion of Art. 239, start of Art. 240.
+- **Dual-column layouts**: None (full-width text throughout).
+- **Cross-folio continuity**:
+  - Top line completes the sentence begun at the bottom of p. 133 (``0150.png``).
+  - Bottom line breaks mid-word ``in-`` (continued as ``volutorisch ...`` on p. 135 / ``0152.png``).
+- **Typographical & orthographic observations**:
+  - 1847 orthography preserved verbatim: ``andern``, ``conjugirt``, ``sey``, ``erstern``, ``ausserhalb``, ``zu einander``, ``projektivisch``, ``seyen``, ``letztern``, ``aufeinander``.
+  - Authorial/typesetter symbol slip in Art. 240 preserved verbatim: the line introduced as ``h`` is twice printed as ``u`` (``welche die Gerade u in dem Pole B ...`` and ``Punkte der Geraden u``) before returning to ``in der Geraden h``.
+  - No diagrams or woodcuts (``graphics: []``).
