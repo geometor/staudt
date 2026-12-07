@@ -18,8 +18,8 @@ on every ``publish assemble`` invocation:
     and cross-folio 2-column ``.. list-table::`` duality merging)
   - ``summary.rst`` (analytical summary from ``summaries/<slug>.rst``)
   - ``notes.rst`` (scholarly commentary from ``notes/<slug>.rst`` plus deterministic
-    **Archival Folio Provenance** table linking every folio to Internet Archive
-    ``geometriederlage00stauuoft`` and GitHub witness files)
+    ``provenance-colophon`` via ``render_provenance_colophon`` across both
+    ``geometrie_der_lage`` and ``beitraege_1857``)
 
 Usage::
 
@@ -38,8 +38,9 @@ from typing import Any
 
 try:
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
-        emit_repo_stats_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -47,19 +48,24 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
     if _publish_src.is_dir() and str(_publish_src) not in sys.path:
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
-        emit_repo_stats_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "geometrie_der_lage"
 BOOK_DOCSRC = "geometrie_der_lage"
-GITHUB_BLOB_BASE = (
-    "https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios"
-)
+GH_ORG = "geometor"
+GH_REPO = "staudt"
 IA_BASE_URL = "https://archive.org/details/geometriederlage00stauuoft"
 UNIT_TRACKS = "English: index | German: de | Summary: summary | Notes: notes"
 ROOT_TRACKS = "English: index | German: title-de | Summary: summary"
+BEITRAEGE_UNITS: tuple[tuple[str, str, str], ...] = (
+    ("sec_19", "§ 19", "166"),
+    ("sec_20", "§ 20", "174"),
+    ("sec_29", "§ 29", "255"),
+)
 
 _FOLIO_META_LINE_RE = re.compile(
     r"^:(?:folio|page|section|language|book|title|unit|kind|status|signature):(?:\s|$)"
@@ -498,53 +504,107 @@ def compile_unit_de_body(unit: dict[str, Any], folios_dir: Path) -> str:
     return "\n\n".join(assembled).strip()
 
 
-def _render_provenance_table(
+def _render_provenance_colophon(
     folios: list[str],
     folio_map_entries: dict[str, Any],
+    *,
+    repo_root: Path,
+    folios_dir: Path,
+    unit_rel_docsrc: str,
 ) -> str:
-    """Render deterministic Archival Folio Provenance table for ``notes.rst``."""
-    lines = [
-        "Archival Folio Provenance",
-        "-------------------------",
-        "",
-        (
-            "Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* "
-            "(Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive "
-            f"`geometriederlage00stauuoft <{IA_BASE_URL}>`__, University of Toronto Library)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 12 22 54",
-        "",
-        "   * - Folio",
-        "     - 1847 p.",
-        "     - Internet Archive",
-        "     - GitHub Witness Assets",
-    ]
+    """Render compact archival provenance colophon for ``geometrie_der_lage`` ``notes.rst``."""
+    records: list[FolioRecord] = []
     for fid in folios:
         entry = folio_map_entries.get(fid) or {}
-        page = str(entry.get("page") or "—")
-        leaf = entry.get("leaf")
-        ia_url = str(entry.get("url") or f"{IA_BASE_URL}/page/n{int(fid) - 1}/mode/1up")
-        leaf_label = f"leaf n{leaf}" if leaf is not None else f"scan {fid}"
-        png_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
-        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
-        notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
-        lines.extend(
-            [
-                f"   * - ``{fid}``",
-                f"     - {page}",
-                f"     - `{leaf_label} <{ia_url}>`__",
-                (
-                    f"     - `Scan (.png) <{png_url}>`__ · "
-                    f"`Transcription (.rst) <{rst_url}>`__ · "
-                    f"`Notes (.notes.rst) <{notes_url}>`__"
-                ),
-            ]
+        page = str(entry.get("page") or "")
+        png_path = folios_dir / f"{fid}.png"
+        rst_path = folios_dir / f"{fid}.rst"
+        notes_path = folios_dir / f"{fid}.notes.rst"
+        json_path = folios_dir / f"{fid}.json"
+        records.append(
+            FolioRecord(
+                folio_id=fid,
+                rst_path=rst_path if rst_path.is_file() else None,
+                png_path=png_path if png_path.is_file() else None,
+                notes_path=notes_path if notes_path.is_file() else None,
+                json_path=json_path if json_path.is_file() else None,
+                page=page,
+                language="de",
+            )
         )
-    lines.append("")
-    return "\n".join(lines)
+
+    colophon_root = repo_root.resolve()
+    try:
+        folios_dir.resolve().relative_to(colophon_root)
+    except ValueError:
+        colophon_root = folios_dir.resolve().parents[2]
+
+    primary_witness = (
+        "Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* "
+        "(Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive "
+        f"`geometriederlage00stauuoft <{IA_BASE_URL}>`__, University of Toronto Library)."
+    )
+    colophon = render_provenance_colophon(
+        records,
+        repo_root=colophon_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        unit_rel_docsrc=unit_rel_docsrc,
+    ).strip()
+    if colophon:
+        return f"{primary_witness}\n\n{colophon}\n"
+    return f"{primary_witness}\n"
+
+
+def _sync_beitraege_provenance(root: Path, *, write: bool) -> list[str]:
+    """Ensure ``docsrc/beitraege_1857/*/notes.rst`` carry deterministic provenance colophons."""
+    beitraege_dir = root / "docsrc" / "beitraege_1857"
+    witness_path = root / "resources" / "staudt" / "sources" / "staudt_1857_beitraege_wuerfe_de.txt"
+    if not beitraege_dir.is_dir() or not witness_path.is_file():
+        return []
+
+    colophon_root = root.resolve()
+    try:
+        witness_path.resolve().relative_to(colophon_root)
+    except ValueError:
+        colophon_root = witness_path.resolve().parents[3]
+
+    changed: list[str] = []
+    for slug, folio_id, page in BEITRAEGE_UNITS:
+        notes_path = beitraege_dir / slug / "notes.rst"
+        if not notes_path.is_file():
+            continue
+        raw = notes_path.read_text(encoding="utf-8")
+        body = re.split(
+            r"\n+(?:Primary witness:|\.\.\s+container::\s+provenance-colophon)",
+            raw,
+        )[0].rstrip()
+        rec = FolioRecord(
+            folio_id=folio_id,
+            rst_path=witness_path,
+            png_path=None,
+            notes_path=None,
+            json_path=None,
+            page=page,
+            language="de",
+        )
+        primary_witness = (
+            "Primary witness: Karl Georg Christian von Staudt, "
+            "*Beiträge zur Geometrie der Lage, Zweites Heft* "
+            "(Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1857; "
+            "``resources/staudt/sources/staudt_1857_beitraege_wuerfe_de.txt``)."
+        )
+        colophon = render_provenance_colophon(
+            [rec],
+            repo_root=colophon_root,
+            gh_org=GH_ORG,
+            gh_repo=GH_REPO,
+            unit_rel_docsrc=f"beitraege_1857/{slug}",
+        ).strip()
+        rendered = f"{body}\n\n{primary_witness}\n\n{colophon}\n"
+        if _write_if_changed(notes_path, rendered, write=write):
+            changed.append(f"beitraege_1857/{slug}/notes.rst")
+    return changed
 
 
 def _format_frontmatter(fields: list[tuple[str, str]]) -> str:
@@ -656,8 +716,12 @@ def _render_book_summary(
     parts = [_format_frontmatter(fm_fields)]
     parts.append("\n".join(f".. _{a}:" for a in anchors))
     if not _body_starts_with_h1(body):
-        title = "Geometry of Position (1847) — Analytical Summary"
+        title = "Summary: Geometry of Position"
         parts.append(f"{title}\n{'=' * len(title)}")
+        parts.append(
+            ".. rubric:: Analytical Summary — Karl Georg Christian von Staudt, "
+            "*Geometrie der Lage* (Nürnberg, 1847)"
+        )
     parts.append(body)
     rendered = "\n\n".join(p for p in parts if p).rstrip() + "\n"
     if _write_if_changed(book_docsrc / "summary.rst", rendered, write=write):
@@ -762,7 +826,7 @@ def _render_wrapped_track(
             body = re.split(r"\n+\.\.\s+toctree::\b", body)[0].strip()
         if strip_provenance:
             body = re.split(
-                r"\n+(?:Archival Folio Provenance|Folio Audit Trail[^\n]*)\n-+",
+                r"\n+(?:Archival Folio Provenance|Folio Audit Trail[^\n]*|Primary witness:|\.\.\s+container::\s+provenance-colophon)",
                 body,
             )[0].strip()
     else:
@@ -860,8 +924,11 @@ def assemble_edition(
         order_val = int(umeta.get("order") or 1)
         canon_id = str(umeta.get("canonical_id") or slug)
         crumb = str(umeta.get("breadcrumb_title") or canon_id)
+        crumb_de = str(umeta.get("breadcrumb_title_de") or canon_id)
         title_en = str(umeta.get("title_en") or canon_id)
         title_de = str(umeta.get("title_de") or title_en)
+        rubric_topic = str(umeta.get("rubric_topic") or "").strip()
+        topic_infix = f" — {rubric_topic}" if rubric_topic else ""
         pages_str = str(umeta.get("pages") or "")
         folios: list[str] = [str(f) for f in umeta.get("folios") or []]
         folios_csv = ", ".join(folios)
@@ -904,7 +971,7 @@ def assemble_edition(
             [
                 ("layout", "book"),
                 ("canonical_id", canon_id),
-                ("breadcrumb_title", crumb),
+                ("breadcrumb_title", crumb_de),
                 ("order", str(order_val)),
                 ("type", "section"),
                 ("language", "de"),
@@ -943,15 +1010,21 @@ def assemble_edition(
             folio_label=folio_label,
             default_title=f"Summary: {title_en}",
             rubric=(
-                f"Analytical Summary — *Geometrie der Lage* "
+                f"Analytical Summary{topic_infix} — *Geometrie der Lage* "
                 f"(Nürnberg, 1847), {canon_id}{page_suffix_en}"
             ),
         )
         if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=do_write):
             changed_files.append("summary.rst")
 
-        # Track 4: Notes + Archival Folio Provenance table -> notes.rst
-        prov_table = _render_provenance_table(folios, folio_map_entries)
+        # Track 4: Notes + Archival Provenance colophon -> notes.rst
+        prov_colophon = _render_provenance_colophon(
+            folios,
+            folio_map_entries,
+            repo_root=root,
+            folios_dir=folios_dir,
+            unit_rel_docsrc=f"{BOOK_DOCSRC}/{slug}",
+        )
         rendered_not = _render_wrapped_track(
             src_path=ed_dir / "notes" / f"{slug}.rst",
             slug=slug,
@@ -965,10 +1038,10 @@ def assemble_edition(
             folio_label=folio_label,
             default_title=f"Critical Notes: {title_en}",
             rubric=(
-                f"Scholarly Commentary — *Geometrie der Lage* "
+                f"Scholarly Commentary{topic_infix} — *Geometrie der Lage* "
                 f"(Nürnberg, 1847), {canon_id}{page_suffix_en}"
             ),
-            extra_footer=prov_table,
+            extra_footer=prov_colophon,
             strip_provenance=True,
         )
         if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=do_write):
@@ -990,10 +1063,12 @@ def assemble_edition(
             }
         )
 
-    # 4. Update docsrc/sources/_stats.rst.inc (and per-book stats) when docsrc/sources/ exists
-    stats_info: dict[str, Any] | None = None
-    if (root / "docsrc" / "sources").is_dir():
-        stats_info = emit_repo_stats_rst(root, write=do_write)
+    # 4. Sync provenance colophons on docsrc/beitraege_1857/*/notes.rst when present
+    #    (preserve docsrc/sources/ cleanly without regenerating _stats.rst.inc)
+    for rel_changed in _sync_beitraege_provenance(root, write=do_write):
+        diffs.append(rel_changed)
+        if do_write:
+            written_files.append(rel_changed)
 
     audit_ok = bool(audit.get("ok"))
     return {
@@ -1005,7 +1080,7 @@ def assemble_edition(
         "collections_count": len(coll_results),
         "units": units_out,
         "units_count": len(units_out),
-        "stats": stats_info,
+        "stats": None,
         "diffs": [] if do_write else diffs,
         "written": written_files,
     }

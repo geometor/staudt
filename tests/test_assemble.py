@@ -161,3 +161,144 @@ def test_docsrc_geometrie_der_lage_purity() -> None:
         rel = rst_path.relative_to(REPO_ROOT).as_posix()
         assert ".. py_file::" not in text, f"Forbidden .. py_file:: found in {rel}"
         assert ".. folio::" not in text, f"Forbidden inline .. folio:: found in {rel}"
+
+
+def _extract_h1(path: Path) -> str:
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for i in range(len(lines) - 1):
+        if lines[i].strip() and re.fullmatch(r"={3,}", lines[i + 1].strip()):
+            return lines[i].strip()
+    raise AssertionError(f"No H1 heading found in {path}")
+
+
+def _assert_all_heading_underlines_valid(path: Path) -> None:
+    heading_chars = set("=-~^\"+#*`")
+    lines = path.read_text(encoding="utf-8").splitlines()
+    i = 0
+    while i < len(lines):
+        cur = lines[i].strip()
+        if (
+            i + 2 < len(lines)
+            and len(cur) >= 3
+            and len(set(cur)) == 1
+            and cur[0] in heading_chars
+            and lines[i + 1].strip()
+            and set(lines[i + 2].strip()) == {cur[0]}
+        ):
+            title = lines[i + 1].strip()
+            assert len(cur) >= len(title), f"Short overline in {path}:{i + 2}: {title!r}"
+            assert len(lines[i + 2].strip()) >= len(title), (
+                f"Short underline in {path}:{i + 2}: {title!r}"
+            )
+            i += 3
+            continue
+        if (
+            i + 1 < len(lines)
+            and cur
+            and not lines[i].startswith((" ", "\t", "..", ":"))
+            and len(lines[i + 1].strip()) >= 3
+            and len(set(lines[i + 1].strip())) == 1
+            and lines[i + 1].strip()[0] in heading_chars
+        ):
+            assert len(lines[i + 1].strip()) >= len(cur), (
+                f"Short underline in {path}:{i + 1}: {cur!r}"
+            )
+            i += 2
+            continue
+        i += 1
+
+
+def test_title_parity_and_heading_hygiene_across_both_books() -> None:
+    """Verify authentic 1847/1857 title parity, clean summaries/notes, and valid RST underlines."""
+    forbidden_h1_tokens = (
+        ":math:",
+        "(Vorwort)",
+        "(Inhalt)",
+        "(Anhang)",
+        "(Deutsch",
+        "(Art.",
+        "(arts.",
+        "(Duality)",
+        "(Cusps",
+        "(1847)",
+        "(1857)",
+    )
+    forbidden_allcaps_prefixes = ("SUMMARY:", "NOTES:", "CRITICAL NOTES:", "APPENDIX:")
+
+    for book_name in ("geometrie_der_lage", "beitraege_1857"):
+        book_dir = REPO_ROOT / "docsrc" / book_name
+        for rst_path in sorted(book_dir.rglob("*.rst")):
+            _assert_all_heading_underlines_valid(rst_path)
+            h1 = _extract_h1(rst_path)
+            rel = rst_path.relative_to(REPO_ROOT).as_posix()
+            for token in forbidden_h1_tokens:
+                assert token not in h1, f"Forbidden token {token!r} in H1 of {rel}: {h1!r}"
+            for prefix in forbidden_allcaps_prefixes:
+                assert not h1.startswith(prefix), (
+                    f"Legacy ALL-CAPS prefix {prefix!r} in H1 of {rel}: {h1!r}"
+                )
+
+    # Book 1: geometrie_der_lage (1847) — primary-source witness parity across all 28 units
+    smap = _load_structure_map()
+    assert _extract_h1(BOOK_DOCSRC / "summary.rst") == "Summary: Geometry of Position"
+    assert _extract_h1(BOOK_DOCSRC / "vorwort" / "index.rst") == "Preface"
+    assert _extract_h1(BOOK_DOCSRC / "vorwort" / "de.rst") == "Vorwort"
+    assert _extract_h1(BOOK_DOCSRC / "inhalt" / "index.rst") == "Contents"
+    assert _extract_h1(BOOK_DOCSRC / "inhalt" / "de.rst") == "Inhalt"
+    assert _extract_h1(BOOK_DOCSRC / "anhang" / "index.rst") == "Appendix"
+    assert _extract_h1(BOOK_DOCSRC / "anhang" / "de.rst") == "Anhang"
+    assert _extract_h1(BOOK_DOCSRC / "sec_06" / "index.rst") == "§ 6. The Law of Reciprocity"
+    assert (
+        _extract_h1(BOOK_DOCSRC / "sec_07" / "index.rst")
+        == "§ 7. On n-Gons, n-Edges, etc. in Another Sense"
+    )
+    assert _extract_h1(BOOK_DOCSRC / "sec_15" / "index.rst") == "§ 15. Elements of Return"
+    assert (
+        _extract_h1(BOOK_DOCSRC / "sec_21" / "index.rst")
+        == "§ 21. On the Number of Common Points & Tangents of Two Curves of the Second Order"
+    )
+
+    for unit in smap["units"]:
+        slug = unit["slug"]
+        if not slug.startswith("sec_"):
+            continue
+        first_folio = (ED_DIR / "folios" / f"{unit['folios'][0]}.rst").read_text(encoding="utf-8")
+        marker = unit["start_marker"]
+        witness_line = next(
+            (ln.strip() for ln in first_folio.splitlines() if ln.strip().startswith(marker)),
+            None,
+        )
+        assert witness_line is not None, f"Missing marker {marker!r} for {slug}"
+        assert _extract_h1(BOOK_DOCSRC / slug / "de.rst") == witness_line
+
+    # Book 2: beitraege_1857 (1857) — authentic Zweites Heft headings
+    bdir = REPO_ROOT / "docsrc" / "beitraege_1857"
+    assert _extract_h1(bdir / "summary.rst") == "Summary: Contributions to the Geometry of Position"
+    expected_beitraege = {
+        "sec_19": ("§ 19. Sums of Throws", "§. 19. Summen von Würfen."),
+        "sec_20": ("§ 20. Products of Throws", "§. 20. Produkte aus Würfen."),
+        "sec_29": ("§ 29. On Abscissae", "§. 29. Von den Abscissen."),
+    }
+    for slug, (exp_en, exp_de) in expected_beitraege.items():
+        assert _extract_h1(bdir / slug / "index.rst") == exp_en
+        assert _extract_h1(bdir / slug / "de.rst") == exp_de
+        assert _extract_h1(bdir / slug / "summary.rst") == f"Summary: {exp_en}"
+        assert _extract_h1(bdir / slug / "notes.rst") == f"Critical Notes: {exp_en}"
+
+
+def test_provenance_colophon_and_sources_hygiene_across_both_books() -> None:
+    """Verify render_provenance_colophon across all 31 unit notes.rst and zero _stats.rst.inc."""
+    gdl_notes = sorted((REPO_ROOT / "docsrc" / "geometrie_der_lage").glob("*/notes.rst"))
+    b1857_notes = sorted((REPO_ROOT / "docsrc" / "beitraege_1857").glob("*/notes.rst"))
+    assert len(gdl_notes) == 28
+    assert len(b1857_notes) == 3
+
+    for notes_path in [*gdl_notes, *b1857_notes]:
+        text = notes_path.read_text(encoding="utf-8")
+        rel = notes_path.relative_to(REPO_ROOT).as_posix()
+        assert ".. container:: provenance-colophon" in text, f"Missing colophon in {rel}"
+        assert "**Archival Provenance:**" in text, f"Missing provenance line in {rel}"
+        assert "Archival Folio Provenance" not in text, f"Legacy provenance table in {rel}"
+
+    stats_files = list((REPO_ROOT / "docsrc" / "sources").rglob("_stats.rst.inc"))
+    assert stats_files == [], f"Unexpected _stats.rst.inc files found: {stats_files}"

@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: Inhalt
-:breadcrumb_title: Inhalt
+:breadcrumb_title: Contents
 :order: 2
 :type: section
 :excerpt: Original 1847 table of contents indexing all twenty-five paragraphs (§§ 1–25) and the metric Appendix across pages 1–216.
@@ -12,8 +12,8 @@
 .. _geometrie-inhalt-en:
 .. _geometrie-inhalt:
 
-Table of Contents (Inhalt)
-==========================
+Contents
+========
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), Inhalt (pp. V–VI)
 

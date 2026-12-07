@@ -10,7 +10,7 @@
 Contributions to the Geometry of Position — Sources & Build
 ===========================================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Contributions to the Geometry of Position </beitraege_1857/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Contributions to the Geometry of Position </beitraege_1857/index>`
 
 The Journey
 -----------
@@ -23,13 +23,11 @@ Semantic Assembly & Graphics
 * **Parallel Track Assembly** — Primary witness texts and English translations are organized into folder-per-unit codex nodes (EN · DE · Summary · Notes) via ``photon-platform/publish``, keeping primary translations separate from summaries and notes.
 * **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
 
-.. include:: _stats.rst.inc
-
 Specimen Pages
 --------------
 
-* :doc:`§ 19. The Concept and Addition of Throws (arts. 256–267) </beitraege_1857/sec_19/index>` — Opening unit of the compiled Book Codex.
-* :doc:`§ 20. Pure Straightedge Multiplication of Throws (arts. 268–269) </beitraege_1857/sec_20/index>` — Synchronized parallel reading unit.
+* :doc:`§ 19. Sums of Throws </beitraege_1857/sec_19/index>` — Opening unit of the compiled Book Codex.
+* :doc:`§ 20. Products of Throws </beitraege_1857/sec_20/index>` — Synchronized parallel reading unit.
 
 Witnesses & Apparatus
 ---------------------

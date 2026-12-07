@@ -2,6 +2,8 @@
 :canonical_id: § 19
 :breadcrumb_title: § 19
 :order: 1
+:type: section
+:language: de
 :folio: § 19
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
@@ -11,10 +13,10 @@
 .. folio:: § 19
    :page: 166
 
-§ 19. Begriff und Addition von Würfen (Art. 256–267)
-====================================================
+§. 19. Summen von Würfen.
+=========================
 
-.. rubric:: Karl Georg Christian von Staudt — *Beiträge, Zweites Heft* (1857), § 19 (Art. 256–267)
+.. rubric:: Karl Georg Christian von Staudt — *Beiträge zur Geometrie der Lage, Zweites Heft* (Nürnberg, 1857), §. 19 (S. 166–173, Art. 256–267)
 
 **Art. 256.** Vier Elemente :math:`A, B, C, D` eines :term:`einförmigen Grundgebildes <grundgebilde>` bestimmen in einer festgesetzten Reihenfolge einen :term:`Wurf <wurf>` :math:`(ABCD)`. Zwei Würfe :math:`(ABCD)` und :math:`(A'B'C'D')` heißen **einander gleich**, wenn die beiden Grundgebilde projektivisch so aufeinander bezogen werden können, daß den Elementen :math:`A, B, C, D` der Reihe nach die Elemente :math:`A', B', C', D'` entsprechen.
 

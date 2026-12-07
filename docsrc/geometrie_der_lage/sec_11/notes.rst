@@ -26,56 +26,8 @@ Critical Notes: § 11. On Curves, Surfaces & Related Forms
   - Throughout Art. 152 (p. 81), the 1847 witness uses the period spelling ``Assymptote`` (double ``s``) and raised superscripts :math:`A^1 B`, :math:`a^1 b`.
   - Minor 1847 authorial/typesetting slips noted in the German witness and normalized cleanly in the English translation: Art. 146 right col. ``den ... Strahlenbüschel`` (for ``dem``), Art. 147 line 2 ``einen Ebenenbüschel`` (for ``ein``), Art. 150 para. 2 ``in welchen`` (for ``in welchem``), Art. 151 para. 1 ``Stüke`` (for ``Stücke``) and ``aus der Spitze S`` (clearly :math:`S_1` in :math:`\Sigma_1`, matching the preceding sentence), and Art. 151 para. 2 ``unendlichen fernen Punkte`` (for ``unendlich``).
 
-Archival Folio Provenance
--------------------------
-
 Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* (Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__, University of Toronto Library).
 
-.. list-table::
-   :header-rows: 1
-   :widths: 12 12 22 54
+.. container:: provenance-colophon
 
-   * - Folio
-     - 1847 p.
-     - Internet Archive
-     - GitHub Witness Assets
-   * - ``0087``
-     - 72
-     - `leaf n86 <https://archive.org/details/geometriederlage00stauuoft/page/n86/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0087.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0087.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0087.notes.rst>`__
-   * - ``0088``
-     - 73
-     - `leaf n87 <https://archive.org/details/geometriederlage00stauuoft/page/n87/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0088.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0088.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0088.notes.rst>`__
-   * - ``0089``
-     - 74
-     - `leaf n88 <https://archive.org/details/geometriederlage00stauuoft/page/n88/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0089.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0089.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0089.notes.rst>`__
-   * - ``0090``
-     - 75
-     - `leaf n89 <https://archive.org/details/geometriederlage00stauuoft/page/n89/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0090.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0090.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0090.notes.rst>`__
-   * - ``0091``
-     - 76
-     - `leaf n90 <https://archive.org/details/geometriederlage00stauuoft/page/n90/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0091.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0091.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0091.notes.rst>`__
-   * - ``0092``
-     - 77
-     - `leaf n91 <https://archive.org/details/geometriederlage00stauuoft/page/n91/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0092.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0092.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0092.notes.rst>`__
-   * - ``0093``
-     - 78
-     - `leaf n92 <https://archive.org/details/geometriederlage00stauuoft/page/n92/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0093.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0093.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0093.notes.rst>`__
-   * - ``0094``
-     - 79
-     - `leaf n93 <https://archive.org/details/geometriederlage00stauuoft/page/n93/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0094.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0094.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0094.notes.rst>`__
-   * - ``0095``
-     - 80
-     - `leaf n94 <https://archive.org/details/geometriederlage00stauuoft/page/n94/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0095.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0095.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0095.notes.rst>`__
-   * - ``0096``
-     - 81
-     - `leaf n95 <https://archive.org/details/geometriederlage00stauuoft/page/n95/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0096.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0096.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0096.notes.rst>`__
+   **Archival Provenance:** Folios ``0087``–``0096`` (pp. 72–81) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/staudt/tree/main/resources/geometrie_der_lage/folios>`_ · `Edit this unit <https://github.com/geometor/staudt/tree/main/docsrc/geometrie_der_lage/sec_11>`_.

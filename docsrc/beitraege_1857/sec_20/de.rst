@@ -2,6 +2,8 @@
 :canonical_id: § 20
 :breadcrumb_title: § 20
 :order: 2
+:type: section
+:language: de
 :folio: § 20
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
@@ -10,10 +12,10 @@
 .. folio:: § 20
    :page: 174
 
-§ 20. Produkte aus Würfen (Art. 268–269)
-========================================
+§. 20. Produkte aus Würfen.
+===========================
 
-.. rubric:: Karl Georg Christian von Staudt — *Beiträge, Zweites Heft* (1857), § 20 (Art. 268–269)
+.. rubric:: Karl Georg Christian von Staudt — *Beiträge zur Geometrie der Lage, Zweites Heft* (Nürnberg, 1857), §. 20 (S. 174, Art. 268–269)
 
 **Art. 268.** Um in bezug auf dieselben Grundpunkte :math:`(P_0, P_1, P_\infty)` zu zwei Punkten :math:`X, Y \in \ell \setminus \{P_0, P_\infty\}` den Produktpunkt :math:`P = X \cdot Y` allein mit dem Lineal zu konstruieren:
 

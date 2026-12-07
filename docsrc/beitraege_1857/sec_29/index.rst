@@ -2,6 +2,7 @@
 :canonical_id: § 29
 :breadcrumb_title: § 29
 :order: 3
+:type: section
 :folio: § 29
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :excerpt: Construction of the rational harmonic scale P_{p/q} by iterated quadrangle additions and intrinsic real projective abscissae without metric distance (Articles 403–404).
@@ -14,10 +15,10 @@
 .. folio:: § 29
    :page: 255
 
-§ 29. The Harmonic Scale & Projective Abscissae (arts. 403–404)
-===============================================================
+§ 29. On Abscissae
+==================
 
-.. rubric:: Karl Georg Christian von Staudt — *Beiträge, Zweites Heft* (1857), § 29 (arts. 403–404)
+.. rubric:: Karl Georg Christian von Staudt — *Beiträge zur Geometrie der Lage, Zweites Heft* (Nürnberg, 1857), § 29 (pp. 255–262, arts. 403–404)
 
 **Art. 403.** Repeated addition of the unit element :math:`P_1` produces on :math:`\ell` the :term:`harmonic scale <harmonische-reihe>` :math:`P_1, P_2, P_3, \dots, P_n, \dots`, where each consecutive triad :math:`(P_{n-1}, P_n, P_{n+1})` forms with :math:`P_\infty` a harmonic tetrad :math:`(P_{n-1}, P_{n+1}; P_n, P_\infty) = -1`. Taking additive inverses yields :math:`P_{-1}, P_{-2}, \dots`, and straightedge division (:math:`P_p \cdot P_q^{-1}`) assigns a unique point :math:`P_{p/q}` on :math:`\ell` to every positive and negative rational number :math:`p/q \in \mathbb{Q}`.
 

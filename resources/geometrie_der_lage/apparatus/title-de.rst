@@ -1,5 +1,6 @@
 :type: book_title
 :layout: book
+:language: de
 :title: Geometrie der Lage
 :book_title: Geometrie der Lage
 :book_subtitle: Karl Georg Christian von Staudt (Nürnberg, 1847)

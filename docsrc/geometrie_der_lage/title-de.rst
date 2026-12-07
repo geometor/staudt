@@ -1,5 +1,6 @@
 :type: book_title
 :layout: book
+:language: de
 :title: Geometrie der Lage
 :book_title: Geometrie der Lage
 :book_subtitle: Karl Georg Christian von Staudt (Nürnberg, 1847)
@@ -65,4 +66,4 @@ Inhaltsverzeichnis
 * :doc:`§. 23. Aufgaben vom zweiten Grade. <sec_23/de>`
 * :doc:`§. 24. Polarsysteme im Raume. <sec_24/de>`
 * :doc:`§ 25. Flächen II. Ordnung. <sec_25/de>`
-* :doc:`Anhang. <anhang/de>`
+* :doc:`Anhang <anhang/de>`

@@ -26,48 +26,8 @@ Critical Notes: § 5. Infinitely Distant Elements
 * **Vanishing Lines & Non-Preservation of Segment Kind (Art. 64)**: Art. 64 isolates the precise boundary between affine and projective geometry: when the projection center is at infinity or the two planes are parallel, finite segments stay finite and parallel pencils stay parallel; under general central projection from a finite center onto a tilted plane, however, the line at infinity of each plane maps onto a finite vanishing line in the other, transforming finite segments into trans-infinite segments :math:`A \cdot B` and vice versa.
 * **Topological Crossing at Infinity (Art. 65)**: Because a single plane :math:`E` in :math:`\mathbb{RP}^3` is non-separating (one-sided across :math:`\omega_\infty`), deciding whether a curve :math:`L` crosses or touches :math:`E` at an ideal point :math:`P` requires a second reference plane :math:`F \not\ni P` to separate :math:`\mathbb{RP}^3` into the two complementary dihedral regions :math:`EF, E \cdot F` (anticipating the global two-plane separation theorem of :doc:`§ 6 </geometrie_der_lage/sec_06/index>` Art. 75). Note folio ``0045`` prints ``von der unendlichen fernen Ebene`` (inflectional slip for ``unendlich fernen``) in Art. 65 para. 2.
 
-Archival Folio Provenance
--------------------------
-
 Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* (Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__, University of Toronto Library).
 
-.. list-table::
-   :header-rows: 1
-   :widths: 12 12 22 54
+.. container:: provenance-colophon
 
-   * - Folio
-     - 1847 p.
-     - Internet Archive
-     - GitHub Witness Assets
-   * - ``0038``
-     - 23
-     - `leaf n37 <https://archive.org/details/geometriederlage00stauuoft/page/n37/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0038.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0038.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0038.notes.rst>`__
-   * - ``0039``
-     - 24
-     - `leaf n38 <https://archive.org/details/geometriederlage00stauuoft/page/n38/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0039.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0039.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0039.notes.rst>`__
-   * - ``0040``
-     - 25
-     - `leaf n39 <https://archive.org/details/geometriederlage00stauuoft/page/n39/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0040.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0040.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0040.notes.rst>`__
-   * - ``0041``
-     - 26
-     - `leaf n40 <https://archive.org/details/geometriederlage00stauuoft/page/n40/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0041.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0041.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0041.notes.rst>`__
-   * - ``0042``
-     - 27
-     - `leaf n41 <https://archive.org/details/geometriederlage00stauuoft/page/n41/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0042.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0042.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0042.notes.rst>`__
-   * - ``0043``
-     - 28
-     - `leaf n42 <https://archive.org/details/geometriederlage00stauuoft/page/n42/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0043.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0043.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0043.notes.rst>`__
-   * - ``0044``
-     - 29
-     - `leaf n43 <https://archive.org/details/geometriederlage00stauuoft/page/n43/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0044.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0044.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0044.notes.rst>`__
-   * - ``0045``
-     - 30
-     - `leaf n44 <https://archive.org/details/geometriederlage00stauuoft/page/n44/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0045.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0045.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0045.notes.rst>`__
+   **Archival Provenance:** Folios ``0038``–``0045`` (pp. 23–30) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/staudt/tree/main/resources/geometrie_der_lage/folios>`_ · `Edit this unit <https://github.com/geometor/staudt/tree/main/docsrc/geometrie_der_lage/sec_05>`_.

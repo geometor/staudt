@@ -15,8 +15,8 @@
 .. _geometrie-sec-06:
 .. _geometrie-unit-2-en:
 
-§ 6. The Law of Reciprocity (Duality)
-=====================================
+§ 6. The Law of Reciprocity
+===========================
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), § 6 (pp. 30–36)
 
