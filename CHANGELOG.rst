@@ -2,6 +2,11 @@
 Changelog
 =========
 
+0.2.2 (2026-12-07)
+==================
+
+* **Fixed**: Lazy-load ``assemble_edition`` via PEP 562 ``__getattr__`` in ``geometor.staudt.__init__`` so importing ``geometor.staudt`` in Sphinx ``docsrc/conf.py`` on GitHub Actions does not eagerly pull in build-time ``photon_platform.publish.folio_assemble`` helpers.
+
 0.2.1 (2026-12-06)
 ==================
 

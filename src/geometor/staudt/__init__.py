@@ -4,9 +4,10 @@ and Moritz Pasch's planar order axiomatics for GEOMETOR.
 
 from __future__ import annotations
 
-__version__ = "0.2.1"
+from typing import TYPE_CHECKING
 
-from geometor.staudt.assemble import assemble_edition
+__version__ = "0.2.2"
+
 from geometor.staudt.concordance import (
     ConcordanceEntry,
     SourceWitness,
@@ -41,6 +42,21 @@ from geometor.staudt.throws import (
     construct_von_staudt_multiplication,
     verify_golden_throw_identity,
 )
+
+if TYPE_CHECKING:
+    from geometor.staudt.assemble import assemble_edition
+
+_LAZY_ASSEMBLE_EXPORTS = frozenset({"assemble_edition"})
+
+
+def __getattr__(name: str) -> object:
+    """Lazily load build-time assembler exports without importing publish at package init."""
+    if name in _LAZY_ASSEMBLE_EXPORTS:
+        from geometor.staudt import assemble
+
+        return getattr(assemble, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+
 
 __all__ = [
     "ConcordanceEntry",
