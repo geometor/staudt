@@ -3,7 +3,7 @@
 :breadcrumb_title: Summary
 :order: 28
 :type: summary
-:excerpt: Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author's Erratum.
+:excerpt: Metric properties of conics and quadric surfaces—centers, diameters, conjugate axes, foci, circular sections, and spheres—derived from the plane at infinity (Articles 336–360) plus Author's Erratum.
 :folios: 0220, 0221, 0222, 0223, 0224, 0225, 0226, 0227, 0228, 0231, 0232, 0233, 0234, 0235
 :folio: 1847 p. 203–216
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -11,10 +11,10 @@
 .. _geometrie_der_lage-anhang-summary:
 .. _geometrie-anhang-summary:
 
-Summary: Appendix: Metric Properties of Conics & Quadrics (Anhang)
-==================================================================
+Summary: Appendix
+=================
 
-.. rubric:: Analytical Summary — *Geometrie der Lage* (Nürnberg, 1847), Anhang (pp. 203–216)
+.. rubric:: Analytical Summary — Metric Properties of Conics & Quadrics — *Geometrie der Lage* (Nürnberg, 1847), Anhang (pp. 203–216)
 
 * **Metric Hierarchy & Projective Recovery of Midpoints and Orthogonality (Arts. 336–340)**: Embeds similarity and congruence inside collineation and affinity via the :term:`elements at infinity <unendlich-fernes-element>`, defines centric/symmetric involutions (recovering triangle medians and hyperbola-asymptote bisection) and the elliptic orthogonal involution on the line at infinity (immediately proving the triangle orthocenter theorem via Art. 222), and classifies congruent planar involutions into point and line reflections.
 * **Diameters, Centers, Axes, Nine-Point Circle & Osculating Circles of Conics (Arts. 341–344)**: Derives diameters, centers, circles, and principal axes purely from polar conjugacy with the line at infinity and the circular involution; deduces the Newton–Gauss line (Art. 302) and Feuerbach's nine-point conic/circle (Art. 303) as direct corollaries; and constructs Frégier's point :math:`H` and the center of curvature :math:`M` of a conic by perspective collineation.

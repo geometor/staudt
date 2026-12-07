@@ -12,8 +12,8 @@
 .. _geometrie-sec_21-summary:
 .. _geometrie-sec-21-summary:
 
-Summary: § 21. Common Points & Tangents of Two Curves of the Second Order
-=========================================================================
+Summary: § 21. On the Number of Common Points & Tangents of Two Curves of the Second Order
+==========================================================================================
 
 .. rubric:: Analytical Summary — *Geometrie der Lage* (Nürnberg, 1847), § 21 (pp. 165–172)
 

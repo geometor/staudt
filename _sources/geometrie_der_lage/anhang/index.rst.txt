@@ -1,9 +1,9 @@
 :layout: book
 :canonical_id: Anhang
-:breadcrumb_title: Anhang
+:breadcrumb_title: Appendix
 :order: 28
 :type: section
-:excerpt: Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author's Erratum.
+:excerpt: Metric properties of conics and quadric surfaces—centers, diameters, conjugate axes, foci, circular sections, and spheres—derived from the plane at infinity (Articles 336–360) plus Author's Erratum.
 :folios: 0220, 0221, 0222, 0223, 0224, 0225, 0226, 0227, 0228, 0231, 0232, 0233, 0234, 0235
 :folio: 1847 p. 203–216
 :tracks: English: index | German: de | Summary: summary | Notes: notes
@@ -12,8 +12,8 @@
 .. _geometrie-anhang-en:
 .. _geometrie-anhang:
 
-Appendix: Metric Properties of Conics & Quadrics (Anhang)
-=========================================================
+Appendix
+========
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), Anhang (pp. 203–216)
 

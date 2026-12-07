@@ -22,40 +22,8 @@ Critical Notes: § 4. On n-Gons, n-Edges & Polyhedra
 * **Two Meanings of *nEck*, *nKant*, *nFlach***: In § 4, :math:`n`-gons, :math:`n`-edges, and polyhedra are *bounded* configurations enclosing finite regions (with interiors, perimeters, and mantles). In :doc:`§ 7 </geometrie_der_lage/sec_07/index>` (Arts. 79–84), von Staudt redefines these same terms in their *projective* sense as configurations of unbounded lines, planes, and vertices—explicitly cautioning in Art. 84 that the § 4 sense applies thereafter only when boundaries or mantles are specified.
 * **Textual & Typographical Notes (Folios ``0033``–``0038``)**: Preserves von Staudt's 1847 unhyphenated compounds (``nEck``, ``nSeit``, ``nKant``, ``6Flach``, ``20eckiges 12Flach``). In Art. 52 para. 2 (folio ``0037``, p. 22), the 1847 print has the apparent compositor's slip ``jedem`` (*every*) for ``jenem`` (*that*) in ``in jedem Eckpunkte schneiden``; the English translation renders the intended demonstrative sense *"at that vertex"*.
 
-Archival Folio Provenance
--------------------------
-
 Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* (Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__, University of Toronto Library).
 
-.. list-table::
-   :header-rows: 1
-   :widths: 12 12 22 54
+.. container:: provenance-colophon
 
-   * - Folio
-     - 1847 p.
-     - Internet Archive
-     - GitHub Witness Assets
-   * - ``0033``
-     - 18
-     - `leaf n32 <https://archive.org/details/geometriederlage00stauuoft/page/n32/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0033.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0033.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0033.notes.rst>`__
-   * - ``0034``
-     - 19
-     - `leaf n33 <https://archive.org/details/geometriederlage00stauuoft/page/n33/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0034.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0034.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0034.notes.rst>`__
-   * - ``0035``
-     - 20
-     - `leaf n34 <https://archive.org/details/geometriederlage00stauuoft/page/n34/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0035.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0035.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0035.notes.rst>`__
-   * - ``0036``
-     - 21
-     - `leaf n35 <https://archive.org/details/geometriederlage00stauuoft/page/n35/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0036.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0036.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0036.notes.rst>`__
-   * - ``0037``
-     - 22
-     - `leaf n36 <https://archive.org/details/geometriederlage00stauuoft/page/n36/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0037.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0037.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0037.notes.rst>`__
-   * - ``0038``
-     - 23
-     - `leaf n37 <https://archive.org/details/geometriederlage00stauuoft/page/n37/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0038.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0038.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0038.notes.rst>`__
+   **Archival Provenance:** Folios ``0033``–``0038`` (pp. 18–23) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/staudt/tree/main/resources/geometrie_der_lage/folios>`_ · `Edit this unit <https://github.com/geometor/staudt/tree/main/docsrc/geometrie_der_lage/sec_04>`_.

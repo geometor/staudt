@@ -1,5 +1,6 @@
 :type: book_title
 :layout: book
+:language: de
 :title: Beiträge zur Geometrie der Lage
 :book_title: Beiträge zur Geometrie der Lage
 :book_subtitle: Zweites Heft: Die Rechnung mit Würfen (Nürnberg, 1857)
@@ -35,6 +36,6 @@ Beiträge zur Geometrie der Lage
 Inhaltsverzeichnis
 ------------------
 
-* :doc:`§ 19 <sec_19/de>`
-* :doc:`§ 20 <sec_20/de>`
-* :doc:`§ 29 <sec_29/de>`
+* :doc:`§. 19. Summen von Würfen. <sec_19/de>`
+* :doc:`§. 20. Produkte aus Würfen. <sec_20/de>`
+* :doc:`§. 29. Von den Abscissen. <sec_29/de>`

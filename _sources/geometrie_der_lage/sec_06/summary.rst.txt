@@ -13,10 +13,10 @@
 .. _geometrie-sec-06-summary:
 .. _geometrie-unit-2-summary:
 
-Summary: § 6. The Law of Reciprocity (Duality)
-==============================================
+Summary: § 6. The Law of Reciprocity
+====================================
 
-.. rubric:: Analytical Summary — *Geometrie der Lage* (Nürnberg, 1847), § 6 (pp. 30–36)
+.. rubric:: Analytical Summary — Reciprocity & Duality — *Geometrie der Lage* (Nürnberg, 1847), § 6 (pp. 30–36)
 
 * **Spatial Point–Plane Reciprocity (Arts. 66–69)**: Formulates the :term:`Law of Reciprocity <reciprocitaet>` (*Gesetz der Reciprocität*) in three-dimensional projective space—where *point* and *plane* interchange while *straight line* is self-dual—presenting the fundamental incidence laws (:math:`\alpha_1/\alpha_2`–:math:`\delta_1/\delta_2`), constructive postulates (Art. 67), coplanar/concurrent quadruples (Art. 68), and pairwise-intersecting line families (Art. 69) in parallel dual columns.
 * **Projection Notation & Skew-Line Transversals (Arts. 70–72)**: Introduces the compact projection notation :math:`S(ABCD)` and solves the self-dual point–plane transversal problem (Art. 71), its dual two-skew-line problems, and the reciprocal constructions of a transversal intersecting three mutually skew straight lines (Art. 72).

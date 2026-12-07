@@ -19,11 +19,11 @@ Books in This Collection
 
 .. card:: geometrie_der_lage/index
    :layout: hero
-   :highlights: Vorwort (Preface) <geometrie_der_lage/vorwort/index>, § 8 Fundamental Theorem <geometrie_der_lage/sec_08/index>
+   :highlights: Preface <geometrie_der_lage/vorwort/index>, § 8 Harmonic Forms <geometrie_der_lage/sec_08/index>, § 9 Projective Relationship <geometrie_der_lage/sec_09/index>
 
 .. card:: beitraege_1857/index
    :layout: hero
-   :highlights: § 19 Addition of Throws <beitraege_1857/sec_19/index>, § 20 Multiplication of Throws <beitraege_1857/sec_20/index>
+   :highlights: § 19 Sums of Throws <beitraege_1857/sec_19/index>, § 20 Products of Throws <beitraege_1857/sec_20/index>, § 29 On Abscissae <beitraege_1857/sec_29/index>
 
 Key Features
 ------------

@@ -25,8 +25,8 @@ geometor.staudt.assemble
        and cross-folio 2-column ``.. list-table::`` duality merging)
      - ``summary.rst`` (analytical summary from ``summaries/<slug>.rst``)
      - ``notes.rst`` (scholarly commentary from ``notes/<slug>.rst`` plus deterministic
-       **Archival Folio Provenance** table linking every folio to Internet Archive
-       ``geometriederlage00stauuoft`` and GitHub witness files)
+       ``provenance-colophon`` via ``render_provenance_colophon`` across both
+       ``geometrie_der_lage`` and ``beitraege_1857``)
 
    Usage::
 

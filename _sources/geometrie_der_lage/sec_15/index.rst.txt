@@ -14,8 +14,8 @@
 .. _geometrie-sec-15-en:
 .. _geometrie-sec-15:
 
-§ 15. Elements of Return (Cusps & Inflections)
-==============================================
+§ 15. Elements of Return
+========================
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), § 15 (pp. 110–118)
 

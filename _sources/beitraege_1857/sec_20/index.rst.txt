@@ -2,6 +2,7 @@
 :canonical_id: § 20
 :breadcrumb_title: § 20
 :order: 2
+:type: section
 :folio: § 20
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :excerpt: Pure straightedge multiplication of throws P = X * Y via hyperbolic double perspectivities fixing P_0 and P_inf, establishing the full field laws of projective algebra (Articles 268–269).
@@ -14,10 +15,10 @@
 .. folio:: § 20
    :page: 174
 
-§ 20. Pure Straightedge Multiplication of Throws (arts. 268–269)
-================================================================
+§ 20. Products of Throws
+========================
 
-.. rubric:: Karl Georg Christian von Staudt — *Beiträge, Zweites Heft* (1857), § 20 (arts. 268–269)
+.. rubric:: Karl Georg Christian von Staudt — *Beiträge zur Geometrie der Lage, Zweites Heft* (Nürnberg, 1857), § 20 (p. 174, arts. 268–269)
 
 **Art. 268 (*Produkte aus Würfen*).** Retaining the same three gauge points :math:`(P_0, P_1, P_\infty)` on :math:`\ell`, let :math:`X` and :math:`Y` be any elements of :math:`\ell \setminus \{P_0, P_\infty\}`. To construct their **product** :math:`P = X \cdot Y` using **only an unmarked straightedge**:
 

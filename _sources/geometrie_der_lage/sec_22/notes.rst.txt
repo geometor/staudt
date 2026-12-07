@@ -23,44 +23,8 @@ Critical Notes: § 22. On Lines of the Second Order in General
 * **The Projective Nine-Point Conic & Generalization of Feuerbach's Circle (Arts. 302–303)**: Art. 303's conjugate conic :math:`v_1` to a line :math:`v` with respect to a complete quadrangle :math:`ABCD` is the exact projective parent of the **nine-point circle** (Feuerbach's circle) of a triangle! When :math:`v` is taken to be the :term:`line at infinity <unendlich-fernes-element>` and :math:`D` is the orthocenter of :math:`\triangle ABC` (so the opposite-side pairs of :math:`ABCD` are orthogonal and meet :math:`v` in conjugate pairs of the circular involution), the three diagonal points :math:`M, N, S` become the feet of the altitudes, the six harmonic conjugates :math:`E, F, G, H, I, K` become the midpoints of the three sides and the three Euler segments :math:`AD, BD, CD`, and :math:`v_1` becomes the nine-point circle—passing through the center of every conic (including every rectangular hyperbola) through :math:`A, B, C, D`. Compare ``geometor/feuerbach`` and ``geometor/altshiller-court``; contrast with the metric circle-chord theorems in :ref:`Euclid III.35 <euclid:iii.35>` and :ref:`Euclid III.36 <euclid:iii.36>`.
 * **1847 Witness & Typographical Notes (Folios ``0189``–``0195``, pp. 172–178)**: Printer's signature ``12`` appears at the foot of p. 177 (folio ``0194``). The original 1847 print contains several turned letterpress sorts silently corrected in the transcription (``Vou`` → ``Von`` in the § 22 heading on p. 172; ``absolnte`` → ``absolute`` and ``Berührungspuukte`` → ``Berührungspunkte`` on p. 176; ``conjngirt`` → ``conjugirt`` on p. 177), preserves letterspaced (*gesperrt*) emphasis on ``*eine*`` in Art. 299 III (p. 175), and omits a period after ``geht`` in Art. 299 III (p. 175, restored smoothly in the English translation).
 
-Archival Folio Provenance
--------------------------
-
 Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* (Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__, University of Toronto Library).
 
-.. list-table::
-   :header-rows: 1
-   :widths: 12 12 22 54
+.. container:: provenance-colophon
 
-   * - Folio
-     - 1847 p.
-     - Internet Archive
-     - GitHub Witness Assets
-   * - ``0189``
-     - 172
-     - `leaf n188 <https://archive.org/details/geometriederlage00stauuoft/page/n188/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0189.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0189.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0189.notes.rst>`__
-   * - ``0190``
-     - 173
-     - `leaf n189 <https://archive.org/details/geometriederlage00stauuoft/page/n189/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0190.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0190.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0190.notes.rst>`__
-   * - ``0191``
-     - 174
-     - `leaf n190 <https://archive.org/details/geometriederlage00stauuoft/page/n190/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0191.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0191.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0191.notes.rst>`__
-   * - ``0192``
-     - 175
-     - `leaf n191 <https://archive.org/details/geometriederlage00stauuoft/page/n191/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0192.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0192.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0192.notes.rst>`__
-   * - ``0193``
-     - 176
-     - `leaf n192 <https://archive.org/details/geometriederlage00stauuoft/page/n192/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0193.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0193.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0193.notes.rst>`__
-   * - ``0194``
-     - 177
-     - `leaf n193 <https://archive.org/details/geometriederlage00stauuoft/page/n193/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0194.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0194.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0194.notes.rst>`__
-   * - ``0195``
-     - 178
-     - `leaf n194 <https://archive.org/details/geometriederlage00stauuoft/page/n194/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0195.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0195.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0195.notes.rst>`__
+   **Archival Provenance:** Folios ``0189``–``0195`` (pp. 172–178) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/staudt/tree/main/resources/geometrie_der_lage/folios>`_ · `Edit this unit <https://github.com/geometor/staudt/tree/main/docsrc/geometrie_der_lage/sec_22>`_.

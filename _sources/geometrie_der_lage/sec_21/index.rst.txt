@@ -14,8 +14,8 @@
 .. _geometrie-sec-21-en:
 .. _geometrie-sec-21:
 
-§ 21. Common Points & Tangents of Two Curves of the Second Order
-================================================================
+§ 21. On the Number of Common Points & Tangents of Two Curves of the Second Order
+=================================================================================
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), § 21 (pp. 165–172)
 

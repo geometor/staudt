@@ -22,40 +22,8 @@ Critical Notes: § 3. On Parallels
 * **Steiner's Straightedge Parallel Construction**: In ``geometor.staudt.throws``, ``construct_parallel_straightedge`` implements :person:`Jakob Steiner <steiner>`'s (:cite:`1833 <steiner:1833>`) pure straightedge parallel construction when a single parallel rail :math:`m \parallel \ell` exhibits the shared direction (*Richtung*) of Art. 36—using harmonic division in a trapezoid (with automatic midline dualization) and zero compass operations.
 * **Textual Notes (Folios ``0028``–``0033``)**: Folio ``0030`` sets ``*eine*`` in letterspaced *Sperrdruck* three times (Arts. 36 and 37) and folio ``0031`` once (Art. 38) to emphasize uniqueness. Folio ``0031`` prints ``Parallele Ebene haben`` (dropping the plural ``-n``) at the start of Art. 40; folio ``0028`` prints an extra comma in Art. 32 d) (``alle drei, zu einander parallel.``).
 
-Archival Folio Provenance
--------------------------
-
 Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* (Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__, University of Toronto Library).
 
-.. list-table::
-   :header-rows: 1
-   :widths: 12 12 22 54
+.. container:: provenance-colophon
 
-   * - Folio
-     - 1847 p.
-     - Internet Archive
-     - GitHub Witness Assets
-   * - ``0028``
-     - 13
-     - `leaf n27 <https://archive.org/details/geometriederlage00stauuoft/page/n27/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0028.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0028.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0028.notes.rst>`__
-   * - ``0029``
-     - 14
-     - `leaf n28 <https://archive.org/details/geometriederlage00stauuoft/page/n28/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0029.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0029.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0029.notes.rst>`__
-   * - ``0030``
-     - 15
-     - `leaf n29 <https://archive.org/details/geometriederlage00stauuoft/page/n29/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0030.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0030.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0030.notes.rst>`__
-   * - ``0031``
-     - 16
-     - `leaf n30 <https://archive.org/details/geometriederlage00stauuoft/page/n30/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0031.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0031.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0031.notes.rst>`__
-   * - ``0032``
-     - 17
-     - `leaf n31 <https://archive.org/details/geometriederlage00stauuoft/page/n31/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0032.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0032.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0032.notes.rst>`__
-   * - ``0033``
-     - 18
-     - `leaf n32 <https://archive.org/details/geometriederlage00stauuoft/page/n32/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0033.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0033.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0033.notes.rst>`__
+   **Archival Provenance:** Folios ``0028``–``0033`` (pp. 13–18) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/staudt/tree/main/resources/geometrie_der_lage/folios>`_ · `Edit this unit <https://github.com/geometor/staudt/tree/main/docsrc/geometrie_der_lage/sec_03>`_.
