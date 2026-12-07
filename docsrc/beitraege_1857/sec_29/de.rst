@@ -2,6 +2,8 @@
 :canonical_id: § 29
 :breadcrumb_title: § 29
 :order: 3
+:type: section
+:language: de
 :folio: § 29
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 
@@ -10,10 +12,10 @@
 .. folio:: § 29
    :page: 255
 
-§ 29. Harmonische Reihen und projektivische Abscissen (Art. 403–404)
-====================================================================
+§. 29. Von den Abscissen.
+=========================
 
-.. rubric:: Karl Georg Christian von Staudt — *Beiträge, Zweites Heft* (1857), § 29 (Art. 403–404)
+.. rubric:: Karl Georg Christian von Staudt — *Beiträge zur Geometrie der Lage, Zweites Heft* (Nürnberg, 1857), §. 29 (S. 255–262, Art. 403–404)
 
 **Art. 403.** Durch fortgesetzte Addition des Einheitspunktes :math:`P_1` entsteht auf :math:`\ell` die :term:`harmonische Reihe <harmonische-reihe>` :math:`P_1, P_2, P_3, \dots, P_n, \dots`, worin durchgängig :math:`(P_{n-1}, P_{n+1}; P_n, P_\infty)` ein harmonisches Gebilde ist, und durch Umkehrung der Addition und Multiplikation entspricht jeder rationalen Zahl :math:`p/q` ein einziger konstruierbarer Punkt :math:`P_{p/q}` auf :math:`\ell`.
 

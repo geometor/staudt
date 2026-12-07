@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.2.1 (2026-12-06)
+==================
+
+* **Publication-Grade Title & Track-Language Parity**: Verified all 28 units of *Geometrie der Lage* (1847) directly against 300-DPI scans and all 3 units of *Beiträge zur Geometrie der Lage* (1857) against the 1857 TOC/witness, trimming parenthetical/editorial glosses (`Preface (Vorwort)` → `Preface`, `Table of Contents (Inhalt)` → `Contents`, `Appendix: Metric Properties... (Anhang)` → `Appendix`, `§ 6`, `§ 7`, `§ 15`, `§ 21`), restoring von Staudt's exact 1857 *Beiträge* headings (`§. 19. Summen von Würfen.` / `§ 19. Sums of Throws`, `§. 20. Produkte aus Würfen.` / `§ 20. Products of Throws`, `§. 29. Von den Abscissen.` / `§ 29. On Abscissae`), and moving trimmed topical glosses cleanly into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+* **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/staudt/assemble.py`` to use shared ``render_provenance_colophon`` across both books, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, fixed ``§ 8``/``§ 9`` highlight labels in ``docsrc/index.rst``, and added title-parity & colophon regression tests in ``tests/test_assemble.py``.
+* **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (1079/1079 badges resolved), ``pytest`` (23 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-04)
 ==================
 

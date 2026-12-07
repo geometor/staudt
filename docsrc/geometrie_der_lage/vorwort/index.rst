@@ -1,6 +1,6 @@
 :layout: book
 :canonical_id: Vorwort
-:breadcrumb_title: Vorwort
+:breadcrumb_title: Preface
 :order: 1
 :type: section
 :excerpt: Karl Georg Christian von Staudt's August 1847 Erlangen preface proclaiming the emancipation of the Geometry of Position from metrical measurement.
@@ -13,8 +13,8 @@
 .. _geometrie-vorwort:
 .. _geometrie-unit-1-en:
 
-Preface (Vorwort)
-=================
+Preface
+=======
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), Vorwort (pp. III–IV)
 

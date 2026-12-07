@@ -18,9 +18,9 @@
 .. _beitraege-index:
 .. _beitraege-1857-index:
 
-===========================================
+=========================================
 Contributions to the Geometry of Position
-===========================================
+=========================================
 
 .. rubric:: *Beiträge zur Geometrie der Lage* (Zweites Heft, 1857) — Karl Georg Christian von Staudt
 

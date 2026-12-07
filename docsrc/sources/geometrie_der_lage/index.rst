@@ -10,7 +10,7 @@
 Geometry of Position — Sources & Build
 ======================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Geometry of Position </geometrie_der_lage/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Geometry of Position </geometrie_der_lage/index>`
 
 The Journey
 -----------
@@ -102,18 +102,10 @@ Every scan ``0001.png``–``0236.png`` under ``resources/geometrie_der_lage/foli
      - Blank flyleaf
      - Blank back flyleaf / endpaper at rear of volume.
 
-Semantic Assembly & Graphics
-----------------------------
-
-* **Source-First Deterministic Assembly** — ``src/geometor/staudt/assemble.py`` (invoked via ``publish assemble``) compiles all 28 units across 4 synchronized tracks (EN · DE · Summary · Notes) directly from ``resources/geometrie_der_lage/``, healing cross-folio hyphenation and 2-column ``duality-columns`` tables while cleanly splitting all 19 mid-page section boundaries without duplicating or dropping a single line.
-* **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and exact straightedge symbolic modeling studies in ``geometor.staudt``, while every ``notes.rst`` embeds a deterministic **Archival Folio Provenance** table linking each folio to its Internet Archive leaf and GitHub witness files.
-
-.. include:: _stats.rst.inc
-
 Specimen Pages
 --------------
 
-* :doc:`Preface (Vorwort) </geometrie_der_lage/vorwort/index>` — August 1847 Erlangen manifesto proclaiming a Geometry of Position independent of measurement (pp. III–IV).
+* :doc:`Preface </geometrie_der_lage/vorwort/index>` — August 1847 Erlangen manifesto proclaiming a Geometry of Position independent of measurement (pp. III–IV).
 * :doc:`§ 1. Introduction: Bundles of Rays, Angular Spaces & Angular Surfaces </geometrie_der_lage/sec_01/index>` — Opening treatise unit establishing topological order parity in the ray bundle (pp. 1–7, Arts. 1–17).
 * :doc:`§ 8. Harmonic Forms </geometrie_der_lage/sec_08/index>` — Metric-free complete-quadrangle construction of the fourth harmonic element (pp. 43–49, Arts. 93–102).
 * :doc:`§ 19. Curves & Cones of the Second Order </geometrie_der_lage/sec_19/index>` — Von Staudt's celebrated polar definition of conics and quadric cones (pp. 137–148, Arts. 246–263).

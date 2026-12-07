@@ -14,8 +14,8 @@
 .. _geometrie-sec-07-en:
 .. _geometrie-sec-07:
 
-§ 7. On Complete n-Gons, n-Laterals & Desargues's Theorem
-=========================================================
+§ 7. On n-Gons, n-Edges, etc. in Another Sense
+==============================================
 
 .. rubric:: Karl Georg Christian von Staudt — *Geometrie der Lage* (Nürnberg, 1847), § 7 (pp. 36–43)
 

@@ -12,10 +12,10 @@
 .. _geometrie-vorwort-summary:
 .. _geometrie-unit-1-summary:
 
-Summary: Preface (Vorwort)
-==========================
+Summary: Preface
+================
 
-.. rubric:: Analytical Summary — *Geometrie der Lage* (Nürnberg, 1847), Vorwort (pp. III–IV)
+.. rubric:: Analytical Summary — Emancipation of the Geometry of Position — *Geometrie der Lage* (Nürnberg, 1847), Vorwort (pp. III–IV)
 
 * **Title Page & Bibliographic Issue (Folio ``0008``)**: Presents the Nuremberg Korn'sche Buchhandlung title page bearing the author's name as *Dr. Georg Karl Christian von Staudt*, Ordinary Professor at the University of Erlangen.
 * **Methodological Autonomy (p. III)**: :person:`Von Staudt <staudt>` breaks decisively with :person:`Poncelet <poncelet>`, :person:`Möbius <mobius>`, :person:`Steiner <steiner>`, and :person:`Chasles <chasles>` by refusing to prove positional theorems via metrical segment lengths or arithmetic ratios, establishing the :term:`Geometry of Position <geometrie-der-lage>` as an autonomous science independent of measurement while relegating metric conic and quadric properties (centers, axes, foci) to the :doc:`Appendix </geometrie_der_lage/anhang/index>`.

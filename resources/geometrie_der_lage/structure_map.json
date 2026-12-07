@@ -28,8 +28,11 @@
       "slug": "vorwort",
       "order": 1,
       "canonical_id": "Vorwort",
-      "title_en": "Preface (Vorwort)",
+      "breadcrumb_title": "Preface",
+      "breadcrumb_title_de": "Vorwort",
+      "title_en": "Preface",
       "title_de": "Vorwort",
+      "rubric_topic": "Emancipation of the Geometry of Position",
       "pages": "III–IV",
       "folios": [
         "0008",
@@ -44,8 +47,11 @@
       "slug": "inhalt",
       "order": 2,
       "canonical_id": "Inhalt",
-      "title_en": "Table of Contents (Inhalt)",
+      "breadcrumb_title": "Contents",
+      "breadcrumb_title_de": "Inhalt",
+      "title_en": "Contents",
       "title_de": "Inhalt",
+      "rubric_topic": "1847 Table of Contents",
       "pages": "V–VI",
       "folios": [
         "0014",
@@ -157,8 +163,9 @@
       "slug": "sec_06",
       "order": 8,
       "canonical_id": "§ 6",
-      "title_en": "§ 6. The Law of Reciprocity (Duality)",
+      "title_en": "§ 6. The Law of Reciprocity",
       "title_de": "§. 6. Gesetz der Reciprocität.",
+      "rubric_topic": "Reciprocity & Duality",
       "pages": "30–36",
       "folios": [
         "0045",
@@ -177,8 +184,9 @@
       "slug": "sec_07",
       "order": 9,
       "canonical_id": "§ 7",
-      "title_en": "§ 7. On Complete n-Gons, n-Laterals & Desargues's Theorem",
+      "title_en": "§ 7. On n-Gons, n-Edges, etc. in Another Sense",
       "title_de": "§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.",
+      "rubric_topic": "Complete n-Gons, n-Laterals & Desargues's Theorem",
       "pages": "36–43",
       "folios": [
         "0051",
@@ -361,8 +369,9 @@
       "slug": "sec_15",
       "order": 17,
       "canonical_id": "§ 15",
-      "title_en": "§ 15. Elements of Return (Cusps & Inflections)",
+      "title_en": "§ 15. Elements of Return",
       "title_de": "§. 15. Rückkehrelemente.",
+      "rubric_topic": "Cusps & Inflections",
       "pages": "110–118",
       "folios": [
         "0125",
@@ -498,7 +507,7 @@
       "slug": "sec_21",
       "order": 23,
       "canonical_id": "§ 21",
-      "title_en": "§ 21. Common Points & Tangents of Two Curves of the Second Order",
+      "title_en": "§ 21. On the Number of Common Points & Tangents of Two Curves of the Second Order",
       "title_de": "§. 21. Von der Anzahl der gemeinschaftlichen Punkte und Tangenten zweier Curven II. Ordnung.",
       "pages": "165–172",
       "folios": [
@@ -605,8 +614,11 @@
       "slug": "anhang",
       "order": 28,
       "canonical_id": "Anhang",
-      "title_en": "Appendix: Metric Properties of Conics & Quadrics (Anhang)",
-      "title_de": "Anhang.",
+      "breadcrumb_title": "Appendix",
+      "breadcrumb_title_de": "Anhang",
+      "title_en": "Appendix",
+      "title_de": "Anhang",
+      "rubric_topic": "Metric Properties of Conics & Quadrics",
       "pages": "203–216",
       "folios": [
         "0220",
@@ -626,7 +638,7 @@
       ],
       "start_marker": "Anhang.",
       "end_marker": null,
-      "excerpt": "Centers, diameters, conjugate axes, foci, circular sections, spheres, and metric theorems on conics and quadric surfaces derived from the plane at infinity (Articles 336–360) plus Author's Erratum."
+      "excerpt": "Metric properties of conics and quadric surfaces—centers, diameters, conjugate axes, foci, circular sections, and spheres—derived from the plane at infinity (Articles 336–360) plus Author's Erratum."
     }
   ],
   "collections": [

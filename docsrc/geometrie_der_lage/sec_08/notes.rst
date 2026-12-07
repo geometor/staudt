@@ -28,44 +28,8 @@ Critical Notes: § 8. Harmonic Forms
 * **Dihedral Symmetry :math:`D_4` (Art. 96) & Harmonic Pole–Polar Duality (Arts. 100–102)**: Art. 96 proves purely synthetically that harmonicity is invariant under the 8-element dihedral group :math:`D_4` preserving the partition :math:`\{\{A, C\}, \{B, D\}\}`, using the auxiliary quadrangle :math:`EKFL` built from the diagonal intersection :math:`K = EG \cap FH` and the Desargues center :math:`L = ED \cap FB \cap CK`. Arts. 100–102 then establish the iterative chains of harmonically perspective triangles and tetrahedra and the projective harmonic polar of a point with respect to a triangle or tetrahedron—subsuming Ceva's and Menelaus's theorems without ratios of lengths.
 * **1847 Witness & Typographical Notes (Folios ``0058``–``0064``, pp. 43–49)**: The Nuremberg first printing exhibits two wrong-sort misprints on p. 44 (``Strabl`` for ``Strahl`` in Art. 93 and ``geechnitten`` for ``geschnitten`` in Art. 94) and uses raised superscript numerals (:math:`A^1 B^1 C^1`, :math:`A^1 B^1 C^1 D^1`) for the circumscribed triangles and tetrahedra on pp. 47–48 to distinguish them cleanly from the inscribed subscripted chains (:math:`A_1 B_1 C_1`, :math:`A_2 B_2 C_2`).
 
-Archival Folio Provenance
--------------------------
-
 Primary witness: Karl Georg Christian von Staudt, *Geometrie der Lage* (Nürnberg: Verlag der Friedr. Korn'schen Buchhandlung, 1847; Internet Archive `geometriederlage00stauuoft <https://archive.org/details/geometriederlage00stauuoft>`__, University of Toronto Library).
 
-.. list-table::
-   :header-rows: 1
-   :widths: 12 12 22 54
+.. container:: provenance-colophon
 
-   * - Folio
-     - 1847 p.
-     - Internet Archive
-     - GitHub Witness Assets
-   * - ``0058``
-     - 43
-     - `leaf n57 <https://archive.org/details/geometriederlage00stauuoft/page/n57/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0058.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0058.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0058.notes.rst>`__
-   * - ``0059``
-     - 44
-     - `leaf n58 <https://archive.org/details/geometriederlage00stauuoft/page/n58/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0059.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0059.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0059.notes.rst>`__
-   * - ``0060``
-     - 45
-     - `leaf n59 <https://archive.org/details/geometriederlage00stauuoft/page/n59/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0060.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0060.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0060.notes.rst>`__
-   * - ``0061``
-     - 46
-     - `leaf n60 <https://archive.org/details/geometriederlage00stauuoft/page/n60/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0061.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0061.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0061.notes.rst>`__
-   * - ``0062``
-     - 47
-     - `leaf n61 <https://archive.org/details/geometriederlage00stauuoft/page/n61/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0062.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0062.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0062.notes.rst>`__
-   * - ``0063``
-     - 48
-     - `leaf n62 <https://archive.org/details/geometriederlage00stauuoft/page/n62/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0063.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0063.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0063.notes.rst>`__
-   * - ``0064``
-     - 49
-     - `leaf n63 <https://archive.org/details/geometriederlage00stauuoft/page/n63/mode/1up>`__
-     - `Scan (.png) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0064.png>`__ · `Transcription (.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0064.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/staudt/blob/main/resources/geometrie_der_lage/folios/0064.notes.rst>`__
+   **Archival Provenance:** Folios ``0058``–``0064`` (pp. 43–49) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/staudt/tree/main/resources/geometrie_der_lage/folios>`_ · `Edit this unit <https://github.com/geometor/staudt/tree/main/docsrc/geometrie_der_lage/sec_08>`_.

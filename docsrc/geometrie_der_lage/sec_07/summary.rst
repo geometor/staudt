@@ -12,10 +12,10 @@
 .. _geometrie-sec_07-summary:
 .. _geometrie-sec-07-summary:
 
-Summary: § 7. On Complete n-Gons, n-Laterals & Desargues's Theorem
-==================================================================
+Summary: § 7. On n-Gons, n-Edges, etc. in Another Sense
+=======================================================
 
-.. rubric:: Analytical Summary — *Geometrie der Lage* (Nürnberg, 1847), § 7 (pp. 36–43)
+.. rubric:: Analytical Summary — Complete n-Gons, n-Laterals & Desargues's Theorem — *Geometrie der Lage* (Nürnberg, 1847), § 7 (pp. 36–43)
 
 * **Projective & Complete Plane Polygons (Arts. 79–82)**: Redefines :math:`n`-gons as cyclic configurations of unbounded lines, introduces the :term:`complete plane n-gon <vollstaendiges-viereck>` (*vollständiges ebenes nEck*, :math:`\frac{n(n-1)}{2}` sides) and its planar dual the complete :math:`n`-lateral (*nSeit*), isolates the **complete quadrangle** (4 vertices, 6 sides in 3 opposite pairs) and **complete quadrilateral** (4 sides, 6 vertices in 3 opposite pairs), and transfers both to ray bundles (Art. 82).
 * **Spatial Polygons, Tetrahedra & Complete Pentagons (Arts. 83–86)**: Extends cyclic and complete configurations to three dimensions—proving the skew-hexagon incidence theorem (Art. 83), enumerating the :math:`\binom{n}{2}` edges and :math:`\binom{n}{3}` faces/vertices of complete spatial :math:`n`-gons and :math:`n`-hedra (Art. 84), and showing how a plane section of a complete spatial pentagon yields 10 points and 10 lines decomposing into 5 complete quadrilaterals and 5 complete quadrangles (Art. 86).

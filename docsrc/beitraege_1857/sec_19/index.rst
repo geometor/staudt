@@ -2,6 +2,7 @@
 :canonical_id: § 19
 :breadcrumb_title: § 19
 :order: 1
+:type: section
 :folio: § 19
 :tracks: English: index | German: de | Summary: summary | Notes: notes
 :excerpt: Definition of a projective throw (Wurf) and pure straightedge construction of addition S = X + Y via parabolic double perspectivities fixing P_inf (Articles 256–267).
@@ -15,10 +16,10 @@
 .. folio:: § 19
    :page: 166
 
-§ 19. The Concept and Addition of Throws (arts. 256–267)
-========================================================
+§ 19. Sums of Throws
+====================
 
-.. rubric:: Karl Georg Christian von Staudt — *Beiträge, Zweites Heft* (1857), § 19 (arts. 256–267)
+.. rubric:: Karl Georg Christian von Staudt — *Beiträge zur Geometrie der Lage, Zweites Heft* (Nürnberg, 1857), § 19 (pp. 166–173, arts. 256–267)
 
 **Art. 256 (Concept of a Throw).** Four elements :math:`A, B, C, D` of any :term:`uniform fundamental form <grundgebilde>`, taken in a definite order, determine what we call a :term:`throw <wurf>` (*einen Wurf*), written :math:`(ABCD)`. Two throws :math:`(ABCD)` and :math:`(A'B'C'D')` situated in the same or in distinct uniform fundamental forms are **equal** (:math:`(ABCD) = (A'B'C'D')`) when and only when the two forms can be projectively related so that :math:`A, B, C, D` correspond in order to :math:`A', B', C', D'`.
 
