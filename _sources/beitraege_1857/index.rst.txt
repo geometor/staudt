@@ -14,6 +14,7 @@
 :kicker: Nuremberg · 1857 · Zweites Heft · 4 Synchronized Tracks
 :description: Staudt's 1857 sequel introducing throws (Würfe) and constructing straightedge addition and multiplication directly on a projective carrier, establishing intrinsic projective coordinates prior to…
 :card_image: _static/figures/unit4_addition_of_throws.svg
+:media_style: vector
 
 .. _beitraege-index:
 .. _beitraege-1857-index:

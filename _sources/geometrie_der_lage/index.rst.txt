@@ -14,6 +14,7 @@
 :description: Complete 1847 Nuremberg witness of von Staudt's Geometrie der Lage assembled verbatim from 236 archival folios.
 :excerpt: Karl Georg Christian von Staudt's foundational 1847 treatise Geometrie der Lage, liberating harmonic division, complete quadrangles, projectivities, conics, and quadrics from metrical measurement through pure straightedge incidence.
 :card_image: _static/figures/unit2_complete_quadrangle_harmonic.svg
+:media_style: vector
 
 .. _geometrie-index:
 .. _geometrie-der-lage-index:

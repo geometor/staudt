@@ -42,6 +42,7 @@
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit4_addition_of_throws.svg",
       "image_alt": "Contributions to the Geometry of Position",
+      "media_style": "vector",
       "facets": {
         "author": "Karl Georg Christian von Staudt",
         "year": "1857",
@@ -1032,6 +1033,7 @@
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
       "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
       "image_alt": "Geometry of Position",
+      "media_style": "vector",
       "facets": {
         "author": "Karl Georg Christian von Staudt",
         "year": "1847",
