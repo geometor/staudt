@@ -1524,8 +1524,7 @@
       "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "image_alt": "§. 5. Unendlich ferne Elemente.",
       "facets": {
         "languages": [
           "English",
@@ -1548,8 +1547,7 @@
       "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "image_alt": "§ 5. Infinitely Distant Elements",
       "facets": {
         "languages": [
           "English",
@@ -1598,8 +1596,7 @@
       "description": "Ideal points, the line at infinity, the plane at infinity, closed projective straight lines, and central and axial projection (Articles 54–65).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit1_ideal_sheaf_perspectivity.svg",
-      "image_alt": "Central projection from S mapping carrier line l onto tilted line m, sending the ideal point P_inf of l to the finite vanishing point I_m on m.",
+      "image_alt": "Summary: § 5. Infinitely Distant Elements",
       "facets": {
         "languages": [
           "English",
@@ -1720,8 +1717,7 @@
       "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "image_alt": "§. 7. Von den nEcken, nKanten u. s. w. in einer andern Bedeutung.",
       "facets": {
         "languages": [
           "English",
@@ -1744,8 +1740,7 @@
       "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "image_alt": "§ 7. On n-Gons, n-Edges, etc. in Another Sense",
       "facets": {
         "languages": [
           "English",
@@ -1794,8 +1789,7 @@
       "description": "Complete quadrangles and quadrilaterals, spatial pentagons, Desargues’s theorem on perspective triangles, and perspective tetrahedra (Articles 79–92).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangle EFGH cutting carrier line l in harmonic tetrad (A, B; C, D) = -1.",
+      "image_alt": "Summary: § 7. On n-Gons, n-Edges, etc. in Another Sense",
       "facets": {
         "languages": [
           "English",
@@ -1818,8 +1812,7 @@
       "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
+      "image_alt": "§. 8. Harmonische Gebilde.",
       "facets": {
         "languages": [
           "English",
@@ -1842,8 +1835,7 @@
       "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
+      "image_alt": "§ 8. Harmonic Forms",
       "facets": {
         "languages": [
           "English",
@@ -1892,8 +1884,7 @@
       "description": "Metric-free definition and Desarguesian uniqueness of the fourth harmonic element via complete quadrangles, harmonic invariance, and symmetries (Articles 93–102).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/staudt/_static/medallion.svg",
-      "image": "https://geometor.github.io/staudt/_static/figures/unit2_complete_quadrangle_harmonic.svg",
-      "image_alt": "Complete plane quadrangles EFGH and E'F'G'H' cutting carrier line AB in the unique harmonic fourth D.",
+      "image_alt": "Summary: § 8. Harmonic Forms",
       "facets": {
         "languages": [
           "English",
